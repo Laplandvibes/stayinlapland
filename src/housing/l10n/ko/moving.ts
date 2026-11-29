@@ -104,7 +104,7 @@ const copy: HousingPageCopy = {
     },
   ],
   cta: {
-    partner: 'cars',
+    partner: 'discovercars',
     kicker: '첫 몇 주를 위한 자동차',
     h2: '집 보러 다닐 때, 이삿짐, 장보기.',
     lead:

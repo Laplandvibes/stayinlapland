@@ -104,7 +104,7 @@ const copy: HousingPageCopy = {
     },
   ],
   cta: {
-    partner: 'cars',
+    partner: 'discovercars',
     kicker: 'Ein Auto für die ersten Wochen',
     h2: 'Besichtigungen, die Umzugsladung, der Laden.',
     lead:

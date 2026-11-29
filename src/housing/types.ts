@@ -88,7 +88,7 @@ export interface HousingPageCopy {
   sections: Section[];
   faqs?: Faq[];
   cta?: {
-    partner: 'hotels' | 'cars';
+    partner: 'hotels' | 'discovercars';
     kicker: string;
     h2: string;
     lead: string;

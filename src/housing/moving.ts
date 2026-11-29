@@ -99,7 +99,7 @@ export const MOVING: HousingCopyMap = {
       },
     ],
     cta: {
-      partner: 'cars',
+      partner: 'discovercars',
       kicker: 'Auto ensimmäisiksi viikoiksi',
       h2: 'Asuntonäytöt, muuttokuorma, kauppa.',
       lead:
@@ -205,7 +205,7 @@ export const MOVING: HousingCopyMap = {
       },
     ],
     cta: {
-      partner: 'cars',
+      partner: 'discovercars',
       kicker: 'A car for the first weeks',
       h2: 'Viewings, the moving load, the shop.',
       lead:

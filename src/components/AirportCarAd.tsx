@@ -28,15 +28,15 @@ const TEXT = {
     ad: 'Mainos',
     kicker: 'Kentältä perille',
     title: 'Mille kentälle laskeudut? Vertaa sieltä noudettavat vuokra-autot.',
-    lead: 'Valitse kenttä, niin haku avautuu valmiiksi sen noutopisteellä. Omalla autolla retket ja kylien väliset siirtymät eivät odota aikataulua.',
-    note: 'Kumppanilinkki: autovuokraus EconomyBookingsin kautta. Jos varaat, saamme pienen palkkion. Sinulle hinta on sama.',
+    lead: 'Valitse kenttä, niin haku avautuu DiscoverCarsissa juuri sille lentoasemalle. Valitse matkasi päivät siellä. Omalla autolla retket ja kylien väliset siirtymät eivät odota aikataulua.',
+    note: 'Kumppanilinkki: autovuokraus DiscoverCarsin kautta. Jos varaat, saamme pienen palkkion. Sinulle hinta on sama.',
   },
   en: {
     ad: 'Ad',
     kicker: 'From the airport',
     title: 'Which airport are you landing at? Compare the cars you can pick up there.',
-    lead: 'Choose the airport and the search opens with that pickup point filled in. With your own car, day trips and moves between villages do not wait for a timetable.',
-    note: 'Affiliate link: car rental via EconomyBookings. If you book, we earn a small commission. Your price is the same.',
+    lead: 'Choose the airport and the search opens on DiscoverCars at that airport. Pick your dates there. With your own car, day trips and moves between villages do not wait for a timetable.',
+    note: 'Affiliate link: car rental via DiscoverCars. If you book, we earn a small commission. Your price is the same.',
   },
 } as const;
 
@@ -63,7 +63,8 @@ export default function AirportCarAd({ lang, className = '' }: { lang: Lang; cla
             {t.kicker}
           </p>
         </div>
-        <img src="/images/partners/economybookings.svg" alt="EconomyBookings" width={140} height={32} loading="lazy" decoding="async" className="h-7 w-auto shrink-0" />
+        {/* Name as text: the DiscoverCars programme forbids combining its logo with our graphics. */}
+        <span className="shrink-0 text-sm font-semibold text-slate-800">DiscoverCars</span>
       </div>
       <h3 className="font-heading text-2xl sm:text-3xl leading-tight tracking-wide text-charcoal">{t.title}</h3>
       <p className="mt-3 max-w-2xl text-base leading-relaxed text-graphite">{t.lead}</p>
@@ -71,7 +72,7 @@ export default function AirportCarAd({ lang, className = '' }: { lang: Lang; cla
         {AIRPORTS.map((a) => (
           <AffiliateCTA
             key={a.iata}
-            partner="cars"
+            partner="discovercars"
             sid={a.sid}
             destination={a.iata}
             className="group flex min-h-11 items-center justify-between gap-3 rounded-xl bg-[#0B5E57] px-4 py-3 text-left text-white transition-colors hover:bg-[#0F766E]"

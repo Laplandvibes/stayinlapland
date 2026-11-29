@@ -104,7 +104,7 @@ const copy: HousingPageCopy = {
     },
   ],
   cta: {
-    partner: 'cars',
+    partner: 'discovercars',
     kicker: '头几周的用车',
     h2: '看房、运搬家行李、去商店采购。',
     lead:

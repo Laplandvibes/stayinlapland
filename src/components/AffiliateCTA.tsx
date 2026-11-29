@@ -1,5 +1,6 @@
 import type { ReactNode } from 'react';
 import { useLang } from '../i18n/useLang';
+import { discoverCarsUrl } from '../lib/discoverCars';
 
 /**
  * Every monetised click goes through go.laplandvibes.com — the Cloudflare
@@ -14,7 +15,7 @@ export type AffiliatePartner =
   | 'hotels'
   | 'hotels-seasonal'
   | 'hotels-budget'
-  | 'cars'
+  | 'discovercars'
   | 'activities';
 
 type _Lang = 'en' | 'fi' | 'de' | 'ja' | 'es' | 'pt-BR' | 'zh-CN' | 'ko' | 'fr' | 'it' | 'nl' | 'sv';
@@ -22,7 +23,7 @@ type _Lang = 'en' | 'fi' | 'de' | 'ja' | 'es' | 'pt-BR' | 'zh-CN' | 'ko' | 'fr' 
 export interface AffiliateCTAProps {
   partner: AffiliatePartner;
   sid: string;
-  /** Hotels: search query (city or property name). Cars: pickup IATA. Activities: GYG slug-lID. */
+  /** Hotels: search query (city or property name). DiscoverCars: pickup IATA. Activities: GYG slug-lID. */
   destination?: string;
   query?: Record<string, string | undefined>;
   className?: string;
@@ -37,11 +38,6 @@ const HOTELS_LOCALE: Record<_Lang, string> = {
   en: 'en_US', fi: 'fi_FI', de: 'de_DE', ja: 'ja_JP',
   es: 'es_ES', 'pt-BR': 'pt_BR', 'zh-CN': 'zh_CN',
   ko: 'ko_KR', fr: 'fr_FR', it: 'it_IT', nl: 'nl_NL', sv: 'sv_SE',
-};
-const CARS_LANG: Record<_Lang, string> = {
-  en: 'en', fi: 'fi', de: 'de', ja: 'ja',
-  es: 'es', 'pt-BR': 'pt', 'zh-CN': 'zh',
-  ko: 'ko', fr: 'fr', it: 'it', nl: 'nl', sv: 'sv',
 };
 /**
  * Worker `?language=` codes (same table as shared/gyg/picks.ts). The Worker's
@@ -73,21 +69,22 @@ function buildHref(props: AffiliateCTAProps, lang: _Lang = 'en'): string {
     return `${REDIRECT_BASE}/activities${path ? `/${path}` : ''}?${params.toString()}`;
   }
 
+  if (partner === 'discovercars') {
+    // DiscoverCars (Vesa 29.11.2026: every car rental button goes to DiscoverCars;
+    // EconomyBookings /go/cars stays only on social posts): the pick-up airport's
+    // page in the reader's language. No dates: the reader picks them there.
+    return discoverCarsUrl(destination || query?.pickup_location || 'RVN', lang, sid);
+  }
+
   const params = new URLSearchParams();
   params.set('sid', sid);
 
-  if (destination) {
-    if (partner.startsWith('hotels')) {
-      params.set('ss', anchorHotelsSs(partner, destination));
-    } else if (partner === 'cars') {
-      params.set('pickup_location', destination);
-    }
+  if (destination && partner.startsWith('hotels')) {
+    params.set('ss', anchorHotelsSs(partner, destination));
   }
 
   if (partner.startsWith('hotels')) {
     params.set('locale', HOTELS_LOCALE[lang]);
-  } else if (partner === 'cars') {
-    params.set('lang', CARS_LANG[lang]);
   }
 
   if (query) {

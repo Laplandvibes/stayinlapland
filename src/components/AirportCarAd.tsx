@@ -40,8 +40,9 @@ const TEXT = {
   },
 } as const;
 
-const ACCENT = '#0F766E';
-const ACCENT_DARK = '#0B5E57';
+// DiscoverCarsin oma brändiväri, sama kuin yhteisessä autovuokrausmainoksessa (shared/ads/advertisers/cars.ts, 9.12.2026).
+const ACCENT = carsAd.accent;
+const ACCENT_DARK = carsAd.accentDark;
 
 export default function AirportCarAd({ lang, className = '' }: { lang: Lang; className?: string }) {
   if (lang !== 'fi' && lang !== 'en') {
@@ -56,7 +57,7 @@ export default function AirportCarAd({ lang, className = '' }: { lang: Lang; cla
     >
       <div className="mb-5 flex items-start justify-between gap-4">
         <div className="flex flex-col gap-1.5">
-          <span className="inline-flex w-fit items-center rounded-full bg-[#0F766E]/10 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-[0.16em] text-slate-800">
+          <span className="inline-flex w-fit items-center rounded-full bg-[#0A578C]/10 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-[0.16em] text-slate-800">
             {t.ad}
           </span>
           <p className="text-xs font-semibold uppercase tracking-[0.2em]" style={{ color: ACCENT_DARK }}>
@@ -75,7 +76,7 @@ export default function AirportCarAd({ lang, className = '' }: { lang: Lang; cla
             partner="discovercars"
             sid={a.sid}
             destination={a.iata}
-            className="group flex min-h-11 items-center justify-between gap-3 rounded-xl bg-[#0B5E57] px-4 py-3 text-left text-white transition-colors hover:bg-[#0F766E]"
+            className="group flex min-h-11 items-center justify-between gap-3 rounded-xl bg-[#08466F] px-4 py-3 text-left text-white transition-colors hover:bg-[#0A578C]"
           >
             <span className="flex flex-col">
               <span className="text-[15px] font-semibold leading-snug">

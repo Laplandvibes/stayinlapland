@@ -36,8 +36,11 @@ const cars: AdSpec = {
       ? `${base}&dest=${encodeURIComponent(`https://www.discovercars.com/${prefix}/finland/rovaniemi/rvn`)}`
       : base
   },
-  accent: '#0F766E',
-  accentDark: '#0B5E57',
+  // DiscoverCarsin oma brändiväri: logon sininen #0A578C (mitattu discovercars.com/_next/static/media/discovercars.*.svg 8.12.2026;
+  // logossa myös keltainen #FAD130). Vesa 8.12.2026: mainos ei ollut DiscoverCarsin brändivärien mukainen (oli turkoosi #0F766E).
+  // Valkoinen teksti sinisellä napilla 7,4:1.
+  accent: '#0A578C',
+  accentDark: '#08466F',
   icon: Car,
   copy: {
     fi: {

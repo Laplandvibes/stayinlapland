@@ -1,5 +1,5 @@
 import { Car } from 'lucide-react'
-import type { AdSpec, AdLang } from '../AdUnit'
+import type { AdSpec, AdLang, AdBand } from '../AdUnit'
 
 // DiscoverCars' own language prefixes (measured 29.11.2026: HTTP 200 and the matching <html lang> on
 // /<prefix>/finland/rovaniemi/rvn). Swedish is /se/, Brazilian Portuguese /br/, English has none.
@@ -15,9 +15,20 @@ const DC_PREFIX: Partial<Record<AdLang, string>> = {
 // on the insurance upsell and on app bookings); EconomyBookings stays only on
 // social posts, which DiscoverCars does not allow. Replaces the Kiwitaxi
 // airport-transfer ad, removed across the ecosystem 2026-07-09 because it
-// doesn't serve Lapland airports. No logo: the DiscoverCars programme forbids
-// combining its logo with our own graphics, so AdUnit renders the name as a
-// wordmark (category ad).
+// doesn't serve Lapland airports.
+// Logo: ohjelman ehdot (Travelpayouts, luettu 3.12.2026) kieltävät logon VAIN maksetuissa hakusanamainoksissa
+// ("You can't include the brand's name or logo in your paid search ads"); sivuston sisältö on sallittu kanava.
+// Logo = Travelpayoutsin jakama virallinen tiedosto _affiliate/logos/tp-discovercars.svg (valkoinen teksti,
+// keltainen merkki), sivustolla /images/partners/discovercars.svg.
+/** DiscoverCarsin kaista: sama kaikissa verkoston automainoksissa (AdUnit + sivustojen omat). */
+export const DISCOVERCARS_BAND: AdBand = {
+  bg: '#075985',
+  logo: '/images/partners/discovercars.svg',
+  logoWidth: 160,
+  logoHeight: 36,
+  headline: '#FCD34D',
+}
+
 const cars: AdSpec = {
   key: 'cars',
   brand: 'DiscoverCars',
@@ -36,11 +47,14 @@ const cars: AdSpec = {
       ? `${base}&dest=${encodeURIComponent(`https://www.discovercars.com/${prefix}/finland/rovaniemi/rvn`)}`
       : base
   },
-  // DiscoverCarsin oma brändiväri: logon sininen #0A578C (mitattu discovercars.com/_next/static/media/discovercars.*.svg 8.12.2026;
-  // logossa myös keltainen #FAD130). Vesa 8.12.2026: mainos ei ollut DiscoverCarsin brändivärien mukainen (oli turkoosi #0F766E).
-  // Valkoinen teksti sinisellä napilla 7,4:1.
-  accent: '#0A578C',
-  accentDark: '#08466F',
+  // DiscoverCarsin oma ilme, mitattu discovercars.com/fi/finland/rovaniemi/rvn 10.12.2026: herokaista #075985,
+  // otsikko ja hakupaneeli keltainen #FCD34D (5,4:1 kaistaa vasten), napit #007AC2 (valkoinen teksti 4,6:1), logon
+  // merkki #FAD130. Vesa 8.12. ja 10.12.2026: mainos ei näyttänyt DiscoverCarsilta (oli turkoosi #0F766E, sitten pelkkä
+  // sininen nappi ilman logoa ja keltaista). Kaista (BrandBand) piirtyy samana AdUnitissa ja sivustojen omissa
+  // automainoksissa: ne lukevat värit ja logon tästä (DISCOVERCARS_BAND, accent).
+  accent: '#007AC2',
+  accentDark: '#075985',
+  band: DISCOVERCARS_BAND,
   icon: Car,
   copy: {
     fi: {

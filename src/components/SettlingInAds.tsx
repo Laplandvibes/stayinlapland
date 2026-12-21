@@ -22,7 +22,7 @@ import { withKampanja } from "../shared/ads/kampanjat";
 import AdUnit, { type AdLang } from "../shared/ads/AdUnit";
 import haltiSpec from "../shared/ads/advertisers/halti";
 import icebugSpec from "../shared/ads/advertisers/icebug";
-import SahkoVertailu from "./SahkoVertailu";
+import { KaamosFortumKortti } from "../shared/ads/KampanjaKortti";
 import type { HousingLang } from "../housing/types";
 import { isL10nLang, l10nCommon, type AdContext, type AdWrapCopy } from "../housing/l10n";
 
@@ -935,26 +935,38 @@ export default function SettlingInAds({
   const note = t.note ?? common?.adsNote ?? NOTE[hl];
   // Yksi mainos: sivun tekstipalstan levyinen vaakakortti (sama max-w-3xl kuin osioilla), ei
   // pystykortti leveän alueen vasempaan reunaan. Useampi: rinnakkain leveämmässä ruudukossa.
-  const single = kinds.length === 1;
-  const cols = kinds.length >= 3 ? "lg:grid-cols-3" : "md:grid-cols-2";
+  // 21.12.2026: sähkökohta on Kaamos + Fortum -mainos vain fi/en; muilla kielillä
+  // sähkömainos jää pois, muut kortit (Telia, Moi, Airalo) säilyvät.
+  const showKaamos = (lang === "fi" || lang === "en") && kinds.includes("sahko");
+  const rest = kinds.filter((k) => k !== "sahko" && (k !== "moi" || lang === "fi"));
+  if (!showKaamos && rest.length === 0) return null;
+  const single = rest.length === 1;
+  const narrow = rest.length <= 1;
+  const cols = rest.length >= 3 ? "lg:grid-cols-3" : "md:grid-cols-2";
   const layout = single ? "row" : "stack";
   return (
     <section className={`px-5 sm:px-6 py-12 sm:py-16 bg-cream-2/60 border-y border-charcoal/[0.06] ${className}`} aria-label={t.title}>
-      <div className={`mx-auto ${single ? "max-w-3xl" : "max-w-6xl"}`}>
+      <div className={`mx-auto ${narrow ? "max-w-3xl" : "max-w-6xl"}`}>
         <p className="mb-3 flex w-fit mx-auto lg:mx-0 rounded-full bg-charcoal/[0.06] px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.18em] text-graphite">
           {t.kicker}
         </p>
         <h2 className="max-w-3xl mx-auto lg:mx-0 text-center lg:text-left font-heading text-3xl sm:text-4xl text-charcoal leading-tight tracking-wide">{t.title}</h2>
         <p className="mt-3 mb-8 max-w-2xl mx-auto w-fit text-left lg:mx-0 lg:w-auto text-base leading-relaxed text-graphite">{t.lead}</p>
-        <div className={single ? "" : `grid items-stretch gap-5 ${cols}`}>
-          {kinds.includes("fortum") && <FortumAd sid={`${sidPrefix}_electricity`} lang={lang} layout={layout} />}
-          {kinds.includes("sahko") && <SahkoVertailu sid={`${sidPrefix}_electricity`} lang={lang} layout={layout} />}
-          {kinds.includes("telia") && <TeliaAd sid={`${sidPrefix}_telecom`} lang={lang} layout={layout} />}
-          {kinds.includes("moi") && lang === "fi" && <MoiAd sid={`${sidPrefix}_moi`} layout={layout} />}
-          {kinds.includes("airalo") && <AiraloAd sid={`${sidPrefix}_esim`} lang={lang} layout={layout} />}
-          {kinds.includes("halti") && <AdUnit spec={haltiSpec} sid={`${sidPrefix}_halti`} lang={lang as AdLang} variant="light" />}
-          {kinds.includes("icebug") && <AdUnit spec={icebugSpec} sid={`${sidPrefix}_icebug`} lang={lang as AdLang} variant="light" />}
-        </div>
+        {showKaamos && (
+          <div className={rest.length > 0 ? "mb-6" : ""}>
+            <KaamosFortumKortti lang={lang} sid={`${sidPrefix}_electricity`} />
+          </div>
+        )}
+        {rest.length > 0 && (
+          <div className={single ? "" : `grid items-stretch gap-5 ${cols}`}>
+            {rest.includes("fortum") && <FortumAd sid={`${sidPrefix}_electricity`} lang={lang} layout={layout} />}
+            {rest.includes("telia") && <TeliaAd sid={`${sidPrefix}_telecom`} lang={lang} layout={layout} />}
+            {rest.includes("moi") && <MoiAd sid={`${sidPrefix}_moi`} layout={layout} />}
+            {rest.includes("airalo") && <AiraloAd sid={`${sidPrefix}_esim`} lang={lang} layout={layout} />}
+            {rest.includes("halti") && <AdUnit spec={haltiSpec} sid={`${sidPrefix}_halti`} lang={lang as AdLang} variant="light" />}
+            {rest.includes("icebug") && <AdUnit spec={icebugSpec} sid={`${sidPrefix}_icebug`} lang={lang as AdLang} variant="light" />}
+          </div>
+        )}
         <p className="mt-5 max-w-3xl text-[13px] leading-relaxed text-graphite">{note}</p>
       </div>
     </section>

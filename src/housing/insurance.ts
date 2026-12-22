@@ -16,8 +16,8 @@ import type { HousingCopyMap, Source } from './types';
 const SRC: { id: string; fi: string; en: string; fiUrl: string; enUrl?: string }[] = [
   {
     id: 'liikennevakuutuslaki',
-    fi: 'Liikennevakuutuslaki (460/2016), 5 § vakuutettavat ajoneuvot ja 6 § vakuuttamisvelvollisuuden alkaminen (luettu 22.12.2026)',
-    en: 'Motor Liability Insurance Act (460/2016), sections 5 and 6 on the obligation to insure (in Finnish, read 22 Dec 2026)',
+    fi: 'Liikennevakuutuslaki (460/2016), 5 ja 6 § vakuuttamisvelvollisuus ja 8 § poikkeukset (luettu 22.12.2026)',
+    en: 'Motor Liability Insurance Act (460/2016), sections 5, 6 and 8 on the obligation to insure and its exceptions (in Finnish, read 22 Dec 2026)',
     fiUrl: 'https://www.finlex.fi/fi/lainsaadanto/2016/460',
   },
   {
@@ -26,6 +26,12 @@ const SRC: { id: string; fi: string; en: string; fiUrl: string; enUrl?: string }
     en: 'Finnish Motor Insurers’ Centre: Obligation to insure a vehicle (read 22 Dec 2026)',
     fiUrl: 'https://www.lvk.fi/ajoneuvon-vakuuttaminen/ajoneuvon-vakuuttamisvelvollisuus/',
     enUrl: 'https://www.lvk.fi/en/obligation-to-insure/obligation-to-insure/',
+  },
+  {
+    id: 'lvk-perustiedot',
+    fi: 'Liikennevakuutuskeskus: Perustiedot liikennevakuutuksesta (luettu 22.12.2026)',
+    en: 'Finnish Motor Insurers’ Centre: Basics of motor liability insurance (in Finnish, read 22 Dec 2026)',
+    fiUrl: 'https://www.lvk.fi/ajoneuvon-vakuuttaminen/perustiedot-liikennevakuutuksesta/',
   },
   {
     id: 'lvk-kelkka',
@@ -47,8 +53,15 @@ const SRC: { id: string; fi: string; en: string; fiUrl: string; enUrl?: string }
   },
   {
     id: 'infofinland-vuokra',
-    fi: 'InfoFinland: Vuokra-asunto ja asumisen ongelmat (kotivakuutus, luettu 22.12.2026)',
-    en: 'InfoFinland: Rental home and housing problems (home insurance, read 22 Dec 2026)',
+    fi: 'InfoFinland: Vuokra-asunto (kotivakuutus, luettu 22.12.2026)',
+    en: 'InfoFinland: Rental home (home insurance, read 22 Dec 2026)',
+    fiUrl: 'https://infofinland.fi/fi/housing/rental-home',
+    enUrl: 'https://infofinland.fi/en/housing/rental-home',
+  },
+  {
+    id: 'infofinland-ongelmat',
+    fi: 'InfoFinland: Asumisen ongelmat (vesivahinko ilman vakuutusta, luettu 22.12.2026)',
+    en: 'InfoFinland: Housing problems (water damage without insurance, read 22 Dec 2026)',
     fiUrl: 'https://infofinland.fi/fi/housing/housing-problems',
     enUrl: 'https://infofinland.fi/en/housing/housing-problems',
   },
@@ -64,6 +77,13 @@ const SRC: { id: string; fi: string; en: string; fiUrl: string; enUrl?: string }
     en: 'InfoFinland: Health services in Finland (municipality of residence and the right to care, read 22 Dec 2026)',
     fiUrl: 'https://infofinland.fi/fi/health/health-services-in-finland',
     enUrl: 'https://infofinland.fi/en/health/health-services-in-finland',
+  },
+  {
+    id: 'migri-opiskelija',
+    fi: 'Maahanmuuttovirasto: Tietoa opiskelijalle (vakuutus oleskelulupaa varten, luettu 22.12.2026)',
+    en: 'Finnish Immigration Service: Information for students (insurance for a residence permit, read 22 Dec 2026)',
+    fiUrl: 'https://migri.fi/tietoa-opiskelijalle',
+    enUrl: 'https://migri.fi/en/information-for-students',
   },
   {
     id: 'tvk',
@@ -115,12 +135,12 @@ export const INSURANCE: HousingCopyMap = {
     hero: {
       eyebrow: 'Vakuutukset',
       title: 'Vakuutukset Lappiin muuttavalle',
-      subtitle: 'Yhden vakuutuksen vaatii laki, toisen yleensä vuokranantaja. Muista päätät itse.',
+      subtitle: 'Yhden vakuutuksen vaatii laki, toisen yleensä vuokranantaja. Muista päätät yleensä itse.',
     },
     checked: 'Tarkistettu 22.12.2026',
     modified: '2026-12-22',
     authorNote:
-      'Vakuuttamisvelvollisuus on tarkistettu liikennevakuutuslaista ja Liikennevakuutuskeskukselta, vuokralaisen tiedot InfoFinlandista ja terveydenhuolto InfoFinlandista ja Tapaturmavakuutuskeskukselta. Tarkistettu 22.12.2026.',
+      'Vakuuttamisvelvollisuus on tarkistettu liikennevakuutuslaista ja Liikennevakuutuskeskukselta, vuokralaisen tiedot InfoFinlandista ja terveydenhuolto InfoFinlandista, Maahanmuuttovirastosta ja Tapaturmavakuutuskeskukselta. Tarkistettu 22.12.2026.',
     intro: [
       'Lapissa vakuutuksia tulee mietittyä myös syistä, joita etelässä ei juuri ole. Poro voi seistä tiellä mutkan takana, ja monessa pihassa on moottorikelkka.',
       'Tällä sivulla kerromme, mitkä vakuutukset ovat pakollisia ja mihin muita tarvitaan. Emme neuvo yksittäisen vakuutuksen valinnassa. Siihen saat apua <a href="https://www.fine.fi/" target="_blank" rel="noopener">Vakuutus- ja rahoitusneuvonta FINEstä</a>.',
@@ -129,12 +149,12 @@ export const INSURANCE: HousingCopyMap = {
       {
         id: 'liikenne',
         kicker: 'Liikennevakuutus',
-        h2: 'Auto ja moottorikelkka vakuutetaan aina.',
+        h2: 'Auto ja moottorikelkka on vakuutettava.',
         bullets: [
-          '<strong>Auto.</strong> Vakuutuksesta vastaavat auton omistaja ja haltija siitä päivästä, jona auto siirtyy heille (liikennevakuutuslaki 6 §).',
+          '<strong>Auto.</strong> Vakuutuksesta vastaavat auton omistaja ja haltija siitä päivästä, jona auto siirtyy heille (liikennevakuutuslaki 6 §). Vakuutusta ei tarvita, jos auto on poistettu liikennekäytöstä eikä sillä ajeta (8 §).',
           '<strong>Moottorikelkka.</strong> Liikennevakuutuksen on oltava voimassa aina, kun kelkalla ajetaan. Sääntö koskee myös metsää, jäätä ja omaa pihaa (Liikennevakuutuskeskus).',
-          '<strong>Korvaukset.</strong> Liikennevakuutus korvaa henkilövahingot myös vahingon aiheuttajalle. Jos aiheutat vahingon itse, oman auton tai kelkan vauriot korvaa vain vapaaehtoinen kasko (Liikennevakuutuskeskus).',
-          '<strong>Puuttuva vakuutus.</strong> Liikennekäyttöön rekisteröidystä ajoneuvosta peritään korotettu maksu koko siltä ajalta, jona vakuutus on puuttunut (Liikennevakuutuskeskus).',
+          '<strong>Korvaukset.</strong> Liikennevakuutus korvaa yleensä henkilövahingot myös vahingon aiheuttajalle. Jos aiheutat vahingon itse, oman auton tai kelkan vauriot korvaa vain vapaaehtoinen kasko (Liikennevakuutuskeskus).',
+          '<strong>Puuttuva vakuutus.</strong> Vakuuttamattomalla ajoneuvolla ei saa ajaa. Liikennekäyttöön rekisteröidystä ajoneuvosta peritään lisäksi korotettu maksu vakuuttamattomalta ajalta (Liikennevakuutuskeskus).',
         ],
       },
       {
@@ -142,7 +162,7 @@ export const INSURANCE: HousingCopyMap = {
         kicker: 'Kotivakuutus',
         h2: 'Onko kotivakuutus pakollinen? Vuokralla yleensä on.',
         paras: [
-          'Laki ei velvoita ottamaan kotivakuutusta. Useimmat vuokranantajat kuitenkin edellyttävät sitä. Kun vaatimus lukee vuokrasopimuksessa, vakuutus on otettava ja pidettävä voimassa koko asumisen ajan (InfoFinland).',
+          'Laki ei velvoita ottamaan kotivakuutusta, mutta useimmat vuokranantajat edellyttävät sitä. InfoFinland suosittelee vakuutusta, vaikka sopimus ei sitä vaatisi, ja neuvoo pitämään sen voimassa koko asumisen ajan.',
           'Ilman vakuutusta maksat aiheuttamasi vesivahingon korjauksen itse, ja lasku voi olla monta kymmentä tuhatta euroa (InfoFinland). Rovaniemellä opiskelija-asuntoja vuokraava DAS kehottaa uusia asukkaitaan hankkimaan kotivakuutuksen.',
           'Vanha kotivakuutus ei välttämättä siirry uuteen osoitteeseen itsestään. Kysy yhtiöstäsi, korvaako se muuton aikana sattuneet vahingot ja mistä päivästä uuden vakuutuksen on alettava.',
         ],
@@ -152,7 +172,7 @@ export const INSURANCE: HousingCopyMap = {
         kicker: 'Porokolari',
         h2: 'Porokolarin jälkeen soitetaan aina 112.',
         bullets: [
-          'Poro on osallisena noin 4 000 liikennevahingossa vuodessa, ja eniten niitä sattuu marraskuussa (Liikennevakuutuskeskus).',
+          'Porokolareita sattuu tuhansia vuodessa, eniten marraskuussa (Liikennevakuutuskeskus).',
           'Soita hätäkeskukseen aina, kun kolhaiset poroa, vaikka se jatkaisi matkaansa. Aseta varoituskolmio tielle ja merkitse paikka näkyvästi (Paliskuntain yhdistys).',
           'Poron omistajan menetyksen korvaa Liikennevakuutuskeskus. Omaan autoon tulleet vauriot voi saada korvatuksi kaskosta. Tarkista ehdoista, että eläintörmäykset ja myös poro kuuluvat siihen.',
         ],
@@ -162,10 +182,11 @@ export const INSURANCE: HousingCopyMap = {
         kicker: 'Terveys ja tapaturmat',
         h2: 'Julkiseen hoitoon et tarvitse omaa vakuutusta.',
         bullets: [
-          '<strong>Terveysasema ja sairaala.</strong> Voit käyttää julkisia terveyspalveluja, kun sinulla on kotikunta Suomessa (InfoFinland). Lapissa ne järjestää Lapin hyvinvointialue.',
+          '<strong>Terveysasema ja sairaala.</strong> Voit käyttää julkisia terveyspalveluja, kun sinulla on kotikunta Suomessa. Ilman kotikuntaa oikeus voi syntyä esimerkiksi työn perusteella, ja sitä haetaan erikseen (InfoFinland). Lapissa palvelut järjestää Lapin hyvinvointialue.',
           '<strong>Työpaikka.</strong> Työnantajan on vakuutettava sinut työtapaturmien varalta. Vapaa-aika kuuluu mukaan vain, jos työnantaja on ottanut siihen erillisen vakuutuksen (Tapaturmavakuutuskeskus).',
           '<strong>Tapaturma- ja matkavakuutus</strong> ovat vapaaehtoisia. Ensimmäinen korvaa tapaturman hoito- ja lääkekuluja, toinen on tarkoitettu matkoille (Info Pohjola).',
-          '<strong>Yksityinen sairauskuluvakuutus</strong> on vapaaehtoinen lisä lakisääteisen sairausvakuutuksen päälle (Info Pohjola).',
+          '<strong>Yksityinen sairauskuluvakuutus</strong> on yleensä vapaaehtoinen lisä lakisääteisen sairausvakuutuksen päälle (Info Pohjola).',
+          '<strong>Opiskelijan oleskelulupa.</strong> Kun haet lupaa opintoja varten, tarvitset yksityisen vakuutuksen, joka korvaa sairaus- ja lääkekulut. Kela-kortti tai eurooppalainen sairaanhoitokortti käy sen sijasta (Maahanmuuttovirasto).',
         ],
       },
       {
@@ -194,7 +215,7 @@ export const INSURANCE: HousingCopyMap = {
       },
       {
         q: 'Tarvitseeko Lapissa yksityisen sairauskuluvakuutuksen?',
-        a: 'Ei tarvitse. Kun sinulla on kotikunta Suomessa, voit käyttää julkisia terveyspalveluja (InfoFinland). Yksityinen vakuutus on vapaaehtoinen lisä.',
+        a: 'Yleensä ei. Kun sinulla on kotikunta Suomessa, voit käyttää julkisia terveyspalveluja (InfoFinland). Opiskelija tarvitsee yksityisen vakuutuksen oleskelulupaa varten, ellei hänellä ole Kela-korttia tai eurooppalaista sairaanhoitokorttia (Maahanmuuttovirasto).',
       },
     ],
     sources: sources('fi'),
@@ -207,12 +228,12 @@ export const INSURANCE: HousingCopyMap = {
     hero: {
       eyebrow: 'Insurance',
       title: 'Insurance when you move to Lapland',
-      subtitle: 'The law requires one policy and landlords usually ask for another. The rest is up to you.',
+      subtitle: 'The law requires one policy and landlords usually ask for another. The rest is usually up to you.',
     },
     checked: 'Checked 22 December 2026',
     modified: '2026-12-22',
     authorNote:
-      'The obligation to insure is checked against the Motor Liability Insurance Act and the Finnish Motor Insurers’ Centre, tenancy rules against InfoFinland, and health care against InfoFinland and the Finnish Workers’ Compensation Center. Checked 22 December 2026.',
+      'The obligation to insure is checked against the Motor Liability Insurance Act and the Finnish Motor Insurers’ Centre, tenancy rules against InfoFinland, and health care against InfoFinland, the Finnish Immigration Service and the Finnish Workers’ Compensation Center. Checked 22 December 2026.',
     intro: [
       'Lapland adds two reasons to think about insurance that you rarely meet further south. A reindeer can be standing behind the next bend, and there is often a snowmobile in the yard.',
       'This page explains which policies are mandatory in Finland and what the others are for. We do not advise on choosing a policy. For that, contact the <a href="https://www.fine.fi/en/" target="_blank" rel="noopener">Finnish Financial Ombudsman Bureau FINE</a>.',
@@ -221,12 +242,12 @@ export const INSURANCE: HousingCopyMap = {
       {
         id: 'vehicle',
         kicker: 'Car insurance',
-        h2: 'Cars and snowmobiles must always be insured.',
+        h2: 'Cars and snowmobiles must be insured.',
         bullets: [
-          '<strong>Car.</strong> The owner and the holder must insure the car from the day it becomes theirs (Motor Liability Insurance Act, section 6).',
+          '<strong>Car.</strong> The owner and the holder must insure the car from the day it becomes theirs (Motor Liability Insurance Act, section 6). No insurance is needed if the car has been taken out of traffic use and is not driven (section 8).',
           '<strong>Snowmobile.</strong> Motor liability insurance has to be valid whenever the snowmobile is driven, and that includes forests, lake ice and your own yard (Finnish Motor Insurers’ Centre).',
-          '<strong>What it covers.</strong> Motor liability insurance pays for injuries, including those of the driver at fault. If you cause the accident, damage to your own car or snowmobile is covered only by voluntary comprehensive insurance, called kasko in Finnish (Finnish Motor Insurers’ Centre).',
-          '<strong>No insurance.</strong> For a vehicle registered for road use, you pay an increased fee for the whole period it was uninsured (Finnish Motor Insurers’ Centre).',
+          '<strong>What it covers.</strong> Motor liability insurance usually pays for injuries, including those of the driver at fault. If you cause the accident, damage to your own car or snowmobile is covered only by voluntary comprehensive insurance, called kasko in Finnish (Finnish Motor Insurers’ Centre).',
+          '<strong>No insurance.</strong> An uninsured vehicle must not be driven. If it is registered for road use, you also pay an increased fee for the time it was uninsured (Finnish Motor Insurers’ Centre).',
         ],
       },
       {
@@ -234,7 +255,7 @@ export const INSURANCE: HousingCopyMap = {
         kicker: 'Home insurance',
         h2: 'Is home insurance mandatory in Finland? For tenants, usually yes.',
         paras: [
-          'No law requires home insurance, but most landlords do. If your tenancy agreement asks for it, you must take it out and keep it active for as long as you live in the home (InfoFinland).',
+          'No law requires home insurance, but most landlords do. InfoFinland recommends it even when the agreement does not ask for it, and advises keeping it active for as long as you live in the home.',
           'Without insurance you pay for any water damage you cause, and the bill can run to tens of thousands of euros (InfoFinland). In Rovaniemi the student housing foundation DAS tells its new residents to get home insurance.',
           'An old policy does not necessarily follow you to a new address. Ask your insurer whether it covers damage during the move and from which day the new policy has to start.',
         ],
@@ -244,7 +265,7 @@ export const INSURANCE: HousingCopyMap = {
         kicker: 'Reindeer collisions',
         h2: 'After hitting a reindeer, always call 112.',
         bullets: [
-          'Reindeer are involved in about 4,000 traffic accidents a year in Finland, and November is the worst month (Finnish Motor Insurers’ Centre).',
+          'There are thousands of reindeer collisions in Finland every year, and November is the worst month (Finnish Motor Insurers’ Centre).',
           'Call the emergency number every time you hit a reindeer, even if it walks away. Put out a warning triangle and mark the spot clearly (Reindeer Herders’ Association).',
           'The Finnish Motor Insurers’ Centre compensates the owner of the reindeer. Damage to your own car may be covered by comprehensive insurance. Check that the terms include animal collisions and reindeer.',
         ],
@@ -254,10 +275,11 @@ export const INSURANCE: HousingCopyMap = {
         kicker: 'Health and accidents',
         h2: 'You do not need insurance for public health care.',
         bullets: [
-          '<strong>Health centre and hospital.</strong> You can use public health services once you have a municipality of residence in Finland (InfoFinland). In Lapland they are run by the wellbeing services county, Lapha.',
+          '<strong>Health centre and hospital.</strong> You can use public health services once you have a municipality of residence in Finland. Without one you may still have the right through work, for example, and you apply for it separately (InfoFinland). In Lapland the services are run by the wellbeing services county, Lapha.',
           '<strong>At work.</strong> Your employer must insure you against accidents at work. Free time is included only if the employer has added separate cover for it (Finnish Workers’ Compensation Center).',
           '<strong>Accident and travel insurance</strong> are voluntary. The first covers treatment and medicine after an accident, the second is meant for trips (Info Norden).',
-          '<strong>Private health insurance</strong> is a voluntary addition to the statutory health insurance (Info Norden).',
+          '<strong>Private health insurance</strong> is usually a voluntary addition to the statutory health insurance (Info Norden).',
+          '<strong>Residence permit for studies.</strong> To get one, you need private insurance that covers medical and pharmaceutical expenses. A Kela card or a European Health Insurance Card is accepted instead (Finnish Immigration Service).',
         ],
       },
       {
@@ -286,7 +308,7 @@ export const INSURANCE: HousingCopyMap = {
       },
       {
         q: 'Do I need private health insurance in Lapland?',
-        a: 'No. Once you have a municipality of residence in Finland, you can use public health services (InfoFinland). Private insurance is a voluntary extra.',
+        a: 'Usually not. Once you have a municipality of residence in Finland, you can use public health services (InfoFinland). Students need private insurance for a residence permit unless they have a Kela card or a European Health Insurance Card (Finnish Immigration Service).',
       },
     ],
     sources: sources('en'),

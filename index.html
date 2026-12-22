@@ -72,6 +72,9 @@
             }
           }
           if (!target) return;
+          // /insurance exists only in en + fi, so only Finnish may redirect. Other
+          // browsers stay on the English page.
+          if ((path === '/insurance' || path.indexOf('/insurance/') === 0) && target !== '/fi') return;
           var dest = path === '/' ? target : target + path;
           if (location.search) dest += location.search;
           if (location.hash) dest += location.hash;

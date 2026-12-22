@@ -84,6 +84,10 @@ export interface HousingPageCopy {
   breadcrumb: string;
   hero: { eyebrow: string; title: string; subtitle: string };
   authorNote: string;
+  /** Sivun oma tarkistuspäivä, kun se eroaa yhteisestä (`HOUSING_UI.updated`). */
+  checked?: string;
+  /** schema.org dateModified, kun se eroaa yhteisestä. */
+  modified?: string;
   intro: string[];
   sections: Section[];
   faqs?: Faq[];

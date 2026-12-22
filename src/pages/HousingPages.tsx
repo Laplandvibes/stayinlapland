@@ -2,7 +2,11 @@ import { useParams } from 'react-router-dom';
 import HousingPage from '../components/housing/HousingPage';
 import SettlingInAds from '../components/SettlingInAds';
 import CabinCarousel from '../components/housing/CabinCarousel';
+import InsuranceHero from '../components/housing/InsuranceHero';
+import InsuranceStrip from '../components/housing/InsuranceStrip';
 import NotFound from './NotFound';
+import { useLang } from '../i18n/useLang';
+import { INSURANCE_HERO } from '../housing/insurance';
 import { HOUSING_PAGES, HOUSING_ROUTES, RENTAL_TOWNS, isRentalTownSlug } from '../housing';
 
 /**
@@ -24,6 +28,9 @@ const MOVING_ADS = {
   // "Auto ja talvi": ensimmäinen talvi. fi takki + nastakengät, muut kielet takki (Icebug toimittaa vain Suomeen).
   auto: <SettlingInAds context="winter" sidPrefix="stay_moving_winter" kinds={['halti', 'icebug']} />,
   car: <SettlingInAds context="winter" sidPrefix="stay_moving_winter" kinds={['halti']} />,
+  // Vakuutussivun nosto "Ennen kuin allekirjoitat" -osion perässä (22.12.2026). Sisäinen linkki, ei mainos.
+  ennen: <InsuranceStrip />,
+  'before-signing': <InsuranceStrip />,
 };
 const COST_ADS = {
   sahko: <SettlingInAds context="electricity" sidPrefix="stay_cost" kinds={['sahko']} />,
@@ -43,6 +50,8 @@ const rentalAds = (sidPrefix: string) => ({
   hinnat: <SettlingInAds context="renting" sidPrefix={sidPrefix} kinds={['sahko', 'telia', 'moi']} />,
   prices: <SettlingInAds context="renting" sidPrefix={sidPrefix} kinds={['sahko', 'telia', 'airalo']} />,
 });
+/* /rentals: vuokrasopimusosion perään sisäinen nosto vakuutussivulle, koska useimmat vuokranantajat vaativat kotivakuutuksen. */
+const RENTALS_INSERTS = { ...rentalAds('stay_rentals'), sopimus: <InsuranceStrip />, contract: <InsuranceStrip /> };
 
 /*
  * Kausityösivu: talvivarusteet "Paikkakunnat"-osion perään (tunturikeskukset). Tämä koskee myös suomenkielistä
@@ -66,7 +75,7 @@ const LONG_STAY_CABINS = {
 };
 
 export function Rentals() {
-  return <HousingPage route={HOUSING_ROUTES.rentals} copy={HOUSING_PAGES.rentals} copyKey="rentals" heroImage="/images/housing-rentals-hero-talvikatu.webp" current="rentals" workPromo="inline" inserts={rentalAds('stay_rentals')} />;
+  return <HousingPage route={HOUSING_ROUTES.rentals} copy={HOUSING_PAGES.rentals} copyKey="rentals" heroImage="/images/housing-rentals-hero-talvikatu.webp" current="rentals" workPromo="inline" inserts={RENTALS_INSERTS} />;
 }
 
 export function SeasonalWorkerHousing() {
@@ -79,6 +88,36 @@ export function MovingToLapland() {
 
 export function CostOfLiving() {
   return <HousingPage route={HOUSING_ROUTES.cost} copy={HOUSING_PAGES.cost} copyKey="cost" heroImage="/images/housing-cost-hero-polttopuut.webp" current="cost" workPromo="none" inserts={COST_ADS} />;
+}
+
+/*
+ * Vakuutussivu (22.12.2026), vain fi ja en. Pelkkä opas: 🔴 ei vakuutusyhtiön mainosta eikä linkkiä. Adtraction hylkäsi
+ * tämän sivuston omana kanavana 19.8.2026, joten hyväksytyn kanavan linkki täällä olisi sopimuksen mukaan virheellinen
+ * klikki, ja vakuutusmainos kumppanilinkillä vaatii lähtökohtaisesti rekisteröinnin (HE 172/2017 vp, ryhmä 2a).
+ */
+export function Insurance() {
+  const lang = useLang() === 'fi' ? 'fi' : 'en';
+  const copy = HOUSING_PAGES.insurance;
+  const h = INSURANCE_HERO[lang];
+  return (
+    <HousingPage
+      route={HOUSING_ROUTES.insurance}
+      copy={copy}
+      copyKey="insurance"
+      current="insurance"
+      workPromo="none"
+      hero={
+        <InsuranceHero
+          title={copy[lang].hero.title}
+          subtitle={copy[lang].hero.subtitle}
+          answersLabel={h.answersLabel}
+          answers={h.answers}
+          imageSrc="/images/insurance-porot-tiella.webp"
+          imageAlt={h.imageAlt}
+        />
+      }
+    />
+  );
 }
 
 const TOWN_HERO: Record<string, string | undefined> = {

@@ -999,6 +999,16 @@
       "description": "在芬兰拉普兰生活要花多少钱：每平方米租金（芬兰统计局2026年）、电费、燃油、Kela 住房补贴和日托费用，附算例。"
     }
   },
+  "/insurance": {
+    "en": {
+      "title": "Home, Car and Health Insurance in Finland for New Residents",
+      "description": "Motor liability insurance is mandatory for cars and snowmobiles in Finland. Home insurance is not required by law, but most landlords ask for it."
+    },
+    "fi": {
+      "title": "Vakuutukset muuttajalle, mikä on pakollinen ja mikä ei",
+      "description": "Liikennevakuutus on pakollinen autossa ja moottorikelkassa. Kotivakuutusta laki ei vaadi, mutta vuokranantaja yleensä vaatii. Vakuutukset Lappiin muuttavalle."
+    }
+  },
   "/long-stays": {
     "en": {
       "title": "A Month or a Winter in Lapland: Flat, Cabin or Staff Housing",

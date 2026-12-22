@@ -22,6 +22,7 @@ export default function PageBreadcrumb() {
     [HOUSING_ROUTES.seasonal]: HOUSING_NAV.seasonal[lang],
     [HOUSING_ROUTES.moving]: HOUSING_NAV.moving[lang],
     [HOUSING_ROUTES.cost]: HOUSING_NAV.cost[lang],
+    [HOUSING_ROUTES.insurance]: HOUSING_NAV.insurance[lang],
     // Paikkakuntasivut → paikannimet (samat kaikilla kielillä).
     [`${HOUSING_ROUTES.rentals}/rovaniemi`]: 'Rovaniemi',
     [`${HOUSING_ROUTES.rentals}/kemi-tornio`]: 'Kemi – Tornio',

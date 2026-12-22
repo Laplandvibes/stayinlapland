@@ -8,7 +8,7 @@ import { getCopy } from '../locales/copy';
 import { destinations } from '../data/properties';
 import EcosystemMenu from '../shared/EcosystemMenu';
 import LanguageSwitcher from '../i18n/LanguageSwitcher';
-import { HOUSING_NAV, HOUSING_NAV_SHORT, HOUSING_ROUTES } from '../housing/labels';
+import { HOUSING_NAV, HOUSING_NAV_SHORT, HOUSING_ROUTES, routeHasLang } from '../housing/labels';
 import { staysHome } from '../lib/movedToStays';
 
 /** Sama sivu loppukauttaviivasta riippumatta: sisääntulo on `/x/`, linkki voi olla `/x` (18.9.2026). */
@@ -111,6 +111,10 @@ export default function Nav() {
     { to: HOUSING_ROUTES.moving, label: HOUSING_NAV.moving[lang], short: HOUSING_NAV_SHORT.moving[lang] },
     { to: HOUSING_ROUTES.cost, label: HOUSING_NAV.cost[lang], short: HOUSING_NAV_SHORT.cost[lang] },
   ];
+  // Laatikkovalikossa on tilaa myös vakuutussivulle (fi, en); työpöydän ylärivi on täynnä (WIDE_NAV_LOCALES-mittaus).
+  const menuLinks = routeHasLang('insurance', lang)
+    ? [...links, { to: HOUSING_ROUTES.insurance, label: HOUSING_NAV.insurance[lang], short: HOUSING_NAV.insurance[lang] }]
+    : links;
   // Vaihe 2 (18.9.2026): hotellit, iglut ja erämaalodget siirtyivät laplandstays.comiin
   // (public/_redirects 301). Valikossa yksi ulkoinen linkki niiden tilalla.
   const stayLinks: { to?: string; href?: string; label: string }[] = [
@@ -290,7 +294,7 @@ export default function Nav() {
 
       {open && (
         <nav className={`${wideNav ? '2xl:hidden' : 'xl:hidden'} bg-cream border-t border-charcoal/10 px-4 py-4 flex flex-col gap-1 max-h-[calc(100svh-4rem)] overflow-y-auto`}>
-          {links.map(({ to, label }) => {
+          {menuLinks.map(({ to, label }) => {
             const localized = localePath(to);
             const active = samePath(pathname, localized) || pathname.startsWith(`${localized}/`);
             return (

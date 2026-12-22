@@ -342,6 +342,8 @@ const HOUSING_META_FILES = {
   '/seasonal-worker-housing': 'src/housing/seasonal.ts',
   '/moving-to-lapland': 'src/housing/moving.ts',
   '/cost-of-living': 'src/housing/cost.ts',
+  // 22.12.2026: vain fi ja en (routes.json locales), ei HOUSING_L10N_FILES-riviä.
+  '/insurance': 'src/housing/insurance.ts',
   // 23.9.2026: pitkät jaksot lomasivusta asumissivuksi (fi/en natiivi, muut kanonisoituvat englantiin).
   '/long-stays': 'src/housing/longstays.ts',
   '/when-to-go': 'src/housing/whentogo.ts',

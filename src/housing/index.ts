@@ -3,6 +3,7 @@ import { SEASONAL } from './seasonal';
 import { MOVING } from './moving';
 import { COST } from './cost';
 import { LONG_STAYS } from './longstays';
+import { INSURANCE } from './insurance';
 import { TOWN_ROVANIEMI } from './towns/rovaniemi';
 import { TOWN_KEMI_TORNIO } from './towns/kemi-tornio';
 import { TOWN_KITTILA_LEVI } from './towns/kittila-levi';
@@ -40,4 +41,4 @@ export function isRentalTownSlug(slug: string): slug is RentalTownSlug {
 
 export * from './l10n';
 
-export const HOUSING_PAGES = { rentals: RENTALS, seasonal: SEASONAL, moving: MOVING, cost: COST, longStays: LONG_STAYS } as const;
+export const HOUSING_PAGES = { rentals: RENTALS, seasonal: SEASONAL, moving: MOVING, cost: COST, longStays: LONG_STAYS, insurance: INSURANCE } as const;

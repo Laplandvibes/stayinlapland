@@ -1,4 +1,4 @@
-import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom';
+import { BrowserRouter, Navigate, Routes, Route, useLocation } from 'react-router-dom';
 import { useEffect, useReducer, lazy, Suspense, type ReactNode } from 'react';
 import Nav from './components/Nav';
 import CookieBanner from './shared/CookieBanner';
@@ -21,13 +21,14 @@ const Rentals = lazy(() => import('./pages/HousingPages').then((m) => ({ default
 const RentalsTown = lazy(() => import('./pages/HousingPages').then((m) => ({ default: m.RentalsTown })))
 const SeasonalWorkerHousing = lazy(() => import('./pages/HousingPages').then((m) => ({ default: m.SeasonalWorkerHousing })))
 const MovingToLapland = lazy(() => import('./pages/HousingPages').then((m) => ({ default: m.MovingToLapland })))
+const Insurance = lazy(() => import('./pages/HousingPages').then((m) => ({ default: m.Insurance })))
 const CostOfLiving = lazy(() => import('./pages/HousingPages').then((m) => ({ default: m.CostOfLiving })))
 import LocaleAutoRedirect from './i18n/LocaleAutoRedirect';
 import { useHtmlLang, useLang, type Lang } from './i18n/useLang';
 import { getCopy, isCopyLoaded, loadCopy } from './locales/copy';
 import LocaleHead from './components/LocaleHead';
 import { AppPromoNudge } from './components/AppPromo';
-import { HOUSING_NAV, HOUSING_ROUTES, isHomeLang } from './housing/labels';
+import { HOUSING_NAV, HOUSING_ROUTES, isHomeLang, routeHasLang } from './housing/labels';
 import { MovedToStays, staysHome } from './lib/movedToStays';
 
 /**
@@ -109,6 +110,7 @@ function buildPillarLinks(lang: Lang) {
     { name: HOUSING_NAV.seasonal[lang], href: HOUSING_ROUTES.seasonal },
     { name: HOUSING_NAV.moving[lang], href: HOUSING_ROUTES.moving },
     { name: HOUSING_NAV.cost[lang], href: HOUSING_ROUTES.cost },
+    ...(routeHasLang('insurance', lang) ? [{ name: HOUSING_NAV.insurance[lang], href: HOUSING_ROUTES.insurance }] : []),
     { name: nav.longStays, href: '/long-stays' },
     // Vaihe 2 (18.9.2026): hotellit ja iglut ovat laplandstays.comissa.
     // 🔴 Lyhyt nimi: alatunnisteen napit ovat puhelimessa kahdessa sarakkeessa ja white-space: nowrap, joten
@@ -160,6 +162,8 @@ export default function App() {
             <Route key={`${prefix}-sw`} path={`${prefix}/seasonal-worker-housing`} element={<SeasonalWorkerHousing />} />,
             <Route key={`${prefix}-mv`} path={`${prefix}/moving-to-lapland`} element={<MovingToLapland />} />,
             <Route key={`${prefix}-cl`} path={`${prefix}/cost-of-living`} element={<CostOfLiving />} />,
+            // Vakuutussivu on vain suomeksi ja englanniksi; muu kieli muuttosivulle (sama ohjaus public/_redirects).
+            <Route key={`${prefix}-in`} path={`${prefix}/insurance`} element={prefix === '' || prefix === '/fi' ? <Insurance /> : <Navigate to={`${prefix}/moving-to-lapland/`} replace />} />,
             <Route key={`${prefix}-ls`} path={`${prefix}/long-stays`} element={<LongStays />} />,
             // Vaihe 2 (18.9.2026): siirtyneet lomasivut. Palvelin ohjaa 301:llä (public/_redirects);
             // tämä kattaa sovelluksen sisäisen navigoinnin.

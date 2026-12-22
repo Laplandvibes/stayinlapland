@@ -30,9 +30,22 @@ export const HOUSING_ROUTES = {
   cost: '/cost-of-living',
   /** 23.9.2026: lomasivusta asumissivuksi (kuukaudesta talveen), Vesa: "miksi kerrotaan luxushuviloista täällä?" */
   longStays: '/long-stays',
+  /** 22.12.2026: vakuutukset, vain fi ja en (ROUTE_LANGS). */
+  insurance: '/insurance',
 } as const;
 
 export type HousingRouteKey = keyof typeof HOUSING_ROUTES;
+
+/**
+ * Sivut, jotka on kirjoitettu vain osalle kielistä. Muilla kielillä sivu ei näy valikossa, alatunnisteessa eikä
+ * sisarlinkeissä, ja osoite ohjataan muuttosivulle (App.tsx + public/_redirects). Vakuutussivu on suomeksi ja
+ * englanniksi, koska mitattu haku on niillä (OpenSEO 22.12.2026, ruotsiksi noin 10/kk).
+ */
+export const ROUTE_LANGS: Partial<Record<HousingRouteKey, readonly Lang[]>> = { insurance: ['fi', 'en'] };
+
+export function routeHasLang(key: HousingRouteKey, lang: Lang): boolean {
+  return ROUTE_LANGS[key]?.includes(lang) ?? true;
+}
 
 /**
  * Navin ja murupolun otsikot kaikilla 12 kielellä. Sama kuvio kuin Nav.tsx:n DESTINATIONS_LABEL.
@@ -67,6 +80,11 @@ export const HOUSING_NAV: Record<HousingRouteKey | 'stays' | 'housingHome' | 'st
     en: 'Long stays', fi: 'Pitkät jaksot', sv: 'Långtidsvistelser', de: 'Langzeitaufenthalte',
     fr: 'Séjours longue durée', es: 'Larga estancia', it: 'Soggiorni lunghi', nl: 'Lange verblijven',
     'pt-BR': 'Longa duração', ja: '長期滞在', ko: '장기 숙박', 'zh-CN': '长期入住',
+  },
+  insurance: {
+    en: 'Insurance', fi: 'Vakuutukset', sv: 'Försäkringar', de: 'Versicherungen',
+    fr: 'Assurances', es: 'Seguros', it: 'Assicurazioni', nl: 'Verzekeringen',
+    'pt-BR': 'Seguros', ja: '保険', ko: '보험', 'zh-CN': '保险',
   },
   stays: {
     en: 'Stays', fi: 'Majoitus', sv: 'Boende', de: 'Unterkünfte',
@@ -202,4 +220,6 @@ export const HOUSING_NAV_SHORT: Record<HousingRouteKey, Record<Lang, string>> = 
   },
   /** Ei ylärivillä (Majoitus-valikossa), mutta tyyppi vaatii jokaisen reitin. */
   longStays: HOUSING_NAV.longStays,
+  /** Ei ylärivillä: suomenkielinen rivi on 1280 px:ssä täynnä (mitattu 18.9.2026). Puhelinvalikossa ja alatunnisteessa on. */
+  insurance: HOUSING_NAV.insurance,
 };

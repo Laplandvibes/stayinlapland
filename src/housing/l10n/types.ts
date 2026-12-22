@@ -29,7 +29,9 @@ export type HousingPageKey =
   | 'town-kemijarvi'
   | 'town-sodankyla'
   | 'town-kittila-levi'
-  | 'town-ivalo-inari';
+  | 'town-ivalo-inari'
+  /** Vain fi ja en, ei käännöstiedostoja (ROUTE_LANGS, labels.ts). */
+  | 'insurance';
 
 export type AdContext = 'moving' | 'electricity' | 'arrival' | 'renting' | 'winter';
 

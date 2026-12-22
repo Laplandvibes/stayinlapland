@@ -10,6 +10,7 @@
 import { useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
 import { useLang, type Lang } from '../i18n/useLang';
+import { HOUSING_ROUTES, ROUTE_LANGS } from '../housing/labels';
 
 const SITE_URL = 'https://stayinlapland.com';
 
@@ -38,7 +39,9 @@ export default function LocaleHead() {
   useEffect(() => {
     document.documentElement.lang = BCP47[lang];
     const cleanPath = stripLocalePath(pathname);
-    const langs: Lang[] = SUPPORTED;
+    // Vakuutussivu on vain fi ja en (routes.json "locales"): sama joukko kuin esirenderöidyssä HTML:ssä.
+    const only = cleanPath.replace(/\/+$/, '') === HOUSING_ROUTES.insurance ? ROUTE_LANGS.insurance : undefined;
+    const langs: Lang[] = only ? SUPPORTED.filter((l) => only.includes(l)) : SUPPORTED;
 
     // hreflang × N + x-default
     document.head.querySelectorAll('link[rel="alternate"][data-seo-hreflang]').forEach((el) => el.remove());

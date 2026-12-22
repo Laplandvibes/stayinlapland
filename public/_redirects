@@ -78,3 +78,25 @@
 /nl/wilderness/  https://laplandstays.com/nl/property-types/  301
 /sv/wilderness  https://laplandstays.com/sv/property-types/  301
 /sv/wilderness/  https://laplandstays.com/sv/property-types/  301
+
+# Vakuutussivu (22.12.2026) on vain suomeksi ja englanniksi. Muu kieli muuttosivulle, sama ohjaus kuin App.tsx:ssä.
+/de/insurance  /de/moving-to-lapland/  302
+/de/insurance/  /de/moving-to-lapland/  302
+/ja/insurance  /ja/moving-to-lapland/  302
+/ja/insurance/  /ja/moving-to-lapland/  302
+/es/insurance  /es/moving-to-lapland/  302
+/es/insurance/  /es/moving-to-lapland/  302
+/br/insurance  /br/moving-to-lapland/  302
+/br/insurance/  /br/moving-to-lapland/  302
+/cn/insurance  /cn/moving-to-lapland/  302
+/cn/insurance/  /cn/moving-to-lapland/  302
+/kr/insurance  /kr/moving-to-lapland/  302
+/kr/insurance/  /kr/moving-to-lapland/  302
+/fr/insurance  /fr/moving-to-lapland/  302
+/fr/insurance/  /fr/moving-to-lapland/  302
+/it/insurance  /it/moving-to-lapland/  302
+/it/insurance/  /it/moving-to-lapland/  302
+/nl/insurance  /nl/moving-to-lapland/  302
+/nl/insurance/  /nl/moving-to-lapland/  302
+/sv/insurance  /sv/moving-to-lapland/  302
+/sv/insurance/  /sv/moving-to-lapland/  302

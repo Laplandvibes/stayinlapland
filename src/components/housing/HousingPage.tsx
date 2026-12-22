@@ -22,6 +22,7 @@ import {
   School,
   Search,
   ShieldAlert,
+  ShieldCheck,
   Sun,
   SunMoon,
   Truck,
@@ -50,6 +51,7 @@ import {
   isL10nLang,
   l10nCommon,
   l10nPage,
+  routeHasLang,
   type Card,
   type FactTable,
   type HousingCopyMap,
@@ -108,6 +110,8 @@ interface HousingPageProps {
    * Päätetään siellä missä kuva valitaan, koska vain kuvan valitsija tietää kuvan kirkkauden.
    */
   heroScrim?: 'default' | 'strong';
+  /** Sivun oma yläosa PageHeron tilalle (vakuutussivu, vaalea jaettu yläosa). */
+  hero?: ReactNode;
 }
 
 type Tone = 'plain' | 'tint' | 'night';
@@ -143,6 +147,8 @@ const SECTION_ICON: Record<string, LucideIcon> = {
   'kolme-tapaa': KeyRound, 'three-ways': KeyRound,
   tyo: Briefcase, work: Briefcase,
   arki: SunMoon, everyday: SunMoon,
+  liikenne: Car, vehicle: Car, koti: Home, home: Home, porokolari: ShieldAlert, collision: ShieldAlert,
+  terveys: ShieldCheck, health: ShieldCheck, ulkomailta: Truck, abroad: Truck,
   opintolaina: GraduationCap, 'student-loan': GraduationCap,
 };
 
@@ -158,6 +164,7 @@ const SIBLING_ICON: Record<HousingRouteKey | 'home', LucideIcon> = {
   moving: Truck,
   cost: Banknote,
   longStays: CalendarDays,
+  insurance: ShieldCheck,
 };
 
 const OUT_ATTRS = (page: string, target?: string) => ({
@@ -390,7 +397,7 @@ function SectionBlock({ s, page, tone, accentKey, photoLabel }: { s: Section; pa
   );
 }
 
-export default function HousingPage({ route, copy, copyKey, heroImage, current, parent, workPromo = 'inline', inserts, heroScrim }: HousingPageProps) {
+export default function HousingPage({ route, copy, copyKey, heroImage, current, parent, workPromo = 'inline', inserts, heroScrim, hero }: HousingPageProps) {
   const lang = useLang();
   // Käännöskieli ladataan omasta palastaan (use() odottaa reitin Suspense-rajalla); en ja fi ovat valmiina.
   const l10n = isL10nLang(lang) ? lang : null;
@@ -421,7 +428,7 @@ export default function HousingPage({ route, copy, copyKey, heroImage, current, 
       publisher: { '@id': `${pageUrl('/')}#organization` },
       mainEntityOfPage: canonical,
       inLanguage: lang,
-      dateModified: '2026-11-15',
+      dateModified: c.modified ?? '2026-11-15',
     },
     { '@type': 'BreadcrumbList', itemListElement: crumbs },
   ];
@@ -432,7 +439,7 @@ export default function HousingPage({ route, copy, copyKey, heroImage, current, 
     });
   }
 
-  const siblings = (Object.keys(HOUSING_ROUTES) as HousingRouteKey[]).filter((k) => k !== current);
+  const siblings = (Object.keys(HOUSING_ROUTES) as HousingRouteKey[]).filter((k) => k !== current && routeHasLang(k, lang));
   // Kaikki sivun avoimen lisenssin kuvat (hero, kortit, osiokuvat) ⇒ luettelo lähteiden alle.
   const photoCredits = uniqueCredits(
     [heroImage, ...c.sections.flatMap((s) => [...(s.cards ?? []).map((k) => k.image?.src), s.image?.src])],
@@ -453,7 +460,7 @@ export default function HousingPage({ route, copy, copyKey, heroImage, current, 
       <link rel="canonical" href={canonical} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }) }} />
 
-      <PageHero eyebrow={c.hero.eyebrow} title={c.hero.title} subtitle={c.hero.subtitle} imageSrc={heroImage} scrim={heroScrim ?? (heroImage?.includes('-talvi.') ? 'strong' : 'default')} />
+      {hero ?? <PageHero eyebrow={c.hero.eyebrow} title={c.hero.title} subtitle={c.hero.subtitle} imageSrc={heroImage} scrim={heroScrim ?? (heroImage?.includes('-talvi.') ? 'strong' : 'default')} />}
 
       {/* Johdanto + sisällysnavigaatio. Ei tarkistusmerkintää eikä sivuston itsepuhetta kärjessä. */}
       <section className="py-12 sm:py-16 px-5 sm:px-6">
@@ -585,7 +592,7 @@ export default function HousingPage({ route, copy, copyKey, heroImage, current, 
           (Vesa 23.9.2026: "ei kait ainakaan näin selkeästi tulisi olla nämä"). */}
       <SourcesDisclosure
         summary={ui.sourcesSummary}
-        updated={ui.updated}
+        updated={c.checked ?? ui.updated}
         note={c.authorNote}
         sourcesLead={ui.sourcesLead}
         sources={c.sources}

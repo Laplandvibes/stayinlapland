@@ -90,6 +90,15 @@
     "fallbackDescription": "Address notification, winter tyres, daycare fees, electricity and the polar night: what to sort out in your first month in Finnish Lapland."
   },
   {
+    "path": "/insurance",
+    "locales": ["en", "fi"],
+    "harvestFiles": [
+      "src/housing/insurance.ts"
+    ],
+    "fallbackTitle": "Home, Car and Health Insurance in Finland for New Residents",
+    "fallbackDescription": "Motor liability insurance is mandatory for cars and snowmobiles in Finland. Home insurance is not required by law, but most landlords ask for it."
+  },
+  {
     "path": "/cost-of-living",
     "harvestFiles": [
       "src/housing/cost.ts",

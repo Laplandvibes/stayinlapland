@@ -104,7 +104,7 @@ const copy: HousingPageCopy = {
     },
   ],
   cta: {
-    partner: 'cars',
+    partner: 'discovercars',
     kicker: '最初の数週間の車',
     h2: '内見、荷物の運搬、買い物に。',
     lead:

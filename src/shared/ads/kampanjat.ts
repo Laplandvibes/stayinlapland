@@ -199,6 +199,145 @@ export const KAMPANJAT: readonly Kampanja[] = [
     },
   },
   // </adtraction:2026-11-20-omenahotels-en>
+  // <adtraction:2026-11-25-halti> Halti: Halti BLACK WEEK jopa -60 %
+  // Lähde: Adtractionin kumppaniviesti 25.11.2026 + kumppanin oma sivu
+  // https://www.halti.fi, luettu 25.11.2026. Teksti kumppanin sanoin, natiivilukijan
+  // tarkistama; hyväksytty painikkeella 25.11.2026 (Adtraction-julkaisuajo, scripts/lv-adtraction-kampanjat).
+  {
+    mainostaja: 'halti',
+    showFrom: Date.UTC(2026, 10, 24, 22), // 25.11.2026 klo 00.00 Suomen aikaa
+    showUntil: Date.UTC(2026, 10, 30, 22), // 1.12.2026 klo 00.00 Suomen aikaa
+    teksti: {
+      fi: {
+        otsikko: `Black Week -alennukset jopa -60${NBSP}%, voimassa 30.11. asti`,
+        ehdot: `Haltin Black Week -kampanja on voimassa 30.11.2026 asti. Alennuksen määrä vaihtelee tuotteen mukaan, ja palautusaika on pidennetty 7. tammikuuta saakka. Tiedot on tarkistettu kumppanin sivulta 25.11.2026.`,
+      },
+    },
+  },
+  // </adtraction:2026-11-25-halti>
+  // <adtraction:2026-11-25-scandinavianoutdoor> Scandinavian Outdoor FI: Scandinavian Outdoorin Black Friday kampanja on alkanut!
+  // Lähde: Adtractionin kumppaniviesti 25.11.2026 + kumppanin oma sivu
+  // https://scandinavianoutdoor.fi/sivu/black-friday/, luettu 25.11.2026. Teksti kumppanin sanoin, natiivilukijan
+  // tarkistama; hyväksytty painikkeella 25.11.2026 (Adtraction-julkaisuajo, scripts/lv-adtraction-kampanjat).
+  {
+    mainostaja: 'scandinavianoutdoor',
+    showFrom: Date.UTC(2026, 10, 24, 22), // 25.11.2026 klo 00.00 Suomen aikaa
+    showUntil: Date.UTC(2026, 10, 29, 22), // 30.11.2026 klo 00.00 Suomen aikaa
+    landing: 'https://scandinavianoutdoor.fi/sivu/black-friday/',
+    teksti: {
+      fi: {
+        otsikko: `Black Friday: lähes kaikki vaatteet ja kengät -20${NBSP}% 29.11. asti`,
+        rivit: [
+          `Rinkat ja makuupussit: alennus 15–20${NBSP}%`,
+          `Laskettelumonot ja suksisetti -10${NBSP}%, kypärä ja laskettelulasit -20${NBSP}%`,
+        ],
+        ehdot: `Scandinavian Outdoorin Black Friday -tarjoukset ovat voimassa 29.11.2026 asti. Alennetut hinnat ovat Elämää Ulkona -klubin jäsenhintoja, ja alennus vaihtelee tuotteen ja tuoteryhmän mukaan. Tiedot on tarkistettu kumppanin sivulta 25.11.2026.`,
+        cta: `Katso tarjoukset`,
+      },
+    },
+  },
+  // </adtraction:2026-11-25-scandinavianoutdoor>
+  // <adtraction:2026-11-26-finlayson> Finlayson: Finlaysonilla jopa -50% alet Black Fridayn Flash Salessa! 🖤
+  // Lähde: Adtractionin kumppaniviesti 26.11.2026 + kumppanin oma sivu
+  // https://www.finlayson.fi, luettu 26.11.2026. Teksti kumppanin sanoin, natiivilukijan
+  // tarkistama; hyväksytty painikkeella 26.11.2026 (Adtraction-julkaisuajo, scripts/lv-adtraction-kampanjat).
+  {
+    mainostaja: 'finlayson',
+    showFrom: Date.UTC(2026, 10, 25, 22), // 26.11.2026 klo 00.00 Suomen aikaa
+    showUntil: Date.UTC(2026, 10, 29, 22), // 30.11.2026 klo 00.00 Suomen aikaa
+    teksti: {
+      fi: {
+        otsikko: `Kodintekstiilit jopa -50${NBSP}%, Black Week 29.11. asti`,
+        rivit: [
+          `Pussilakanat ja tyynyliinat jopa -50${NBSP}%`,
+          `Pyyhkeet ja kylpytakit jopa -50${NBSP}%`,
+          `Peitot ja tyynyt -40${NBSP}%`,
+          `Keittiötekstiilit jopa -50${NBSP}%`,
+        ],
+        ehdot: `Finlaysonin Black Week -kampanja on voimassa 29.11.2026 asti. Alennuksen määrä vaihtelee tuoteryhmän mukaan, ja osa tuotteista on loppunut verkkokaupasta. Tiedot on tarkistettu kumppanin sivulta 26.11.2026.`,
+      },
+    },
+  },
+  // </adtraction:2026-11-26-finlayson>
+  // <adtraction:2026-11-27-ikaalinenspa> Ikaalinenspa.fi: Ikaalinen Spa: Black Friday & Cyber Monday -tarjoukset
+  // Lähde: Adtractionin kumppaniviesti 27.11.2026 + kumppanin oma sivu
+  // https://ikaalinenspa.fi/yritys-faq/kylpylatarjous/black-friday-2026, luettu 27.11.2026. Teksti kumppanin sanoin, natiivilukijan
+  // tarkistama; hyväksytty painikkeella 27.11.2026 (Adtraction-julkaisuajo, scripts/lv-adtraction-kampanjat).
+  {
+    mainostaja: 'ikaalinenspa',
+    showFrom: Date.UTC(2026, 10, 26, 22), // 27.11.2026 klo 00.00 Suomen aikaa
+    showUntil: Date.UTC(2026, 10, 30, 22), // 1.12.2026 klo 00.00 Suomen aikaa
+    landing: 'https://ikaalinenspa.fi/yritys-faq/kylpylatarjous/black-friday-2026',
+    teksti: {
+      fi: {
+        otsikko: `Black Friday 30.11. asti: majoituksesta 50${NBSP}% alennus ja kylpylätarjouksia`,
+        rivit: [
+          `Majoituksesta 50${NBSP}% alennus koodilla BLACKSPA (majoitusajankohta 25.1.–31.5.2027)`,
+          `Kylpyläloma kahdelle 109${NBSP}€ (normaalisti 209${NBSP}€) – sisältää aamiaisen, kylpylän ja kuntosalin`,
+          `Kylpylä ja UTU Saunamaailma kahdelle 38${NBSP}€ (normaalisti 66${NBSP}€)`,
+          `Perhelippu kylpylään 37${NBSP}€ (normaalisti 72${NBSP}€)`,
+        ],
+        ehdot: `Tarjoukset ovat voimassa 30.11.2026 asti, ja niitä on saatavilla rajoitettu erä. Majoitusalennus edellyttää koodia BLACKSPA ja majoittumista 25.1.–31.5.2027, eikä se koske Apartment Budget -huoneluokkaa. Tiedot on tarkistettu kumppanin sivulta 27.11.2026.`,
+        cta: `Katso tarjoukset`,
+      },
+    },
+  },
+  // </adtraction:2026-11-27-ikaalinenspa>
+  // <adtraction:2026-11-27-makia> Makia: Makialla Black Week: kaikki vähintään -30 %, jopa -70 %! 🖤
+  // Lähde: Adtractionin kumppaniviesti 27.11.2026 + kumppanin oma sivu
+  // https://makia.com/fi, luettu 27.11.2026. Teksti kumppanin sanoin, natiivilukijan
+  // tarkistama; hyväksytty painikkeella 27.11.2026 (Adtraction-julkaisuajo, scripts/lv-adtraction-kampanjat).
+  {
+    mainostaja: 'makia',
+    showFrom: Date.UTC(2026, 10, 26, 22), // 27.11.2026 klo 00.00 Suomen aikaa
+    showUntil: Date.UTC(2026, 10, 30, 22), // 1.12.2026 klo 00.00 Suomen aikaa
+    teksti: {
+      fi: {
+        otsikko: `Black Week 30.11. asti: kaikki tuotteet vähintään -30${NBSP}%, valikoidut jopa -70${NBSP}%`,
+        ehdot: `Makian Black Week -kampanja on voimassa 30.11.2026 asti. Alennuksen suuruus vaihtelee tuotteen mukaan ja suurimmat alennukset koskevat vain valikoituja tuotteita. Tiedot on tarkistettu kumppanin sivulta 27.11.2026.`,
+      },
+    },
+  },
+  // </adtraction:2026-11-27-makia>
+  // <adtraction:2026-11-27-northoutdoor> North Outdoor FI: North Outdoorilla koko valikoima -25 % Black Fridayna! 🖤
+  // Lähde: Adtractionin kumppaniviesti 27.11.2026 + kumppanin oma sivu
+  // https://northoutdoor.com, luettu 27.11.2026. Teksti kumppanin sanoin, natiivilukijan
+  // tarkistama; hyväksytty painikkeella 27.11.2026 (Adtraction-julkaisuajo, scripts/lv-adtraction-kampanjat).
+  {
+    mainostaja: 'northoutdoor',
+    showFrom: Date.UTC(2026, 10, 26, 22), // 27.11.2026 klo 00.00 Suomen aikaa
+    showUntil: Date.UTC(2026, 10, 30, 22), // 1.12.2026 klo 00.00 Suomen aikaa
+    teksti: {
+      fi: {
+        otsikko: `Black Friday: koko valikoimasta -25${NBSP}% 30.11. asti`,
+        ehdot: `North Outdoorin Black Friday -hinnat ovat voimassa 23.–30.11.2026. Tarjous ei koske Outlet-tuotteita eikä lahjakortteja, eikä sitä voi yhdistää muihin tarjouksiin tai alennuskoodeihin. Tiedot on tarkistettu kumppanin sivulta 27.11.2026.`,
+      },
+    },
+  },
+  // </adtraction:2026-11-27-northoutdoor>
+  // <adtraction:2026-11-27-telia> Telia FI: Telian Black Friday kampanja 27.-30.11.
+  // Lähde: Adtractionin kumppaniviesti 27.11.2026 + kumppanin oma sivu
+  // https://www.telia.fi/kampanjat/liittymat/liittymaedut, luettu 27.11.2026. Teksti kumppanin sanoin, natiivilukijan
+  // tarkistama; hyväksytty painikkeella 27.11.2026 (Adtraction-julkaisuajo, scripts/lv-adtraction-kampanjat).
+  {
+    mainostaja: 'telia',
+    showFrom: Date.UTC(2026, 10, 26, 22), // 27.11.2026 klo 00.00 Suomen aikaa
+    showUntil: Date.UTC(2026, 10, 30, 22), // 1.12.2026 klo 00.00 Suomen aikaa
+    landing: 'https://www.telia.fi/kampanjat/liittymat/liittymaedut',
+    teksti: {
+      fi: {
+        otsikko: `5G-liittymät alkaen 25,99${NBSP}€ kuukaudessa, edut voimassa 30.11. asti`,
+        rivit: [
+          `Rehti 5G 200M -liittymä 25,99${NBSP}€ kuukaudessa ensimmäiset 12${NBSP}kuukautta, sen jälkeen 35,99${NBSP}€ kuukaudessa`,
+          `Wolt+-jäsenyys 12${NBSP}kuukaudeksi 0${NBSP}€ (arvo 71,88${NBSP}€) kaikkiin kampanjan 5G-liittymiin`,
+          `Avausmaksu 5${NBSP}€ (normaalisti 8,99${NBSP}€)`,
+        ],
+        ehdot: `Telian kampanja on voimassa 27.–30.11.2026. Edut saa vain kampanjasivun kautta uuteen määräaikaiseen liittymään tai numeronsiirtoon toiselta operaattorilta. Edut eivät koske Telia-liittymän päivityksiä. Tiedot on tarkistettu kumppanin sivulta 27.11.2026.`,
+        cta: `Katso liittymätarjoukset`,
+      },
+    },
+  },
+  // </adtraction:2026-11-27-telia>
 ]
 
 const kieliavain = (lang?: string) => (lang || '').split('-')[0]

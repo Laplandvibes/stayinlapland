@@ -104,7 +104,7 @@ const copy: HousingPageCopy = {
     },
   ],
   cta: {
-    partner: 'cars',
+    partner: 'discovercars',
     kicker: 'Bil för de första veckorna',
     h2: 'Visningar, flyttlasset, butiken.',
     lead:

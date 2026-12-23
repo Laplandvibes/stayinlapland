@@ -95,7 +95,6 @@ import { LayoutGrid, ChevronDown, ArrowUpRight, MapPin, Search, X, BedDouble, Co
  * JSON line.
  */
 
-const PINK = '#EC4899';
 /**
  * 🔴 FILLED pink surfaces use PINK_FILL, not PINK.
  *
@@ -107,8 +106,8 @@ const PINK = '#EC4899';
  *   white on #EC4899 (brand pink) = 3.53:1  ✗
  *   white on #DB2777 (pink-600)   = 4.63:1  ✓
  *
- * 🔴 Rauhallinen värilinja (Vesa 16.11.2026, "neon … vähentää radikaalisti"): PINK kuuluu vain
- * sanamerkkiin (.lv-eco-mark i) ja PINK_FILL appin asennusnappiin. Reunat, hehkut, vinkkikupla,
+ * 🔴 Rauhallinen värilinja (Vesa 16.11.2026, "neon … vähentää radikaalisti"): PINK_FILL kuuluu vain
+ * vihjekuplaan ja appin asennusnappiin, sanamerkin pinkki tulee logotiedostosta. Reunat, hehkut,
  * "olet täällä" -merkki ja ryhmäotsikot ovat neutraaleja; kuvakkeet ja nuolet jäänsinisiä (#BAE6FD).
  */
 const PINK_FILL = '#DB2777';
@@ -134,6 +133,8 @@ const appShot = (L: string) => `/images/app-promo/now-${APP_SHOT_LANGS.has(L) ? 
  * safely: if Bebas Neue is not loaded on a given site the mark falls back to
  * that site's own heading font (`--font-heading`), then to a condensed sans.
  */
+/* Verkoston merkki on virallinen piirros, ei kirjoitettu fontilla: public/lv-logo-tumma.svg (brandi/logo-tummalle.svg) tummalle
+   paneelille. Sivusto, jonka paneeli on vaalea, antaa oman kuvan muuttujalla --lv-eco-logo. Teksti jää lukulaitteille. */
 const WORDMARK_FONT = "'Bebas Neue', var(--font-heading, 'Arial Narrow'), sans-serif";
 // Sivuston oma leipäfontti ensin (22.12.2026): ennen DM Sans oli ensimmäisenä, joten vihje ja valikko jäivät vanhaan fonttiin.
 const BODY_FONT = "var(--font-body, 'Schibsted Grotesk'), system-ui, sans-serif";
@@ -328,6 +329,15 @@ const HINT_OUT_MS = 180;     // matches lvEcoOut
 const HINT_TOP_PX = 8;       // "at the top of the page"
 const HINT_SCROLL_PX = 24;   // scrolling further than this closes the bubble
 function storeHintSeen() { try { window.localStorage.setItem(HINT_KEY, '1'); } catch { /* private mode */ } }
+/** Would the bubble lie on the page heading or the breadcrumb? */
+function hintCovers(el: HTMLElement): boolean {
+  const b = el.getBoundingClientRect();
+  return Array.from(document.querySelectorAll(HINT_CLEAR_OF)).some((n) => {
+    if (n.closest('.lv-eco-wrap')) return false;
+    const r = n.getBoundingClientRect();
+    return r.width > 0 && r.height > 0 && r.left < b.right + 4 && r.right > b.left - 4 && r.top < b.bottom + HINT_CLEAR_PX && r.bottom > b.top - 4;
+  });
+}
 const useIsoLayoutEffect = typeof window !== 'undefined' ? useLayoutEffect : useEffect;
 
 /**
@@ -375,9 +385,8 @@ const CSS = `
 .lv-eco-brand .lv-eco-arrow{width:16px;height:16px;color:rgba(249,250,251,.55)}
 .lv-eco-brand:hover .lv-eco-arrow,.lv-eco-brand:focus-visible .lv-eco-arrow{color:#BAE6FD}
 .lv-eco-brand.is-current{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.4)}
-.lv-eco-mark{font-family:${WORDMARK_FONT};font-size:24px;letter-spacing:.04em;line-height:1;white-space:nowrap;font-weight:400}
-.lv-eco-mark i{font-style:normal;color:${PINK}}
-.lv-eco-brand:hover .lv-eco-mark{color:#fff}
+.lv-eco-mark{display:block;width:176px;max-width:100%;height:22px;font-size:0;line-height:0;background:var(--lv-eco-logo,url(/lv-logo-tumma.svg)) left center/contain no-repeat}
+.lv-eco-mark i{font-style:normal}
 /* Content, not a label: tracked uppercase would read as the panel title. */
 .lv-eco-sub{font-size:11.5px;color:rgba(249,250,251,.72);font-weight:500;white-space:nowrap;line-height:1.25}
 .lv-eco-search{flex:1 1 240px;max-width:420px;display:flex;align-items:center;gap:8px;height:38px;padding:0 14px;border-radius:999px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);color:rgba(249,250,251,.55);cursor:text;margin:0}
@@ -588,19 +597,17 @@ export default function EcosystemMenu({ currentDomain = HUB, lang, variant = 'da
       range.selectNodeContents(txt);
       txt.style.width = `${Math.ceil(range.getBoundingClientRect().width) + 1}px`;
     }
-    const b = el.getBoundingClientRect();
-    const covers = Array.from(document.querySelectorAll(HINT_CLEAR_OF)).some((n) => {
-      if (n.closest('.lv-eco-wrap')) return false;
-      const r = n.getBoundingClientRect();
-      return r.width > 0 && r.height > 0 && r.left < b.right + 4 && r.right > b.left - 4 && r.top < b.bottom + HINT_CLEAR_PX && r.bottom > b.top - 4;
-    });
-    if (covers) setBubble('off');
+    if (hintCovers(el)) setBubble('off');
   }, [bubble]);
   useEffect(() => {
     if (bubble !== 'in') return;
-    const id = window.setInterval(() => { if (document.querySelector(COOKIE_PROMPT)) waitForCookies.current(); }, HINT_POLL_MS / 2);
+    const id = window.setInterval(() => {
+      if (document.querySelector(COOKIE_PROMPT)) { waitForCookies.current(); return; }
+      // On a slow connection the page content, and its heading, can arrive after the bubble: it then steps aside uncounted.
+      if (hintRef.current && hintCovers(hintRef.current)) { keepFocus(); setBubble('off'); }
+    }, HINT_POLL_MS / 2);
     return () => window.clearInterval(id);
-  }, [bubble]);
+  }, [bubble, keepFocus]);
   useEffect(() => {
     if (bubble !== 'in') return;
     // Not actually drawn (a site may hide the bubble in its own CSS): nothing

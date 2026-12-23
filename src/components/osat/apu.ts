@@ -53,4 +53,4 @@ const pitka = (nimet: readonly string[], raja: number) => nimet.some((n) => n.le
 
 /** Nappien ja linkkiruutujen luokat: pitkät nimet ovat puhelimella yhtenä palstana, jotta mikään nappi ei mene kahdelle riville. */
 export const valinnat = (nimet: readonly string[]): string => (pitka(nimet, 15) ? 'st-valinnat st-valinnat--pitka' : 'st-valinnat');
-export const ruudut = (nimet: readonly string[]): string => (pitka(nimet, 12) ? 'st-ruudut st-ruudut--pitka' : 'st-ruudut');
+export const ruudut = (nimet: readonly string[]): string => (pitka(nimet, 10) ? 'st-ruudut st-ruudut--pitka' : 'st-ruudut');

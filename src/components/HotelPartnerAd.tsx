@@ -40,9 +40,10 @@ import { useLang, type Lang } from '../i18n/useLang';
  * Animation is pure CSS/Tailwind (one-shot scroll reveal). No Framer Motion.
  */
 
-/** Per-locale partner brand: the Worker's Sembo markets → Sembo, the rest → Trip.com. */
+/** Per-locale partner brand: the Worker's Sembo markets → Sembo, the rest → Trip.com. English opens either one, depending on the visitor's country. */
 const SEMBO_LANGS: ReadonlySet<Lang> = new Set<Lang>(['fi', 'sv', 'de', 'en']);
 const BRAND_SEMBO = { name: 'Sembo', accent: '#0EA5E9', deep: '#0369A1' } as const;
+const BRAND_EN = { ...BRAND_SEMBO, name: 'Sembo or Trip.com' } as const;
 const BRAND_TRIP = { name: 'Trip.com', accent: '#3264FF', deep: '#2449B8' } as const;
 
 const REDIRECT_BASE = 'https://go.laplandvibes.com/go/hotels';
@@ -96,7 +97,7 @@ export default function HotelPartnerAd({
   className?: string;
 }) {
   const lang = useLang();
-  const brand = SEMBO_LANGS.has(lang) ? BRAND_SEMBO : BRAND_TRIP;
+  const brand = lang === 'en' ? BRAND_EN : SEMBO_LANGS.has(lang) ? BRAND_SEMBO : BRAND_TRIP;
 
   // One-shot scroll reveal (progressive enhancement; content never gated).
   // `armed` = the animation runs at all; `revealed` = show the final state.
@@ -171,7 +172,7 @@ export default function HotelPartnerAd({
   });
 
   const sub = pick({
-    en: 'For the hotel nights, Sembo lists a wide choice of rooms with live prices: the design rooms in Rovaniemi, the ski-in places at Levi and Ylläs, the apartment-hotels. Handy for the start and end of a trip, or any night you just want a desk, a shower and breakfast downstairs.',
+    en: 'For the hotel nights, our search opens Sembo or Trip.com, depending on where you are, with a wide choice of rooms and live prices: the design rooms in Rovaniemi, the ski-in places at Levi and Ylläs, the apartment-hotels. Handy for the start and end of a trip, or any night you just want a desk, a shower and breakfast downstairs.',
     fi: 'Hotelliöitä varten Sembo listaa laajan valikoiman huoneita ajantasaisin hinnoin: design-huoneet Rovaniemellä, rinteeseen pääsevät paikat Levillä ja Ylläksellä, huoneistohotellit. Kätevä matkan alkuun ja loppuun, tai mille tahansa yölle kun haluat vain työpöydän, suihkun ja aamupalan alakerrasta.',
     de: 'Für die Hotelnächte listet Sembo eine große Auswahl an Zimmern mit Live-Preisen: die Designzimmer in Rovaniemi, die Ski-in-Häuser in Levi und Ylläs, die Apartmenthotels. Praktisch für Anfang und Ende einer Reise, oder jede Nacht, in der Sie einfach Schreibtisch, Dusche und Frühstück unten wollen.',
     ja: 'ホテルに泊まる夜には。ロヴァニエミのデザインルーム、レヴィやユッラスのスキーイン、アパートメントホテルまで、Trip.com は幅広い部屋を最新価格で載せています。旅の始めと終わり、あるいは机とシャワーと朝食さえあればいい夜に便利です。',
@@ -240,7 +241,7 @@ export default function HotelPartnerAd({
   ];
 
   const cta = pick({
-    en: 'Check prices on Sembo',
+    en: 'Check prices on Sembo or Trip.com',
     fi: 'Katso hinnat Sembosta',
     de: 'Preise bei Sembo ansehen',
     ja: 'Trip.com で料金を見る',
@@ -255,7 +256,7 @@ export default function HotelPartnerAd({
   });
 
   const poweredBy = pick({
-    en: 'Booking with Sembo',
+    en: 'Booking via Sembo or Trip.com',
     fi: 'Varaus Sembon kautta',
     de: 'Buchung über Sembo',
     ja: '予約は Trip.com 経由',

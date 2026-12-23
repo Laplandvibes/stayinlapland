@@ -682,6 +682,7 @@ html:is(:lang(ja), :lang(zh)) .st-tyo-teksti .ev-h2 { word-break: keep-all; }
 .st-etukortti-otsake { padding: 18px 18px 14px; font-size: 19px; font-weight: 740; letter-spacing: -.015em; color: #0F172A; }
 .st-etukortti > .st-valinnat { border: 0; border-top: 1px solid #DBE6F2; border-radius: 0; box-shadow: none; }
 /* Sivun osiot: kolme rinnakkain, ja viimeinen täyttää rivin loppuun. Leveällä näytöllä kaikki ovat yhdellä rivillä, kun ne mahtuvat. */
+@media (min-width: 640px) { .st-etukortti > .st-valinnat--rivi > * { justify-content: center; } }
 @media (min-width: 640px) and (max-width: 1279.98px) {
   .st-etukortti > .st-valinnat--rivi > :last-child:nth-child(3n + 2) { grid-column: span 2; }
   .st-etukortti > .st-valinnat--rivi > :last-child:nth-child(3n + 1) { grid-column: 1 / -1; }

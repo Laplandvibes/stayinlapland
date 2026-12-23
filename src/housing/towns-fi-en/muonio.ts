@@ -48,7 +48,7 @@ const sivu: HousingCopyMap = {
         id: 'hinnat', kicker: 'Mitä vuokra maksaa', h2: 'Kunnan asunnossa 8,50–10,20 euroa neliöltä.',
         table: {
           caption: 'Kunnan yhtiöiden keskivuokrat 2025, €/m²/kk', head: ['Yhtiö', 'Asuntoja', 'Keskivuokra'],
-          rows: [['Muonion Kotikontu', '29', '8,46'], ['Kotikontu, peruskorjatut', '', '8,70'], ['Muonion Lakka', '10', '9,39'], ['Muonion Hilla', '10', '10,20']],
+          rows: [['Muonion Kotikontu', '29', '8,46–8,70'], ['Muonion Lakka', '10', '9,39'], ['Muonion Hilla', '10', '10,20']],
           foot: 'Muonion kunnan tilinpäätös 2025. Yksityisillä keskivuokra oli 9,84 €/m² niissä asunnoissa, joiden asukas saa asumistukea (Varke, marraskuu 2026).',
         },
         paras: [
@@ -129,7 +129,7 @@ const sivu: HousingCopyMap = {
         id: 'prices', kicker: 'What rent costs', h2: '€8.50–10.20 per m² in a municipal flat.',
         table: {
           caption: 'Average rents of the municipal companies 2025, €/m²/month', head: ['Company', 'Flats', 'Average rent'],
-          rows: [['Muonion Kotikontu', '29', '8.46'], ['Kotikontu, renovated', '', '8.70'], ['Muonion Lakka', '10', '9.39'], ['Muonion Hilla', '10', '10.20']],
+          rows: [['Muonion Kotikontu', '29', '8.46–8.70'], ['Muonion Lakka', '10', '9.39'], ['Muonion Hilla', '10', '10.20']],
           foot: 'Municipality of Muonio, financial statements 2025. With private landlords the average was €9.84 per m² where the tenant gets housing allowance (Varke, November 2026).',
         },
         paras: [

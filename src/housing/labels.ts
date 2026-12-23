@@ -136,7 +136,7 @@ export const HOUSING_UI: Record<HomeLang, HousingUiCopy> = {
     siblingsKicker: 'Asuminen Lapissa',
     siblingsH2: 'Muut asumisen sivut.',
     photoCredit: 'Kuva: LaplandVibes',
-    affiliateNote: 'Kumppanilinkki: varaus tuo meille komission, sinulle hinta on sama.',
+    affiliateNote: 'Tämä on kumppanilinkki. Varauksesta saamme komission, ja sinulle hinta on sama.',
     onThisPage: 'Tällä sivulla',
     photo: 'Kuva',
     photosHeading: 'Kuvat',

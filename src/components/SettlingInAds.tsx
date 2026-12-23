@@ -834,7 +834,7 @@ type AdKind = "fortum" | "sahko" | "telia" | "moi" | "airalo" | "halti" | "icebu
 /** Lukijan tilanne sivulla: otsikko lähtee siitä, ei tuotteesta (CLAUDE.md). */
 
 export const NOTE: Record<HousingLang, string> = {
-  fi: "Kumppanilinkkejä: jos teet sopimuksen niiden kautta, saamme pienen palkkion. Sinulle hinta on sama.",
+  fi: "Nämä ovat kumppanilinkkejä. Jos teet sopimuksen niiden kautta, saamme pienen palkkion. Sinulle hinta on sama.",
   en: "Affiliate links: if you sign up through them we earn a small commission. Your price is the same.",
 };
 
@@ -872,7 +872,7 @@ export const WRAP_TEXT: Record<AdContext, Record<HousingLang, AdWrapCopy>> = {
   renting: {
     fi: {
       kicker: "Mainos · vuokralaiselle",
-      title: "Vuokran lisäksi: sähkösopimus ja puhelinliittymä",
+      title: "Sähkösopimus ja puhelinliittymä",
       lead: "Vuokralainen tekee sähkösopimuksen yleensä itse, ja sen voi tehdä verkossa jo ennen muuttopäivää. Suomalainen puhelinnumero helpottaa pankkiasiointia ja Suomi.fi-palveluja.",
     },
     en: {
@@ -888,7 +888,7 @@ export const WRAP_TEXT: Record<AdContext, Record<HousingLang, AdWrapCopy>> = {
       kicker: "Mainos · ensimmäinen talvi",
       title: "Lapin talveen: lämmin takki ja pitävät kengät",
       lead: "Pakkasella arjessa tarvitaan lämmin takki ja liukkaalla pitävät kengät. Molemmat kannattaa hankkia ennen kuin kovat pakkaset alkavat.",
-      note: "Kumppanilinkkejä: jos ostat niiden kautta, saamme pienen palkkion. Sinulle hinta on sama.",
+      note: "Nämä ovat kumppanilinkkejä. Jos ostat niiden kautta, saamme pienen palkkion. Sinulle hinta on sama.",
     },
     en: {
       kicker: "Ad · your first winter",

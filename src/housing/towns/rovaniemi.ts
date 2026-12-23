@@ -6,22 +6,22 @@ const SOURCES = ['tkVuokrat', 'tkVaesto', 'kela', 'rovaniemi', 'das', 'yle2025da
 /** Mitattu kysyntä (OpenSEO 18.9.2026, fi/2246): "vuokra-asunnot rovaniemi" 14 800/kk, "vuokra-asunto rovaniemi" 14 800, "asunnot rovaniemi" 2 900, "opiskelija-asunnot rovaniemi" 210. */
 export const TOWN_ROVANIEMI: HousingCopyMap = {
   fi: {
-    metaTitle: 'Vuokra-asunnot Rovaniemi: hinnat, hakukanavat, vuokranantajat',
+    metaTitle: 'Vuokra-asunnot Rovaniemi, hinnat ja vuokranantajat',
     metaDescription:
-      'Vuokra-asunnot Rovaniemellä: neliövuokrat, kaupungin listaamat vuokranantajat, DAS opiskelijoille, Kelan asumistuen katto ja milloin kannattaa hakea.',
+      'Rovaniemellä yksiö maksaa noin 560–600 euroa kuussa. Katso neliövuokrat, vuokranantajat, DAS opiskelijoille, asumistuen katto ja milloin kannattaa hakea.',
     breadcrumb: 'Rovaniemi',
     hero: {
       eyebrow: 'Rovaniemi, 66 191 asukasta',
-      title: 'Vuokra-asunnot Rovaniemi.',
+      title: 'Vuokra-asunnot Rovaniemellä.',
       subtitle:
         'Lapin suurin kaupunki, 66 191 asukasta. Mitä vuokra maksaa, keneltä asuntoa haetaan ja milloin.',
     },
     authorNote:
-      'Neliövuokrat Tilastokeskuksen vuokratilastosta (heinä–syyskuu 2026), vuokranantajat Rovaniemen kaupungin omalta Asuminen-sivulta, asuntopulan luvut Ylen uutisista. Tarkistettu 15.11.2026.',
+      'Neliövuokrat Tilastokeskuksen vuokratilastosta (heinä-, elo- ja syyskuu 2026), vuokranantajat Rovaniemen kaupungin omalta Asuminen-sivulta, asuntopulan luvut Ylen uutisista. Tarkistettu 15.11.2026.',
     intro: [
-      'Rovaniemellä asuu 66 191 ihmistä (Tilastokeskus 31.12.2025), ja yksiöistä on kova kilpailu. Opiskelija-asuntosäätiö DAS sai kesällä 2026 noin 550 kiireellistä hakemusta, 15 prosenttia enemmän kuin vuotta aiemmin, ja lähes 90 prosenttia hakijoista halusi yksiön. Lisäksi kaupungin yksiöitä lyhytvuokrataan talvisesongiksi matkailijoille (Yle 27.7.2026). DAS:n toimitusjohtajan mukaan elo–syyskuussa asuntoa ei pystytä tarjoamaan kaikille hakijoille.',
+      'Rovaniemellä asuu 66 191 ihmistä (Tilastokeskus 31.12.2025), ja yksiöistä on kova kilpailu. Opiskelija-asuntosäätiö DAS sai kesällä 2026 noin 550 kiireellistä hakemusta, ja lähes 90 prosenttia hakijoista halusi yksiön. Osa kaupungin yksiöistä vuokrataan talveksi matkailijoille (Yle 27.7.2026).',
       'Rekrytointiyhtiö, joka toi Lappiin noin 250 työntekijää, majoitti heitä Rovaniemellä kymmeneen eri paikkaan (Yle 9.3.2026). Kausityöntekijät, opiskelijat ja matkailijat hakevat siis samoja pieniä asuntoja.',
-      'Hyvä uutinen on hinta: Rovaniemen keskineliövuokra 14,63 €/m² on alle koko maan keskiarvon 15,99 (Tilastokeskus 2026Q3). Alla luvut asuntokoon mukaan ja kanavat, joista asuntoa haetaan.',
+      'Hyvä uutinen on hinta. Rovaniemellä keskivuokra on 14,63 euroa neliöltä, kun koko maassa se on 15,99 euroa (Tilastokeskus, heinä-, elo- ja syyskuu 2026).',
     ],
     sections: [
       {
@@ -29,7 +29,7 @@ export const TOWN_ROVANIEMI: HousingCopyMap = {
         kicker: 'Mitä vuokra maksaa',
         h2: 'Rovaniemen neliövuokrat.',
         table: {
-          caption: 'Keskineliövuokra €/m²/kk, vapaarahoitteiset vuokra-asunnot, Rovaniemi 2026Q3',
+          caption: 'Keskivuokra Rovaniemellä €/m²/kk, heinä-, elo- ja syyskuu 2026',
           head: ['', 'Kaikki vuokrat', 'Uudet vuokrat', 'Koko maa'],
           rows: [
             ['Yksiöt', '18,63', '20,14', '20,49'],
@@ -37,11 +37,11 @@ export const TOWN_ROVANIEMI: HousingCopyMap = {
             ['Kolmiot ja isommat', '12,29', '13,66', '13,98'],
             ['Kaikki asunnot', '14,63', '15,93', '15,99'],
           ],
-          foot: 'Tilastokeskus, vuokrat 2026Q3, taulukko 15fa. Uudet vuokrasuhteet = neljänneksellä alkaneet sopimukset eli se, mitä vapaista asunnoista juuri nyt pyydetään.',
+          foot: 'Tilastokeskus, taulukko 15fa, vapaarahoitteiset asunnot. Uudet vuokrat ovat samojen kuukausien aikana alkaneista sopimuksista, joten ne kertovat, mitä asunnoista nyt pyydetään.',
         },
         paras: [
-          '<strong>Esimerkit:</strong> 30 m²:n yksiö noin 560 €/kk (18,63 × 30), uudessa sopimuksessa noin 600 €/kk (20,14 × 30); 50 m²:n kaksio noin 720 €/kk (14,40 × 50); 75 m²:n kolmio noin 920 €/kk (12,29 × 75). Vesi ja sähkö tulevat yleensä päälle.',
-          'Uusien vuokrasuhteiden yksiöhinta 20,14 €/m² on 1,51 euroa (8 %) korkeampi kuin Rovaniemen kaikkien yksiöiden keskihinta 18,63: juuri nyt vapautuva yksiö maksaa enemmän kuin jo vuokralla oleva. Koko maan keskiarvoon verrattuna Rovaniemi on halvempi kaikissa asuntokokoissa.',
+          '<strong>Esimerkkejä.</strong> 30 neliön yksiö maksaa noin 560 euroa kuukaudessa (18,63 × 30) ja uudessa sopimuksessa noin 600 euroa (20,14 × 30). 50 neliön kaksio maksaa noin 720 euroa (14,40 × 50) ja 75 neliön kolmio noin 920 euroa (12,29 × 75). Vesi ja sähkö tulevat yleensä päälle.',
+          'Nyt vapautuva yksiö maksaa neliöltä 1,51 euroa eli 8 prosenttia enemmän kuin yksiöt keskimäärin. Kaikkien vuokrien keskiarvo on Rovaniemellä silti pienempi kuin koko maassa, oli asunto minkä kokoinen tahansa.',
         ],
       },
       {
@@ -67,49 +67,49 @@ export const TOWN_ROVANIEMI: HousingCopyMap = {
         id: 'kanavat',
         kicker: 'Keneltä asuntoa haetaan',
         h2: 'Kaupungin lista, opiskelijasäätiö ja portaalit.',
-        lead: 'Rovaniemen kaupungin Asuminen-sivu listaa vuokranantajat ja hakupalvelut; sivu ei nimeä kaupungin omaa vuokra-asuntoyhtiötä.',
+        lead: 'Kaupunki listaa vuokranantajat ja hakupalvelut sivullaan. Omaa vuokra-asuntoyhtiötä se ei siellä mainitse.',
         band: true,
         cards: [
           {
-            title: 'Rovaniemen kaupunki: vuokranantajat',
-            body: 'Kaupungin sivu ohjaa yritysvuokranantajille KAS asunnot, M2-Kodit, Tarveasunnot, Avara ja Lumo sekä hakupalveluihin Oikotie, Vuokraovi ja Qasa. Kaikilla vuokranantajilla on oma verkkohaku, ja hakemus kannattaa jättää useammalle yhtä aikaa.',
+            title: 'Kaupungin lista vuokranantajista',
+            body: 'Kaupungin sivulta pääset vuokranantajille KAS, M2-Kodit, Tarveasunnot, Avara ja Lumo sekä hakupalveluihin Oikotie, Vuokraovi ja Qasa. Jokaisella on oma verkkohaku. Jätä hakemus usealle yhtä aikaa.',
             href: 'https://www.rovaniemi.fi/Asuminen-ja-ymparisto/Asuminen',
-            linkLabel: 'rovaniemi.fi: Asuminen',
+            linkLabel: 'Avaa kaupungin lista',
             event: 'rovaniemi_city',
           },
           {
-            title: 'DAS: opiskelijalle',
-            body: 'Domus Arctica -säätiöllä on noin 1 700 asuntoa, joista 700 yksiötä ja 460 kaksiota, ja keskivuokra 12,50 €/m² (Yle 27.7.2026). Haku on jatkuva, hakemus on voimassa kolme kuukautta ja uudet opiskelijat ovat etusijalla elo–syyskuussa. Hakea voi, jos opiskelee Rovaniemellä perusopetuksen jälkeisessä oppilaitoksessa.',
+            title: 'DAS opiskelijalle',
+            body: 'Domus Arctica -säätiöllä on noin 1 700 asuntoa, joista 700 on yksiöitä ja 460 kaksioita. Keskivuokra on 12,50 euroa neliöltä (Yle 27.7.2026). Hakemus on voimassa kolme kuukautta, ja uudet opiskelijat ovat etusijalla elo- ja syyskuussa.',
             href: 'https://www.das.fi/en/apply/applying-info',
-            linkLabel: 'das.fi: Tietoa hakemisesta',
+            linkLabel: 'Näin haet DASilta',
             event: 'das',
           },
           {
             title: 'KAS asunnot',
-            body: 'Vuokrakohteita usealla Rovaniemen asuinalueella (kaupungin listaus). Hakemus verkossa.',
+            body: 'KAS vuokraa asuntoja usealla asuinalueella Rovaniemellä. Hakemus tehdään verkossa.',
             href: 'https://kas.fi/rovaniemen-vuokrattavat-kas-kodit/',
-            linkLabel: 'kas.fi: Rovaniemen KAS-kodit',
+            linkLabel: 'KAS-kodit Rovaniemellä',
             event: 'kas',
           },
           {
             title: 'Lumo',
-            body: 'Yritysvuokranantaja, jolla on rakennuksia Rovaniemellä. Vakiosopimus, verkkohaku, nopea muutto.',
+            body: 'Iso vuokranantaja, jolla on taloja myös Rovaniemellä. Asunto haetaan verkossa, ja muuttamaan pääsee nopeasti.',
             href: 'https://lumo.fi/vuokra-asunnot/Rovaniemi',
-            linkLabel: 'lumo.fi: Rovaniemi',
+            linkLabel: 'Lumon asunnot Rovaniemellä',
             event: 'lumo',
           },
           {
             title: 'Oikotie ja Vuokraovi',
-            body: 'Valtakunnalliset portaalit, joissa on suurin osa yksityisten ja välittäjien ilmoituksista. Suodata kunnalla Rovaniemi, ei kaupunginosalla, niin näet myös Ounasvaaran, Saarenkylän ja keskustan ulkopuoliset kohteet.',
+            body: 'Näissä kahdessa on suurin osa yksityisten ja välittäjien ilmoituksista. Hae kunnan nimellä Rovaniemi, niin näet myös Ounasvaaran, Saarenkylän ja keskustan ulkopuoliset asunnot.',
             href: 'https://asunnot.oikotie.fi/vuokra-asunnot/rovaniemi',
-            linkLabel: 'Oikotie: vuokra-asunnot Rovaniemi',
+            linkLabel: 'Oikotie, Rovaniemi',
             event: 'oikotie',
           },
           {
-            title: 'NAL Rovaniemi: alle 30-vuotiaille',
-            body: 'Nuorisoasuntoliiton Rovaniemen yhdistys tarjoaa nuorisoasuntoja alle 30-vuotiaille (kaupungin listaus). Vaihtoehto, kun DAS ei ole mahdollinen eikä opiskelijastatusta ole.',
+            title: 'NAL Rovaniemi alle 30-vuotiaille',
+            body: 'Nuorisoasuntoliiton Rovaniemen yhdistys vuokraa asuntoja alle 30-vuotiaille. Hyvä vaihtoehto, jos et ole opiskelija.',
             href: 'https://www.rovaniemi.fi/Asuminen-ja-ymparisto/Asuminen',
-            linkLabel: 'rovaniemi.fi: nuorisoasunnot',
+            linkLabel: 'Nuorisoasunnot',
             event: 'nal',
           },
         ],
@@ -119,21 +119,21 @@ export const TOWN_ROVANIEMI: HousingCopyMap = {
         kicker: 'Milloin hakea',
         h2: 'Kaksi ruuhkaa vuodessa.',
         bullets: [
-          '<strong>Elo–syyskuu</strong> on tiukin: DAS ei pysty tarjoamaan asuntoa kaikille hakijoille, ja vapailla markkinoilla yksiöitä on vähän (Yle 27.7.2026).',
-          '<strong>Marras–joulukuu:</strong> osa yksiöistä on lyhytvuokrattu matkailijoille talvisesongiksi. Määräaikaiset sopimukset päättyvät usein lokakuun lopussa (Yle 27.7.2026).',
-          '<strong>Keväällä</strong> vapautuvat talvisesongiksi lyhytvuokratut yksiöt.',
-          '<strong>Vakuus</strong> on enintään kolmen kuukauden vuokra (laki asuinhuoneiston vuokrauksesta 8 §), ja 1.10.2026 alkaen se on palautettava viimeistään 14 päivän kuluessa vuokrasuhteen päättymisestä (Rakli).',
+          '<strong>Elo- ja syyskuu</strong> ovat vaikeimmat. DAS ei pysty tarjoamaan asuntoa kaikille hakijoille, ja yksiöitä on muutenkin vähän (Yle 27.7.2026).',
+          '<strong>Marras- ja joulukuussa</strong> osa yksiöistä on vuokrattu talveksi matkailijoille. Määräaikaiset sopimukset päättyvät usein lokakuun lopussa (Yle 27.7.2026).',
+          '<strong>Keväällä</strong> talveksi matkailijoille vuokratut yksiöt vapautuvat.',
+          '<strong>Vakuus</strong> on enintään kolmen kuukauden vuokra, ja se palautetaan 14 päivässä vuokrasuhteen päättymisestä (Rakli).',
         ],
       },
     ],
     faqs: [
       {
         q: 'Paljonko yksiö maksaa Rovaniemellä?',
-        a: 'Tilastokeskuksen mukaan 18,63 €/m² kaikissa vuokrasuhteissa ja 20,14 €/m² uusissa (2026Q3). 30 m²:n yksiö on siis noin 560–600 €/kk ilman sähköä.',
+        a: 'Yksiön keskivuokra on 18,63 euroa neliöltä ja uusissa sopimuksissa 20,14 euroa (Tilastokeskus, heinä-, elo- ja syyskuu 2026). 30 neliön yksiö maksaa siis noin 560–600 euroa kuukaudessa ilman sähköä.',
       },
       {
         q: 'Onko Rovaniemellä vaikea saada vuokra-asuntoa?',
-        a: 'Yksiöitä on vaikea saada elo–syyskuussa: DAS ei pysty tarjoamaan asuntoa kaikille hakijoille (Yle 27.7.2026), ja vapailla markkinoilla yksiöitä on vähän. Kaksioita ja kolmioita on helpompi löytää.',
+        a: 'Yksiötä on vaikea saada elo- ja syyskuussa, koska DAS ei pysty tarjoamaan asuntoa kaikille hakijoille (Yle 27.7.2026). Kaksio tai kolmio löytyy helpommin.',
       },
       {
         q: 'Voiko asuntoa hakea ilman Rovaniemellä käyntiä?',

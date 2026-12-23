@@ -1,5 +1,6 @@
 import type { HousingCopyMap } from '../types';
 import { pickSources } from '../sources';
+import { kelaMuut } from '../sivuapu';
 
 const SOURCES = ['tkVuokrat', 'tkVaesto', 'kela', 'kemi', 'itatuuli', 'keminmaa', 'keminmaaVuokra', 'tornio', 'ahvl', 'rakli'] as const;
 
@@ -18,49 +19,36 @@ export const TOWN_KEMI_TORNIO: HousingCopyMap = {
         'Rannikon kaksoiskaupunki, jossa kaupunkien omilla vuokrayhtiöillä on satoja asuntoja ja hakemus jätetään verkossa. Mistä aloittaa ja mitä vuokra maksaa.',
     },
     authorNote:
-      'Vuokrayhtiöiden asuntomäärät Kemin, Tornion ja Keminmaan kuntien omilta sivuilta, hakuehdot yhtiöiden omilta sivuilta, neliövuokrat Tilastokeskuksen vuokratilastosta (Lapin maakunta 2026Q3). Tarkistettu 15.11.2026.',
+      'Vuokrayhtiöiden asuntomäärät kuntien omilta sivuilta, hakuehdot yhtiöiltä, neliövuokrat Tilastokeskukselta (Lapin maakunta, heinä-, elo- ja syyskuu 2026) ja Varkesta. Tarkistettu 15.11.2026.',
     intro: [
-      'Kemissä asuu 19 339, Torniossa 20 823 ja Keminmaalla 7 576 ihmistä (Tilastokeskus 31.12.2025). Kaikki kolme ovat toistensa naapurikuntia, ja asunto voi olla eri kunnassa kuin työpaikka.',
-      'Kaupunkien omat vuokrayhtiöt ovat ensimmäinen osoite: Kemin kaupungin vuokra-asunnoista vastaa Kiinteistö Oy Itätuuli (kemi.fi), joka on Kemin suurin vuokra-asuntotoimija ja tarjoaa asuntoja viiden kilometrin säteellä keskustasta (itatuuli.fi). Keminmaan Vuokra-asunnot Oy:llä on 18 kiinteistöä ja reilut 300 asuntoa (keminmaa.fi). Kumpaankin haetaan omalla sähköisellä hakemuksellaan. Torniossa kaupungin asuntoja hallinnoi Tornion Krunni Oy, jonka alle kuuluu Tornion Vuokra-asunnot Oy (tornio.fi).',
-      'Tilastokeskuksen tuoreessa vuokrataulukossa Kemillä ja Torniolla ei ole omaa riviä, joten alla on Lapin maakunnan luku. Rovaniemen luvut löydät omalta sivultaan.',
+      'Kemissä asuu 19 339 ja Torniossa 20 823 ihmistä (Tilastokeskus 31.12.2025). Kaupungit ovat naapureita, joten asunto voi olla toisessa ja työpaikka toisessa.',
+      'Aloita kaupungin omasta vuokrayhtiöstä. Kemissä se on Kiinteistö Oy Itätuuli, jonka asunnot ovat viiden kilometrin säteellä keskustasta. Torniossa kaupungin asuntoja hallinnoi Tornion Krunni Oy.',
+      'Kemissä tyhjiä asuntoja on enemmän kuin hakijoita. Huhtikuussa 2026 valtion tukemissa asunnoissa oli 230 tyhjää asuntoa ja 90 hakijaa (Varke).',
     ],
     sections: [
       {
         id: 'hinnat',
         kicker: 'Mitä vuokra maksaa',
-        h2: 'Lapin maakunnan neliövuokrat.',
+        h2: '50 neliön kaksio noin 490–555 euroa kuukaudessa.',
         table: {
-          caption: 'Keskineliövuokra €/m²/kk, vapaarahoitteiset vuokra-asunnot, 2026Q3',
-          head: ['', 'Lappi (maakunta)', 'Rovaniemi', 'Koko maa'],
+          caption: 'Keskivuokra €/m²/kk vuonna 2026',
+          head: ['', 'Keskivuokra'],
           rows: [
-            ['Yksiöt', '17,25', '18,63', '20,49'],
-            ['Kaksiot', '12,87', '14,40', '15,07'],
-            ['Kolmiot ja isommat', '11,08', '12,29', '13,98'],
-            ['Kaikki asunnot', '13,14', '14,63', '15,99'],
+            ['Kemi, valtion tukemat asunnot', '11,1'],
+            ['Kemi, yksityiset vuokranantajat', '9,84'],
+            ['Tornio, valtion tukemat asunnot', '9,8'],
+            ['Tornio, yksityiset vuokranantajat', '10,62'],
+            ['Lappi, tavalliset vuokra-asunnot', '13,14'],
+            ['Koko maa, tavalliset vuokra-asunnot', '15,99'],
           ],
-          foot: 'Tilastokeskus, vuokrat 2026Q3, taulukko 15fa. Lapin maakunnan luku sisältää Rovaniemen, joten Kemi–Tornion oma taso on todennäköisesti tämän alapuolella; sitä ei julkaista tuoreessa taulukossa erikseen.',
+          foot: 'Kunnan luvut Varkesta. Yksityisten luku on marraskuulta 2026 ja koskee asuntoja, joiden asukas saa asumistukea. Lapin ja koko maan luvut ovat Tilastokeskukselta, heinä-, elo- ja syyskuu 2026.',
         },
         paras: [
-          '<strong>Esimerkit maakunnan keskihinnalla:</strong> 30 m²:n yksiö noin 520 €/kk (17,25 × 30); 50 m²:n kaksio noin 640 €/kk (12,87 × 50); 75 m²:n kolmio noin 830 €/kk (11,08 × 75).',
+          '<strong>Näin laskettiin.</strong> Valtion tukemissa asunnoissa neliö maksaa Torniossa keskimäärin 9,8 ja Kemissä 11,1 euroa. 50 neliön kaksio on silloin Torniossa noin 490 ja Kemissä noin 555 euroa kuukaudessa.',
+          'Vuokra on molemmissa kaupungeissa selvästi pienempi kuin Rovaniemellä, jossa tavallisen vuokra-asunnon neliö maksaa keskimäärin 14,63 euroa.',
         ],
       },
-      {
-        id: 'asumistuki',
-        kicker: 'Kelan asumistuki',
-        h2: 'Kemi, Tornio ja Keminmaa ovat Kelan ryhmässä ”muut kunnat”.',
-        table: {
-          caption: 'Enimmäisasumismenot 2026, €/kk, Kelan ryhmä ”muut kunnat”',
-          head: ['Ruokakunnan koko', 'Enimmäisasumismenot'],
-          rows: [
-            ['1 henkilö', '394'],
-            ['2 henkilöä', '574'],
-            ['3 henkilöä', '734'],
-            ['4 henkilöä', '875'],
-            ['Jokainen lisähenkilö', '+129'],
-          ],
-          foot: 'Kela, yleinen asumistuki 2026. Tuki on enintään 70 % hyväksyttävistä asumismenoista; alle 15 euron tukea ei makseta.',
-        },
-      },
+      kelaMuut('fi', 'Kemi ja Tornio kuuluvat ryhmään ”muut kunnat”.'),
       {
         id: 'kanavat',
         kicker: 'Keneltä asuntoa haetaan',
@@ -68,31 +56,31 @@ export const TOWN_KEMI_TORNIO: HousingCopyMap = {
         band: true,
         cards: [
           {
-            title: 'Kemi: Kiinteistö Oy Itätuuli',
-            body: 'Kaupungin vuokra-asunnot. Itätuuli on Kemin suurin vuokra-asuntotoimija, ja sen asunnot ovat viiden kilometrin säteellä keskustasta. Oma sähköinen hakemus on voimassa neljä kuukautta, eikä vakuutta peritä. Visit Kemin yritysinfo-sivu listaa myös yksityiset välittäjät: Forenom, Habita Kemi, HVC Group, Kiinteistömaailma, KVP Group, OP Koti Kemi, Pihlajaniemi & Co, Solecco ja AJK Asunnot.',
+            title: 'Kiinteistö Oy Itätuuli, Kemi',
+            body: 'Itätuuli on Kemin suurin vuokranantaja, ja sen asunnot ovat viiden kilometrin säteellä keskustasta. Hakemus tehdään verkossa ja on voimassa neljä kuukautta. Vakuutta ei peritä. Yksityisiä välittäjiä ovat muun muassa Forenom, Habita Kemi, Kiinteistömaailma ja OP Koti Kemi.',
             href: 'https://www.kemi.fi/asuminen-ja-ymparisto/asuminen/vuokra-asunnot/',
-            linkLabel: 'kemi.fi: Vuokra-asunnot',
+            linkLabel: 'Kemin vuokra-asunnot',
             event: 'kemi_city',
           },
           {
-            title: 'Keminmaan Vuokra-asunnot Oy',
-            body: 'Kunnan omistama vuokrataloyhtiö: 18 kiinteistöä ja reilut 300 asuntoa, ja vuokraan sisältyvät vesi ja lämmitys. Oma sähköinen hakemus on voimassa kolme kuukautta, ja vakuus on kuukauden vuokra.',
-            href: 'https://www.keminmaanvuokra-asunnot.fi/asunnonhaku.html',
-            linkLabel: 'Keminmaan Vuokra-asunnot: Asunnonhaku',
-            event: 'keminmaa',
-          },
-          {
-            title: 'Tornio: Tornion Krunni Oy',
-            body: 'Hallinnoi Tornion Vuokra-asunnot Oy:tä, Tornion Oppilasasuntola Oy:tä ja Tornion Palveluasunnot Oy:tä; kaupungin Tilapalvelut hoitaa lisäksi kaupungin suoraan omistamat asunnot. Asuntotiedustelut puhelimitse, ja kaupungin sivu ohjaa myös yksityisille vuokranantajille ja välittäjille.',
+            title: 'Tornion Krunni Oy, Tornio',
+            body: 'Yhtiö hallinnoi kaupungin vuokra-asuntoja, opiskelija-asuntoja ja palveluasuntoja. Asuntoja kysytään puhelimella. Kaupungin sivulta löydät myös yksityiset vuokranantajat ja välittäjät.',
             href: 'https://www.tornio.fi/asuminen-ja-ymparisto/asuminen/vuokra-asunnot/',
-            linkLabel: 'tornio.fi: Vuokra-asunnot',
+            linkLabel: 'Tornion vuokra-asunnot',
             event: 'tornio_city',
           },
           {
+            title: 'Keminmaan Vuokra-asunnot Oy',
+            body: 'Naapurikunnan yhtiöllä on noin 300 asuntoa, ja vesi kuuluu vuokraan. Hakemus on voimassa kolme kuukautta, ja vakuus on yhden kuukauden vuokra.',
+            href: '/rentals/keminmaa',
+            linkLabel: 'Vuokra-asunnot Keminmaa',
+            event: 'keminmaa',
+          },
+          {
             title: 'Oikotie ja Vuokraovi',
-            body: 'Yksityisten ja välittäjien ilmoitukset. Hae kunnalla Kemi, Tornio ja Keminmaa erikseen, sillä portaaleissa jokainen kunta on oma hakunsa.',
+            body: 'Yksityisten ja välittäjien ilmoitukset. Hae Kemi ja Tornio erikseen, koska portaaleissa jokainen kunta on oma hakunsa.',
             href: 'https://asunnot.oikotie.fi/vuokra-asunnot/kemi',
-            linkLabel: 'Oikotie: vuokra-asunnot Kemi',
+            linkLabel: 'Oikotie, Kemi',
             event: 'oikotie',
           },
         ],
@@ -103,7 +91,7 @@ export const TOWN_KEMI_TORNIO: HousingCopyMap = {
         h2: 'Kaksi lakipykälää, jotka kannattaa tietää.',
         bullets: [
           'Vakuus on enintään kolmen kuukauden vuokra (laki asuinhuoneiston vuokrauksesta 8 §).',
-          '1.10.2026 alkaen vakuus on palautettava tai sen pidättämisestä ilmoitettava kirjallisesti viimeistään 14 päivän kuluessa vuokrasuhteen päättymisestä (Rakli).',
+          'Vakuus palautetaan 14 päivässä vuokrasuhteen päättymisestä. Jos vuokranantaja pidättää sen, siitä pitää kertoa kirjallisesti samassa ajassa (laki 1.10.2026 alkaen, Rakli).',
         ],
       },
     ],
@@ -114,7 +102,7 @@ export const TOWN_KEMI_TORNIO: HousingCopyMap = {
       },
       {
         q: 'Mitä vuokra maksaa Kemissä ja Torniossa?',
-        a: 'Tilastokeskuksen tuoreessa vuokrataulukossa kaupungeilla ei ole omaa riviä. Lapin maakunnan keskineliövuokra oli 13,14 €/m² heinä–syyskuussa 2026 (yksiöt 17,25, kaksiot 12,87), ja luku sisältää kalliimman Rovaniemen.',
+        a: 'Valtion tukemissa asunnoissa neliö maksaa Kemissä keskimäärin 11,1 ja Torniossa 9,8 euroa (Varke 2026). Koko Lapissa tavallisten vuokra-asuntojen keskivuokra on 13,14 euroa neliöltä, ja luvussa on mukana kalliimpi Rovaniemi (Tilastokeskus).',
       },
     ],
     cta: {

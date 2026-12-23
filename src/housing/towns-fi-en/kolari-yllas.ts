@@ -115,7 +115,7 @@ const sivu: HousingCopyMap = {
       },
     ],
     arki: {
-      ...arkiOtsikko('fi', 'Kolarissa ja Ylläksellä'),
+      ...arkiOtsikko('fi', 'Kolarissa'),
       kortit: [
         kortti('fi', 'tyo', [
           ['Työtilanne', 'Työttömiä oli 7,7 prosenttia työvoimasta vuonna 2024. Koko maassa osuus oli 11,7 prosenttia.'],
@@ -253,7 +253,7 @@ const sivu: HousingCopyMap = {
       },
     ],
     arki: {
-      ...arkiOtsikko('en', 'Kolari and Ylläs'),
+      ...arkiOtsikko('en', 'Kolari'),
       kortit: [
         kortti('en', 'tyo', [
           ['Jobs market', 'Unemployment was 7.7 percent of the workforce in 2024. The figure for the whole country was 11.7 percent.'],

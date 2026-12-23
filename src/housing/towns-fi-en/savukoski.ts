@@ -60,7 +60,7 @@ const sivu: HousingCopyMap = {
       },
       kelaMuut('fi', 'Savukoski kuuluu ryhmään ”muut kunnat”.'),
       {
-        id: 'lukio', kicker: 'Lukio ja opiskelija-asunto', h2: 'Lukiolainen asuu maksutta.',
+        id: 'lukio', kicker: 'Opiskelijan asunto', h2: 'Lukiolainen asuu maksutta.',
         bullets: [
           '<strong>Asunto on maksuton</strong> Savukosken lukion opiskelijalle. Asunnot ovat koulun lähellä, ja huone jaetaan toisen opiskelijan kanssa.',
           '<strong>Lukiossa on noin 20 opiskelijaa</strong>, ja puolet heistä tulee ulkomailta. Ryhmät ovat pieniä.',
@@ -141,7 +141,7 @@ const sivu: HousingCopyMap = {
       },
       kelaMuut('en', 'Savukoski is in the group “other municipalities”.'),
       {
-        id: 'school', kicker: 'Upper secondary school', h2: 'Students live free of charge.',
+        id: 'school', kicker: 'Student housing', h2: 'Students live free of charge.',
         bullets: [
           '<strong>Housing is free</strong> for students of Savukoski High School. The flats are near the school, and you share a room with another student.',
           '<strong>The school has about 20 students</strong>, and half of them come from abroad. The groups are small.',

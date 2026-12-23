@@ -81,7 +81,7 @@ const LONG_STAY_CABINS = {
 };
 
 export function Rentals() {
-  return <HousingPage route={HOUSING_ROUTES.rentals} copy={HOUSING_PAGES.rentals} copyKey="rentals" heroImage="/images/housing-rentals-hero-punainen-auto.webp" heroLeve heroPuhelin="/images/housing-rentals-hero-punainen-auto-puhelin.webp" current="rentals" workPromo="inline" inserts={RENTALS_INSERTS} />;
+  return <HousingPage route={HOUSING_ROUTES.rentals} copy={HOUSING_PAGES.rentals} copyKey="rentals" heroImage="/images/housing-rentals-hero-punainen-auto.webp" heroLeve heroPos="50% 100%" heroPuhelin="/images/housing-rentals-hero-punainen-auto-puhelin.webp" current="rentals" workPromo="inline" inserts={RENTALS_INSERTS} />;
 }
 
 export function SeasonalWorkerHousing() {

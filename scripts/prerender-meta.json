@@ -255,8 +255,8 @@
       "description": "Long-term rentals in Finnish Lapland, from Rovaniemi and Kemi–Tornio to Levi and Inari: rent per m² (Statistics Finland), deposits and Kela housing allowance."
     },
     "fi": {
-      "title": "Vuokra-asunnot Lapissa: Rovaniemi, Levi, Kemi–Tornio, Inari",
-      "description": "Vuokra-asunto Rovaniemeltä, Kemi–Torniosta, Kemijärveltä, Sodankylästä, Leviltä tai Inarista: kuntien vuokrayhtiöt, portaalit, neliövuokrat ja Kelan tuki."
+      "title": "Vuokra-asunnot Lapissa, kaikki 21 kuntaa vertailussa",
+      "description": "Katso, mistä Lapin kunnasta vuokra-asunnon saa heti ja missä jonotetaan. Vuokranantajat, hakemukset, neliövuokrat ja Kelan asumistuki kunnittain."
     },
     "sv": {
       "title": "Hyra lägenhet i finska Lappland: Rovaniemi, Levi, Kemi–Torneå",
@@ -305,8 +305,8 @@
       "description": "Renting a flat in Rovaniemi: rent per m² (Statistics Finland), landlords listed by the city, DAS for students, Kela housing allowance and when to apply."
     },
     "fi": {
-      "title": "Vuokra-asunnot Rovaniemi: hinnat, hakukanavat, vuokranantajat",
-      "description": "Vuokra-asunnot Rovaniemellä: neliövuokrat, kaupungin listaamat vuokranantajat, DAS opiskelijoille, Kelan asumistuen katto ja milloin kannattaa hakea."
+      "title": "Vuokra-asunnot Rovaniemi, hinnat ja vuokranantajat",
+      "description": "Rovaniemellä yksiö maksaa noin 560–600 euroa kuussa. Katso neliövuokrat, vuokranantajat, DAS opiskelijoille, asumistuen katto ja milloin kannattaa hakea."
     },
     "sv": {
       "title": "Hyra bostad i Rovaniemi: hyror, hyresvärdar och ansökan",
@@ -405,7 +405,7 @@
       "description": "The City of Kemijärvi has 560 rental flats, and some stand empty. See the online application, rent increases, row houses near Pyhä and Kela’s allowance."
     },
     "fi": {
-      "title": "Vuokra-asunnot Kemijärvi: kaupungin 560 asuntoa ja hakemus",
+      "title": "Vuokra-asunnot Kemijärvi, kaupungin 560 asuntoa",
       "description": "Kemijärven kaupungilla on 560 vuokra-asuntoa, ja osa niistä on tyhjillään. Katso hakemus, vuokrankorotukset, Vuostimon rivitalot ja Kelan asumistuki."
     },
     "sv": {
@@ -455,8 +455,8 @@
       "description": "Sodankylä rentals: Asentopuulaaki Oy’s roughly 720 municipal flats, rents of about €7.40–18 per m², the online application, the student loan pilot and Kela."
     },
     "fi": {
-      "title": "Vuokra-asunnot Sodankylä: kunnan 720 asuntoa ja vuokrat",
-      "description": "Vuokra-asunnot Sodankylässä: Asentopuulaaki Oy:n noin 720 asuntoa, vuokrat noin 7,40–18 €/m², hakemus verkossa, opintolainan hyvitys ja Kelan asumistuki."
+      "title": "Vuokra-asunnot Sodankylä, kunnan 720 asuntoa ja vuokrat",
+      "description": "Sodankylän kunnalla on noin 720 vuokra-asuntoa, ja neliö maksaa 7,40–18 euroa. Katso hakemus, vapaat asunnot, opintolainan hyvitys ja asumistuki."
     },
     "sv": {
       "title": "Hyra bostad i Sodankylä: 720 kommunala lägenheter och priser",
@@ -505,8 +505,8 @@
       "description": "Renting in Kittilä and Levi: the municipal Kittilän Vuokratalot Oy, seasonal rents on holiday apartments, staff housing for seasonal workers and Kela support."
     },
     "fi": {
-      "title": "Vuokra-asunnot Kittilä ja Levi: kunnan asunnot ja kausivuokra",
-      "description": "Vuokra-asunnot Kittilässä ja Levillä: Kittilän Vuokratalot Oy, vapaa-ajan asuntojen kausivuokrat, työnantajan asunnot kausityöntekijöille ja Kelan tuki."
+      "title": "Vuokra-asunnot Kittilä ja Levi, vuokrat ja kausiasunnot",
+      "description": "Kittilässä 50 neliön kaksio maksaa noin 650 euroa kuussa. Katso kunnan asunnot, Levin kausivuokrat, työnantajan asunnot kausityöntekijälle ja Kelan tuki."
     },
     "sv": {
       "title": "Hyra i Kittilä och Levi: kommunala bostäder och säsongshyra",
@@ -555,8 +555,8 @@
       "description": "Renting in Ivalo, Inari and Saariselkä: over 500 municipal flats (Inarin Vuokra-asunnot Oy), private landlords listed by the municipality and Kela support."
     },
     "fi": {
-      "title": "Vuokra-asunnot Ivalo ja Inari: kunnan yhtiö ja yksityiset",
-      "description": "Vuokra-asunnot Ivalossa, Inarissa ja Saariselällä: Inarin Vuokra-asunnot Oy:n yli 500 asuntoa, kunnan listaamat yksityiset vuokranantajat ja Kelan tuki."
+      "title": "Vuokra-asunnot Ivalo ja Inari, kunnan yhtiö ja yksityiset",
+      "description": "Inarin kunnan yhtiöllä on yli 500 vuokra-asuntoa Ivalossa, Inarissa ja Saariselällä. Katso vuokrat, hakemus, yksityiset vuokranantajat ja asumistuki."
     },
     "sv": {
       "title": "Hyra bostad i Ivalo och Inari: kommunalt och privat",
@@ -745,8 +745,8 @@
       "description": "Where seasonal workers live at Levi, Ylläs, Saariselkä and Rovaniemi: staff housing, a seasonal lease or a municipal flat, and what to ask before you sign."
     },
     "fi": {
-      "title": "Kausityö Lapissa: asuminen Levillä, Ylläksellä, Saariselällä",
-      "description": "Mihin kausityöntekijä asuu Levillä, Ylläksellä, Saariselällä ja Rovaniemellä: työnantajan asunto, kausivuokra vai kunnan asunto, ja mitä kysyä ennen sopimusta."
+      "title": "Kausityö Lapissa, näin löydät asunnon kaudeksi",
+      "description": "Missä kausityöntekijä asuu Levillä, Ylläksellä, Saariselällä ja Rovaniemellä? Työnantajan asunto, kausivuokra tai kunnan asunto, ja mitä kysyä ensin."
     },
     "sv": {
       "title": "Boende för säsongsarbetare i finska Lappland: Levi, Ylläs",
@@ -795,8 +795,8 @@
       "description": "Address notification, winter tyres, daycare fees, electricity and the polar night: what to sort out in your first month in Finnish Lapland."
     },
     "fi": {
-      "title": "Muutto Lappiin: käytännön opas ensimmäiseen kuukauteen",
-      "description": "Muuttoilmoitus, talvirenkaat, päiväkotimaksut, sähkö ja kaamos: mitä Lappiin muuttavan pitää hoitaa ensimmäisen kuukauden aikana."
+      "title": "Muutto Lappiin, näin hoidat ensimmäisen kuukauden",
+      "description": "Mitä Lappiin muuttavan pitää hoitaa ensimmäisen kuukauden aikana? Muuttoilmoitus, talvirenkaat, päiväkoti, sähkösopimus ja kaamos oikeassa järjestyksessä."
     },
     "sv": {
       "title": "Flytta till finska Lappland: guide för den första månaden",
@@ -845,8 +845,8 @@
       "description": "What living in Finnish Lapland costs: rent per m² (Statistics Finland), electricity, fuel, Kela housing allowance and daycare fees, with worked examples."
     },
     "fi": {
-      "title": "Elinkustannukset Lapissa: vuokra, sähkö, bensa, tuet",
-      "description": "Mitä eläminen Lapissa maksaa: neliövuokrat Rovaniemellä ja Lapissa (Tilastokeskus), sähkö ja polttoaine, Kelan asumistuen katot ja päiväkotimaksut."
+      "title": "Elinkustannukset Lapissa, vuokra, sähkö, bensa ja tuet",
+      "description": "Mitä kuukausi Lapissa maksaa? Neliövuokrat Rovaniemellä ja muualla Lapissa, sähkö, polttoaine, Kelan asumistuen katot ja päiväkotimaksut esimerkein."
     },
     "sv": {
       "title": "Levnadskostnader i finska Lappland: hyra, el, bränsle",
@@ -905,8 +905,8 @@
       "description": "Staying a month or a winter in Finnish Lapland: a furnished rental flat, a cabin by the week or staff housing."
     },
     "fi": {
-      "title": "Kuukaudeksi Lappiin: kalustettu asunto vai mökki",
-      "description": "Kuukaudesta talveen Lapissa: kalustettu vuokra-asunto, mökki viikkovuokralla tai työnantajan asunto. Mitä vuokralaki kattaa ja milloin tehdään muuttoilmoitus."
+      "title": "Kuukaudeksi Lappiin, kalustettu asunto vai mökki",
+      "description": "Haluatko asua Lapissa kuukauden tai koko talven? Vertaa kalustettua vuokra-asuntoa, mökkiä ja työnantajan asuntoa, ja katso, mitä laki turvaa."
     },
     "sv": {
       "title": "Bo en månad eller en vinter i finska Lappland",

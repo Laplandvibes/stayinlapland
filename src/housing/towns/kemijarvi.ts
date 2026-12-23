@@ -1,5 +1,6 @@
 import type { HousingCopyMap } from '../types';
 import { pickSources } from '../sources';
+import { kelaMuut } from '../sivuapu';
 
 const SOURCES = [
   'tkVaesto', 'kemijarvi', 'kemijarviHaku', 'kemijarviVuostimo', 'kemijarviTalousarvio', 'kemijarviTietoa',
@@ -13,22 +14,22 @@ const SOURCES = [
  */
 export const TOWN_KEMIJARVI: HousingCopyMap = {
   fi: {
-    metaTitle: 'Vuokra-asunnot Kemijärvi: kaupungin 560 asuntoa ja hakemus',
+    metaTitle: 'Vuokra-asunnot Kemijärvi, kaupungin 560 asuntoa',
     metaDescription:
       'Kemijärven kaupungilla on 560 vuokra-asuntoa, ja osa niistä on tyhjillään. Katso hakemus, vuokrankorotukset, Vuostimon rivitalot ja Kelan asumistuki.',
     breadcrumb: 'Kemijärvi',
     hero: {
       eyebrow: 'Kemijärvi, 6 919 asukasta',
-      title: 'Vuokra-asunnot Kemijärvi.',
+      title: 'Vuokra-asunnot Kemijärvellä.',
       subtitle:
         'Suomen pohjoisin kaupunki, jossa kaupungilla on 560 vuokra-asuntoa ja osa niistä on tyhjillään. Mistä asunto haetaan ja mitä kannattaa tietää ennen muuttoa.',
     },
     authorNote:
       'Väkiluku Tilastokeskukselta, asuntomäärä ja hakuohje Kemijärven kaupungin sivuilta, vuokrankorotukset ja käyttöastetavoitteet kaupungin talousarviosta 2026. Tarkistettu 15.11.2026.',
     intro: [
-      'Kemijärvellä asui 6 919 ihmistä vuoden 2025 lopussa, 35 vähemmän kuin vuotta aiemmin (Tilastokeskus). Kaupunki kutsuu itseään Suomen pohjoisimmaksi kaupungiksi, ja sen mukaan keskustan palvelut ovat kävelymatkan päässä (kemijarvi.fi).',
-      'Kaupungin kahdella kiinteistöyhtiöllä, Kemijärven Vuokrataloilla ja Kemijärven Tövelillä, on 560 vuokra-asuntoa (kemijarvi.fi). Kaupungin talousarviossa realistisena tavoitteena pidetään, että yhtiöiden asunnoista 80–85 prosenttia on vuokrattuna. Tyhjiä asuntoja siis on.',
-      'Vuokrat nousevat: Kemijärven Vuokratalojen vuokriin tuli 4,5 prosentin korotus 1.2.2026 ja Tövelin vuokriin 5 prosentin korotus 1.7.2026. Samat korotukset on kirjattu myös vuosille 2027 ja 2028 (talousarvio 2026).',
+      'Kemijärvellä asuu 6 919 ihmistä (Tilastokeskus 31.12.2025). Kaupunki kutsuu itseään Suomen pohjoisimmaksi kaupungiksi, ja keskustan palveluihin pääsee kävellen (kemijarvi.fi).',
+      'Kaupungin kahdella yhtiöllä, Vuokrataloilla ja Tövelillä, on 560 vuokra-asuntoa. Vapaita on hyvin. Huhtikuussa 2026 valtion tukemissa asunnoissa oli 77 tyhjää asuntoa eikä yhtään jonottajaa (Varke).',
+      'Vuokria on korotettu. Vuokratalojen korotus oli 4,5 prosenttia helmikuussa ja Tövelin 5 prosenttia heinäkuussa 2026. Samat korotukset on suunniteltu myös vuosille 2027 ja 2028 (talousarvio 2026).',
     ],
     sections: [
       {
@@ -41,21 +42,21 @@ export const TOWN_KEMIJARVI: HousingCopyMap = {
             title: 'Kaupungin vuokratalot',
             body: 'Kaupungin 560 asuntoa ovat keskustassa, Särkikankaalla, Sipovaarassa, Isokylässä, Halosenrannassa ja Vuostimossa. Hakemus tehdään verkossa tai paperilla, jonka saa Sortteerista (Vapaudenkatu 8). Se on voimassa neljä kuukautta, ja sen voi uusia.',
             href: 'https://kemijarvi.fi/asuminen-ja-ymparisto/asuminen/kemijarven-kaupungin-vuokratalot/asunnon-hakeminen/',
-            linkLabel: 'kemijarvi.fi: Asunnon hakeminen',
+            linkLabel: 'Hae kaupungin asuntoa',
             event: 'kemijarvi_city',
           },
           {
-            title: 'Vuostimo, 14 km Pyhälle',
-            body: 'Kaupungin rivitalot vuodelta 1987 Vuostimossa, noin 35 kilometriä keskustasta pohjoiseen. Pyhätunturin hiihtokeskus on 14 kilometrin päässä, joten nämä ovat kaupungin vuokra-asunnoista lähimpänä Pyhää.',
+            title: 'Vuostimo, 14 kilometriä Pyhälle',
+            body: 'Kaupungin rivitalot ovat Vuostimossa, noin 35 kilometriä keskustasta pohjoiseen. Ne ovat kaupungin asunnoista lähimpänä Pyhätunturia ja sen hiihtokeskusta.',
             href: 'https://kemijarvi.fi/asuminen-ja-ymparisto/asuminen/kemijarven-kaupungin-vuokratalot/vuokratalokohteet/vuostimo/',
-            linkLabel: 'kemijarvi.fi: Vuostimo',
+            linkLabel: 'Katso Vuostimon rivitalot',
             event: 'kemijarvi_vuostimo',
           },
           {
             title: 'Oikotie ja Vuokraovi',
-            body: 'Yksityisten vuokranantajien ja välittäjien ilmoitukset kunnalla Kemijärvi. Kaupungin asuntosivut eivät listaa yksityisiä vuokranantajia, joten niiden asunnot löytyvät portaaleista.',
+            body: 'Yksityisten vuokranantajien ja välittäjien asunnot löydät portaaleista, kun haet kunnan nimellä Kemijärvi.',
             href: 'https://asunnot.oikotie.fi/vuokra-asunnot/kemij%C3%A4rvi',
-            linkLabel: 'Oikotie: vuokra-asunnot Kemijärvi',
+            linkLabel: 'Oikotie, Kemijärvi',
             event: 'oikotie',
           },
         ],
@@ -63,40 +64,24 @@ export const TOWN_KEMIJARVI: HousingCopyMap = {
       {
         id: 'hinnat',
         kicker: 'Mitä vuokra maksaa',
-        h2: 'Kaupungin yhtiöt eivät julkaise vuokriaan.',
+        h2: '50 neliön kaksio noin 485 euroa kuukaudessa.',
         table: {
-          caption: 'Keskineliövuokra €/m²/kk, vapaarahoitteiset vuokra-asunnot, 2026Q3',
-          head: ['', 'Lappi (maakunta)', 'Koko maa'],
+          caption: 'Keskivuokra €/m²/kk vuonna 2026',
+          head: ['', 'Keskivuokra'],
           rows: [
-            ['Yksiöt', '17,25', '20,49'],
-            ['Kaksiot', '12,87', '15,07'],
-            ['Kolmiot ja isommat', '11,08', '13,98'],
-            ['Kaikki asunnot', '13,14', '15,99'],
+            ['Kemijärvi, valtion tukemat asunnot', '9,7'],
+            ['Kemijärvi, yksityiset vuokranantajat', '8,46'],
+            ['Lappi, tavalliset vuokra-asunnot', '13,14'],
+            ['Koko maa, tavalliset vuokra-asunnot', '15,99'],
           ],
-          foot: 'Tilastokeskus, vuokrat 2026Q3, taulukko 15fa. Kemijärvestä ei julkaista omaa lukua, ja maakunnan luku sisältää kalliimman Rovaniemen.',
+          foot: 'Kunnan luvut Varkesta. Yksityisten luku on marraskuulta 2026 ja koskee asuntoja, joiden asukas saa asumistukea. Lapin ja koko maan luvut ovat Tilastokeskukselta, heinä-, elo- ja syyskuu 2026.',
         },
         paras: [
-          '<strong>Kemijärven oma luku on vuodelta 2022.</strong> Keskustan postinumeroalueella 98100 vapaarahoitteiset yksiöt maksoivat tammi–maaliskuussa 2022 keskimäärin 12,15 €/m² ja kaksiot 9,10 €/m². Sen jälkeen luku on peitetty joka neljännes, koska Tilastokeskus ei julkaise postinumeroalueen lukua, jos havaintoja on liian vähän (taulukko 13eb).',
-          'Kaupungin yhtiöiden vuokria ei ole verkossa. Kysy asunnon vuokra asuntosihteeriltä ennen kuin hyväksyt tarjouksen, ja muista, että vuokriin tuli vuonna 2026 korotus: 4,5 prosenttia Vuokrataloissa ja 5 prosenttia Tövelissä.',
+          '<strong>Näin laskettiin.</strong> Valtion tukemissa asunnoissa neliö maksaa Kemijärvellä keskimäärin 9,7 euroa, joten 50 neliön kaksio on noin 485 euroa kuukaudessa.',
+          'Kaupungin yhtiöt eivät julkaise vuokriaan verkossa. Kysy vuokra asuntosihteeriltä ennen kuin hyväksyt tarjouksen.',
         ],
       },
-      {
-        id: 'asumistuki',
-        kicker: 'Kelan asumistuki',
-        h2: 'Kemijärvi on Kelan ryhmässä ”muut kunnat”.',
-        table: {
-          caption: 'Enimmäisasumismenot 2026, €/kk, Kelan ryhmä ”muut kunnat”',
-          head: ['Ruokakunnan koko', 'Enimmäisasumismenot'],
-          rows: [
-            ['1 henkilö', '394'],
-            ['2 henkilöä', '574'],
-            ['3 henkilöä', '734'],
-            ['4 henkilöä', '875'],
-            ['Jokainen lisähenkilö', '+129'],
-          ],
-          foot: 'Kela, yleinen asumistuki 2026. Tuki on enintään 70 % hyväksyttävistä asumismenoista; alle 15 euron tukea ei makseta.',
-        },
-      },
+      kelaMuut('fi', 'Kemijärvi kuuluu ryhmään ”muut kunnat”.'),
       {
         id: 'tyo',
         kicker: 'Työ ja yhteydet',
@@ -114,22 +99,22 @@ export const TOWN_KEMIJARVI: HousingCopyMap = {
         h2: 'Kaksi lakipykälää, jotka kannattaa tietää.',
         bullets: [
           'Vakuus on enintään kolmen kuukauden vuokra (laki asuinhuoneiston vuokrauksesta 8 §).',
-          '1.10.2026 alkaen vakuus on palautettava tai sen pidättämisestä ilmoitettava kirjallisesti viimeistään 14 päivän kuluessa vuokrasuhteen päättymisestä (Rakli).',
+          'Vakuus palautetaan 14 päivässä vuokrasuhteen päättymisestä. Jos vuokranantaja pidättää sen, siitä pitää kertoa kirjallisesti samassa ajassa (laki 1.10.2026 alkaen, Rakli).',
         ],
       },
     ],
     faqs: [
       {
         q: 'Miten Kemijärven kaupungin vuokra-asuntoa haetaan?',
-        a: 'Sähköisellä hakemuksella kaupungin sivulta tai paperilla, jonka saa Sortteerista (Vapaudenkatu 8). Hakemus on voimassa neljä kuukautta, ja sen voi uusia neljäksi kuukaudeksi. Luottotiedot tarkistetaan, eikä hakemusta käsitellä ennen kuin liitteet on toimitettu. Asukasvalintakokoukset pidetään yleensä joka toinen keskiviikko (kemijarvi.fi).',
+        a: 'Hakemuksella kaupungin sivulla tai paperilla, jonka saa Sortteerista (Vapaudenkatu 8). Hakemus on voimassa neljä kuukautta, ja sen voi uusia. Luottotiedot tarkistetaan, ja hakemus käsitellään vasta, kun liitteet on toimitettu. Asukkaat valitaan yleensä joka toinen keskiviikko (kemijarvi.fi).',
       },
       {
         q: 'Onko Kemijärvellä vapaita vuokra-asuntoja?',
-        a: 'Todennäköisesti on. Kaupungin talousarviossa realistisena tavoitteena pidetään, että yhtiöiden asunnoista 80–85 prosenttia on vuokrattuna (talousarvio 2026). Vapaita asuntoja voi kysyä asuntosihteeriltä.',
+        a: 'On. Huhtikuussa 2026 valtion tukemissa asunnoissa oli 77 tyhjää asuntoa eikä yhtään jonottajaa (Varke). Kysy vapaita asuntoja kaupungin asuntosihteeriltä.',
       },
       {
         q: 'Mitä vuokra-asunto maksaa Kemijärvellä?',
-        a: 'Tuoretta keskivuokraa ei julkaista. Keskustan postinumeroalueen viimeisin luku on alkuvuodelta 2022: yksiöt 12,15 €/m² ja kaksiot 9,10 €/m². Lapin maakunnan keskiarvo oli 13,14 €/m² heinä–syyskuussa 2026, ja se sisältää kalliimman Rovaniemen (Tilastokeskus).',
+        a: 'Valtion tukemissa asunnoissa neliö maksaa keskimäärin 9,7 euroa, joten 50 neliön kaksio on noin 485 euroa kuukaudessa (Varke 2026). Yksityisillä keskivuokra oli 8,46 euroa neliöltä niissä asunnoissa, joiden asukas saa asumistukea (marraskuu 2026).',
       },
       {
         q: 'Onko Kemijärvellä opiskelija-asuntoja?',

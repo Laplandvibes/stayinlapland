@@ -24,10 +24,11 @@ export function Etukortti({ slug, osiot, label }: { slug?: string; osiot: readon
   const summa = (f: (k: (typeof kunnat)[number]) => number | null) => kunnat.reduce((s, k) => s + (f(k) ?? 0), 0);
   const vuokrat = kunnat.map((k) => k.vuokra).filter((x): x is number => x !== null);
   const vapaat = kunnat.map((k) => k.vapaa).filter((x): x is number => x !== null);
+  const tyhjista = kunnat.every((k) => k.tyhjat !== null);
   const luvut = kunnat.length === 0 ? [] : [
     { arvo: n(summa((k) => k.vaki)), teksti: t.asukasta, lisa: kunnat.length > 1 ? kunnat.map((k) => `${k.nimi} ${n(k.vaki)}`).join(', ') : undefined },
     ...(vuokrat.length ? [{ arvo: vali(vuokrat, d), teksti: t.vuokra }] : vapaat.length ? [{ arvo: vali(vapaat, (x) => luku(x, lang, 2)), teksti: t.vuokraVapaa }] : []),
-    ...(kunnat.every((k) => k.tyhjat !== null) ? [{ arvo: n(summa((k) => k.tyhjat)), teksti: t.tyhjat(n(summa((k) => k.hakijat))) }] : []),
+    ...(tyhjista ? [{ arvo: n(summa((k) => k.tyhjat)), teksti: t.tyhjat(n(summa((k) => k.hakijat))) }] : []),
     { arvo: `${vali(kunnat.map((k) => k.tyot), d)}\u00a0%`, teksti: t.tyottomat },
   ] as { arvo: string; teksti: string; lisa?: string }[];
   return (
@@ -41,7 +42,7 @@ export function Etukortti({ slug, osiot, label }: { slug?: string; osiot: readon
                   <div key={l.teksti}><dt>{l.teksti}{l.lisa && <small>{l.lisa}</small>}</dt><dd>{l.arvo}</dd></div>
                 ))}
               </dl>
-              <p className="st-tunnusluvut-ajat">{t.ajat}</p>
+              <p className="st-tunnusluvut-ajat">{tyhjista ? t.ajat : (t.ajatSuppea ?? t.ajat)}</p>
             </>
           )}
           <nav aria-label={label} className={`${valinnat(osiot.map((o) => o.nimi))} st-valinnat--rivi`}>

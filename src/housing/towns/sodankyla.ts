@@ -1,5 +1,6 @@
 import type { HousingCopyMap } from '../types';
 import { pickSources } from '../sources';
+import { kelaMuut } from '../sivuapu';
 
 const SOURCES = [
   'tkVaesto', 'sodankyla', 'asentopuulaaki', 'asentopuulaakiHaku', 'asentopuulaakiVapaat', 'asentopuulaakiMuutto',
@@ -16,28 +17,28 @@ const SOURCES = [
  */
 export const TOWN_SODANKYLA: HousingCopyMap = {
   fi: {
-    metaTitle: 'Vuokra-asunnot Sodankylä: kunnan 720 asuntoa ja vuokrat',
+    metaTitle: 'Vuokra-asunnot Sodankylä, kunnan 720 asuntoa ja vuokrat',
     metaDescription:
-      'Vuokra-asunnot Sodankylässä: Asentopuulaaki Oy:n noin 720 asuntoa, vuokrat noin 7,40–18 €/m², hakemus verkossa, opintolainan hyvitys ja Kelan asumistuki.',
+      'Sodankylän kunnalla on noin 720 vuokra-asuntoa, ja neliö maksaa 7,40–18 euroa. Katso hakemus, vapaat asunnot, opintolainan hyvitys ja asumistuki.',
     breadcrumb: 'Sodankylä',
     hero: {
       eyebrow: 'Sodankylä, 8 095 asukasta',
-      title: 'Vuokra-asunnot Sodankylä.',
+      title: 'Vuokra-asunnot Sodankylässä.',
       subtitle:
-        'Varuskunta, kaivos ja tiedeyhteisö samassa kunnassa, jonka kirkonkylän pitkä asuntopula on uusien talojen myötä helpottanut. Mistä asunto haetaan ja mitä se maksaa.',
+        'Kunnalla on noin 720 vuokra-asuntoa, ja lähes kaikki ovat kirkonkylässä. Mistä asunto haetaan ja mitä se maksaa.',
     },
     authorNote:
       'Väkiluku Tilastokeskukselta, asuntomäärä kunnan sivulta, vuokrat, ehdot ja vapaat asunnot Asentopuulaaki Oy:n omilta sivuilta, työpaikat Maavoimilta, Yleltä ja yrityksiltä. Tarkistettu 15.11.2026.',
     intro: [
-      'Sodankylässä asui 8 095 ihmistä vuoden 2025 lopussa (Tilastokeskus). Kunnalla on noin 720 vuokra-asuntoa, joita vuokraa sen tytäryhtiö Asentopuulaaki Oy (sodankyla.fi). Yhtiön kohdelistan asunnoista lähes kaikki ovat kirkonkylässä; loput ovat Askassa, Orajärvellä, Riipissä, Torvisessa ja Vaalajärvellä.',
-      'Kunnan mukaan Sodankylää pitkään vaivannut asuntopula on helpottanut: kesällä 2025 Jeesiöjoen varteen valmistui Käpyriihi, jossa on 36 uutta asuntoa (Sodankylän kunta 2.7.2025). Yhtiön asuntohaussa näkyvät kulloinkin vapaat ja vapautumassa olevat asunnot vuokrineen ja vapautumispäivineen (Asentopuulaaki).',
-      'Pula ei ole kokonaan ohi. Syyskuussa 2025 kunnan tekninen johtaja kertoi Ylelle, että asuntopula vaikeuttaa työntekijöiden saamista Sodankylään, vaikka työpaikkoja on tarjolla (Yle 11.9.2025).',
+      'Sodankylässä asuu 8 095 ihmistä (Tilastokeskus 31.12.2025). Kunnan noin 720 vuokra-asuntoa vuokraa sen oma yhtiö Asentopuulaaki. Lähes kaikki ovat kirkonkylässä, loput Askassa, Orajärvellä, Riipissä, Torvisessa ja Vaalajärvellä.',
+      'Pitkä asuntopula on kunnan mukaan helpottanut. Kesällä 2025 Jeesiöjoen varteen valmistui Käpyriihi, jossa on 36 uutta asuntoa (Sodankylän kunta 2.7.2025).',
+      'Ohi pula ei ole. Huhtikuussa 2026 valtion tukemissa asunnoissa oli 65 hakijaa ja vain kaksi tyhjää asuntoa (Varke). Jätä hakemus ajoissa.',
     ],
     sections: [
       {
         id: 'hinnat',
         kicker: 'Mitä vuokra maksaa',
-        h2: 'Vanhassa talossa 10 €/m², uudessa 18 €/m².',
+        h2: 'Vanhassa talossa neliö maksaa 10, uudessa 18 euroa.',
         table: {
           caption: 'Asentopuulaaki Oy:n vuokrat €/m²/kk, kohdelista 15.11.2026',
           head: ['Talot', '€/m²/kk'],
@@ -48,11 +49,11 @@ export const TOWN_SODANKYLA: HousingCopyMap = {
             ['Keskustan kerrostalot 1968–1970', '10,20'],
             ['Sivukylien rivitalot', '7,40–10,90'],
           ],
-          foot: 'Laskettu Asentopuulaaki Oy:n kohdelistan huoneistokohtaisista vuokrista 15.11.2026: 42 taloa, 597 asuntoa. Vakuus on kuukauden vuokra, vesimaksu peritään ennakkona ja taloussähkön maksaa vuokralainen. Sivukylien sähkölämmitteisissä taloissa vuokralainen maksaa myös lämmityssähkön, yhtiön arvion mukaan noin 100 €/kk kesällä ja 200 €/kk talvella.',
+          foot: 'Laskettu yhtiön kohdelistalta 15.11.2026, 42 taloa ja 597 asuntoa. Vakuus on yhden kuukauden vuokra. Vesi ja taloussähkö maksetaan erikseen, sivukylien sähkölämmitteisissä taloissa myös lämmitys, yhtiön arvion mukaan noin 100 €/kk kesällä ja 200 €/kk talvella.',
         },
         paras: [
-          '<strong>Esimerkit:</strong> 55 m²:n kaksio keskustan kerrostalossa 632 €/kk; 42 m²:n kaksio Käpyriihessä 756 €/kk; 80 m²:n kolmio Kaanaanmaan rivitalossa 800 €/kk.',
-          '<strong>Yksityiset vuokrat:</strong> vapaarahoitteisten kaksioiden keskivuokra oli Sodankylän keskustan postinumeroalueella 11,73 €/m² loka–joulukuussa 2025 (Tilastokeskus, taulukko 13eb). Uudempaa kuntakohtaista lukua ei ole, sillä Sodankylä puuttuu Tilastokeskuksen nykyisestä vuokrataulukosta.',
+          '<strong>Esimerkkejä.</strong> 55 neliön kaksio keskustan kerrostalossa maksaa 632 euroa kuukaudessa, 42 neliön kaksio Käpyriihessä 756 euroa ja 80 neliön kolmio Kaanaanmaan rivitalossa 800 euroa.',
+          '<strong>Yksityisillä</strong> keskivuokra oli 10,57 euroa neliöltä niissä asunnoissa, joiden asukas saa asumistukea (Varke, marraskuu 2026). Keskustan kaksioissa se oli 11,73 euroa neliöltä loppuvuonna 2025 (Tilastokeskus).',
         ],
       },
       {
@@ -63,23 +64,23 @@ export const TOWN_SODANKYLA: HousingCopyMap = {
         cards: [
           {
             title: 'Asentopuulaaki Oy',
-            body: 'Kunnan tytäryhtiö, joka vuokraa kunnan noin 720 asuntoa. Hakemus tehdään verkossa, ja siihen liitetään selvitys tuloista. Luottotiedot tarkistetaan, ja maksuhäiriömerkinnät vaikuttavat asunnon saantiin.',
+            body: 'Kunnan oma yhtiö vuokraa kunnan noin 720 asuntoa. Hakemus tehdään verkossa, ja siihen liitetään selvitys tuloista. Luottotiedot tarkistetaan, ja maksuhäiriömerkinnät vaikuttavat asunnon saantiin.',
             href: 'https://www.asentopuulaaki.fi/asunnon-hakeminen/',
-            linkLabel: 'asentopuulaaki.fi: Asunnon hakeminen',
+            linkLabel: 'Hae kunnan asuntoa',
             event: 'asentopuulaaki',
           },
           {
             title: 'Vapaat asunnot',
-            body: 'Yhtiön asuntohaku näyttää vapaat ja vapautuvat asunnot vuokrineen ja vapautumispäivineen. Lista päivittyy yhtiön omalla sivulla, joten tarkista se ennen hakemusta.',
+            body: 'Yhtiön asuntohaku näyttää vapaat ja vapautuvat asunnot, vuokrat ja vapautumispäivät. Katso lista ennen kuin täytät hakemuksen.',
             href: 'https://www.asentopuulaaki.fi/asuntohaku/',
-            linkLabel: 'asentopuulaaki.fi: Asuntohaku',
+            linkLabel: 'Katso vapaat asunnot',
             event: 'asentopuulaaki_vapaat',
           },
           {
             title: 'Oikotie ja Vuokraovi',
-            body: 'Yksityisten vuokranantajien ilmoitukset kunnalla Sodankylä. Kunnan asuntosivu ei listaa muita vuokranantajia kuin oman yhtiönsä, joten yksityiset asunnot löytyvät portaaleista.',
+            body: 'Yksityisten vuokranantajien asunnot löydät portaaleista, kun haet kunnan nimellä Sodankylä.',
             href: 'https://asunnot.oikotie.fi/vuokra-asunnot/sodankyl%C3%A4',
-            linkLabel: 'Oikotie: vuokra-asunnot Sodankylä',
+            linkLabel: 'Oikotie, Sodankylä',
             event: 'oikotie',
           },
         ],
@@ -90,26 +91,10 @@ export const TOWN_SODANKYLA: HousingCopyMap = {
         h2: 'Vastavalmistuneelle jopa 5 800 euroa.',
         paras: [
           'Sodankylä, Inari ja Utsjoki hyvittävät opintolainaa vastavalmistuneelle, joka muuttaa kuntaan ja tekee töitä vähintään 50 prosentin työajalla tai yrittäjänä. Hyvitys on enintään 5 800 euroa, ja sitä maksetaan takautuvasti enintään kolmen vuoden ajan 12 kuukauden jaksoissa (Sodankylän kunta).',
-          'Hyvitys koskee opintolainaa toisen asteen ammatillisesta, ammattikorkeakoulu- tai yliopistotutkinnosta, ja valmistumisesta saa olla enintään kaksi vuotta. Hakemuksia käsitellään ensimmäisen kerran tammikuussa 2027, ja Ylen mukaan hakulomake aukeaa 1.12.2026 (Yle 1.9.2026).',
+          'Hyvitys koskee opintolainaa ammatillisesta, ammattikorkeakoulu- tai yliopistotutkinnosta, ja valmistumisesta saa olla enintään kaksi vuotta. Hakulomakkeen piti Ylen mukaan aueta 1.12.2026, ja hakemuksia käsitellään ensimmäisen kerran tammikuussa 2027 (Yle 1.9.2026).',
         ],
       },
-      {
-        id: 'asumistuki',
-        kicker: 'Kelan asumistuki',
-        h2: 'Sodankylä on Kelan ryhmässä ”muut kunnat”.',
-        table: {
-          caption: 'Enimmäisasumismenot 2026, €/kk, Kelan ryhmä ”muut kunnat”',
-          head: ['Ruokakunnan koko', 'Enimmäisasumismenot'],
-          rows: [
-            ['1 henkilö', '394'],
-            ['2 henkilöä', '574'],
-            ['3 henkilöä', '734'],
-            ['4 henkilöä', '875'],
-            ['Jokainen lisähenkilö', '+129'],
-          ],
-          foot: 'Kela, yleinen asumistuki 2026. Tuki on enintään 70 % hyväksyttävistä asumismenoista; alle 15 euron tukea ei makseta.',
-        },
-      },
+      kelaMuut('fi', 'Sodankylä kuuluu ryhmään ”muut kunnat”.'),
       {
         id: 'tyo',
         kicker: 'Työ',
@@ -128,7 +113,7 @@ export const TOWN_SODANKYLA: HousingCopyMap = {
         bullets: [
           'Kaamos kestää Sodankylässä vain neljä päivää juuri ennen joulua (Ilmatieteen laitos).',
           'Lähin lentoasema on Kittilässä, 93 km, ja Rovaniemen keskustaan on 130 km (OpenStreetMap).',
-          'Opiskelijalle: REDUlla on opiskelija-asuntola Sodankylässä, ja kunta ilmoitti maaliskuussa 2026 perustavansa lukiolaisille ja aikuisopiskelijoille asuntolan Asentopuulaakin isoihin asuntoihin (redu.fi, Sodankylän kunta 5.3.2026).',
+          'REDUlla on opiskelija-asuntola Sodankylässä, ja kunta ilmoitti maaliskuussa 2026 perustavansa lukiolaisille ja aikuisopiskelijoille asuntolan Asentopuulaakin isoihin asuntoihin (redu.fi, Sodankylän kunta 5.3.2026).',
         ],
       },
       {
@@ -138,7 +123,7 @@ export const TOWN_SODANKYLA: HousingCopyMap = {
         bullets: [
           'Asentopuulaakilla irtisanomisaika on yksi kalenterikuukausi, ja vakuus palautetaan noin kahden viikon kuluessa muutosta (Asentopuulaaki).',
           'Vakuus on enintään kolmen kuukauden vuokra (laki asuinhuoneiston vuokrauksesta 8 §).',
-          '1.10.2026 alkaen vakuus on palautettava tai sen pidättämisestä ilmoitettava kirjallisesti viimeistään 14 päivän kuluessa vuokrasuhteen päättymisestä (Rakli).',
+          'Vakuus palautetaan 14 päivässä vuokrasuhteen päättymisestä. Jos vuokranantaja pidättää sen, siitä pitää kertoa kirjallisesti samassa ajassa (laki 1.10.2026 alkaen, Rakli).',
         ],
       },
     ],
@@ -149,11 +134,11 @@ export const TOWN_SODANKYLA: HousingCopyMap = {
       },
       {
         q: 'Mitä vuokra-asunto maksaa Sodankylässä?',
-        a: 'Kunnan yhtiön vanhoissa kerrostaloissa noin 10 €/m², rivi- ja luhtitaloissa pääosin 10–12,50 €/m² ja vuonna 2025 valmistuneessa Käpyriihessä 18 €/m², jolloin 42 m²:n kaksio maksaa 756 € kuussa (Asentopuulaaki 15.11.2026). Vapaiden markkinoiden kaksioiden keskivuokra keskustassa oli 11,73 €/m² loka–joulukuussa 2025 (Tilastokeskus).',
+        a: 'Kunnan yhtiön vanhoissa kerrostaloissa neliö maksaa noin 10 euroa, rivi- ja luhtitaloissa pääosin 10–12,50 euroa ja vuonna 2025 valmistuneessa Käpyriihessä 18 euroa. Käpyriihessä 42 neliön kaksio maksaa 756 euroa kuussa (Asentopuulaaki 15.11.2026).',
       },
       {
         q: 'Onko Sodankylässä asuntopula?',
-        a: 'Oli pitkään. Kunnan mukaan pula on helpottanut uusien kohteiden valmistuttua (2.7.2025), ja kunnan yhtiön asuntohaussa näkyy vapaita ja vapautumassa olevia asuntoja (Asentopuulaaki).',
+        a: 'Asuntoja on vähän vapaana. Huhtikuussa 2026 valtion tukemissa asunnoissa oli 65 hakijaa ja kaksi tyhjää asuntoa (Varke). Kunnan mukaan tilanne on silti helpottanut uusien talojen valmistuttua (2.7.2025).',
       },
       {
         q: 'Kuka voi saada opintolainan hyvityksen?',

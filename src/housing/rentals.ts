@@ -9,9 +9,9 @@ const SOURCES = [
 
 export const RENTALS: HousingCopyMap = {
   fi: {
-    metaTitle: 'Vuokra-asunnot Lapissa: Rovaniemi, Levi, Kemi–Tornio, Inari',
+    metaTitle: 'Vuokra-asunnot Lapissa, kaikki 21 kuntaa vertailussa',
     metaDescription:
-      'Vuokra-asunto Rovaniemeltä, Kemi–Torniosta, Kemijärveltä, Sodankylästä, Leviltä tai Inarista: kuntien vuokrayhtiöt, portaalit, neliövuokrat ja Kelan tuki.',
+      'Katso, mistä Lapin kunnasta vuokra-asunnon saa heti ja missä jonotetaan. Vuokranantajat, hakemukset, neliövuokrat ja Kelan asumistuki kunnittain.',
     breadcrumb: 'Vuokra-asunnot',
     hero: {
       eyebrow: 'Vuokra-asunnot Lapissa',
@@ -20,12 +20,12 @@ export const RENTALS: HousingCopyMap = {
         'Mistä vuokra-asunnon löytää, mitä se maksaa ja paljonko Kela korvaa. Kunta kerrallaan.',
     },
     authorNote:
-      'Neliövuokrat: Tilastokeskuksen vuokratilasto, vapaarahoitteiset vuokra-asunnot, heinä–syyskuu 2026. Kuntien vuokrayhtiöt tarkistettu kuntien ja yhtiöiden omilta sivuilta 15.11.2026.',
+      'Neliövuokrat ovat Tilastokeskuksen vuokratilastosta, vapaarahoitteiset asunnot heinä-, elo- ja syyskuussa 2026. Kuntien vuokrayhtiöt on tarkistettu kuntien ja yhtiöiden omilta sivuilta 15.11.2026.',
     // 🔴 Johdanto kertoo, MISTÄ aloittaa (Vesa 23.9.2026: sivu "poukkoilee"). Aiemmat kolme kappaletta
     // olivat kolme eri aihetta (opiskelijat, Levin kausihinnat, kuntien yhtiöt) ennen kuin sivu kertoi
     // mistä asunto löytyy. Esimerkit asuvat nyt osioissa, joihin ne kuuluvat.
     intro: [
-      'Lapissa vuokra-asunto löytyy kolmesta paikasta: kunnan omalta vuokrayhtiöltä, valtakunnallisista portaaleista ja paikallisista ryhmistä. Aloita kunnasta. Kuntien yhtiöillä on satoja asuntoja, esimerkiksi Keminmaalla reilut 300, Sodankylässä noin 720, Kemijärvellä 560 ja Inarissa yli 500, ja hakemuksen voi jättää, vaikka vapaata asuntoa ei juuri nyt olisi.',
+      'Vuokra-asunto löytyy Lapissa kunnan omalta vuokrayhtiöltä, valtakunnallisista portaaleista tai paikallisista ryhmistä. Aloita kunnasta. Kuntien yhtiöillä on satoja asuntoja, esimerkiksi Keminmaassa noin 300, Sodankylässä noin 720, Kemijärvellä 560 ja Inarissa yli 500. Hakemuksen voi jättää, vaikka vapaata asuntoa ei juuri nyt olisi.',
       'Hinta riippuu siitä, minne muutat. Rovaniemellä 30 neliön yksiö maksaa keskimäärin noin 560 euroa kuukaudessa, muualla Lapissa vähemmän. Tunturikylissä vuokra vaihtelee kauden mukaan, joten talveksi kannattaa kysyä ensin työnantajan asuntoa.',
     ],
     sections: [
@@ -33,30 +33,30 @@ export const RENTALS: HousingCopyMap = {
         id: 'paikkakunnat',
         kicker: 'Mistä asunto löytyy',
         h2: 'Paikkakunta kerrallaan.',
-        lead: 'Jokaisesta paikkakunnasta on oma sivu: kunnan vuokrayhtiö ja sen hakemus, vuokrataso ja Kelan katto. Ylläksen työntekijäasunnoista kerrotaan kausityöntekijän sivulla.',
+        lead: 'Jokaisella kunnalla on oma sivu, jolla ovat vuokranantajat, hakemus, vuokrat ja arjen palvelut. Muut kunnat ovat luettelossa korttien alla.',
         band: true,
         cards: [
           {
             title: 'Rovaniemi',
             image: { src: '/images/housing-rovaniemi-card-talvikatu.webp', alt: 'Kerrostaloja ja kävelijöitä lumisella kadulla Rovaniemellä tammikuussa' },
             body:
-              'Kaupungin oma sivu ohjaa KAS asunnoille, M2-Kodeille, Tarveasunnoille, Avaralle ja Lumolle sekä hakupalveluihin Oikotie, Vuokraovi ja Qasa. Opiskelijalle Domus Arctica -säätiö DAS (noin 1 700 asuntoa, joista 700 yksiötä) ja alle 30-vuotiaille NAL Rovaniemi. DAS-hakemus on voimassa kolme kuukautta, ja uudet opiskelijat ovat etusijalla elo–syyskuussa.',
+              'Vuokranantajia ovat muun muassa KAS, M2-Kodit, Tarveasunnot, Avara ja Lumo. Opiskelija hakee asuntoa DASilta, jolla on noin 1 700 asuntoa, ja alle 30-vuotias NAL Rovaniemeltä. Yksiöistä on kova kilpailu, eniten elo- ja syyskuussa.',
             href: '/rentals/rovaniemi',
             linkLabel: 'Vuokra-asunnot Rovaniemi',
           },
           {
-            title: 'Kemi, Keminmaa ja Tornio',
+            title: 'Kemi ja Tornio',
             image: { src: '/images/housing-kemi-card-kaupungintalo.webp', alt: 'Kemin kaupungintalo lumisena tammikuun aamuna' },
             body:
-              'Kemin kaupungin vuokra-asunnoista vastaa Kiinteistö Oy Itätuuli, joka on Kemin suurin vuokra-asuntotoimija ja tarjoaa asuntoja viiden kilometrin säteellä keskustasta. Keminmaan Vuokra-asunnot Oy:llä on reilut 300 asuntoa, ja kumpaankin haetaan omalla sähköisellä hakemuksellaan. Torniossa kaupungin asuntoja hallinnoi Tornion Krunni Oy (Tornion Vuokra-asunnot Oy).',
+              'Kemissä kaupungin asunnot vuokraa Kiinteistö Oy Itätuuli, ja ne ovat viiden kilometrin säteellä keskustasta. Torniossa kaupungin asuntoja hallinnoi Tornion Krunni Oy. Kemissä tyhjiä asuntoja on enemmän kuin hakijoita.',
             href: '/rentals/kemi-tornio',
-            linkLabel: 'Vuokra-asunnot Kemi, Tornio ja Keminmaa',
+            linkLabel: 'Vuokra-asunnot Kemi ja Tornio',
           },
           {
             title: 'Kemijärvi',
             image: { src: '/images/housing-kemijarvi-card-kerrostalo.webp', alt: 'Kerrostalo ja vanha mänty Kemijärvellä heinäkuun iltana' },
             body:
-              'Kaupungin kahdella kiinteistöyhtiöllä on 560 vuokra-asuntoa, ja talousarviossa tavoitteena on, että niistä 80–85 prosenttia on vuokrattuna: tyhjiä asuntoja siis on. Hakemus on voimassa neljä kuukautta. Vuostimon rivitaloista on 14 km Pyhätunturille.',
+              'Kaupungin kahdella yhtiöllä on 560 vuokra-asuntoa, ja osa niistä on tyhjillään. Hakemus on voimassa neljä kuukautta. Vuostimon rivitaloista on 14 kilometriä Pyhätunturille.',
             href: '/rentals/kemijarvi',
             linkLabel: 'Vuokra-asunnot Kemijärvi',
           },
@@ -64,7 +64,7 @@ export const RENTALS: HousingCopyMap = {
             title: 'Sodankylä',
             image: { src: '/images/housing-sodankyla-jaamerentie.webp', alt: 'Jäämerentie, Sodankylän kirkonkylän pääkatu, syyskuussa' },
             body:
-              'Kunnan noin 720 asuntoa vuokraa Asentopuulaaki Oy, ja yhtiön asuntohaussa näkyvät kulloinkin vapaat ja vapautumassa olevat asunnot. Vanhoissa taloissa vuokra on noin 9–12,50 €/m², vuonna 2025 valmistuneessa Käpyriihessä 18 €/m².',
+              'Kunnan noin 720 asuntoa vuokraa Asentopuulaaki Oy, ja yhtiön haussa näkyvät vapaat ja vapautuvat asunnot. Vanhoissa taloissa neliö maksaa noin 9–12,50 euroa, vuonna 2025 valmistuneessa Käpyriihessä 18 euroa.',
             href: '/rentals/sodankyla',
             linkLabel: 'Vuokra-asunnot Sodankylä',
           },
@@ -72,7 +72,7 @@ export const RENTALS: HousingCopyMap = {
             title: 'Kittilä ja Levi',
             image: { src: '/images/housing-kittila-levi-card-kyla.webp', alt: 'Levin kylä Levitunturin laelta marraskuussa, taustalla järvi ja tunturit' },
             body:
-              'Kittilän Vuokratalot Oy välittää kunnan omistamia vuokra-asuntoja; toimisto on kunnantalon ala-aulassa (Valtatie 15). Hakemus tehdään sähköisesti yhtiön sivuilla. Levin vapaa-ajan asuntoja saa kuukausivuokralle lähinnä touko–marraskuussa; talvella sama asunto vuokrataan viikkohintaan.',
+              'Kunnan asuntoja välittää Kittilän Vuokratalot Oy, ja hakemus tehdään verkossa. Levin vapaa-ajan asuntoja saa kuukausivuokralle lähinnä toukokuusta marraskuuhun. Talvella sama asunto vuokrataan viikoksi kerrallaan.',
             href: '/rentals/kittila-levi',
             linkLabel: 'Vuokra-asunnot Kittilä ja Levi',
           },
@@ -80,7 +80,7 @@ export const RENTALS: HousingCopyMap = {
             title: 'Inari, Ivalo ja Saariselkä',
             image: { src: '/images/housing-ivalo-joki.webp', alt: 'Ivalo Ivalojoen yli kesäiltana' },
             body:
-              'Inarin Vuokra-asunnot Oy:llä on yli 500 asuntoa Ivalossa, Inarissa, Saariselällä, Nellimissä ja Sevettijärvellä. Kunnan sivu listaa myös yksityiset vuokranantajat (Bilto, Ivalon vuokra-asunnot, IvaloCenter, Rakennusliike Holmberg, Uni Kodit) ja Sodankylä–Inari–Utsjoki-alueen vuokra-asuntoryhmän Facebookissa.',
+              'Inarin Vuokra-asunnot Oy:llä on yli 500 asuntoa Ivalossa, Inarissa, Saariselällä, Nellimissä ja Sevettijärvellä. Kunnan sivulta löydät myös yksityiset vuokranantajat ja alueen asuntoryhmän Facebookissa.',
             href: '/rentals/ivalo-inari',
             linkLabel: 'Vuokra-asunnot Ivalo ja Inari',
           },
@@ -91,21 +91,21 @@ export const RENTALS: HousingCopyMap = {
         kicker: 'Portaalit ja ryhmät',
         h2: 'Samat kanavat kuin muualla Suomessa.',
         bullets: [
-          '<a href="https://asunnot.oikotie.fi/vuokra-asunnot/rovaniemi" target="_blank" rel="noopener">Oikotie</a>: valtakunnallinen. Suodata kunnalla, ei pelkällä kylällä.',
-          '<a href="https://www.vuokraovi.com/vuokra-asunnot/rovaniemi" target="_blank" rel="noopener">Vuokraovi</a>: vain vuokra-asunnot.',
-          '<a href="https://qasa.fi" target="_blank" rel="noopener">Qasa</a>: Rovaniemen kaupungin listaama hakupalvelu, jossa sopimus allekirjoitetaan sähköisesti alustalla.',
-          '<a href="https://www.tori.fi" target="_blank" rel="noopener">Tori</a>: ilmoituspalvelu, jossa on myös vuokra-asuntoja. Lue alta, mitä tarkistaa ennen maksua.',
-          'Facebook-ryhmät: Levin asuntohaku, Kemi–Keminmaa ja Sodankylä–Inari–Utsjoki. Nopein kanava tunturikylissä, mutta ilman kenenkään takuuta.',
+          '<a href="https://asunnot.oikotie.fi/vuokra-asunnot/rovaniemi" target="_blank" rel="noopener">Oikotie</a> on valtakunnallinen. Hae kunnan nimellä, ei pelkällä kylällä.',
+          '<a href="https://www.vuokraovi.com/vuokra-asunnot/rovaniemi" target="_blank" rel="noopener">Vuokraovi</a> on myös valtakunnallinen, ja siellä on vain vuokra-asuntoja.',
+          '<a href="https://qasa.fi" target="_blank" rel="noopener">Qasa</a> on hakupalvelu, jossa sopimus allekirjoitetaan sähköisesti. Rovaniemen kaupunki mainitsee sen omalla sivullaan.',
+          '<a href="https://www.tori.fi" target="_blank" rel="noopener">Tori</a> on ilmoituspalvelu, jossa on myös vuokra-asuntoja. Lue alta, mitä tarkistaa ennen maksua.',
+          '<strong>Facebook-ryhmät</strong> ovat tunturikylissä nopein kanava, mutta ilmoituksia ei tarkista kukaan. Etsi Levin asuntohakua sekä Kemin ja Keminmaan ja Sodankylän, Inarin ja Utsjoen asuntoryhmiä.',
         ],
       },
       {
         id: 'hinnat',
         kicker: 'Mitä vuokra maksaa',
-        h2: 'Neliövuokrat, ei mutu.',
+        h2: 'Neliövuokrat Tilastokeskukselta.',
         lead:
-          'Tilastokeskus julkaisee vuokrat neljännesvuosittain. Alla vapaarahoitteisten vuokra-asuntojen keskineliövuokra heinä–syyskuussa 2026, euroa neliöltä kuukaudessa.',
+          'Taulukossa on tavallisten eli vapaarahoitteisten vuokra-asuntojen keskivuokra euroina neliöltä kuukaudessa.',
         table: {
-          caption: 'Keskineliövuokra €/m²/kk, vapaarahoitteiset vuokra-asunnot, 2026Q3',
+          caption: 'Keskivuokra €/m²/kk, heinä-, elo- ja syyskuu 2026',
           head: ['', 'Rovaniemi', 'Lappi (maakunta)', 'Koko maa'],
           rows: [
             ['Yksiöt', '18,63', '17,25', '20,49'],
@@ -114,24 +114,24 @@ export const RENTALS: HousingCopyMap = {
             ['Kaikki asunnot', '14,63', '13,14', '15,99'],
             ['Uudet vuokrasuhteet, kaikki', '15,93', '13,39', '16,72'],
           ],
-          foot: 'Tilastokeskus, vuokrat 2026Q3, taulukko 15fa. Uusi vuokrasuhde = neljänneksellä alkaneet sopimukset; ne kertovat, mitä juuri nyt pyydetään.',
+          foot: 'Tilastokeskus, taulukko 15fa. Uusi vuokrasuhde on alkanut samojen kuukausien aikana, joten se kertoo, mitä asunnoista nyt pyydetään.',
         },
         paras: [
-          '<strong>Näin lasket:</strong> kerro neliövuokra asunnon pinta-alalla. Rovaniemellä 30 m²:n yksiö maksaa keskimäärin noin 560 €/kk (18,63 × 30) ja uudessa vuokrasuhteessa noin 600 €/kk (20,14 × 30, uusien vuokrasuhteiden yksiöhinta Rovaniemellä). 50 m²:n kaksio: noin 720 €/kk (14,40 × 50). Vesi ja sähkö tulevat yleensä päälle.',
-          'Lapin neliövuokrat ovat koko maan keskiarvoa matalammat kaikissa asuntokokoissa, ja ero on pienin kaksioissa.',
+          '<strong>Näin lasket.</strong> Kerro neliövuokra asunnon koolla. Rovaniemellä 30 neliön yksiö maksaa keskimäärin noin 560 euroa kuukaudessa (18,63 × 30) ja uudessa sopimuksessa noin 600 euroa (20,14 × 30). 50 neliön kaksio maksaa noin 720 euroa (14,40 × 50). Vesi ja sähkö tulevat yleensä päälle.',
+          'Lapissa neliö maksaa vähemmän kuin Suomessa keskimäärin, oli asunto minkä kokoinen tahansa. Ero on pienin kaksioissa.',
         ],
         note: {
           label: 'Mitä tilasto ei näe',
           body:
-            'Tunturikeskusten kausivuokrat ja kalustetut lyhytvuokrat eivät ole tässä luvussa. Levin keskustan lähellä 80 neliön alppitaloasunto maksoi Ylen (25.5.2023) mukaan 750 euroa kuukaudessa touko–marraskuussa, 2 000 euroa viikossa sesongissa ja 1 650 euroa kuukaudessa ympäri vuoden: sama asunto, kolme hintaa.',
+            'Tunturikeskusten kausivuokrat ja kalustetut lyhytvuokrat eivät ole näissä luvuissa. Levin keskustan lähellä sama 80 neliön asunto maksoi Ylen (25.5.2023) mukaan toukokuusta marraskuuhun 750 euroa kuukaudessa, sesongissa 2 000 euroa viikossa ja ympäri vuoden vuokrattuna 1 650 euroa kuukaudessa.',
         },
       },
       {
         id: 'asumistuki',
         kicker: 'Kelan asumistuki',
-        h2: 'Katto on kunnan mukaan.',
+        h2: 'Katto riippuu kunnasta.',
         lead:
-          'Yleinen asumistuki on enintään 70 % hyväksyttävistä asumismenoista, ja hyväksyttävillä menoilla on yläraja, joka riippuu kunnasta ja ruokakunnan koosta. Kela jakaa kunnat kolmeen ryhmään: Rovaniemi on 24 suuremman kunnan ryhmässä, kaikki muut Lapin kunnat ryhmässä ”muut kunnat”, jossa katto on matalampi.',
+          'Yleinen asumistuki on enintään 70 % hyväksyttävistä asumismenoista, ja menoille on katto. Rovaniemi kuuluu Kelan 24 suuremman kunnan ryhmään, jossa katto on korkeampi. Muut Lapin kunnat ovat ryhmässä ”muut kunnat”.',
         table: {
           caption: 'Enimmäisasumismenot 2026, €/kk',
           head: ['Ruokakunnan koko', 'Rovaniemi', 'Muut Lapin kunnat'],
@@ -145,7 +145,7 @@ export const RENTALS: HousingCopyMap = {
           foot: 'Kela, yleinen asumistuki 2026. Alle 15 euron tukea ei makseta.',
         },
         paras: [
-          'Katto tarkoittaa, että Rovaniemellä yhden hengen ruokakunnan vuokrasta huomioidaan enintään 447 euroa, vaikka vuokra olisi 600. Loput maksat itse. Tulot pienentävät tukea perusomavastuun kautta; Kelan laskuri kertoo oman tilanteesi.',
+          'Jos asut yksin Rovaniemellä, Kela ottaa vuokrasta huomioon enintään 447 euroa, vaikka vuokra olisi 600. Loput maksat itse. Myös tulot pienentävät tukea. Oman tukesi näet Kelan laskurista.',
         ],
       },
       {
@@ -154,9 +154,9 @@ export const RENTALS: HousingCopyMap = {
         h2: 'Viisi asiaa ennen allekirjoitusta.',
         bullets: [
           '<strong>Vakuus on enintään kolmen kuukauden vuokra</strong> (laki asuinhuoneiston vuokrauksesta 8 §). Yksi tai kaksi kuukautta on tavallinen.',
-          '<strong>1.10.2026 alkaen vakuus on palautettava</strong> tai sen pidättämisestä on ilmoitettava kirjallisesti viimeistään 14 päivän kuluessa vuokrasuhteen päättymisestä tai asunnon luovuttamisesta (lakimuutos 1.10.2026, Rakli).',
-          '<strong>Vuokralaisen irtisanomisaika on yksi kuukausi.</strong> Jos sopimus on tehty 1.10.2026 tai sen jälkeen, vuokranantajan irtisanomisaika on kolme kuukautta tai, jos vuokrasuhde on kestänyt yhtäjaksoisesti vähintään kaksi vuotta, neljä kuukautta (Rakli). Ennen 1.10.2026 tehdyissä sopimuksissa noudatetaan vanhoja irtisanomisaikoja (Kuluttajaliitto).',
-          '<strong>Määräaikainen sopimus sitoo molempia sen loppuun.</strong> Kausityössä työnantajan asunnon sopimus on usein sidottu työsuhteeseen: lue, mitä tapahtuu, jos työ loppuu ennen kautta.',
+          '<strong>Vakuus palautetaan 14 päivässä</strong> siitä, kun vuokrasuhde päättyy tai asunto luovutetaan. Jos vuokranantaja pidättää vakuuden, siitä pitää kertoa kirjallisesti samassa ajassa (laki 1.10.2026 alkaen, Rakli).',
+          '<strong>Vuokralaisen irtisanomisaika on yksi kuukausi.</strong> Vuokranantajan aika on kolme kuukautta, tai neljä kuukautta, jos vuokrasuhde on kestänyt vähintään kaksi vuotta (Rakli). Ennen 1.10.2026 tehdyissä sopimuksissa noudatetaan vanhoja aikoja (Kuluttajaliitto).',
+          '<strong>Määräaikainen sopimus sitoo molempia sen loppuun.</strong> Kausityössä työnantajan asunto on usein sidottu työsuhteeseen. Lue, mitä tapahtuu, jos työ loppuu ennen kautta.',
           '<strong>Luottotiedot tarkistetaan lähes aina.</strong> Maksuhäiriömerkintä ei estä vuokraamista, mutta kunnan vuokrayhtiö ja suora vuokranantaja ovat silloin todennäköisempiä kuin isot ketjut.',
         ],
       },
@@ -166,15 +166,15 @@ export const RENTALS: HousingCopyMap = {
         h2: 'Kolme sääntöä, jotka säästävät vakuuden.',
         bullets: [
           'Älä maksa vakuutta ennen näyttöä tai videokierrosta, jossa näet asunnon ja avaimet samassa kuvassa.',
-          'Sopimus kirjallisesti, vuokranantajan nimi ja y-tunnus tai henkilötunnus näkyvissä. Kunnan vuokrayhtiö on turvallisin lähtökohta, jos et tunne markkinaa.',
-          'Kalustettu lyhytvuokraus on eri asia kuin vuokrasopimus: lomahuoneistoon ei välttämättä saa virallista osoitetta, ja osoitteen puuttuminen vaikeuttaa asiointia esimerkiksi luottotietoja tarkistettaessa (Yle 25.5.2023).',
+          'Tee sopimus kirjallisesti ja katso, että siinä on vuokranantajan nimi ja y-tunnus tai henkilötunnus. Kunnan vuokrayhtiö on turvallisin, jos et tunne markkinaa.',
+          'Kalustettu lyhytvuokraus on eri asia kuin vuokrasopimus. Lomahuoneistoon ei aina saa virallista osoitetta, ja ilman sitä asiointi on hankalaa, esimerkiksi kun luottotietoja tarkistetaan (Yle 25.5.2023).',
         ],
       },
     ],
     faqs: [
       {
         q: 'Mitä yksiö maksaa Rovaniemellä?',
-        a: 'Tilastokeskuksen mukaan vapaarahoitteisen yksiön keskineliövuokra Rovaniemellä oli 18,63 €/m² heinä–syyskuussa 2026 ja uusissa vuokrasuhteissa 20,14 €/m². 30 m²:n yksiö on siis noin 560–600 €/kk ilman sähköä.',
+        a: 'Tilastokeskuksen mukaan yksiön keskivuokra oli Rovaniemellä 18,63 euroa neliöltä heinä-, elo- ja syyskuussa 2026 ja uusissa sopimuksissa 20,14 euroa. 30 neliön yksiö maksaa siis noin 560–600 euroa kuukaudessa ilman sähköä.',
       },
       {
         q: 'Saako Lapista vuokra-asunnon ilman luottotietoja?',
@@ -182,11 +182,11 @@ export const RENTALS: HousingCopyMap = {
       },
       {
         q: 'Milloin Rovaniemeltä kannattaa hakea asuntoa?',
-        a: 'Mieluiten muina kuukausina kuin elo–syyskuussa. Silloin DAS ei pysty tarjoamaan asuntoa kaikille hakijoille, ja vapailla markkinoilla yksiöitä on vähän (Yle 27.7.2026). Talvisesongiksi lyhytvuokratut yksiöt vapautuvat keväällä.',
+        a: 'Mieluiten muulloin kuin elo- ja syyskuussa. Silloin DAS ei pysty tarjoamaan asuntoa kaikille hakijoille, ja yksiöitä on muutenkin vähän (Yle 27.7.2026). Talveksi matkailijoille vuokratut yksiöt vapautuvat keväällä.',
       },
       {
         q: 'Miksi Levin vuokra on talvella moninkertainen?',
-        a: 'Koska sama asunto vuokrataan sesongissa viikkohintaan. Ylen (25.5.2023) esimerkissä 80 m²:n alppitaloasunto maksoi 750 €/kk kesällä ja 2 000 €/viikko talvella. Kuukausivuokralle pääsee touko–marraskuussa; talveksi kannattaa kysyä työnantajan asuntoa tai kunnan vuokra-asuntoa Kittilästä.',
+        a: 'Koska sama asunto vuokrataan sesongissa viikoksi kerrallaan. Ylen (25.5.2023) esimerkissä 80 neliön asunto maksoi kesällä 750 euroa kuukaudessa ja talvella 2 000 euroa viikossa. Kuukausivuokralle pääsee toukokuusta marraskuuhun. Talveksi kannattaa kysyä työnantajan asuntoa tai kunnan vuokra-asuntoa Kittilästä.',
       },
     ],
     cta: {
@@ -226,7 +226,7 @@ export const RENTALS: HousingCopyMap = {
         id: 'towns',
         kicker: 'Where the flats are',
         h2: 'Town by town.',
-        lead: 'Each town has its own page: the municipal housing company and how to apply, the rent level and Kela’s ceiling. Staff housing at Ylläs is covered on the seasonal workers’ page.',
+        lead: 'Each municipality has its own page with landlords, how to apply, rents and daily life. The rest are in the list below the cards. Staff housing at Ylläs is covered on the seasonal workers’ page.',
         band: true,
         cards: [
           {
@@ -238,12 +238,12 @@ export const RENTALS: HousingCopyMap = {
             linkLabel: 'Rentals in Rovaniemi',
           },
           {
-            title: 'Kemi, Keminmaa and Tornio',
+            title: 'Kemi and Tornio',
             image: { src: '/images/housing-kemi-card-kaupungintalo.webp', alt: 'Kemi city hall on a snowy January morning' },
             body:
               'Kemi’s municipal flats are run by Kiinteistö Oy Itätuuli, the town’s largest rental housing provider, with flats within five kilometres of the centre. Keminmaan Vuokra-asunnot Oy has just over 300 flats, and each company has its own online application. In Tornio the city’s flats are managed by Tornion Krunni Oy (Tornion Vuokra-asunnot Oy).',
             href: '/rentals/kemi-tornio',
-            linkLabel: 'Rentals in Kemi, Tornio and Keminmaa',
+            linkLabel: 'Rentals in Kemi and Tornio',
           },
           {
             title: 'Kemijärvi',

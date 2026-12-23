@@ -1,27 +1,28 @@
 import type { HousingCopyMap } from '../types';
 import { pickSources } from '../sources';
+import { kelaMuut } from '../sivuapu';
 
 const SOURCES = ['tkVuokrat', 'tkVaesto', 'kela', 'kittila', 'yle2023', 'yle2017', 'ahvl', 'rakli'] as const;
 
 /** Mitattu kysyntä (OpenSEO 18.9.2026, fi/2246): "vuokra-asunnot kittilä" 880/kk, "vuokra-asunto kittilä" 880, "vuokra-asunnot levi" 320. */
 export const TOWN_KITTILA_LEVI: HousingCopyMap = {
   fi: {
-    metaTitle: 'Vuokra-asunnot Kittilä ja Levi: kunnan asunnot ja kausivuokra',
+    metaTitle: 'Vuokra-asunnot Kittilä ja Levi, vuokrat ja kausiasunnot',
     metaDescription:
-      'Vuokra-asunnot Kittilässä ja Levillä: Kittilän Vuokratalot Oy, vapaa-ajan asuntojen kausivuokrat, työnantajan asunnot kausityöntekijöille ja Kelan tuki.',
+      'Kittilässä 50 neliön kaksio maksaa noin 650 euroa kuussa. Katso kunnan asunnot, Levin kausivuokrat, työnantajan asunnot kausityöntekijälle ja Kelan tuki.',
     breadcrumb: 'Kittilä ja Levi',
     hero: {
       eyebrow: 'Kittilä, 6 973 asukasta',
-      title: 'Vuokra-asunnot Kittilä ja Levi.',
+      title: 'Vuokra-asunnot Kittilässä ja Levillä.',
       subtitle:
         'Yksi Lapin nopeimmin kasvavista kunnista ja sen hiihtokeskus, jossa sama asunto maksaa kesällä kuukausivuokran ja talvella viikkohinnan. Mistä asunto haetaan ja milloin.',
     },
     authorNote:
       'Väkiluku ja kasvu Tilastokeskukselta, Kittilän Vuokratalot Oy kunnan ja yhtiön omilta sivuilta, Levin kausihinnat Ylen uutisesta 25.5.2023. Tarkistettu 15.11.2026.',
     intro: [
-      'Kittilän väkiluku oli 6 973 vuoden 2025 lopussa, ja se kasvoi 2,0 prosenttia vuodessa, Lapin kunnista toiseksi eniten: vain Pelkosenniemi kasvoi nopeammin, 2,4 prosenttia (Tilastokeskus). Kasvun moottori on Levi: Levin Matkailu Oy arvioi vuonna 2017, että matkailualueelle palkataan talvikaudeksi reilut 2 000 kausityöntekijää (Yle 25.10.2017).',
-      'Levin vuokramarkkina elää kauden mukaan: 80 neliön alppitaloasunto lähellä keskustaa maksoi 750 euroa kuukaudessa touko–marraskuussa, 2 000 euroa viikossa sesongissa ja ympärivuotisena 1 650 euroa kuukaudessa (Yle 25.5.2023). Lomahuoneistoon ei myöskään välttämättä saa virallista osoitetta.',
-      'Vakituinen vuokra-asunto löytyy todennäköisemmin Kittilän kirkonkylästä kuin Levin keskustasta. Kunnan omistamia asuntoja välittää Kittilän Vuokratalot Oy, ja hakemus tehdään sähköisesti yhtiön sivuilla (kittila.fi, Kittilän Vuokratalot).',
+      'Kittilässä asuu 6 973 ihmistä (Tilastokeskus 31.12.2025), ja väkiluku kasvoi vuodessa 2,0 prosenttia. Kasvu tulee Leviltä, jonne palkataan talveksi reilut 2 000 kausityöntekijää (Levin Matkailun arvio vuodelta 2017, Yle).',
+      'Levillä vuokra seuraa kautta. Kesällä asunnon saa kuukaudeksi, talvella se vuokrataan viikoksi kerrallaan. Lomahuoneistoon ei aina saa virallista osoitetta (Yle 25.5.2023).',
+      'Vakituinen asunto löytyy helpommin Kittilän kirkonkylästä kuin Leviltä. Jonoa on silti. Huhtikuussa 2026 valtion tukemissa asunnoissa oli 267 hakijaa ja 38 tyhjää asuntoa (Varke).',
     ],
     sections: [
       {
@@ -32,86 +33,71 @@ export const TOWN_KITTILA_LEVI: HousingCopyMap = {
         cards: [
           {
             title: 'Kittilän Vuokratalot Oy',
-            body: 'Välittää kunnan omistamia vuokra-asuntoja. Toimisto on kunnantalon ala-aulassa (Valtatie 15, 99100 Kittilä). Yhtiö käsittelee vain kotisivujensa kautta tehtyjä sähköisiä hakemuksia, joissa vaaditut liitteet ovat mukana. Hakemuksen voimassaoloaikaa sivuilla ei kerrota, joten kysy se yhtiöltä.',
+            body: 'Yhtiö vuokraa kunnan asuntoja kirkonkylässä ja Levin Sirkassa. Hakemus tehdään yhtiön sivuilla, ja se käsitellään vain, kun kaikki liitteet ovat mukana. Toimisto on kunnantalon ala-aulassa, Valtatie 15.',
             href: 'https://kittila.fi/asuminen-ja-ymparisto/asuminen/vuokra-asunnot',
-            linkLabel: 'kittila.fi: Vuokra-asunnot',
+            linkLabel: 'Hae kunnan asuntoa',
             event: 'kittila_city',
           },
           {
             title: 'Oikotie, Vuokraovi ja TA-Asunnot',
-            body: 'Yksityisten ja välittäjien ilmoitukset kunnalla Kittilä; Levin kohteet ovat samassa haussa. TA-Asunnoilla on omia vapaita vuokra-asuntoja Kittilässä.',
+            body: 'Yksityisten ja välittäjien ilmoitukset. Kun haet kunnan nimellä Kittilä, näet myös Levin asunnot. TA-Asunnoilla on Kittilässä omia vuokra-asuntoja.',
             href: 'https://asunnot.oikotie.fi/vuokra-asunnot/kittil%C3%A4',
-            linkLabel: 'Oikotie: vuokra-asunnot Kittilä',
+            linkLabel: 'Oikotie, Kittilä',
             event: 'oikotie',
           },
           {
             title: 'Työnantajan asunto',
-            body: 'Hiihtokeskuksen työnantajat vuokraavat rivitaloja ja vapaa-ajan asuntoja henkilökunnalle koko kaudeksi, ja vuokra peritään palkasta. Kysy asumisesta kirjallisesti jo työtarjouksen yhteydessä. Koko kuvio kausityöntekijän sivulla.',
+            body: 'Levin työnantajat vuokraavat rivitaloja ja vapaa-ajan asuntoja henkilökunnalle koko kaudeksi, ja vuokra peritään palkasta. Kysy asunnosta kirjallisesti jo työtarjouksen yhteydessä.',
             href: '/seasonal-worker-housing',
             linkLabel: 'Kausityöntekijän asuminen',
             event: 'seasonal_page',
           },
           {
             title: 'Levin asuntohaku Facebookissa',
-            body: 'Nopein kanava tunturikylässä ja se, josta kausityöntekijät asuntonsa usein löytävät. Ei kenenkään takuuta: älä maksa vakuutta ennen näyttöä, ja pyydä sopimus kirjallisena.',
+            body: 'Tunturikylän nopein kanava, josta moni kausityöntekijä löytää asuntonsa. Ilmoituksia ei tarkista kukaan. Älä maksa vakuutta ennen näyttöä, ja pyydä sopimus kirjallisena.',
           },
         ],
       },
       {
         id: 'hinnat',
         kicker: 'Mitä vuokra maksaa',
-        h2: 'Maakunnan luku ja Levin poikkeus.',
+        h2: 'Kittilässä 50 neliön kaksio noin 650 euroa kuukaudessa.',
         table: {
-          caption: 'Keskineliövuokra €/m²/kk, vapaarahoitteiset vuokra-asunnot, 2026Q3',
-          head: ['', 'Lappi (maakunta)', 'Koko maa'],
+          caption: 'Keskivuokra €/m²/kk vuonna 2026',
+          head: ['', 'Keskivuokra'],
           rows: [
-            ['Yksiöt', '17,25', '20,49'],
-            ['Kaksiot', '12,87', '15,07'],
-            ['Kolmiot ja isommat', '11,08', '13,98'],
-            ['Kaikki asunnot', '13,14', '15,99'],
+            ['Kittilä, valtion tukemat asunnot', '13,0'],
+            ['Kittilä, yksityiset vuokranantajat', '12,00'],
+            ['Lappi, tavalliset vuokra-asunnot', '13,14'],
+            ['Koko maa, tavalliset vuokra-asunnot', '15,99'],
           ],
-          foot: 'Tilastokeskus, vuokrat 2026Q3, taulukko 15fa. Kittilästä ei julkaista omaa lukua, ja Levin kausivuokrat eivät ole tilastossa lainkaan.',
+          foot: 'Kunnan luvut Varkesta. Yksityisten luku on marraskuulta 2026 ja koskee asuntoja, joiden asukas saa asumistukea. Lapin ja koko maan luvut ovat Tilastokeskukselta, heinä-, elo- ja syyskuu 2026.',
         },
         paras: [
-          '<strong>Levin esimerkki (Yle 25.5.2023):</strong> 80 m²:n alppitaloasunto 750 €/kk touko–marraskuussa = 9,38 €/m², sesongissa 2 000 €/viikko, ympärivuotisena 1 650 €/kk = 20,63 €/m². Sama asunto on kesällä maakunnan keskiarvoa halvempi ja ympärivuotisena koko maan yksiöhintaa kalliimpi.',
+          '<strong>Näin laskettiin.</strong> Valtion tukemissa asunnoissa neliö maksaa Kittilässä keskimäärin 13 euroa, joten 50 neliön kaksio on noin 650 euroa kuukaudessa.',
+          '<strong>Levi on eri asia.</strong> Sama 80 neliön asunto lähellä keskustaa maksoi toukokuusta marraskuuhun 750 euroa kuukaudessa, sesongissa 2 000 euroa viikossa ja ympäri vuoden vuokrattuna 1 650 euroa kuukaudessa (Yle 25.5.2023).',
         ],
       },
-      {
-        id: 'asumistuki',
-        kicker: 'Kelan asumistuki',
-        h2: 'Kittilä on Kelan ryhmässä ”muut kunnat”.',
-        table: {
-          caption: 'Enimmäisasumismenot 2026, €/kk, Kelan ryhmä ”muut kunnat”',
-          head: ['Ruokakunnan koko', 'Enimmäisasumismenot'],
-          rows: [
-            ['1 henkilö', '394'],
-            ['2 henkilöä', '574'],
-            ['3 henkilöä', '734'],
-            ['4 henkilöä', '875'],
-            ['Jokainen lisähenkilö', '+129'],
-          ],
-          foot: 'Kela, yleinen asumistuki 2026. Tuki on enintään 70 % hyväksyttävistä asumismenoista. Vapaa-ajan asunnossa ilman rekisteröityä osoitetta tuen edellytykset eivät täyty.',
-        },
-      },
+      { ...kelaMuut('fi', 'Kittilä kuuluu ryhmään ”muut kunnat”.'), paras: ['Vapaa-ajan asunnossa ilman virallista osoitetta tuen ehdot eivät täyty.'] },
       {
         id: 'milloin',
         kicker: 'Milloin hakea',
         h2: 'Kesällä, ennen kuin viikkovuokrat alkavat.',
         bullets: [
-          'Vapaa-ajan asuntoa saa kuukausivuokralle vain touko–marraskuussa, ja sesonkina siitä maksetaan viikkovuokraa (Yle 25.5.2023). Talvikaudeksi asunto haetaan kesällä.',
-          'Jätä kunnan vuokrayhtiön hakemus ennen kauden alkua ja kysy yhtiöltä, kuinka kauan se on voimassa.',
-          'Vakuus on enintään kolmen kuukauden vuokra (laki asuinhuoneiston vuokrauksesta 8 §), ja 1.10.2026 alkaen se palautetaan viimeistään 14 päivässä vuokrasuhteen päättymisestä (Rakli).',
+          'Vapaa-ajan asunnon saa kuukausivuokralle vain toukokuusta marraskuuhun, ja sesonkina siitä maksetaan viikkovuokraa (Yle 25.5.2023). Hae talven asuntoa jo kesällä.',
+          'Jätä kunnan yhtiön hakemus ennen kauden alkua ja kysy, kuinka kauan se on voimassa.',
+          'Vakuus on enintään kolmen kuukauden vuokra, ja se palautetaan 14 päivässä vuokrasuhteen päättymisestä (Rakli).',
         ],
       },
     ],
     faqs: [
       {
         q: 'Mistä Leviltä saa vuokra-asunnon talveksi?',
-        a: 'Todennäköisimmin työnantajalta: hiihtokeskuksen yritykset vuokraavat rivitaloja ja vapaa-ajan asuntoja henkilökunnalle koko kaudeksi. Vapailla markkinoilla Levin asunnot vuokrataan talvella viikkohintaan (Yle 25.5.2023), joten kuukausivuokralle pääsee lähinnä touko–marraskuussa. Kunnan yhtiöllä on asuntoja sekä Kittilän kirkonkylässä että Sirkassa Levillä (Kittilän Vuokratalot).',
+        a: 'Todennäköisimmin työnantajalta. Levin yritykset vuokraavat rivitaloja ja vapaa-ajan asuntoja henkilökunnalle koko kaudeksi. Muuten Levin asunnot vuokrataan talvella viikoksi kerrallaan (Yle 25.5.2023), joten kuukausivuokralle pääsee lähinnä toukokuusta marraskuuhun. Kunnan yhtiöllä on asuntoja sekä Kittilän kirkonkylässä että Sirkassa Levillä.',
       },
       {
         q: 'Miten Kittilän kunnan vuokra-asuntoa haetaan?',
-        a: 'Kittilän Vuokratalot Oy:n sähköisellä hakemuksella yhtiön sivuilla. Hakemusta ei käsitellä, jos siitä puuttuu vaadittuja liitteitä. Toimisto on kunnantalon ala-aulassa, Valtatie 15 (kittila.fi, Kittilän Vuokratalot).',
+        a: 'Kittilän Vuokratalot Oy:n hakemuksella yhtiön sivuilla. Hakemusta ei käsitellä, jos liitteitä puuttuu. Toimisto on kunnantalon ala-aulassa, Valtatie 15.',
       },
     ],
     cta: {

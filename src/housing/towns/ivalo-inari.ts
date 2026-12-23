@@ -1,27 +1,28 @@
 import type { HousingCopyMap } from '../types';
 import { pickSources } from '../sources';
+import { kelaMuut } from '../sivuapu';
 
 const SOURCES = ['tkVuokrat', 'tkVaesto', 'kela', 'inari', 'ahvl', 'rakli'] as const;
 
 /** Mitattu kysyntä (OpenSEO 18.9.2026, fi/2246): "vuokra-asunto ivalo" 590/kk. */
 export const TOWN_IVALO_INARI: HousingCopyMap = {
   fi: {
-    metaTitle: 'Vuokra-asunnot Ivalo ja Inari: kunnan yhtiö ja yksityiset',
+    metaTitle: 'Vuokra-asunnot Ivalo ja Inari, kunnan yhtiö ja yksityiset',
     metaDescription:
-      'Vuokra-asunnot Ivalossa, Inarissa ja Saariselällä: Inarin Vuokra-asunnot Oy:n yli 500 asuntoa, kunnan listaamat yksityiset vuokranantajat ja Kelan tuki.',
+      'Inarin kunnan yhtiöllä on yli 500 vuokra-asuntoa Ivalossa, Inarissa ja Saariselällä. Katso vuokrat, hakemus, yksityiset vuokranantajat ja asumistuki.',
     breadcrumb: 'Ivalo ja Inari',
     hero: {
       eyebrow: 'Inarin kunta, 7 244 asukasta',
-      title: 'Vuokra-asunnot Ivalo ja Inari.',
+      title: 'Vuokra-asunnot Ivalossa ja Inarissa.',
       subtitle:
-        'Suomen pohjoisin vuokramarkkina: kunnan oma yhtiö, muutama yksityinen vuokranantaja ja Saariselän kausi. Mistä aloittaa.',
+        'Kunnan yhtiöllä on yli 500 asuntoa, ja niihin on jonoa. Näin haet, ja näiltä yksityisiltä kannattaa kysyä samalla.',
     },
     authorNote:
-      'Inarin Vuokra-asunnot Oy:n ja yksityisten vuokranantajien tiedot Inarin kunnan omalta Asuminen-sivulta, väkiluku Tilastokeskukselta, neliövuokrat Tilastokeskuksen vuokratilastosta (Lapin maakunta 2026Q3). Tarkistettu 15.11.2026.',
+      'Inarin Vuokra-asunnot Oy:n ja yksityisten vuokranantajien tiedot Inarin kunnan omalta Asuminen-sivulta, väkiluku Tilastokeskukselta, vuokrat ja hakijat Varkesta. Tarkistettu 15.11.2026.',
     intro: [
-      'Inarin kunnassa asuu 7 244 ihmistä (Tilastokeskus 31.12.2025), ja kunnan mukaan kiinnostus asumiseen kunnassa on lisääntynyt: siksi kunta on koonnut sivulleen listan vuokra-asuntoja tarjoavista toimijoista (inari.fi).',
-      'Kunnan oma yhtiö Inarin Vuokra-asunnot Oy vuokraa yli 500 asuntoa Ivalossa, Inarissa, Saariselällä, Nellimissä ja Sevettijärvellä, yksiöistä perheasuntoihin. Yksityisiä vuokranantajia kunnan listalla ovat Bilto Oy, Ivalon vuokra-asunnot, IvaloCenter, Rakennusliike Holmberg Oy ja Uni Kodit (inari.fi).',
-      'Tilastokeskus ei julkaise Inarista omaa keskineliövuokraa, joten alla on Lapin maakunnan luku. Saariselän kausityöntekijöiden asuminen on omalla sivullaan.',
+      'Inarin kunnassa asuu 7 244 ihmistä (Tilastokeskus 31.12.2025), ja asunnoista on kova kysyntä. Huhtikuussa 2026 valtion tukemissa asunnoissa oli 190 hakijaa eikä yhtään tyhjää asuntoa (Varke).',
+      'Kunnan oma yhtiö Inarin Vuokra-asunnot Oy vuokraa yli 500 asuntoa Ivalossa, Inarissa, Saariselällä, Nellimissä ja Sevettijärvellä, yksiöistä perheasuntoihin. Kunnan sivulla on lisäksi lista yksityisistä vuokranantajista.',
+      'Jos tulet Saariselälle töihin, kysy asuntoa ensin työnantajalta. Moni majoittaa kausityöntekijänsä itse.',
     ],
     sections: [
       {
@@ -32,28 +33,28 @@ export const TOWN_IVALO_INARI: HousingCopyMap = {
         cards: [
           {
             title: 'Inarin Vuokra-asunnot Oy',
-            body: 'Kunnan vuokrayhtiö: yli 500 asuntoa Ivalossa, Inarissa, Saariselällä, Nellimissä ja Sevettijärvellä. Asunnot sijaitsevat hyvien kulkuyhteyksien päässä peruspalveluista. Vapaat asunnot ja hakemus yhtiön omilla sivuilla.',
+            body: 'Kunnan yhtiöllä on yli 500 asuntoa Ivalossa, Inarissa, Saariselällä, Nellimissä ja Sevettijärvellä. Vapaat asunnot ja hakemus ovat yhtiön omilla sivuilla.',
             href: 'https://inarinvuokra-asunnot.fi/',
-            linkLabel: 'inarinvuokra-asunnot.fi',
+            linkLabel: 'Katso asunnot ja hae',
             event: 'inari_company',
           },
           {
-            title: 'Inarin kunta: yksityiset vuokranantajat',
-            body: 'Kunnan Asuminen-sivu listaa Bilto Oy:n, Ivalon vuokra-asunnot, IvaloCenterin, Rakennusliike Holmberg Oy:n ja Uni Kodit yhteystietoineen sekä Sodankylä–Inari–Utsjoki-alueen vuokra-asuntoryhmän Facebookissa. Lisätietoa saa myös osoitteesta inari@inari.fi.',
+            title: 'Yksityiset vuokranantajat',
+            body: 'Kunnan sivulla ovat yhteystiedot, esimerkiksi Bilto, Ivalon vuokra-asunnot, IvaloCenter, Rakennusliike Holmberg ja Uni Kodit. Sieltä löydät myös alueen asuntoryhmän Facebookissa.',
             href: 'https://www.inari.fi/fi/palvelut/asuminen.html',
-            linkLabel: 'inari.fi: Asuminen',
+            linkLabel: 'Kunnan lista',
             event: 'inari_city',
           },
           {
             title: 'Oikotie ja Vuokraovi',
-            body: 'Yksityisten ilmoitukset kunnalla Inari; Ivalon ja Saariselän kohteet ovat samassa haussa. Ilmoituksia on vähän, joten hakuvahti kannattaa laittaa päälle.',
+            body: 'Kun haet kunnan nimellä Inari, näet myös Ivalon ja Saariselän asunnot. Ilmoituksia on vähän, joten laita hakuvahti päälle.',
             href: 'https://asunnot.oikotie.fi/vuokra-asunnot/inari',
-            linkLabel: 'Oikotie: vuokra-asunnot Inari',
+            linkLabel: 'Oikotie, Inari',
             event: 'oikotie',
           },
           {
             title: 'Saariselän kausityöntekijälle',
-            body: 'Saariselän työnantajat majoittavat henkilökuntaa myös itse, ja kunnan yhtiöllä on asuntoja Saariselällä. Kysy asumisesta jo haastattelussa; koko kuvio kausityöntekijän sivulla.',
+            body: 'Saariselän työnantajat majoittavat henkilökuntaa myös itse, ja kunnan yhtiöllä on siellä asuntoja. Kysy asunnosta jo haastattelussa.',
             href: '/seasonal-worker-housing',
             linkLabel: 'Kausityöntekijän asuminen',
             event: 'seasonal_page',
@@ -63,54 +64,42 @@ export const TOWN_IVALO_INARI: HousingCopyMap = {
       {
         id: 'hinnat',
         kicker: 'Mitä vuokra maksaa',
-        h2: 'Lapin maakunnan neliövuokrat.',
+        h2: '50 neliön kaksio noin 610 euroa kuukaudessa.',
         table: {
-          caption: 'Keskineliövuokra €/m²/kk, vapaarahoitteiset vuokra-asunnot, 2026Q3',
-          head: ['', 'Lappi (maakunta)', 'Koko maa'],
+          caption: 'Keskivuokra €/m²/kk vuonna 2026',
+          head: ['', 'Keskivuokra'],
           rows: [
-            ['Yksiöt', '17,25', '20,49'],
-            ['Kaksiot', '12,87', '15,07'],
-            ['Kolmiot ja isommat', '11,08', '13,98'],
-            ['Kaikki asunnot', '13,14', '15,99'],
+            ['Inari, valtion tukemat asunnot', '12,2'],
+            ['Inari, yksityiset vuokranantajat', '12,46'],
+            ['Lappi, tavalliset vuokra-asunnot', '13,14'],
+            ['Koko maa, tavalliset vuokra-asunnot', '15,99'],
           ],
-          foot: 'Tilastokeskus, vuokrat 2026Q3, taulukko 15fa. Inarista ei julkaista omaa lukua.',
+          foot: 'Kunnan luvut Varkesta. Yksityisten luku on marraskuulta 2026 ja koskee asuntoja, joiden asukas saa asumistukea. Lapin ja koko maan luvut ovat Tilastokeskukselta, heinä-, elo- ja syyskuu 2026.',
         },
+        paras: [
+          '<strong>Näin laskettiin.</strong> Valtion tukemissa asunnoissa neliö maksaa Inarin kunnassa keskimäärin 12,2 euroa, joten 50 neliön kaksio on noin 610 euroa kuukaudessa.',
+          'Luvuissa ovat mukana Ivalo, Inarin kylä ja Saariselkä. Loma-asunnot eivät ole tilastossa, ja Saariselällä niiden hinta seuraa sesonkia.',
+        ],
       },
-      {
-        id: 'asumistuki',
-        kicker: 'Kelan asumistuki',
-        h2: 'Inari on Kelan ryhmässä ”muut kunnat”.',
-        table: {
-          caption: 'Enimmäisasumismenot 2026, €/kk, Kelan ryhmä ”muut kunnat”',
-          head: ['Ruokakunnan koko', 'Enimmäisasumismenot'],
-          rows: [
-            ['1 henkilö', '394'],
-            ['2 henkilöä', '574'],
-            ['3 henkilöä', '734'],
-            ['4 henkilöä', '875'],
-            ['Jokainen lisähenkilö', '+129'],
-          ],
-          foot: 'Kela, yleinen asumistuki 2026. Tuki on enintään 70 % hyväksyttävistä asumismenoista; alle 15 euron tukea ei makseta.',
-        },
-      },
+      kelaMuut('fi', 'Inari kuuluu ryhmään ”muut kunnat”.'),
       {
         id: 'sopimus',
         kicker: 'Sopimus',
         h2: 'Vakuus ja sen palautus.',
         bullets: [
           'Vakuus on enintään kolmen kuukauden vuokra (laki asuinhuoneiston vuokrauksesta 8 §).',
-          '1.10.2026 alkaen vakuus on palautettava tai sen pidättämisestä ilmoitettava kirjallisesti viimeistään 14 päivän kuluessa vuokrasuhteen päättymisestä (Rakli).',
+          'Vakuus palautetaan 14 päivässä vuokrasuhteen päättymisestä. Jos vuokranantaja pidättää sen, siitä pitää kertoa kirjallisesti samassa ajassa (laki 1.10.2026 alkaen, Rakli).',
         ],
       },
     ],
     faqs: [
       {
         q: 'Mistä Ivalosta saa vuokra-asunnon?',
-        a: 'Kunnan yhtiöltä Inarin Vuokra-asunnot Oy:ltä, jolla on yli 500 asuntoa Ivalossa, Inarissa ja Saariselällä, tai kunnan listaamilta yksityisiltä vuokranantajilta (Bilto, Ivalon vuokra-asunnot, IvaloCenter, Rakennusliike Holmberg, Uni Kodit). Portaaleissa ilmoituksia on vähän.',
+        a: 'Kunnan yhtiöltä Inarin Vuokra-asunnot Oy:ltä, jolla on yli 500 asuntoa, tai yksityisiltä vuokranantajilta, esimerkiksi Bilto, Ivalon vuokra-asunnot, IvaloCenter, Rakennusliike Holmberg ja Uni Kodit. Portaaleissa ilmoituksia on vähän.',
       },
       {
         q: 'Onko Saariselällä vuokra-asuntoja?',
-        a: 'Kunnan yhtiöllä on asuntoja myös Saariselällä, ja työnantajat majoittavat kausihenkilökuntaa itse. Vapailla markkinoilla Saariselän asunnot ovat pääosin loma-asuntoja.',
+        a: 'Kunnan yhtiöllä on asuntoja myös Saariselällä, ja työnantajat majoittavat kausityöntekijöitä itse. Muut Saariselän asunnot ovat pääosin loma-asuntoja.',
       },
     ],
     cta: {

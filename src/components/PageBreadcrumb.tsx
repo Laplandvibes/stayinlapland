@@ -1,7 +1,7 @@
 import Breadcrumbs from '../shared/Breadcrumbs';
 import { useLang, useLocalePath } from '../i18n/useLang';
 import { getCopy } from '../locales/copy';
-import { HOUSING_NAV, HOUSING_ROUTES } from '../housing/labels';
+import { HOUSING_NAV, HOUSING_ROUTES, TOWN_SHORT } from '../housing/labels';
 
 /** Murupolku yläosan kortin ensimmäisenä rivinä (components/osat Ylaosa). Etusivulla ja tuntemattomilla reiteillä tyhjä. */
 export default function PageBreadcrumb() {
@@ -18,13 +18,8 @@ export default function PageBreadcrumb() {
     [HOUSING_ROUTES.moving]: HOUSING_NAV.moving[lang],
     [HOUSING_ROUTES.cost]: HOUSING_NAV.cost[lang],
     [HOUSING_ROUTES.insurance]: HOUSING_NAV.insurance[lang],
-    // Paikkakuntasivut → paikannimet (samat kaikilla kielillä).
-    [`${HOUSING_ROUTES.rentals}/rovaniemi`]: 'Rovaniemi',
-    [`${HOUSING_ROUTES.rentals}/kemi-tornio`]: 'Kemi – Tornio',
-    [`${HOUSING_ROUTES.rentals}/kemijarvi`]: 'Kemijärvi',
-    [`${HOUSING_ROUTES.rentals}/sodankyla`]: 'Sodankylä',
-    [`${HOUSING_ROUTES.rentals}/kittila-levi`]: 'Kittilä – Levi',
-    [`${HOUSING_ROUTES.rentals}/ivalo-inari`]: 'Ivalo – Inari',
+    // Paikkakuntasivut: sama nimi kuin valikossa ja valintanapeissa.
+    ...Object.fromEntries(Object.entries(TOWN_SHORT).map(([slug, nimi]) => [`${HOUSING_ROUTES.rentals}/${slug}`, nimi])),
   };
   return (
     <Breadcrumbs

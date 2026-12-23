@@ -81,7 +81,7 @@ export const TEXT: Record<HousingLang, CabinTextCopy> = {
     size: 'Pinta-ala',
     view: 'Katso mökki',
     browseAll: 'Kaikki {count} mökkiä: {area}',
-    note: 'Kumppanilinkkejä: jos varaat Lomarenkaan kautta, saamme pienen palkkion. Sinulle hinta on sama. Avaa mökki, niin näet vapaat viikot ja oman viikkosi hinnan.',
+    note: 'Nämä ovat kumppanilinkkejä. Jos varaat Lomarenkaan kautta, saamme pienen palkkion. Sinulle hinta on sama. Avaa mökki, niin näet vapaat viikot ja oman viikkosi hinnan.',
     updated: 'Syöte päivitetty',
   },
   en: {

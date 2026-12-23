@@ -8,22 +8,22 @@ const SOURCES = [
 
 export const SEASONAL: HousingCopyMap = {
   fi: {
-    metaTitle: 'Kausityö Lapissa: asuminen Levillä, Ylläksellä, Saariselällä',
+    metaTitle: 'Kausityö Lapissa, näin löydät asunnon kaudeksi',
     metaDescription:
-      'Mihin kausityöntekijä asuu Levillä, Ylläksellä, Saariselällä ja Rovaniemellä: työnantajan asunto, kausivuokra vai kunnan asunto, ja mitä kysyä ennen sopimusta.',
+      'Missä kausityöntekijä asuu Levillä, Ylläksellä, Saariselällä ja Rovaniemellä? Työnantajan asunto, kausivuokra tai kunnan asunto, ja mitä kysyä ensin.',
     breadcrumb: 'Kausityöntekijälle',
     hero: {
       eyebrow: 'Kausityö talvella ja kesällä',
-      title: 'Mihin kausityöntekijä\u00a0asuu?',
+      title: 'Missä kausityöntekijä\u00a0asuu?',
       subtitle:
-        'Työnantajan solu, vapaa-ajan asunto kausivuokralla tai kunnan vuokra-asunto. Tunturikeskusten asuntopula on tosiasia, ja tästä näet, miten sen kanssa eletään.',
+        'Työnantajan asunto, loma-asunto kausivuokralla tai kunnan vuokra-asunto. Tunturikeskuksissa asunnoista on pulaa, joten hoida asunto ennen kuin otat työn vastaan.',
     },
     authorNote:
-      'Asuntopulan luvut Ylen ja Keskon uutisista 2017–2026, hakukanavat kuntien omilta sivuilta. Sisarsivusto laplandwork.com hoitaa itse työpaikat.',
+      'Asuntopulan luvut Ylen ja Keskon uutisista vuosilta 2017–2026, hakukanavat kuntien omilta sivuilta. Avoimet työpaikat ovat sisarsivustolla laplandwork.com.',
     intro: [
-      'Levin matkailualueelle palkataan talvikaudeksi reilut 2 000 kausityöntekijää, arvioi Levin Matkailu Oy:n toimitusjohtaja Kristiina Kukkohovi jo vuonna 2017, ja hänen mukaansa asuntopulasta oli tulossa iso ongelma kaikissa Lapin matkailukeskuksissa (Yle 25.10.2017). Tilanne ei ole helpottunut: keväällä 2023 Yle kertoi Levin ja Ylläksen työntekijöistä, jotka asuvat vapaa-ajan asunnoissa eivätkä voi rekisteröidä sinne osoitettaan.',
-      'Kesäkuussa 2026 Äkäslompolon K-Market Jounin Kaupan kauppiaat päättivät rakennuttaa kolme rivitaloa omille työntekijöilleen, koska asuntoja on liian vähän ja vuokrat ovat nousseet korkeiksi (Yle 16.6.2026). Kauppa työllistää noin 20 kausityöntekijää vuodessa, ja heistä noin puolet tarvitsee vuokra-asunnon (Kesko 17.6.2026).',
-      'Rovaniemellä rekrytointiyhtiö Career.fi toi Lappiin noin 250 työntekijää ja majoitti heitä kymmeneen eri paikkaan; kaksi virolaista työntekijää asui kahtena talvena yhtiön kasvujohtajan perheen luona, kun heidän vuokra-asuntonsa meni putkiremonttiin. Asuntojen löytäminen on ”aikamoinen show joka vuosi” (Yle 9.3.2026).',
+      'Leville palkataan talveksi reilut 2 000 kausityöntekijää, arvioi Levin Matkailu jo vuonna 2017 (Yle 25.10.2017). Asunnoista on yhä pulaa. Keväällä 2023 Yle kertoi Levin ja Ylläksen työntekijöistä, jotka asuvat loma-asunnoissa eivätkä voi ilmoittaa sinne osoitettaan.',
+      'Äkäslompolossa K-Market Jounin Kaupan kauppiaat rakennuttavat kolme rivitaloa omille työntekijöilleen, koska asuntoja on liian vähän (Yle 16.6.2026). Kauppa palkkaa noin 20 kausityöntekijää vuodessa, ja noin puolet heistä tarvitsee vuokra-asunnon (Kesko 17.6.2026).',
+      'Rovaniemellä rekrytointiyhtiö Career.fi toi Lappiin noin 250 työntekijää ja majoitti heidät kymmeneen eri paikkaan. Yhtiön mukaan asuntojen löytäminen on ”aikamoinen show joka vuosi” (Yle 9.3.2026).',
     ],
     sections: [
       {
@@ -34,17 +34,17 @@ export const SEASONAL: HousingCopyMap = {
           {
             title: '1. Työnantajan asunto',
             body:
-              'Yleisin ratkaisu hiihtokeskuksissa: työnantaja vuokraa rivitaloasuntoja, mökkejä ja vapaa-ajan asuntoja henkilökunnalle koko kaudeksi, ja vuokra peritään palkasta. Rukalla ravintolayhtiö vuokrasi jo 2017 neljä vapaa-ajan kohdetta marraskuusta toukokuuhun henkilökunnalleen (Yle 25.10.2017). Etu: katto on valmiina, kun saavut. Riski: asunto loppuu, kun työ loppuu.',
+              'Yleisin ratkaisu hiihtokeskuksissa. Työnantaja vuokraa rivitaloja, mökkejä ja loma-asuntoja henkilökunnalle koko kaudeksi, ja vuokra peritään palkasta. Katto on valmiina, kun saavut, mutta asunto loppuu, kun työ loppuu.',
           },
           {
-            title: '2. Vapaa-ajan asunto kausivuokralla',
+            title: '2. Loma-asunto kausivuokralla',
             body:
-              'Levin 80 neliön alppitaloasunto: 750 €/kk touko–marraskuussa, sesongissa 2 000 €/viikko, ympärivuotisena 1 650 €/kk (Yle 25.5.2023). Halpaa kesällä, mahdotonta talvella. Lomahuoneistoon ei myöskään voi saada virallista osoitetta (Yle 25.5.2023).',
+              'Halpaa kesällä, kallista talvella. Levillä sama 80 neliön asunto maksoi toukokuusta marraskuuhun 750 euroa kuukaudessa ja sesongissa 2 000 euroa viikossa. Lomahuoneistoon ei saa virallista osoitetta (Yle 25.5.2023).',
           },
           {
             title: '3. Kunnan vuokra-asunto',
             body:
-              'Kittilän Vuokratalot Oy, Inarin Vuokra-asunnot Oy (yli 500 asuntoa Ivalossa, Inarissa ja Saariselällä) ja Sodankylän Asentopuulaaki (noin 720 asuntoa). Hakemus kannattaa jättää kesällä ennen kauden alkua; kysy yhtiöltä, kuinka kauan hakemus on voimassa.',
+              'Kysy Kittilän Vuokrataloilta, Inarin Vuokra-asunnoilta (yli 500 asuntoa) ja Sodankylän Asentopuulaakilta (noin 720 asuntoa). Jätä hakemus kesällä ennen kauden alkua ja kysy, kuinka kauan se on voimassa.',
           },
         ],
       },
@@ -58,45 +58,45 @@ export const SEASONAL: HousingCopyMap = {
             title: 'Levi ja Kittilä',
             image: { src: '/images/housing-levi-keskusta-card.webp', alt: 'Levin keskustan puurakennuksia kesäpäivänä' },
             body:
-              'Kittilän väkiluku kasvoi 2,0 prosenttia vuonna 2025, Lapin kunnista toiseksi eniten Pelkosenniemen (2,4 prosenttia) jälkeen (Tilastokeskus). Työnantajat vuokraavat rivitaloja henkilökunnalle koko kaudeksi, ja loput hakevat Levin asuntohaun Facebook-ryhmästä. Kittilän Vuokratalot Oy:n sivuilla on asuntoja sekä Kittilän kirkonkylässä että Sirkassa Levillä.',
+              'Työnantajat vuokraavat rivitaloja henkilökunnalle koko kaudeksi, ja loput etsivät asuntonsa Levin asuntohaun Facebook-ryhmästä. Kunnan yhtiöllä on asuntoja Kittilän kirkonkylässä ja Levin Sirkassa.',
             href: 'https://kittila.fi/asuminen-ja-ymparisto/asuminen/vuokra-asunnot',
-            linkLabel: 'Kittilän Vuokratalot Oy',
+            linkLabel: 'Kunnan vuokra-asunnot',
             event: 'kittila',
           },
           {
-            title: 'Ylläs: Äkäslompolo ja Ylläsjärvi',
+            title: 'Ylläs, Äkäslompolo ja Ylläsjärvi',
             image: { src: '/images/housing-seasonal-card-yllas-tunturi.webp', alt: 'Ylläs Äkäslompolon järven takaa syyskuun aamuna' },
             body:
-              'Kauppiaat rakennuttavat itse: Jounin Kaupan kolme rivitaloa valmistuvat näillä näkymin marras–joulukuussa 2026, ja niissä on yksiöitä, soluasunnoiksi tarkoitettuja kahden makuuhuoneen kolmioita ja perheille kolmen makuuhuoneen asuntoja, jokaisessa sauna (Kesko 17.6.2026). Kylän ensimmäinen modulitalo oli lokakuussa 2025 viimeistelyä vaille valmis (Yle 16.6.2026).',
-            href: 'https://www.kesko.fi/media/uutiset-ja-tiedotteet/uutiset/2026/lapin-asuntopulaa-ratkomassa-k-market-jounin-kaupan-kauppiaat-rakennuttavat-kolme-rivitaloa-tyontekijoilleen/',
-            linkLabel: 'Kesko 17.6.2026',
+              'Jounin Kaupan kolmen rivitalon piti valmistua marras- tai joulukuussa 2026. Niissä on yksiöitä, soluasuntoja ja perheasuntoja, ja jokaisessa on sauna (Kesko 17.6.2026). Kolarin kunnan asunnot ovat käytännössä aina varattuja.',
+            href: '/rentals/kolari-yllas',
+            linkLabel: 'Asunnot Kolarissa ja Ylläksellä',
             event: 'yllas',
           },
           {
             title: 'Saariselkä ja Ivalo',
             image: { src: '/images/housing-saariselka-hirsitalot.webp', alt: 'Hirsirakennuksia Saariselällä marraskuussa' },
             body:
-              'Kunnan Inarin Vuokra-asunnot Oy:llä on asuntoja sekä Saariselällä että Ivalossa, ja kunnan sivu listaa yksityiset vuokranantajat ja Sodankylä–Inari–Utsjoki-alueen Facebook-ryhmän. Kysy jo haastattelussa, järjestääkö työnantaja asunnon.',
+              'Kunnan yhtiöllä on asuntoja sekä Saariselällä että Ivalossa, ja kunnan sivulla on lista yksityisistä vuokranantajista. Kysy jo haastattelussa, järjestääkö työnantaja asunnon.',
             href: 'https://www.inari.fi/fi/palvelut/asuminen.html',
-            linkLabel: 'inari.fi: Asuminen',
+            linkLabel: 'Kunnan lista asunnoista',
             event: 'inari',
           },
           {
             title: 'Rovaniemi',
             image: { src: '/images/housing-rovaniemi-lappia-card.webp', alt: 'Lappia-talo Rovaniemen keskustassa' },
             body:
-              'Yksiöistä kilpailevat opiskelijat, matkailijat ja kausityöntekijät samaan aikaan: opiskelija-asuntosäätiö DAS sai kesällä 2026 noin 550 kiireellistä hakemusta, 15 prosenttia enemmän kuin vuotta aiemmin, ja lähes 90 prosenttia hakijoista halusi yksiön (Yle 27.7.2026).',
-            href: 'https://yle.fi/a/74-20213937',
-            linkLabel: 'Yle 9.3.2026: Rovaniemen asuntopula',
+              'Yksiöistä kilpailevat samaan aikaan opiskelijat, matkailijat ja kausityöntekijät. Opiskelija-asuntosäätiö DAS sai kesällä 2026 noin 550 kiireellistä hakemusta, ja lähes 90 prosenttia hakijoista halusi yksiön (Yle 27.7.2026).',
+            href: '/rentals/rovaniemi',
+            linkLabel: 'Vuokra-asunnot Rovaniemellä',
             event: 'rovaniemi',
           },
           {
             title: 'Ruka ja Kuusamo',
             image: { src: '/images/housing-ruka-kyla-card.webp', alt: 'Rukan kävelykylän aukio ja punainen näkötorni kesällä' },
             body:
-              'Ruka on Pohjois-Pohjanmaata, ei Lappia, mutta kausi ja pula ovat samat. Vuonna 2017 Rukan ravintolayhtiö kasvoi talveksi reilusta 20 vakituisesta yli 80 työntekijään ja vuokrasi henkilökunnalleen neljä vapaa-ajan kohdetta marraskuusta toukokuuhun (Yle 25.10.2017).',
+              'Ruka ei ole Lapissa, mutta kausi ja pula ovat samat. Rukan ravintolayhtiö kasvoi talveksi reilusta 20 työntekijästä yli 80:een ja vuokrasi heille neljä loma-asuntoa marraskuusta toukokuuhun (Yle 25.10.2017).',
             href: 'https://yle.fi/a/3-9895965',
-            linkLabel: 'Yle 25.10.2017',
+            linkLabel: 'Lue Ylen juttu',
             event: 'ruka',
           },
         ],
@@ -106,8 +106,8 @@ export const SEASONAL: HousingCopyMap = {
         kicker: 'Kesäkausi',
         h2: 'Kesä ei ole hiljainen.',
         paras: [
-          'Kesätyö Lapissa on oma kautensa: Rovaniemen ympärivuotinen matkailu, retkeilyalueet, rakennustyömaat ja kauppojen kesäsesonki. Kesällä vapaa-ajan asuntoja vuokrataan kuukausihinnalla (Levin esimerkissä 750 €/kk touko–marraskuussa, Yle 25.5.2023).',
-          'Rovaniemellä rekrytointiyhtiön kasvujohtaja toivoo saavansa saman katon alle talvella kausityöntekijät ja kesällä rakennustyöntekijät ja urheilujoukkueet (Yle 9.3.2026). Kesätyöhön tulevalle se on hyvä uutinen: talveksi rakennettu henkilöstöasunto on kesällä tyhjä.',
+          'Kesällä töitä on Rovaniemen matkailussa, retkeilyalueilla, rakennustyömailla ja kaupoissa. Loma-asunnon saa kesällä kuukaudeksi kerrallaan. Levin esimerkissä se maksoi 750 euroa kuukaudessa toukokuusta marraskuuhun (Yle 25.5.2023).',
+          'Talveksi rakennettu henkilöstöasunto on kesällä usein tyhjä. Rovaniemellä rekrytointiyhtiö toivoo saavansa samaan taloon talvella kausityöntekijät ja kesällä rakentajat ja urheilujoukkueet (Yle 9.3.2026).',
         ],
         image: {
           src: '/images/housing-jouninkauppa.webp',
@@ -123,27 +123,27 @@ export const SEASONAL: HousingCopyMap = {
         h2: 'Kysy nämä työnantajalta.',
         bullets: [
           'Sisältyykö asunto työsuhteeseen vai vuokraatko sen erikseen? Paljonko palkasta lähtee, ja näkyykö se palkkalaskelmassa?',
-          'Oma huone vai jaettu? Montako ihmistä samassa asunnossa, ja onko oma lukko?',
+          'Saatko oman huoneen vai jaatko sen? Montako ihmistä asunnossa on, ja onko sinulla oma lukko?',
           'Mitä sopimukselle tapahtuu, jos työsuhde päättyy ennen kautta tai jatkuu sen yli?',
-          'Voitko rekisteröidä osoitteen asuntoon? Muuttoilmoitus DVV:lle on tehtävä viimeistään viikon kuluttua muutosta, ja vapaa-ajan asuntoon se ei usein onnistu.',
+          'Voitko ilmoittaa asunnon osoitteeksesi? Muuttoilmoitus tehdään viimeistään viikon kuluttua muutosta, ja loma-asuntoon se ei usein onnistu.',
           'Kuka maksaa sähkön, veden ja netin?',
-          'Miten pääset töihin ilman autoa: matka, bussi, hiihtobussi?',
-          'Onko vakuus, ja milloin se palautetaan? Laki: 1.10.2026 alkaen viimeistään 14 päivän kuluessa vuokrasuhteen päättymisestä (Rakli).',
+          'Miten pääset töihin ilman autoa? Kysy matka, bussi ja hiihtobussi.',
+          'Pitääkö maksaa vakuus, ja milloin saat sen takaisin? Lain mukaan se palautetaan 14 päivässä vuokrasuhteen päättymisestä (Rakli).',
         ],
       },
     ],
     faqs: [
       {
         q: 'Järjestääkö työnantaja kausityöntekijälle asunnon Levillä?',
-        a: 'Usein, mutta ei aina eikä ilmaiseksi. Työnantajat vuokraavat rivitaloja ja vapaa-ajan asuntoja henkilökunnalle koko kaudeksi ja perivät vuokran palkasta. Pyydä tarjous kirjallisena ja katso, mitä asunnolle tapahtuu, jos työsuhde päättyy.',
+        a: 'Usein, mutta ei aina eikä ilmaiseksi. Työnantajat vuokraavat rivitaloja ja loma-asuntoja henkilökunnalle koko kaudeksi ja perivät vuokran palkasta. Pyydä tarjous kirjallisena ja katso, mitä asunnolle tapahtuu, jos työ päättyy.',
       },
       {
         q: 'Milloin asuntoa kannattaa alkaa etsiä talvikaudelle?',
-        a: 'Kesällä. Kuntien vuokrayhtiöihin (Kittilä, Inari, Sodankylä) kannattaa hakea ennen kautta, ja Levin esimerkissä vapaa-ajan asunnon sai kuukausivuokralle vain touko–marraskuuksi (Yle 25.5.2023).',
+        a: 'Kesällä. Hae kuntien vuokrayhtiöistä Kittilässä, Inarissa ja Sodankylässä ennen kautta. Levin esimerkissä loma-asunnon sai kuukausivuokralle vain toukokuusta marraskuuhun (Yle 25.5.2023).',
       },
       {
-        q: 'Voinko asua vapaa-ajan asunnossa koko kauden?',
-        a: 'Voit, jos omistaja vuokraa sen kausivuokralla, mutta lomahuoneistoon ei voi saada virallista osoitetta (Yle 25.5.2023).',
+        q: 'Voinko asua loma-asunnossa koko kauden?',
+        a: 'Voit, jos omistaja vuokraa sen koko kaudeksi. Virallista osoitetta loma-asuntoon ei kuitenkaan saa (Yle 25.5.2023).',
       },
     ],
     cta: {

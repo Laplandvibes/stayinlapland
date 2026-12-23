@@ -8,21 +8,21 @@ const SOURCES = [
 
 export const MOVING: HousingCopyMap = {
   fi: {
-    metaTitle: 'Muutto Lappiin: käytännön opas ensimmäiseen kuukauteen',
+    metaTitle: 'Muutto Lappiin, näin hoidat ensimmäisen kuukauden',
     metaDescription:
-      'Muuttoilmoitus, talvirenkaat, päiväkotimaksut, sähkö ja kaamos: mitä Lappiin muuttavan pitää hoitaa ensimmäisen kuukauden aikana.',
+      'Mitä Lappiin muuttavan pitää hoitaa ensimmäisen kuukauden aikana? Muuttoilmoitus, talvirenkaat, päiväkoti, sähkösopimus ja kaamos oikeassa järjestyksessä.',
     breadcrumb: 'Muutto Lappiin',
     hero: {
-      eyebrow: 'Muutto Lappiin: ensimmäiset 30 päivää',
+      eyebrow: 'Ensimmäiset 30 päivää',
       title: 'Muutto Lappiin.',
       subtitle:
-        'Muuttoilmoitus, talvirenkaat, päiväkoti, sähkösopimus ja kaamos: mitä hoidetaan ensimmäisen kuukauden aikana ja missä järjestyksessä.',
+        'Muuttoilmoitus, talvirenkaat, päiväkoti ja sähkösopimus. Tästä näet, mitä hoidat ensimmäisen kuukauden aikana ja missä järjestyksessä.',
     },
     authorNote:
       'Määräajat DVV:ltä, Traficomilta ja Kuntaliitolta, kaamoksen kesto Ilmatieteen laitokselta, välimatkat LaplandVibesin ajoreiteiltä. Tarkistettu 15.11.2026.',
     intro: [
-      'Muutto Lappiin ei eroa paperitöiltään muusta Suomesta, mutta kolme asiaa on täällä painavampia kuin etelässä: talvi kestää puoli vuotta, välimatkat mitataan sadoissa kilometreissä ja pienissä kunnissa palvelut ovat yhdessä paikassa. Tämä sivu on tarkistuslista siinä järjestyksessä, jossa asiat pitää hoitaa.',
-      'Jos muutat Suomeen ulkomailta, oleskelulupa, henkilötunnus, verokortti ja pankkitili käydään läpi sisarsivustollamme <a href="https://laplandwork.com/moving-to-finland" target="_blank" rel="noopener">laplandwork.com</a>. Tämä sivu alkaa siitä, kun avaimet ovat kädessä.',
+      'Paperityöt ovat Lapissa samat kuin muualla Suomessa, mutta arki on erilaista. Talvi kestää puoli vuotta, matkat ovat satoja kilometrejä, ja pienissä kunnissa palvelut ovat yhdessä paikassa. Tällä sivulla asiat ovat siinä järjestyksessä, jossa ne kannattaa hoitaa.',
+      'Jos muutat Suomeen ulkomailta, aloita oleskeluluvasta, henkilötunnuksesta, verokortista ja pankkitilistä. Ne käydään läpi sisarsivustollamme <a href="https://laplandwork.com/moving-to-finland" target="_blank" rel="noopener">laplandwork.com</a>. Tämä sivu alkaa siitä, kun avaimet ovat kädessä.',
     ],
     sections: [
       {
@@ -31,8 +31,8 @@ export const MOVING: HousingCopyMap = {
         h2: 'Neljä ilmoitusta, yksi määräaika.',
         bullets: [
           '<strong>Muuttoilmoitus DVV:lle</strong> aikaisintaan kuukautta ennen muuttopäivää ja viimeistään viikon kuluttua muutosta (DVV). Sama ilmoitus menee Postille. Kunnan palvelut (päiväkoti, koulu, terveysasema) seuraavat kotikuntaa, joten ilmoitus kannattaa tehdä heti.',
-          '<strong>Sähkösopimus.</strong> Sähkön kokonaishinta kotitaloudelle, joka kuluttaa 2 500–4 999 kWh vuodessa, oli kesäkuussa 2026 koko maassa keskimäärin 23,7 senttiä kilowattitunnilta ja yli 15 000 kWh:n luokassa, johon sähkölämmitteinen omakotitalo kuuluu, 14,9 senttiä (Tilastokeskus). Lapissa lämmityskausi on pitkä, joten kulutusarvio kannattaa tehdä yläkanttiin.',
-          '<strong>Terveyspalvelut</strong> järjestää Lapin hyvinvointialue. Kiireetön hoito haetaan oman alueen terveysasemalta; katso lähin asema hyvinvointialueen sivuilta ja kirjaudu Omakantaan.',
+          '<strong>Sähkösopimus.</strong> Kerrostalon kaksiossa sähkö maksoi kesäkuussa 2026 koko maassa keskimäärin 23,7 senttiä kilowattitunnilta ja sähkölämmitteisessä omakotitalossa 14,9 senttiä (Tilastokeskus). Lapissa lämmityskausi on pitkä, joten arvioi kulutus mieluummin ylä- kuin alakanttiin.',
+          '<strong>Terveyspalvelut</strong> järjestää Lapin hyvinvointialue. Kiireetön hoito haetaan oman alueen terveysasemalta. Katso lähin asema hyvinvointialueen sivuilta ja kirjaudu Omakantaan.',
           '<strong>Netti.</strong> Kysy kuidun saatavuutta taloyhtiöltä tai vuokranantajalta ennen sopimusta. Haja-asutusalueella mobiilireititin on usein ainoa vaihtoehto, ja etätyötä tekevän kannattaa testata yhteys asunnossa ennen allekirjoitusta.',
         ],
       },
@@ -41,10 +41,10 @@ export const MOVING: HousingCopyMap = {
         kicker: 'Auto ja talvi',
         h2: 'Ilman autoa pärjää Rovaniemellä. Muualla ei.',
         bullets: [
-          '<strong>Talvirenkaat:</strong> Suomessa on käytettävä talvirenkaita 1.11.–31.3., jos sää tai keli sitä vaatii. Nastarenkaat ovat sallittuja samana aikana ja muulloinkin, jos olosuhteet sitä vaativat. Talvirenkaan pääurien syvyyden on oltava vähintään 3,0 mm (Traficom).',
-          '<strong>Polttoaine:</strong> 95E10-bensiini maksoi kesäkuussa 2026 koko maassa keskimäärin 2,09 €/l ja diesel 2,15 €/l (Tilastokeskus). Pitkät välimatkat tekevät tästä Lapissa suuremman menoerän kuin etelässä.',
-          '<strong>Välimatkat</strong> LaplandVibesin ajoreiteiltä: Oulu–Kemi 105 km, Kemi–Rovaniemi 118 km, Rovaniemi–Ylläs (Äkäslompolo) 175 km, Sodankylä–Saariselkä 130 km, Levi–Kilpisjärvi 258 km. Lappi on isompi kuin kartalta näyttää.',
-          '<strong>Lohkolämmitin ja sisätilanlämmitin.</strong> Pakkasella auto lämmitetään ennen lähtöä; taloyhtiön lämmitystolppa on Lapissa vakiovaruste. Kysy autopaikka tolpalla vuokrasopimukseen.',
+          '<strong>Talvirenkaita</strong> on käytettävä marraskuun alusta maaliskuun loppuun, jos sää tai keli sitä vaatii. Nastat ovat sallittuja samaan aikaan ja muulloinkin, jos keli vaatii. Pääurien syvyyden on oltava vähintään 3,0 mm (Traficom).',
+          '<strong>Bensiini</strong> maksoi kesäkuussa 2026 koko maassa keskimäärin 2,09 euroa litralta ja diesel 2,15 euroa (Tilastokeskus). Pitkien matkojen takia siihen kuluu Lapissa enemmän rahaa kuin etelässä.',
+          '<strong>Matkat ovat pitkiä.</strong> Oulusta Kemiin on 105, Kemistä Rovaniemelle 118, Rovaniemeltä Äkäslompoloon 175, Sodankylästä Saariselälle 130 ja Leviltä Kilpisjärvelle 258 kilometriä.',
+          '<strong>Lohkolämmitin ja sisätilanlämmitin.</strong> Pakkasella auto lämmitetään ennen lähtöä, ja lämmitystolppa on Lapissa lähes joka taloyhtiössä. Pyydä autopaikka tolpalla vuokrasopimukseen.',
         ],
         image: {
           src: '/images/housing-kittila-airport.webp',
@@ -58,9 +58,9 @@ export const MOVING: HousingCopyMap = {
         kicker: 'Lapset',
         h2: 'Päiväkoti maksaa tulojen mukaan, koulu ei mitään.',
         bullets: [
-          '<strong>Varhaiskasvatuksen asiakasmaksu</strong> määräytyy perheen tuloista: 1.8.2026 alkaen ylin maksu on 335 €/kk lasta kohti ja alin perittävä 32 €. Toisesta lapsesta peritään enintään 40 % nuorimman lapsen maksusta eli enintään 134 € (Kuntaliitto).',
-          '<strong>Esiopetus ja perusopetus</strong> ovat maksuttomia oppimateriaaleineen ja kouluaterioineen (perusopetuslaki 31 §). Koulukuljetus järjestetään, kun koulumatka on yli viisi kilometriä (perusopetuslaki 32 §), ja pienissä kunnissa se on osa arkea.',
-          'Päiväkotipaikka haetaan kunnalta, ja kunta määräytyy DVV:lle ilmoitetun osoitteen mukaan. Siksi muuttoilmoitus on ensimmäinen asia, ei viimeinen.',
+          '<strong>Päiväkotimaksu</strong> riippuu perheen tuloista. Ylin maksu on 1.8.2026 alkaen 335 euroa kuukaudessa lapselta ja pienin perittävä 32 euroa. Toisesta lapsesta maksetaan enintään 134 euroa (Kuntaliitto).',
+          '<strong>Esiopetus ja koulu</strong> ovat maksuttomia, samoin kirjat ja kouluruoka (perusopetuslaki 31 §). Kunta järjestää kuljetuksen, kun koulumatka on yli viisi kilometriä (32 §).',
+          'Päiväkotipaikka haetaan kotikunnasta, ja se määräytyy DVV:lle ilmoitetun osoitteen mukaan. Tee siksi muuttoilmoitus ensimmäisenä.',
         ],
       },
       {
@@ -68,8 +68,8 @@ export const MOVING: HousingCopyMap = {
         kicker: 'Valo ja pimeä',
         h2: 'Kaamos on lyhyempi kuin luulet. Paitsi Utsjoella.',
         paras: [
-          'Kaamos tarkoittaa, ettei aurinko nouse horisontin yläpuolelle. Ilmatieteen laitoksen mukaan se kestää Nuorgamissa Utsjoella lähes kaksi kuukautta, 25.11.–17.1., ja Sodankylässä vain neljä päivää juuri ennen joulua. Kaamoksen raja kulkee hieman napapiirin pohjoispuolella, joten Rovaniemellä varsinaista kaamosta ei ole (Foreca): aurinko käy talvella matalalla, mutta käy.',
-          'Kesällä tilanne kääntyy. Yöttömän yön raja saavutetaan napapiirillä Rovaniemen kohdalla, ja Nuorgamissa yötön yö kestää 16.5.–29.7. (Ilmatieteen laitos). Pimennysverhot ovat kesän tärkein hankinta, kirkasvalolamppu talven.',
+          'Kaamos tarkoittaa, ettei aurinko nouse lainkaan. Nuorgamissa Utsjoella se kestää lähes kaksi kuukautta, 25.11.–17.1., mutta Sodankylässä vain neljä päivää juuri ennen joulua (Ilmatieteen laitos). Rovaniemellä varsinaista kaamosta ei ole, koska sen raja kulkee hieman napapiirin pohjoispuolella (Foreca).',
+          'Kesällä on toisin päin. Rovaniemellä aurinko ei laske juhannuksen aikaan, ja Nuorgamissa yötön yö kestää 16.5.–29.7. (Ilmatieteen laitos). Hanki kesäksi pimennysverhot ja talveksi kirkasvalolamppu.',
         ],
       },
       {
@@ -77,10 +77,10 @@ export const MOVING: HousingCopyMap = {
         kicker: 'Ennen kuin allekirjoitat',
         h2: 'Kysy nämä vuokranantajalta.',
         bullets: [
-          'Lämmitysmuoto ja kuka sen maksaa: kaukolämpö sisältyy yleensä vuokraan, sähkölämmitys tulee omaan laskuun.',
-          'Autopaikka lämmitystolpalla ja varasto talvivarusteille: suksille, kelkalle ja talvirenkaille.',
-          'Matka lähimpään kauppaan, terveysasemaan ja kouluun, ja onko sinne bussia talvella.',
-          'Vakuus ja sen palautus: enintään kolmen kuukauden vuokra (laki asuinhuoneiston vuokrauksesta 8 §), ja 1.10.2026 alkaen palautus viimeistään 14 päivässä vuokrasuhteen päättymisestä (Rakli).',
+          'Miten asunto lämpiää ja kuka sen maksaa? Kaukolämpö sisältyy yleensä vuokraan, sähkölämmitys tulee omaan laskuun.',
+          'Onko autopaikalla lämmitystolppa, ja mahtuvatko sukset, kelkka ja renkaat varastoon?',
+          'Kuinka kaukana ovat kauppa, terveysasema ja koulu, ja kulkeeko sinne bussi talvella?',
+          'Paljonko vakuus on? Se saa olla enintään kolmen kuukauden vuokra, ja se palautetaan 14 päivässä vuokrasuhteen päättymisestä (Rakli).',
         ],
       },
     ],
@@ -91,11 +91,11 @@ export const MOVING: HousingCopyMap = {
       },
       {
         q: 'Milloin Lapissa tarvitsee talvirenkaat?',
-        a: 'Laki sanoo 1.11.–31.3., jos sää tai keli vaatii, ja nastat ovat sallittuja samana aikana ja muulloinkin olosuhteiden vaatiessa (Traficom). Renkaat vaihdetaan siis kelin, ei kalenterin mukaan.',
+        a: 'Marraskuun alusta maaliskuun loppuun, jos sää tai keli vaatii. Nastat ovat sallittuja samaan aikaan ja muulloinkin, jos keli vaatii (Traficom). Renkaat vaihdetaan siis kelin eikä kalenterin mukaan.',
       },
       {
         q: 'Onko Rovaniemellä kaamos?',
-        a: 'Ei varsinaista kaamosta: sen raja kulkee hieman napapiirin pohjoispuolella (Foreca). Sodankylässä aurinko ei nouse neljänä päivänä ennen joulua ja Nuorgamissa lähes kahteen kuukauteen (Ilmatieteen laitos).',
+        a: 'Ei varsinaista kaamosta, koska sen raja kulkee hieman napapiirin pohjoispuolella (Foreca). Sodankylässä aurinko ei nouse neljänä päivänä ennen joulua ja Nuorgamissa lähes kahteen kuukauteen (Ilmatieteen laitos).',
       },
     ],
     cta: {
@@ -103,7 +103,7 @@ export const MOVING: HousingCopyMap = {
       kicker: 'Auto ensimmäisiksi viikoiksi',
       h2: 'Asuntonäytöt, muuttokuorma, kauppa.',
       lead:
-        'Oma auto tulee usein perässä. Vuokra-auto lentokentältä hoitaa näytöt ja ensimmäiset viikot; kumppanihaku vertailee vuokraamot yhdellä haulla.',
+        'Oma auto tulee usein perässä. Vuokra-autolla hoidat näytöt ja ensimmäiset viikot. Kumppanihaku vertailee vuokraamot yhdellä haulla.',
       chips: [
         { label: 'Rovaniemi (RVN)', destination: 'RVN', sid: 'moving_car_rvn' },
         { label: 'Kittilä (KTT)', destination: 'KTT', sid: 'moving_car_ktt' },

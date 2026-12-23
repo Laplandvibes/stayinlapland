@@ -66,6 +66,8 @@ export interface KuntaTekstit {
   tyottomat: string;
   /** Rivi lukujen alla: mihin aikaan luvut kuuluvat. */
   ajat: string;
+  /** Sama ilman tyhjiä asuntoja ja hakijoita, kun kunnasta ei ole niitä tilastossa (Utsjoki ja Savukoski, sivut suomeksi ja englanniksi). */
+  ajatSuppea?: string;
   /** Rivi kuntalistan alla. */
   listaAjat: string;
   /** Kuntalistan toinen rivi. */
@@ -80,6 +82,7 @@ export const KUNTA_TEKSTIT: Record<Lang, KuntaTekstit> = {
     asukasta: 'asukasta', vuokra: '€/m² keskivuokra valtion tukemissa asunnoissa', vuokraVapaa: '€/m² keskivuokra yksityisillä',
     tyhjat: (h) => `tyhjää vuokra-asuntoa, hakijoita ${h}`, tyottomat: 'työttömiä työvoimasta',
     ajat: 'Väkiluku 31.12.2025, vuokra 2026, tyhjät asunnot ja hakijat huhtikuu 2026, työttömyys 2024.',
+    ajatSuppea: 'Väkiluku 31.12.2025, vuokra marraskuu 2026, työttömyys 2024.',
     listaAjat: 'Väkiluku 31.12.2025. Hakijat ja tyhjät asunnot koskevat valtion tukemia vuokra-asuntoja huhtikuussa 2026 (Varke).',
     rivi: (h, t) => `${h} hakijaa, ${t} tyhjää asuntoa`, eiTietoa: 'hakijoista ei ole tilastoa',
     tuki1: 'suurin tuki yhdelle', tuki2: 'suurin tuki kahdelle',
@@ -88,6 +91,7 @@ export const KUNTA_TEKSTIT: Record<Lang, KuntaTekstit> = {
     asukasta: 'residents', vuokra: '€/m² average rent in state-subsidised flats', vuokraVapaa: '€/m² average rent with private landlords',
     tyhjat: (h) => `empty rental flats, ${h} applicants`, tyottomat: 'of the workforce unemployed',
     ajat: 'Population 31 Dec 2025, rent 2026, empty flats and applicants April 2026, unemployment 2024.',
+    ajatSuppea: 'Population 31 Dec 2025, rent November 2026, unemployment 2024.',
     listaAjat: 'Population 31 Dec 2025. Applicants and empty flats are for state-subsidised rental housing in April 2026 (Varke).',
     rivi: (h, t) => `${h} applicants, ${t} empty flats`, eiTietoa: 'no statistics on applicants',
     tuki1: 'highest allowance for one', tuki2: 'highest allowance for two',

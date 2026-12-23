@@ -7,9 +7,9 @@ const SOURCES = [
 
 export const COST: HousingCopyMap = {
   fi: {
-    metaTitle: 'Elinkustannukset Lapissa: vuokra, sähkö, bensa, tuet',
+    metaTitle: 'Elinkustannukset Lapissa, vuokra, sähkö, bensa ja tuet',
     metaDescription:
-      'Mitä eläminen Lapissa maksaa: neliövuokrat Rovaniemellä ja Lapissa (Tilastokeskus), sähkö ja polttoaine, Kelan asumistuen katot ja päiväkotimaksut.',
+      'Mitä kuukausi Lapissa maksaa? Neliövuokrat Rovaniemellä ja muualla Lapissa, sähkö, polttoaine, Kelan asumistuen katot ja päiväkotimaksut esimerkein.',
     breadcrumb: 'Elinkustannukset',
     hero: {
       eyebrow: 'Elinkustannukset Lapissa',
@@ -18,18 +18,18 @@ export const COST: HousingCopyMap = {
         'Vuokra on Lapissa halvempaa kuin muualla Suomessa, auto ja lämmitys kalliimpaa. Näin kuukauden menot koostuvat.',
     },
     authorNote:
-      'Kaikki luvut Tilastokeskuksen, Kelan ja Kuntaliiton julkaisuista; esimerkkilaskelmat on laskettu näistä luvuista ja kaava näkyy. Ei arvioita.',
+      'Kaikki luvut ovat Tilastokeskuksen, Kelan ja Kuntaliiton julkaisuista. Esimerkit on laskettu näistä luvuista, ja kaava näkyy.',
     intro: [
-      'Elinkustannuksissa on kaksi Lappia. Rovaniemi on yliopistokaupunki, jonka yksiöistä kilpailevat opiskelijat ja matkailijat; tunturikeskuksissa hinta seuraa kautta. Rannikolla ja pienissä kunnissa asuminen on väljintä ja halvinta, mutta auto on pakollinen.',
-      'Alla ovat neljä erää, joista kuukauden budjetti käytännössä koostuu: vuokra, sähkö, liikkuminen ja lapset. Ruoan hinnasta ei ole Lappi-kohtaista tilastoa, joten sitä ei tässä arvata.',
+      'Elinkustannuksissa on kaksi Lappia. Rovaniemi on yliopistokaupunki, jonka yksiöistä kilpailevat opiskelijat ja matkailijat. Tunturikeskuksissa hinta seuraa kautta. Rannikolla ja pienissä kunnissa asuminen on halvinta, mutta ilman autoa ei pärjää.',
+      'Alla ovat vuokra, sähkö, liikkuminen ja lapset, eli ne menot, joista kuukauden budjetti yleensä koostuu. Ruoan hinnasta ei ole omaa tilastoa Lapista, joten sitä ei tässä arvata.',
     ],
     sections: [
       {
         id: 'vuokra',
         kicker: 'Vuokra',
-        h2: 'Halvempaa kuin koko maassa, paitsi kun ei ole.',
+        h2: 'Lapissa neliö maksaa vähemmän kuin koko maassa.',
         table: {
-          caption: 'Keskineliövuokra €/m²/kk, vapaarahoitteiset vuokra-asunnot, 2026Q3',
+          caption: 'Keskivuokra €/m²/kk, heinä-, elo- ja syyskuu 2026',
           head: ['', 'Rovaniemi', 'Lappi (maakunta)', 'Koko maa'],
           rows: [
             ['Yksiöt', '18,63', '17,25', '20,49'],
@@ -37,11 +37,11 @@ export const COST: HousingCopyMap = {
             ['Kolmiot ja isommat', '12,29', '11,08', '13,98'],
             ['Kaikki asunnot', '14,63', '13,14', '15,99'],
           ],
-          foot: 'Tilastokeskus, vuokrat 2026Q3, taulukko 15fa.',
+          foot: 'Tilastokeskus, taulukko 15fa, vapaarahoitteiset vuokra-asunnot.',
         },
         paras: [
-          '<strong>Esimerkit:</strong> 30 m²:n yksiö Rovaniemellä noin 560 €/kk (18,63 × 30); 50 m²:n kaksio Rovaniemellä noin 720 €/kk (14,40 × 50); 75 m²:n kolmio Lapin maakunnan keskihinnalla noin 830 €/kk (11,08 × 75).',
-          'Poikkeus on tunturikeskusten talvi: Levin keskustan lähellä 80 m²:n alppitaloasunto maksoi 750 €/kk touko–marraskuussa mutta 2 000 €/viikko sesongissa (Yle 25.5.2023). Ympärivuotinen sopimus samaan asuntoon oli 1 650 €/kk. Mökkikylän hinta ei ole Lapin hinta.',
+          '<strong>Esimerkkejä.</strong> 30 neliön yksiö maksaa Rovaniemellä noin 560 euroa kuukaudessa (18,63 × 30) ja 50 neliön kaksio noin 720 euroa (14,40 × 50). Lapin keskihinnalla 75 neliön kolmio on noin 830 euroa (11,08 × 75).',
+          'Tunturikeskusten talvi on poikkeus. Levin keskustan lähellä sama 80 neliön asunto maksoi toukokuusta marraskuuhun 750 euroa kuukaudessa, sesongissa 2 000 euroa viikossa ja ympäri vuoden vuokrattuna 1 650 euroa kuukaudessa (Yle 25.5.2023).',
         ],
       },
       {
@@ -60,8 +60,8 @@ export const COST: HousingCopyMap = {
           foot: 'Tilastokeskus, sähkön hinta kuluttajatyypeittäin, taulukko 13rb. Hinta sisältää energian, siirron ja verot.',
         },
         paras: [
-          '<strong>Esimerkit:</strong> kerrostalokaksio 3 500 kWh/v: 3 500 × 0,237 = noin 830 €/v eli 69 €/kk; sähkölämmitteinen omakotitalo 18 000 kWh/v: 18 000 × 0,149 = noin 2 680 €/v eli 223 €/kk.',
-          'Hinta on valtakunnallinen keskiarvo. Lapin lämmityskausi on etelää pidempi, joten sama talo kuluttaa täällä enemmän kilowattitunteja; kysy edelliseltä asukkaalta tai vuokranantajalta viime vuoden kulutus, se on paras arvio.',
+          '<strong>Esimerkkejä.</strong> Kerrostalon kaksio kuluttaa noin 3 500 kWh vuodessa, joten sähkö maksaa noin 830 euroa vuodessa eli 69 euroa kuukaudessa (3 500 × 0,237). Sähkölämmitteinen omakotitalo kuluttaa noin 18 000 kWh, ja lasku on noin 2 680 euroa vuodessa eli 223 euroa kuukaudessa (18 000 × 0,149).',
+          'Hinta on koko maan keskiarvo. Lapissa lämmityskausi on pidempi kuin etelässä, joten sama talo kuluttaa täällä enemmän. Kysy edelliseltä asukkaalta tai vuokranantajalta viime vuoden kulutus. Se on paras arvio.',
         ],
       },
       {
@@ -69,8 +69,8 @@ export const COST: HousingCopyMap = {
         kicker: 'Liikkuminen',
         h2: 'Tämä on se erä, joka Lapissa on isompi.',
         paras: [
-          '95E10-bensiini maksoi kesäkuussa 2026 koko maassa keskimäärin 2,09 €/l ja diesel 2,15 €/l (Tilastokeskus). Välimatkat LaplandVibesin ajoreiteiltä: Kemi–Rovaniemi 118 km, Rovaniemi–Ylläs 175 km, Sodankylä–Saariselkä 130 km.',
-          '<strong>Esimerkki:</strong> työmatka 40 km päivässä, 22 työpäivää, kulutus 7 l/100 km: 880 km × 0,07 l/km × 2,09 €/l = noin 129 €/kk bensiiniä. Rovaniemen keskustassa asuva pärjää ilman autoa; tunturikylässä auto on osa vuokraa, vaikka se ei sopimuksessa lue.',
+          '95E10-bensiini maksoi kesäkuussa 2026 koko maassa keskimäärin 2,09 euroa litralta ja diesel 2,15 euroa (Tilastokeskus). Matkat ovat pitkiä. Kemistä Rovaniemelle on 118, Rovaniemeltä Ylläkselle 175 ja Sodankylästä Saariselälle 130 kilometriä.',
+          '<strong>Esimerkki.</strong> Jos työmatka on 40 kilometriä päivässä, työpäiviä on 22 ja auto kuluttaa 7 litraa sadalla, bensiiniin menee noin 129 euroa kuukaudessa (880 km × 0,07 l × 2,09 €). Rovaniemen keskustassa pärjää ilman autoa, tunturikylässä ei.',
         ],
       },
       {
@@ -90,7 +90,7 @@ export const COST: HousingCopyMap = {
           foot: 'Kela, yleinen asumistuki 2026. Tuki on enintään 70 % hyväksyttävistä asumismenoista, ja alle 15 euron tukea ei makseta.',
         },
         paras: [
-          '<strong>Esimerkki:</strong> yksin asuva Rovaniemellä, vuokra 600 €. Tukeen kelpaa enintään 447 €, ja tuki on enintään 70 % siitä eli 313 €/kk (447 × 0,70) ennen kuin tulot pienentävät sitä perusomavastuun kautta. Kelan laskuri laskee omat tulosi mukaan.',
+          '<strong>Esimerkki.</strong> Asut yksin Rovaniemellä ja vuokra on 600 euroa. Kela ottaa siitä huomioon enintään 447 euroa, joten tuki on enintään 313 euroa kuukaudessa (447 × 0,70). Tulot pienentävät sitä. Oman tukesi näet Kelan laskurista.',
         ],
       },
       {
@@ -98,7 +98,7 @@ export const COST: HousingCopyMap = {
         kicker: 'Lapset',
         h2: 'Päiväkoti tulojen mukaan, koulu ilmaiseksi.',
         bullets: [
-          'Varhaiskasvatuksen ylin maksu on 1.8.2026 alkaen 335 €/kk lasta kohti, alin perittävä 32 €, ja toisesta lapsesta enintään 134 € (Kuntaliitto). Maksu määräytyy perheen tuloista, joten pienituloisella se voi olla nolla.',
+          'Varhaiskasvatuksen ylin maksu on 1.8.2026 alkaen 335 euroa kuukaudessa lapselta, pienin perittävä 32 euroa ja toisesta lapsesta enintään 134 euroa (Kuntaliitto). Maksu riippuu perheen tuloista, joten pienituloisella se voi olla nolla.',
           'Esiopetus ja perusopetus ovat maksuttomia oppimateriaaleineen ja kouluaterioineen (perusopetuslaki 31 §). Yli viiden kilometrin koulumatkalle kunta järjestää kuljetuksen (32 §).',
         ],
       },
@@ -109,16 +109,16 @@ export const COST: HousingCopyMap = {
         band: true,
         cards: [
           {
-            title: 'Halvempaa: vuokra',
-            body: 'Lapin keskineliövuokra 13,14 €/m² vastaan koko maan 15,99 €/m² (Tilastokeskus 2026Q3). Rovaniemi 14,63 on näiden välissä.',
+            title: 'Vuokra on halvempaa',
+            body: 'Lapissa neliö maksaa keskimäärin 13,14 euroa, koko maassa 15,99 euroa. Rovaniemi on näiden välissä, 14,63 euroa (Tilastokeskus, heinä-, elo- ja syyskuu 2026).',
           },
           {
-            title: 'Kalliimpaa: liikkuminen ja lämmitys',
-            body: 'Sadan kilometrin välimatkat ja pitkä lämmityskausi. Kilowattitunnin ja litran hinta on sama kuin etelässä, määrä ei.',
+            title: 'Liikkuminen ja lämmitys maksavat enemmän',
+            body: 'Matkat ovat pitkiä ja lämmityskausi samoin. Litra ja kilowattitunti maksavat saman kuin etelässä, mutta niitä kuluu enemmän.',
           },
           {
-            title: 'Samaa: päiväkoti ja koulu',
-            body: 'Varhaiskasvatuksen maksut ja koulun maksuttomuus ovat valtakunnallisia. Lapsiperheen suurin säästö Lapissa on vuokrassa.',
+            title: 'Päiväkoti ja koulu maksavat saman',
+            body: 'Maksut ovat samat koko maassa, ja koulu on maksuton. Lapsiperhe säästää Lapissa eniten vuokrassa.',
           },
         ],
       },
@@ -126,15 +126,15 @@ export const COST: HousingCopyMap = {
     faqs: [
       {
         q: 'Onko Rovaniemi kallis kaupunki asua?',
-        a: 'Vuokrilla mitattuna ei: keskineliövuokra 14,63 €/m² on alle koko maan keskiarvon 15,99 (Tilastokeskus 2026Q3). Rovaniemi on koko maata halvempi kaikissa asuntokooissa, myös yksiöissä (18,63 vastaan 20,49). Uusissa vuokrasuhteissa Rovaniemen yksiö maksaa 20,14 €/m²: juuri vapautuva yksiö on noin 8 % kalliimpi kuin jo vuokralla oleva, mutta yhä halvempi kuin koko maan uusien vuokrasuhteiden yksiö (21,11 €/m²).',
+        a: 'Vuokrilla mitattuna ei. Rovaniemellä neliö maksaa keskimäärin 14,63 euroa ja koko maassa 15,99 euroa (Tilastokeskus, heinä-, elo- ja syyskuu 2026). Rovaniemi on halvempi kaikissa asuntokooissa. Nyt vapautuva yksiö maksaa Rovaniemellä 20,14 euroa neliöltä, koko maassa 21,11 euroa.',
       },
       {
         q: 'Paljonko yksin asuva tarvitsee kuukaudessa Rovaniemellä?',
-        a: 'Laskemme vain sen, mihin on lähde: 30 m²:n yksiö noin 560 €/kk (18,63 × 30) ja sähkö 1 800 kWh:n vuosikulutuksella noin 42 €/kk (1 800 × 0,282 / 12). Ruoka, netti, vakuutukset ja liikkuminen tulevat päälle omien tottumustesi mukaan.',
+        a: 'Laskimme vain sen, mihin on lähde. 30 neliön yksiö maksaa noin 560 euroa kuukaudessa (18,63 × 30), ja sähköön menee noin 42 euroa, jos kulutat 1 800 kWh vuodessa. Ruoka, netti, vakuutukset ja liikkuminen tulevat päälle.',
       },
       {
         q: 'Saanko asumistukea Lapissa?',
-        a: 'Samoin ehdoin kuin muualla Suomessa. Rovaniemellä yhden hengen ruokakunnan asumismenoista huomioidaan enintään 447 €/kk, muissa Lapin kunnissa 394 €/kk, ja tuki on enintään 70 % siitä (Kela 2026).',
+        a: 'Kyllä, samoin ehdoin kuin muualla Suomessa. Jos asut yksin Rovaniemellä, asumismenoista otetaan huomioon enintään 447 euroa kuukaudessa, muissa Lapin kunnissa 394 euroa. Tuki on enintään 70 prosenttia siitä (Kela 2026).',
       },
     ],
     sources: pickSources('fi', SOURCES),

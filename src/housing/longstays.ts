@@ -23,20 +23,20 @@ const SOURCES = ['ahvl531', 'kuluttajaliittoVuokra', 'rakli', 'dvvTilapainen', '
 
 export const LONG_STAYS: HousingCopyMap = {
   fi: {
-    metaTitle: 'Kuukaudeksi Lappiin: kalustettu asunto vai mökki',
+    metaTitle: 'Kuukaudeksi Lappiin, kalustettu asunto vai mökki',
     metaDescription:
-      'Kuukaudesta talveen Lapissa: kalustettu vuokra-asunto, mökki viikkovuokralla tai työnantajan asunto. Mitä vuokralaki kattaa ja milloin tehdään muuttoilmoitus.',
+      'Haluatko asua Lapissa kuukauden tai koko talven? Vertaa kalustettua vuokra-asuntoa, mökkiä ja työnantajan asuntoa, ja katso, mitä laki turvaa.',
     breadcrumb: 'Pitkät jaksot',
     hero: {
       eyebrow: 'Kuukaudesta talveen',
       title: 'Kuukaudeksi Lappiin.',
       subtitle:
-        'Kalustettu vuokra-asunto, mökki viikkovuokralla vai työnantajan asunto: kolme tapaa asua Lapissa kuukaudesta koko talveen, ja mitä kukin sopimus sinulta vaatii.',
+        'Kalustettu vuokra-asunto, mökki viikkovuokralla tai työnantajan asunto. Vertaa hintaa ja sopimusta ennen kuin varaat.',
     },
     authorNote:
       'Lainsäädäntö Finlexistä (laki asuinhuoneiston vuokrauksesta 481/1995, muutos 531/2026), muuttoilmoitus Digi- ja väestötietovirastolta, mökkien tiedot Lomarenkaan tuotesyötteestä. Tarkistettu 15.11.2026.',
     intro: [
-      'Kuukausi etätöitä Levillä, talvi Rovaniemellä tai kausi hiihtokeskuksessa: pidempi oleskelu Lapissa ratkeaa yleensä yhdellä kolmesta tavasta. Ne eroavat hinnaltaan, mutta vielä enemmän siinä, millainen sopimus niistä syntyy ja mitä laki silloin turvaa.',
+      'Kuukausi etätöitä Levillä, talvi Rovaniemellä tai kausi hiihtokeskuksessa onnistuu yleensä yhdellä kolmesta tavasta. Ne eroavat hinnaltaan, mutta vielä enemmän siinä, millaisen sopimuksen teet ja mitä laki silloin turvaa.',
       'Jos tulet lomalle etkä asumaan, hotellit ja mökit löytyvät sisarsivustoltamme <a href="https://laplandstays.com/fi/" target="_blank" rel="noopener">laplandstays.com</a> ja huvilat sivustolta <a href="https://laplandluxuryvillas.com/fi/" target="_blank" rel="noopener">laplandluxuryvillas.com</a>.',
     ],
     sections: [
@@ -47,13 +47,13 @@ export const LONG_STAYS: HousingCopyMap = {
         cards: [
           {
             title: 'Kalustettu vuokra-asunto',
-            body: '<strong>Asuinhuoneiston vuokrasopimus</strong>, pidemmälle oleskelulle yleensä määräaikainen. Vuokralaki suojaa: vakuus on enintään kolmen kuukauden vuokra, ja 1.10.2026 alkaen se palautetaan viimeistään 14 päivässä.',
+            body: '<strong>Asuinhuoneiston vuokrasopimus</strong> on yleensä määräaikainen. Vuokralaki suojaa sinua. Vakuus on enintään kolmen kuukauden vuokra, ja se palautetaan 14 päivässä.',
             href: '/rentals',
             linkLabel: 'Vuokra-asunnot paikkakunnittain',
           },
           {
             title: 'Mökki viikkovuokralla',
-            body: 'Lomamökki vuokrataan viikoittain välittäjän kautta, ja ehdot ovat yleensä välittäjän varaus- ja peruutusehdot. Vuokralaki koskee asumiseen vuokrattua huoneistoa, ei majoitusliikkeiden toimintaa. Vapaat mökit kuvineen alla.',
+            body: 'Lomamökki vuokrataan viikoksi kerrallaan, ja ehdot ovat välittäjän varaus- ja peruutusehdot. Vuokralain suoja ei koske majoitusta. Vapaat mökit kuvineen ovat alla.',
           },
           {
             title: 'Työnantajan asunto',
@@ -70,15 +70,15 @@ export const LONG_STAYS: HousingCopyMap = {
         bullets: [
           '<strong>Määräaikainen sopimus on voimassa siihen päivään asti, joka siinä lukee.</strong> Vuokralainen ei voi irtisanoa sitä kesken kauden. Sen voi päättää aiemmin sopimalla vuokranantajan kanssa tai laissa erikseen mainituissa tilanteissa (Kuluttajaliitto, vuokralaki).',
           '<strong>Jos et tiedä, kauanko jäät,</strong> kysy toistaiseksi voimassa olevaa sopimusta. Sen vuokralainen voi irtisanoa, ja vuokralaisen irtisanomisaika ei muutu 1.10.2026 lakiuudistuksessa (Rakli).',
-          '<strong>Lyhyet sopimukset peräkkäin:</strong> jos samalle vuokralaiselle tehdään useammin kuin kahdesti peräkkäin enintään kolmen kuukauden määräaikainen sopimus, sopimus on toistaiseksi voimassa oleva, vaikka siihen olisi kirjattu määräaika.',
+          '<strong>Lyhyet sopimukset peräkkäin</strong> voivat muuttua pysyviksi. Jos samalle vuokralaiselle tehdään yli kaksi kertaa peräkkäin enintään kolmen kuukauden sopimus, se on toistaiseksi voimassa, vaikka paperissa lukisi loppupäivä.',
           '<strong>Vuokralaki ei koske kaikkea.</strong> Sitä sovelletaan asumiseen vuokrattuun huoneistoon, mutta ei majoitusliikkeiden toimintaan (vuokralaki 1 ja 2 §). Kysy siksi ennen allekirjoitusta, tehdäänkö asuinhuoneiston vuokrasopimus vai majoitussopimus.',
-          '<strong>Vakuus</strong> on enintään kolmen kuukauden vuokra. 1.10.2026 alkaen se on palautettava tai sen pidättämisestä ilmoitettava viimeistään 14 päivän kuluessa vuokrasuhteen päättymisestä.',
+          '<strong>Vakuus</strong> on enintään kolmen kuukauden vuokra. Se palautetaan 14 päivässä vuokrasuhteen päättymisestä, tai sen pidättämisestä kerrotaan kirjallisesti samassa ajassa.',
         ],
       },
       {
         id: 'osoite',
         kicker: 'Muuttoilmoitus',
-        h2: 'Kolme kuukautta tai enemmän: ilmoita osoite.',
+        h2: 'Ilmoita osoite, jos asut Lapissa vähintään kolme kuukautta.',
         paras: [
           'Digi- ja väestötietoviraston mukaan muuttoilmoitus tehdään aina, kun asuinosoite muuttuu ja asuminen kestää vähintään kolme kuukautta. Jos palaat alle vuoden kuluttua samaan vakinaiseen osoitteeseen, muutto on tilapäinen, ja vakinainen osoitteesi jää voimaan.',
           'Ilmoitus tehdään aikaisintaan kuukautta ennen muuttopäivää ja viimeistään viikon kuluttua muutosta. Pysyvässä muutossa loput asiat, kuten talvirenkaat, sähkösopimus ja terveysasema, käydään läpi <a href="/fi/moving-to-lapland/">muuttajan tarkistuslistalla</a>.',

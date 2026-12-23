@@ -30,7 +30,7 @@ const arki: TownArkiMap = {
         ['Lukio ja jatko', 'Sodankylän lukio ja REDU, jossa on noin 250 opiskelijaa ja oma asuntola.'],
       ], ['https://www.sodankyla.fi/varhaiskasvatus-ja-koulutus/varhaiskasvatus-ja-esiopetus/varhaiskasvatukseen-hakeminen/', 'Hae päiväkotipaikkaa', 'sodankyla_daycare']),
       kortti('fi', 'terveys', [
-        ['Terveyskeskus', 'Hyvinvointikeskus Sopukka, Karistamontie 4. Sukunimet A–L soittavat 016 860 4841 ja M–Ö 016 860 4842.'],
+        ['Terveyskeskus', 'Hyvinvointikeskus Sopukka, Karistamontie 4. Puhelin on 016 860 4841, jos sukunimesi alkaa kirjaimilla A–L, muuten 016 860 4842.'],
         ['Päivystys', 'Lääkäri päivystää Sopukassa arkisin klo 8–18 ja viikonloppuisin klo 10–18. Muina aikoina soita numeroon 116117.'],
         ['Kaupat', 'Kirkonkylässä ovat S-market, K-Supermarket, K-Market ja Lidl. Luostolla on oma kauppa.'],
         ['Uimahalli', 'Siilashalli on varuskunnan alueella. Ulkomaan kansalainen tarvitsee sinne vierailuluvan.'],
@@ -62,7 +62,7 @@ const arki: TownArkiMap = {
         ['After that', 'Sodankylä upper secondary school and REDU, which has about 250 students and its own hall of residence.'],
       ], ['https://www.sodankyla.fi/varhaiskasvatus-ja-koulutus/varhaiskasvatus-ja-esiopetus/varhaiskasvatukseen-hakeminen/', 'Apply for daycare (in Finnish)', 'sodankyla_daycare']),
       kortti('en', 'terveys', [
-        ['Health centre', 'The wellbeing centre Sopukka, Karistamontie 4. Surnames A–L call 016 860 4841 and M–Ö call 016 860 4842.'],
+        ['Health centre', 'The wellbeing centre Sopukka, Karistamontie 4. Phone 016 860 4841 if your surname starts with A–L, otherwise 016 860 4842.'],
         ['Emergencies', 'A doctor is on call at Sopukka from 8 to 18 on weekdays and from 10 to 18 on weekends. At other times call 116117.'],
         ['Shops', 'The village has an S-market, a K-Supermarket, a K-Market and a Lidl. Luosto has its own shop.'],
         ['Swimming hall', 'The Siilas hall is inside the garrison. Foreign nationals need a visitor permit.'],

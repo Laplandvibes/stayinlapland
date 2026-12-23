@@ -683,6 +683,12 @@ html:is(:lang(ja), :lang(zh)) .st-tyo-teksti .ev-h2 { word-break: keep-all; }
 .st-tunnusluvut dt small { display: block; margin-top: 2px; font-size: 14px; }
 .st-tunnusluvut dd { font-size: 27px; font-weight: 780; line-height: 1.05; letter-spacing: -.034em; color: #002F6C; white-space: nowrap; }
 .st-tunnusluvut-ajat { padding: 9px 16px 10px; border-top: 1px solid #DBE6F2; background: #EFF5FC; font-size: 14px; line-height: 1.45; color: #334155; }
+@media (min-width: 640px) and (max-width: 1023.98px) {
+  .st-tunnusluvut:has(> :nth-child(3):last-child) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .st-tunnusluvut:has(> :nth-child(3):last-child) > div { grid-column: auto; border-top: 0; }
+  .st-tunnusluvut:has(> :nth-child(3):last-child) > div + div { border-left: 1px solid #DBE6F2; }
+  .st-kunnat--lahi span:first-child { flex-direction: column; }
+}
 @media (min-width: 640px) { .st-etukortti-otsake { padding: 22px 28px 16px; font-size: 21px; } .st-tunnusluvut > div { padding: 20px 28px; } .st-tunnusluvut-ajat { padding-inline: 28px; } }
 @media (min-width: 1024px) {
   .st-etukortti { border-radius: 24px; }

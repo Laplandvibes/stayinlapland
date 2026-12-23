@@ -54,7 +54,7 @@ const copy: HousingPageCopy = {
       image: {
         src: '/images/housing-kittila-airport.webp',
         alt: '여름날 키틸래 공항 터미널',
-        caption: '키틸래 공항, 2026년 7월. 레비와 윌래스는 키틸래, 로바니에미는 자체 공항, 사리셀카는 이발로 공항을 이용합니다. 사진: LaplandVibes.',
+        caption: '키틸래 공항, 2026년 7월. 레비와 윌래스는 키틸래, 로바니에미는 자체 공항, 사리셀카는 이발로 공항을 이용합니다.',
         ratio: '16/9',
       },
     },

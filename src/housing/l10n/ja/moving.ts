@@ -54,7 +54,7 @@ const copy: HousingPageCopy = {
       image: {
         src: '/images/housing-kittila-airport.webp',
         alt: '夏の日のキッティラ空港のターミナル',
-        caption: '2026年7月のキッティラ空港。レヴィとユッラスはキッティラ、ロヴァニエミは自前の空港、サーリセルカはイヴァロが玄関口です。写真：LaplandVibes。',
+        caption: '2026年7月のキッティラ空港。レヴィとユッラスはキッティラ、ロヴァニエミは自前の空港、サーリセルカはイヴァロが玄関口です。',
         ratio: '16/9',
       },
     },

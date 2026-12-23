@@ -141,24 +141,27 @@ export default function Home() {
         }}
       />
 
-      <Hero />
-      <Saatavuus />
-
-      {/* JÄRJESTYS (Vesa 18.9.2026, tällä sivulla 1.10.2026, sama linja kuin
-          asumisetusivulla HomeHousing.tsx): heron alla heti sisältö kuvakortteina
-          (aidot mökit, majoitustavat, paikkakunnat). Pääkumppanin paikka vasta näiden
-          jälkeen, appimainos ja kumppanipaikat UKK:n jälkeen, tarkistusmerkintä
-          sivun lopussa. Heron alla ei lukukaistaa ("16 kuratoitua majoitusta ·
-          5 tukikohtaa · 4 tapaa · 8 kuukautta"): luvut ovat korteissa, joissa
-          lukija niitä käyttää (majoitusmäärä tapakortissa). Johdantokappaleet, joissa opas kertoi itsestään, eivät
-          ole etusivulla. */}
-      {/* Real, bookable cabins BEFORE the category grid. These are the only
-          photographs on the site of actual, bookable properties; the
-          category cards below are generated imagery. Showing the generated set
-          first and the real one 700 px later had it backwards (Vesa 2026-08-17:
-          "aitoja mökkejä, aidot kuvat -osio pitää olla ylempänä kuin fake
-          kuvat"). Same partner, same disclosure, better creative. */}
-      <CabinBand areas={['yllas', 'levi', 'saariselka']} />
+      {/* Isolla näytöllä yläosan kuva jatkuu tämän kääreen sisällä hakukortin ja ensimmäisen otsikon taakse ja loppuu ennen kortteja
+          (st.css, .st-kaari). */}
+      <div className="st-kaari st-kaari--haku">
+        <Hero />
+        <Saatavuus />
+        {/* JÄRJESTYS (Vesa 18.9.2026, tällä sivulla 1.10.2026, sama linja kuin
+            asumisetusivulla HomeHousing.tsx): heron alla heti sisältö kuvakortteina
+            (aidot mökit, majoitustavat, paikkakunnat). Pääkumppanin paikka vasta näiden
+            jälkeen, appimainos ja kumppanipaikat UKK:n jälkeen, tarkistusmerkintä
+            sivun lopussa. Heron alla ei lukukaistaa ("16 kuratoitua majoitusta ·
+            5 tukikohtaa · 4 tapaa · 8 kuukautta"): luvut ovat korteissa, joissa
+            lukija niitä käyttää (majoitusmäärä tapakortissa). Johdantokappaleet, joissa opas kertoi itsestään, eivät
+            ole etusivulla. */}
+        {/* Real, bookable cabins BEFORE the category grid. These are the only
+            photographs on the site of actual, bookable properties; the
+            category cards below are generated imagery. Showing the generated set
+            first and the real one 700 px later had it backwards (Vesa 2026-08-17:
+            "aitoja mökkejä, aidot kuvat -osio pitää olla ylempänä kuin fake
+            kuvat"). Same partner, same disclosure, better creative. */}
+        <CabinBand areas={['yllas', 'levi', 'saariselka']} />
+      </div>
 
       {/* Four-bucket overview */}
       <section className="ev-osio" style={taustat('jaa', 'lumi')}>

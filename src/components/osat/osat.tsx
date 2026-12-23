@@ -60,8 +60,8 @@ const KUVAN_KOKO = '(max-width: 1023px) 100vw, 1280px';
  * Puhelimella kuva häipyy vaaleaan taustaan ja teksti on sen alla ilman laatikkoa, kuten hubin etusivulla.
  * Tietokoneella etusivun kuva on koko leveä ja teksti sen päällä (`iso`). Alasivulla teksti on vasemmalla ja kuva oikealla.
  */
-export function Ylaosa({ iso, kuva, pieni, suuri, puhelin, kuvasarja, alt, sijainti, murut, ylarivi, otsikko, johdanto, children }: {
-  iso?: boolean; /** Puhelimen oma rajaus, jossa aihe näkyy kokonaan. */ puhelin?: string;
+export function Ylaosa({ iso, kuva, pieni, suuri, puhelin, leve, leveSuuri, kuvasarja, alt, sijainti, murut, ylarivi, otsikko, johdanto, children }: {
+  iso?: boolean; /** Puhelimen oma rajaus, jossa aihe näkyy kokonaan. */ puhelin?: string; /** Ison näytön korkeampi rajaus (1920 ja 2560 px), jossa kuvan alaosa jatkuu ensimmäisen osion otsikon taakse. */ leve?: string; leveSuuri?: string;
   kuva: string; /** Kapea kopio (768 px), oletuksena <kuva>-768.webp. */ pieni?: string; /** 2560 px:n kopio koko leveään kuvaan. */ suuri?: string; kuvasarja?: { avif: string; webp: string }; alt?: string; sijainti?: string; murut?: ReactNode; ylarivi?: string; otsikko: ReactNode; johdanto?: string; children?: ReactNode;
 }) {
   const koot = iso ? '100vw' : KUVAN_KOKO;
@@ -69,6 +69,7 @@ export function Ylaosa({ iso, kuva, pieni, suuri, puhelin, kuvasarja, alt, sijai
     <div className="st-hero-kuva">
       <picture>
         {puhelin && <source media="(max-width: 639.98px)" srcSet={puhelin} type="image/webp" />}
+        {leve && leveSuuri && <source media="(min-width: 1680px)" srcSet={`${leve} 1920w, ${leveSuuri} 2560w`} sizes="100vw" type="image/webp" />}
         {kuvasarja && <source srcSet={kuvasarja.avif} sizes={koot} type="image/avif" />}
         {kuvasarja && <source srcSet={kuvasarja.webp} sizes={koot} type="image/webp" />}
         <img src={kuva} srcSet={kuvasarja ? undefined : `${pieni ?? pienempi(kuva, 768)} 768w, ${kuva} 1920w${suuri ? `, ${suuri} 2560w` : ''}`} sizes={kuvasarja ? undefined : koot} alt={alt ?? ''} style={sijainti ? { objectPosition: sijainti } : undefined} fetchPriority="high" decoding="async" />

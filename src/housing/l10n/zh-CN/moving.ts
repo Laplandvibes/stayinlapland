@@ -54,7 +54,7 @@ const copy: HousingPageCopy = {
       image: {
         src: '/images/housing-kittila-airport.webp',
         alt: '夏日里基蒂莱机场的航站楼',
-        caption: '基蒂莱机场，2026年7月。莱维和于拉斯由基蒂莱机场服务，罗瓦涅米有自己的机场，萨利色尔卡则由伊瓦洛机场服务。摄影：LaplandVibes。',
+        caption: '基蒂莱机场，2026年7月。莱维和于拉斯由基蒂莱机场服务，罗瓦涅米有自己的机场，萨利色尔卡则由伊瓦洛机场服务。',
         ratio: '16/9',
       },
     },

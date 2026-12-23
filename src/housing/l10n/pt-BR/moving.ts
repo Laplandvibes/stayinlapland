@@ -54,7 +54,7 @@ const copy: HousingPageCopy = {
       image: {
         src: '/images/housing-kittila-airport.webp',
         alt: 'O terminal do aeroporto de Kittilä em um dia de verão',
-        caption: 'Aeroporto de Kittilä, julho de 2026. Levi e Ylläs são atendidos por Kittilä, Rovaniemi pelo próprio aeroporto e Saariselkä por Ivalo. Foto: LaplandVibes.',
+        caption: 'Aeroporto de Kittilä, julho de 2026. Levi e Ylläs são atendidos por Kittilä, Rovaniemi pelo próprio aeroporto e Saariselkä por Ivalo.',
         ratio: '16/9',
       },
     },

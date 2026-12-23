@@ -54,7 +54,7 @@ const copy: HousingPageCopy = {
       image: {
         src: '/images/housing-kittila-airport.webp',
         alt: 'Terminalbyggnaden vid Kittilä flygplats en sommardag',
-        caption: 'Kittilä flygplats, juli 2026. Levi och Ylläs trafikeras av Kittilä, Rovaniemi av sin egen flygplats och Saariselkä av Ivalo. Foto: LaplandVibes.',
+        caption: 'Kittilä flygplats, juli 2026. Levi och Ylläs trafikeras av Kittilä, Rovaniemi av sin egen flygplats och Saariselkä av Ivalo.',
         ratio: '16/9',
       },
     },

@@ -50,7 +50,8 @@ export interface HousingHomeCopy {
     more: { label: string; href: string };
   };
   faq: { kicker: string; h2: string; items: Faq[] };
-  holiday: { kicker: string; h2: string; lead: string; links: { label: string; href: string; external?: boolean }[] };
+  /** Majoitus on laplandstays.comissa: kolme kuvakorttia sen omille sivuille ja yksi nappi. */
+  holiday: { h2: string; lead: string; cta: { label: string; href: string }; cards: { title: string; link: string; href: string; image: string; alt: string }[] };
   authorNote: string;
   sources: Source[];
 }
@@ -74,6 +75,9 @@ const IMG = {
   cost: '/images/housing-cost-card-polttopuut.webp',
   longStays: '/images/housing-longstay-card-mokki.webp',
   work: '/images/housing-yllas-hiihtokeskus.webp',
+  iglut: '/images/loma-lasi-iglut.webp',
+  mokki: '/images/loma-hirsimokki.webp',
+  hotelli: '/images/loma-hotelli.webp',
   kaamos: '/images/housing-arki-revontulet.webp',
   kevat: '/images/housing-arki-pilkki.webp',
   kesa: '/images/housing-arki-keskiyo-hetta.webp',
@@ -86,6 +90,8 @@ export const HOME_HERO = {
   pieni: '/images/housing-home-hero-talo-768.webp',
   suuri: '/images/housing-home-hero-talo-2560.webp',
   puhelin: '/images/housing-home-hero-talo-puhelin.webp',
+  leve: '/images/housing-home-hero-talo-leve.webp',
+  leveSuuri: '/images/housing-home-hero-talo-leve-2560.webp',
 } as const;
 
 export const HOME: Record<HomeLang, HousingHomeCopy> = {
@@ -202,7 +208,7 @@ export const HOME: Record<HomeLang, HousingHomeCopy> = {
       cta: 'Selaa työpaikkoja',
       image: IMG.work,
       alt: 'Ylläksen hiihtokeskuksen vuokraamo ja hiihtokoulu kesällä, lumitykit varastoituna katoksen alle',
-      caption: 'Ylläs heinäkuussa 2026: lumitykit odottavat kautta. Kuva: LaplandVibes.',
+      caption: 'Ylläs heinäkuussa 2026: lumitykit odottavat kautta.',
     },
     life: {
       kicker: 'Arki Lapissa',
@@ -275,15 +281,13 @@ export const HOME: Record<HomeLang, HousingHomeCopy> = {
       ],
     },
     holiday: {
-      kicker: 'Lomalle Lappiin?',
-      h2: 'Hotellit, mökit ja iglut.',
-      lead: 'Hotellit, mökit ja lasi-iglut löytyvät sisarsivustoltamme laplandstays.com. Täällä ovat yhä viikon ja kuukauden jaksot sekä matkan ajoitus.',
-      links: [
-        { label: 'laplandstays.com', href: 'https://laplandstays.com/fi/', external: true },
-        { label: 'Lasi-iglut', href: 'https://laplandstays.com/fi/iglumajoitus/', external: true },
-        { label: 'Mökit', href: 'https://laplandstays.com/fi/cabins/', external: true },
-        { label: 'Pitkät jaksot', href: '/long-stays' },
-        { label: 'Lapin vuosi kuukausittain', href: '/when-to-go' },
+      h2: 'Lomalle Lappiin?',
+      lead: 'Jos tulet vain käymään, valitse lasi-iglu, hirsimökki tai hotelli.',
+      cta: { label: 'Katso majoitukset', href: 'https://laplandstays.com/fi/' },
+      cards: [
+        { title: 'Lasi-iglut', link: 'Katso iglut', href: 'https://laplandstays.com/fi/iglumajoitus/', image: IMG.iglut, alt: 'Valaistuja lasi-igluja lumisessa metsässä Kakslauttasessa' },
+        { title: 'Hirsimökit', link: 'Katso mökit', href: 'https://laplandstays.com/fi/cabins/', image: IMG.mokki, alt: 'Hirsitalo ja aitta lumen keskellä talvi-illassa Muoniossa, lamput palavat' },
+        { title: 'Hotellit', link: 'Katso hotellit', href: 'https://laplandstays.com/fi/property-types/#mountain-chalets', image: IMG.hotelli, alt: 'Hotellin huoneita omina taloinaan lumisessa metsässä, kuvattu ilmasta' },
       ],
     },
     authorNote:
@@ -403,7 +407,7 @@ export const HOME: Record<HomeLang, HousingHomeCopy> = {
       cta: 'Browse jobs',
       image: IMG.work,
       alt: 'The ski rental and ski school at the Ylläs resort in summer, snow cannons stored under the canopy',
-      caption: 'Ylläs in July 2026: the snow cannons wait for the season. Photo: LaplandVibes.',
+      caption: 'Ylläs in July 2026: the snow cannons wait for the season.',
     },
     life: {
       kicker: 'Everyday life in Lapland',
@@ -476,15 +480,13 @@ export const HOME: Record<HomeLang, HousingHomeCopy> = {
       ],
     },
     holiday: {
-      kicker: 'Coming on holiday?',
-      h2: 'Hotels, cabins and igloos.',
-      lead: 'Hotels, cabins and glass igloos are on our sister site laplandstays.com. Weekly and monthly stays and trip timing are still here.',
-      links: [
-        { label: 'laplandstays.com', href: 'https://laplandstays.com/', external: true },
-        { label: 'Glass igloos', href: 'https://laplandstays.com/property-types/', external: true },
-        { label: 'Cabins', href: 'https://laplandstays.com/cabins/', external: true },
-        { label: 'Long stays', href: '/long-stays' },
-        { label: 'When to go', href: '/when-to-go' },
+      h2: 'Coming on holiday?',
+      lead: 'If you are only visiting, choose a glass igloo, a log cabin or a hotel.',
+      cta: { label: 'Browse stays', href: 'https://laplandstays.com/' },
+      cards: [
+        { title: 'Glass igloos', link: 'See igloos', href: 'https://laplandstays.com/glass-igloos/', image: IMG.iglut, alt: 'Lit glass igloos in a snowy forest at Kakslauttanen' },
+        { title: 'Log cabins', link: 'See cabins', href: 'https://laplandstays.com/cabins/', image: IMG.mokki, alt: 'A log house and its outbuilding in the snow in Muonio at dusk, lamps lit' },
+        { title: 'Hotels', link: 'See hotels', href: 'https://laplandstays.com/property-types/#mountain-chalets', image: IMG.hotelli, alt: 'Hotel rooms built as separate houses in a snowy forest, seen from the air' },
       ],
     },
     authorNote:
@@ -615,7 +617,7 @@ export const HOME: Record<HomeLang, HousingHomeCopy> = {
       cta: 'Voir les offres',
       image: IMG.work,
       alt: 'Le loueur de skis et l’école de ski de la station d’Ylläs en été, les canons à neige rangés sous l’auvent',
-      caption: 'Ylläs en juillet 2026 : les canons à neige attendent la saison. Photo : LaplandVibes.',
+      caption: 'Ylläs en juillet 2026 : les canons à neige attendent la saison.',
     },
     life: {
       kicker: 'Le quotidien en Laponie',
@@ -688,15 +690,13 @@ export const HOME: Record<HomeLang, HousingHomeCopy> = {
       ],
     },
     holiday: {
-      kicker: 'Vous venez en vacances\u00a0?',
-      h2: 'Hôtels, chalets et igloos.',
-      lead: 'Les hôtels, les chalets et les igloos de verre sont sur notre site jumeau laplandstays.com. Les séjours à la semaine ou au mois et le calendrier du voyage restent ici.',
-      links: [
-        { label: 'laplandstays.com', href: 'https://laplandstays.com/fr/', external: true },
-        { label: 'Igloos de verre', href: 'https://laplandstays.com/fr/property-types/', external: true },
-        { label: 'Chalets', href: 'https://laplandstays.com/fr/cabins/', external: true },
-        { label: 'Séjours longue durée', href: '/long-stays' },
-        { label: 'Quand venir', href: '/when-to-go' },
+      h2: 'Vous venez en vacances\u00a0?',
+      lead: 'Si vous ne faites que passer, choisissez un igloo de verre, un chalet en rondins ou un hôtel.',
+      cta: { label: 'Voir les hébergements', href: 'https://laplandstays.com/fr/' },
+      cards: [
+        { title: 'Igloos de verre', link: 'Voir les igloos', href: 'https://laplandstays.com/fr/glass-igloos/', image: IMG.iglut, alt: 'Igloos de verre éclairés dans une forêt enneigée à Kakslauttanen' },
+        { title: 'Chalets en rondins', link: 'Voir les chalets', href: 'https://laplandstays.com/fr/cabins/', image: IMG.mokki, alt: 'Une maison en rondins et sa dépendance dans la neige à Muonio, le soir, lampes allumées' },
+        { title: 'Hôtels', link: 'Voir les hôtels', href: 'https://laplandstays.com/fr/property-types/#mountain-chalets', image: IMG.hotelli, alt: 'Chambres d’hôtel en maisons séparées dans une forêt enneigée, vues du ciel' },
       ],
     },
     authorNote:
@@ -826,7 +826,7 @@ export const HOME: Record<HomeLang, HousingHomeCopy> = {
       cta: 'Bekijk de vacatures',
       image: IMG.work,
       alt: 'De skiverhuur en skischool van skigebied Ylläs in de zomer, sneeuwkanonnen opgeslagen onder het afdak',
-      caption: 'Ylläs in juli 2026: de sneeuwkanonnen wachten op het seizoen. Foto: LaplandVibes.',
+      caption: 'Ylläs in juli 2026: de sneeuwkanonnen wachten op het seizoen.',
     },
     life: {
       kicker: 'Het dagelijks leven in Lapland',
@@ -899,15 +899,13 @@ export const HOME: Record<HomeLang, HousingHomeCopy> = {
       ],
     },
     holiday: {
-      kicker: 'Komt u op vakantie?',
-      h2: 'Hotels, huisjes en iglo’s.',
-      lead: 'Hotels, huisjes en glazen iglo’s staan op onze zustersite laplandstays.com. Verblijven van een week of een maand en de timing van uw reis blijven hier.',
-      links: [
-        { label: 'laplandstays.com', href: 'https://laplandstays.com/nl/', external: true },
-        { label: 'Glazen iglo’s', href: 'https://laplandstays.com/nl/property-types/', external: true },
-        { label: 'Huisjes', href: 'https://laplandstays.com/nl/cabins/', external: true },
-        { label: 'Lange verblijven', href: '/long-stays' },
-        { label: 'De beste reistijd', href: '/when-to-go' },
+      h2: 'Komt u op vakantie?',
+      lead: 'Komt u alleen op bezoek, kies dan een glazen iglo, een blokhut of een hotel.',
+      cta: { label: 'Bekijk accommodaties', href: 'https://laplandstays.com/nl/' },
+      cards: [
+        { title: 'Glazen iglo’s', link: 'Bekijk de iglo’s', href: 'https://laplandstays.com/nl/glass-igloos/', image: IMG.iglut, alt: 'Verlichte glazen iglo’s in een besneeuwd bos bij Kakslauttanen' },
+        { title: 'Blokhutten', link: 'Bekijk de blokhutten', href: 'https://laplandstays.com/nl/cabins/', image: IMG.mokki, alt: 'Een houten huis en bijgebouw in de sneeuw in Muonio in de avond, de lampen branden' },
+        { title: 'Hotels', link: 'Bekijk de hotels', href: 'https://laplandstays.com/nl/property-types/#mountain-chalets', image: IMG.hotelli, alt: 'Hotelkamers als losse huisjes in een besneeuwd bos, vanuit de lucht' },
       ],
     },
     authorNote:

@@ -54,7 +54,7 @@ const copy: HousingPageCopy = {
       image: {
         src: '/images/housing-kittila-airport.webp',
         alt: 'Das Terminal des Flughafens Kittilä an einem Sommertag',
-        caption: 'Flughafen Kittilä, Juli 2026. Levi und Ylläs werden von Kittilä aus angeflogen, Rovaniemi hat einen eigenen Flughafen und Saariselkä wird über Ivalo angeflogen. Foto: LaplandVibes.',
+        caption: 'Flughafen Kittilä, Juli 2026. Levi und Ylläs werden von Kittilä aus angeflogen, Rovaniemi hat einen eigenen Flughafen und Saariselkä wird über Ivalo angeflogen.',
         ratio: '16/9',
       },
     },

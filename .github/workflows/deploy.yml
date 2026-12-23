@@ -30,7 +30,10 @@ jobs:
 
       - run: npm ci
 
+      # Vain esikatselussa: POP Vakuutuksen mainoksen paikka näkyviin.
       - run: npm run build
+        env:
+          VITE_POP_VAKUUTUS: "1"
 
       # ─── LV-PORTIT-CI (13.11.2026) ──────────────────────────────────────────────────────
       # lv-opsin dist-portit ennen julkaisua, sama ajuri ja samat portit kuin deploy-safe.sh:ssa

@@ -118,7 +118,7 @@ const copy: HousingPageCopy = {
         src: '/images/housing-jouninkauppa.webp',
         alt: '여름 애캐슬롬폴로의 K-Market Jounin Kauppa 매장 전면',
         caption:
-          'K-Market Jounin Kauppa, 애캐슬롬폴로, 2026년 7월. 주인들이 직원을 위해 연립주택 세 동을 짓고 있습니다(Kesko, 2026년 6월 17일). 사진: LaplandVibes.',
+          'K-Market Jounin Kauppa, 애캐슬롬폴로, 2026년 7월. 주인들이 직원을 위해 연립주택 세 동을 짓고 있습니다(Kesko, 2026년 6월 17일).',
         ratio: '4/3',
       },
     },

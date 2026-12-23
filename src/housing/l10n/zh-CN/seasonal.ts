@@ -118,7 +118,7 @@ const copy: HousingPageCopy = {
         src: '/images/housing-jouninkauppa.webp',
         alt: '夏季阿卡斯隆波洛 K-Market Jounin Kauppa 商店的门面',
         caption:
-          'K-Market Jounin Kauppa，阿卡斯隆波洛，2026年7月。店主正在为员工建造三栋联排住宅（Kesko，2026年6月17日）。摄影：LaplandVibes。',
+          'K-Market Jounin Kauppa，阿卡斯隆波洛，2026年7月。店主正在为员工建造三栋联排住宅（Kesko，2026年6月17日）。',
         ratio: '4/3',
       },
     },

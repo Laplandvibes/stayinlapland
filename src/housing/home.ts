@@ -162,7 +162,7 @@ export const HOME: Record<HomeLang, HousingHomeCopy> = {
           alt: 'Taloja osin jäätyneen Juutuanjoen rannalla Inarin kylässä maaliskuussa',
         },
       ],
-      more: 'Kemijärvi, Sodankylä ja muut kunnat',
+      more: 'Kaikki 21 Lapin kuntaa',
     },
     paths: {
       kicker: 'Tilanteesi mukaan',
@@ -361,7 +361,7 @@ export const HOME: Record<HomeLang, HousingHomeCopy> = {
           alt: 'Houses by the partly frozen Juutuanjoki river in Inari village in March',
         },
       ],
-      more: 'Kemijärvi, Sodankylä and the other municipalities',
+      more: 'All 21 municipalities in Lapland',
     },
     paths: {
       kicker: 'By situation',

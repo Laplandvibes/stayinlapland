@@ -21,7 +21,7 @@ export const korttikuva = (kuva: string) => ({ src: kuva, srcSet: `${pienempi(ku
 export const sidoLuvut = (t: string): string => t
   .replace(/(\d) (?=\d{3}(?!\d))/g, '$1\u00a0')
   .replace(/(\d{3}) (?=\d{4}(?!\d))/g, '$1\u00a0')
-  .replace(/(\d)–(?=\d)/g, '$1–\u2060')
+  .replace(/(\d\.?)–(?=\d)/g, '$1–\u2060')
   .replace(/(\p{L}(?:tie|katu|raitti)) (\d+)(?: ([A-Z])(?!\p{L}))?/gu, (_, tie: string, nro: string, rappu?: string) => `${tie}\u00a0${nro}${rappu ? `\u00a0${rappu}` : ''}`)
   .replace(/(\d) (?=(?:€|Std|Min|km|cm|mm|min|h|m²|%|§|°C|kWh)(?![\p{L}\d])|l\/)/gu, '$1\u00a0');
 

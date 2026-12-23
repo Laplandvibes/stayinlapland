@@ -80,7 +80,7 @@ export interface KuntaTekstit {
 export const KUNTA_TEKSTIT: Record<Lang, KuntaTekstit> = {
   fi: {
     asukasta: 'asukasta', vuokra: '€/m² keskivuokra valtion tukemissa asunnoissa', vuokraVapaa: '€/m² keskivuokra yksityisillä',
-    tyhjat: (h) => `tyhjää vuokra-asuntoa, hakijoita ${h}`, tyottomat: 'työttömiä työvoimasta',
+    tyhjat: (h) => `tyhjää vuokra-\u2060asuntoa, hakijoita ${h}`, tyottomat: 'työttömiä työvoimasta',
     ajat: 'Väkiluku 31.12.2025, vuokra 2026, tyhjät asunnot ja hakijat huhtikuu 2026, työttömyys 2024.',
     ajatSuppea: 'Väkiluku 31.12.2025, vuokra marraskuu 2026, työttömyys 2024.',
     listaAjat: 'Väkiluku 31.12.2025. Hakijat ja tyhjät asunnot koskevat valtion tukemia vuokra-asuntoja huhtikuussa 2026 (Varke).',

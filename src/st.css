@@ -639,6 +639,8 @@ html:is(:lang(ja), :lang(zh)) .st-tyo-teksti .ev-h2 { word-break: keep-all; }
 .st-tuoterivi:has(> *) { padding-top: calc(var(--ev-vali) / 2); }
 
 /* ── Mainoskorttien pikkutekstit luettavaan kokoon ilman versaaleja (jaettu AdUnit kirjoittaa koot suoraan elementteihin) ── */
+/* Mainoksen aihe on tekstinä, ei kuvaketta laatikossa otsikon vieressä. */
+.st-ads span.h-11.w-11.rounded-xl { display: none; }
 .st-ads :is(p, span)[style*="font-size: 10"], .st-ads :is(p, span)[style*="font-size: 11"], .st-ads :is(p, span)[style*="font-size: 12"],
 .st-ads :is(p, span, li).text-\[10px\], .st-ads :is(p, span, li).text-\[11px\], .st-ads :is(p, span, li).text-\[12px\], .st-ads :is(p, span, li).text-xs { font-size: 14px !important; letter-spacing: 0 !important; text-transform: none !important; }
 

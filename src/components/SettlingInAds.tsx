@@ -13,7 +13,7 @@
  * fi/en vuokralaisen tilanteeksi (kaupunkien vuokra-asunnoissa lämmitys on yleensä kaukolämpöä).
  * Linkit Workerin kautta, rel ilman noreferreriä.
  */
-import { ArrowRight, Zap, Wifi, BadgeCheck, FileSignature, Globe2, Languages, Smartphone, PlaneLanding, QrCode } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { useLang, type Lang } from "../i18n/useLang";
 import airaloSpec from "../shared/ads/advertisers/airalo";
 import { use, type ReactNode } from "react";
@@ -89,7 +89,6 @@ function pick(
 }
 
 interface TrustPoint {
-  icon: typeof Zap;
   label: string;
 }
 
@@ -100,14 +99,13 @@ interface PartnerAdProps {
   href: string;
   /** Placement tag for the analytics event, snake_case. */
   sid: string;
-  /** Brand accent hex used for the top rule, icon badge + trust icons. */
+  /** Brand accent hex used for the top rule and the ad label. */
   accent: string;
   /** Deeper brand shade for the CTA pill + eyebrow text (AA on white). */
   ctaColor: string;
   /** Real logo in /public/images/partners. */
   logoSrc: string;
   logoAlt: string;
-  IconBadge: typeof Zap;
   /** Localised "Ad" label for the partner badge. */
   adLabel: string;
   eyebrow: string;
@@ -137,7 +135,6 @@ function PartnerAd({
   ctaColor,
   logoSrc,
   logoAlt,
-  IconBadge,
   adLabel,
   eyebrow,
   headline,
@@ -148,31 +145,24 @@ function PartnerAd({
   layout = "stack",
   extra,
 }: PartnerAdProps) {
+  /* Merkintä ja aihe ovat tekstinä, ei kuvakkeita värillisissä laatikoissa. */
   const badge = (
-    <div className="flex items-center gap-3">
-      <div
-        className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border"
-        style={{ backgroundColor: `${accent}1a`, borderColor: `${accent}40` }}
+    <div className="flex flex-col gap-1.5">
+      {/* 🔴 Mainosmerkinnän VÄRIÄ ei saa sitoa kumppanin brändiväriin.
+          Mitattu 2026-08-17: ctaColor omalla 10 %:n sävyllään (accent1a)
+          antaa 3,62:1, kun 10 px normaaliteksti vaatii 4,5:1 — ja tämä
+          on lakisääteinen tunniste, jonka on oltava selvästi erottuva,
+          ei pelkästään kaunis. Tausta jää brändisävyyn, joten lätkä näyttää
+          yhä kumppanin väriseltä. */}
+      <span
+        className="inline-flex w-fit items-center rounded-full px-2.5 py-0.5 text-[14px] font-semibold text-slate-800"
+        style={{ backgroundColor: `${accent}1a` }}
       >
-        <IconBadge className="h-5 w-5" style={{ color: ctaColor }} aria-hidden="true" />
-      </div>
-      <div className="flex flex-col gap-1">
-        {/* 🔴 Mainosmerkinnän VÄRIÄ ei saa sitoa kumppanin brändiväriin.
-            Mitattu 2026-08-17: ctaColor omalla 10 %:n sävyllään (accent1a)
-            antaa 3,62:1, kun 10 px normaaliteksti vaatii 4,5:1 — ja tämä
-            on lakisääteinen tunniste, jonka on oltava selvästi erottuva,
-            ei pelkästään kaunis. Tausta jää brändisävyyn, joten lätkä näyttää
-            yhä kumppanin väriseltä. */}
-        <span
-          className="inline-flex w-fit items-center rounded-full px-2.5 py-0.5 text-[13px] font-semibold text-slate-800"
-          style={{ backgroundColor: `${accent}1a` }}
-        >
-          {adLabel}
-        </span>
-        <p className="text-[15px] font-bold leading-snug" style={{ color: ctaColor }}>
-          {eyebrow}
-        </p>
-      </div>
+        {adLabel}
+      </span>
+      <p className="text-[16px] font-bold leading-snug" style={{ color: ctaColor }}>
+        {eyebrow}
+      </p>
     </div>
   );
   /* Real advertiser logo (official Adtraction media). */
@@ -180,13 +170,8 @@ function PartnerAd({
     <img src={logoSrc} alt={logoAlt} width={120} height={40} loading="lazy" decoding="async" className="h-8 w-auto shrink-0" />
   );
   const trustList = (
-    <ul className="mt-5 flex flex-wrap gap-x-5 gap-y-2.5">
-      {trust.map((t) => (
-        <li key={t.label} className="flex items-center gap-2 text-[15.5px] text-slate-900">
-          <t.icon className="h-4 w-4 shrink-0" style={{ color: ctaColor }} aria-hidden="true" />
-          <span>{t.label}</span>
-        </li>
-      ))}
+    <ul className="mt-5 divide-y divide-[#DBE6F2] border-y border-[#DBE6F2] text-[16px] leading-snug text-slate-900">
+      {trust.map((t) => <li key={t.label} className="py-2.5">{t.label}</li>)}
     </ul>
   );
   const ctaLink = (
@@ -204,19 +189,11 @@ function PartnerAd({
   /* 🔴 slate-400 valkoisella = 2,49:1 (mitattu 2026-08-17), kun 11 px vaatii 4,5:1.
      "Kumppani: X" kertoo kenen mainos tämä on, eli se on osa merkintää. slate-600 = 7,0:1. */
   const powered = <span className="text-[14px] text-slate-600">{poweredBy}</span>;
-  const wash = (
-    <div
-      aria-hidden="true"
-      className="pointer-events-none absolute -top-24 -right-24 h-72 w-72 rounded-full"
-      style={{ background: `radial-gradient(closest-side, ${accent}1f, transparent)` }}
-    />
-  );
   const shell = "relative overflow-hidden rounded-[20px] border border-[#B4C7DD] bg-white text-slate-900 shadow-[var(--ev-varjo)]";
 
   if (layout === "row") {
     return (
       <article className={shell} style={{ borderTop: `3px solid ${accent}` }} aria-label={headline}>
-        {wash}
         <div className="relative grid gap-6 p-5 sm:p-7 md:grid-cols-[minmax(0,1fr)_auto] md:gap-10">
           <div className="min-w-0">
             <div className="mb-4">{badge}</div>
@@ -241,7 +218,6 @@ function PartnerAd({
 
   return (
     <article className={`${shell} flex h-full flex-col`} style={{ borderTop: `3px solid ${accent}` }} aria-label={headline}>
-      {wash}
       <div className="relative flex h-full flex-col p-5 sm:p-6">
         <div className="mb-4 flex items-start justify-between gap-4">
           {badge}
@@ -274,7 +250,6 @@ function FortumAd({ sid = "stay_moving_electricity", lang: langProp, layout }: {
 
   const trust: TrustPoint[] = [
     {
-      icon: Zap,
       label: pick(
         lang,
         "Electricity to your new home",
@@ -292,7 +267,6 @@ function FortumAd({ sid = "stay_moving_electricity", lang: langProp, layout }: {
       ),
     },
     {
-      icon: BadgeCheck,
       label: pick(
         lang,
         "Nationwide Finnish supplier",
@@ -310,7 +284,6 @@ function FortumAd({ sid = "stay_moving_electricity", lang: langProp, layout }: {
       ),
     },
     {
-      icon: FileSignature,
       label: pick(
         lang,
         "Sign online before you arrive",
@@ -339,7 +312,6 @@ function FortumAd({ sid = "stay_moving_electricity", lang: langProp, layout }: {
       ctaColor="#2E9C3F"
       logoSrc="/images/partners/fortum.png"
       logoAlt="Fortum"
-      IconBadge={Zap}
       adLabel={pick(
         lang,
         "Ad",
@@ -446,7 +418,6 @@ function TeliaAd({ sid = "stay_moving_telecom", lang: langProp, layout }: { sid?
 
   const trust: TrustPoint[] = [
     {
-      icon: Wifi,
       label: pick(
         lang,
         "Mobile + home broadband",
@@ -464,7 +435,6 @@ function TeliaAd({ sid = "stay_moving_telecom", lang: langProp, layout }: { sid?
       ),
     },
     {
-      icon: Globe2,
       label: pick(
         lang,
         "Coverage across Lapland",
@@ -482,7 +452,6 @@ function TeliaAd({ sid = "stay_moving_telecom", lang: langProp, layout }: { sid?
       ),
     },
     {
-      icon: Languages,
       label: pick(
         lang,
         "Service in English",
@@ -511,7 +480,6 @@ function TeliaAd({ sid = "stay_moving_telecom", lang: langProp, layout }: { sid?
       ctaColor="#990AE3"
       logoSrc="/images/partners/telia.png"
       logoAlt="Telia"
-      IconBadge={Wifi}
       adLabel={pick(
         lang,
         "Ad",
@@ -560,7 +528,7 @@ function TeliaAd({ sid = "stay_moving_telecom", lang: langProp, layout }: { sid?
       sub={pick(
         lang,
         "A local number makes bank logins, Suomi.fi and your employer's messages far easier. Telia is one of Finland's three main networks, with mobile plans, home broadband and English-speaking customer service for newcomers.",
-        "Suomalainen numero helpottaa huomattavasti pankkitunnistautumista, Suomi.fi-asiointia ja työnantajan viestien vastaanottamista. Telia on yksi Suomen kolmesta valtakunnallisesta operaattorista: tarjolla on puhelinliittymiä, kotinettiä ja englanninkielistä asiakaspalvelua uusille tulijoille.",
+        "Suomalainen numero helpottaa huomattavasti pankkitunnistautumista, Suomi.fi-asiointia ja työnantajan viestien vastaanottamista. Telia on yksi Suomen kolmesta valtakunnallisesta operaattorista. Tarjolla on puhelinliittymiä, kotinettiä ja englanninkielistä asiakaspalvelua uusille tulijoille.",
         "Eine lokale Nummer erleichtert Bank-Logins, Suomi.fi und die Nachrichten Ihres Arbeitgebers erheblich. Telia ist eines der drei großen Netze Finnlands, mit Mobilfunktarifen, Heim-Internet und englischsprachigem Kundenservice für Neuankömmlinge.",
         "現地の番号があると、銀行ログインや Suomi.fi、雇用主からの連絡がぐっと楽になります。Telia はフィンランドの主要3ネットワークのひとつで、モバイルプランと自宅ネットを提供し、新規参入者向けに英語のサポートもあります。",
         "Un número local facilita mucho los accesos al banco, Suomi.fi y los mensajes de su empleador. Telia es una de las tres redes principales de Finlandia, con planes de móvil, internet en casa y atención al cliente en inglés para recién llegados.",
@@ -618,9 +586,9 @@ function TeliaAd({ sid = "stay_moving_telecom", lang: langProp, layout }: { sid?
  */
 function MoiAd({ sid = "stay_moving_moi", layout }: { sid?: string; layout?: "stack" | "row" }) {
   const trust: TrustPoint[] = [
-    { icon: FileSignature, label: "Ei määräaikaisia liittymiä" },
-    { icon: Globe2, label: "DNA:n verkko kaikissa Manner-Suomen kunnissa" },
-    { icon: QrCode, label: "eSIM ja Mun Moi -sovellus" },
+    { label: "Ei määräaikaisia liittymiä" },
+    { label: "DNA:n verkko kaikissa Manner-Suomen kunnissa" },
+    { label: "eSIM ja Mun Moi -sovellus" },
   ];
   return (
     <PartnerAd
@@ -632,7 +600,6 @@ function MoiAd({ sid = "stay_moving_moi", layout }: { sid?: string; layout?: "st
       ctaColor="#D4001A"
       logoSrc="/images/partners/moi.png"
       logoAlt="Moi"
-      IconBadge={Smartphone}
       adLabel="Mainos"
       eyebrow="Puhelinliittymä"
       headline="Liittymä ilman määräaikaa"
@@ -657,7 +624,6 @@ function AiraloAd({ sid = "stay_moving_esim", lang: langProp, layout }: { sid?: 
 
   const trust: TrustPoint[] = [
     {
-      icon: PlaneLanding,
       label: pick(
         lang,
         "Data the minute you land",
@@ -675,7 +641,6 @@ function AiraloAd({ sid = "stay_moving_esim", lang: langProp, layout }: { sid?: 
       ),
     },
     {
-      icon: QrCode,
       label: pick(
         lang,
         "Install before you fly, no shop",
@@ -693,7 +658,6 @@ function AiraloAd({ sid = "stay_moving_esim", lang: langProp, layout }: { sid?: 
       ),
     },
     {
-      icon: Smartphone,
       label: pick(
         lang,
         "Keep your home number active",
@@ -722,7 +686,6 @@ function AiraloAd({ sid = "stay_moving_esim", lang: langProp, layout }: { sid?: 
       ctaColor="#E2483B"
       logoSrc="/images/partners/airalo.png"
       logoAlt="Airalo"
-      IconBadge={Smartphone}
       adLabel={pick(
         lang,
         "Ad",

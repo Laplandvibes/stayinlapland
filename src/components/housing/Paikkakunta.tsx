@@ -1,4 +1,3 @@
-import { BriefcaseBusiness, Bus, GraduationCap, HeartPulse } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { Nuoli, OsionOtsikko, Pari } from '../osat/osat';
 import { sido, useKieliHtml, valinnat } from '../osat/apu';
@@ -97,14 +96,11 @@ export function Kanavat({ s, page }: { s: Section; page: string }) {
   );
 }
 
-const KUVAKE = { tyo: BriefcaseBusiness, koulut: GraduationCap, terveys: HeartPulse, liikenne: Bus } as const;
-
 function ArjenKortti({ k, page }: { k: ArkiKortti; page: string }) {
   const html = useKieliHtml();
-  const Kuvake = KUVAKE[k.id];
   return (
     <div className="st-arki-kortti">
-      <h3><Kuvake aria-hidden="true" strokeWidth={2.1} />{k.otsikko}</h3>
+      <h3>{k.otsikko}</h3>
       <dl>
         {k.rivit.map((r) => <div key={r.n}><dt>{r.n}</dt><dd dangerouslySetInnerHTML={html(r.t)} /></div>)}
       </dl>
@@ -113,7 +109,7 @@ function ArjenKortti({ k, page }: { k: ArkiKortti; page: string }) {
   );
 }
 
-/** Työ, koulut, terveys ja liikenne neljänä samankorkuisena korttina. */
+/** Työ, koulut, terveys ja liikenne neljänä samankorkuisena korttina. Otsikot ovat pelkkää tekstiä. */
 export function Arki({ a, page }: { a: TownArki; page: string }) {
   return (
     <section id={a.id} className="ev-osio st-osa">

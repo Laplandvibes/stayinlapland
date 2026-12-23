@@ -1,5 +1,5 @@
 import { useState, useEffect, useId, useRef, useCallback } from 'react';
-import type { CSSProperties } from 'react';
+import type { CSSProperties, ReactNode } from 'react';
 import { Link } from 'react-router-dom';
 import { X } from 'lucide-react';
 import { Erotinrivi } from './Erotin';
@@ -935,7 +935,7 @@ const socials: { label: string; href: string; palvelu: SomePalvelu }[] = [
 
 // ─── Alaosa (Vesa 18.12.2026, hyväksytty malli: "tykkään tosi paljon! footer on ihan best") ─────────
 // Lumihankireuna, sininen osa, viisi palstaa, yksi pinkki nappi ja kolme korttia hahmojen kuvilla. Puhelimella listat aukeavat
-// napauttamalla, mutta linkit ovat aina HTML:ssä. Sivuston juuressa pitää olla lv-footer-logo.svg, lv-footer-kaamos.webp,
+// napauttamalla, mutta linkit ovat aina HTML:ssä. Sivuston juuressa pitää olla lv-footer-iso.webp, lv-footer-kaamos.webp,
 // lv-footer-tuisku.webp ja lv-footer-utu.webp. Leveyden ja reunan saa asettaa sivustolla: --lvf-max ja --lvf-reuna.
 /** Hahmojen repliikit hengen mukaan käännettyinä. Nimet (Kaamos, Tuisku, Utu) ovat samat kaikilla kielillä. */
 export const HAHMOT: Record<string, { error: string; partner: string; press: string }> = {
@@ -972,7 +972,7 @@ const LVF_TYYLI = `
 .lvf-sini :is(a,button):focus-visible{outline:3px solid #fff;outline-offset:3px;border-radius:6px}
 .lvf-val :is(a,button):focus-visible{outline:3px solid #DB2777;outline-offset:3px;border-radius:6px}
 .lvf-yla{padding-top:14px;padding-bottom:20px}
-.lvf-logo{display:block;width:250px;max-width:100%;height:auto}
+.lvf-logo{display:block;width:300px;max-width:100%;height:auto}
 .lvf-esittely{margin-top:14px!important;max-width:34ch;font-size:17px;line-height:1.45;color:#E3ECF8;text-wrap:pretty}
 .lvf .lvf-app{display:inline-flex;align-items:center;justify-content:center;min-height:50px;margin-top:18px;padding:8px 24px;border-radius:999px;background:#DB2777;color:#fff;font-weight:700;transition:background .15s}
 .lvf .lvf-app:hover{background:#BE185D}
@@ -994,6 +994,7 @@ const LVF_TYYLI = `
 .lvf-palsta a{display:flex;align-items:center;min-height:44px;font-size:16px;line-height:1.35;color:#E3ECF8}
 .lvf-palsta a:hover{color:#fff;text-decoration:underline;text-underline-offset:4px}
 @media (max-width:767.98px){.lvf-palsta ul[data-auki=false]{display:none}}
+@media (max-width:767.98px){.lvf-merkki{display:grid;justify-items:center;text-align:center}.lvf-esittely{text-wrap:balance}.lvf-some{justify-content:center}}
 .lvf-val{background:#fff}
 .lvf-ala{padding-top:36px;padding-bottom:26px}
 .lvf-kortit{display:grid;gap:10px}
@@ -1003,6 +1004,15 @@ const LVF_TYYLI = `
 .lvf-kortti img{flex:none;width:62px;height:62px;border-radius:14px}
 .lvf-kortti b{display:block;font-size:18px;font-weight:800;line-height:1.35;color:#002F6C;text-decoration:underline;text-decoration-color:#DB2777;text-decoration-thickness:2px;text-underline-offset:4px}
 .lvf-kortti span span{display:block;margin-top:3px;font-size:16px;line-height:1.4;color:#334155;text-wrap:pretty}
+.lvf-krediitit{margin-top:16px;border-top:1px solid #D5E0EE}
+.lvf-krediitit summary{display:flex;align-items:center;gap:8px;min-height:48px;cursor:pointer;list-style:none;font-size:16px;font-weight:700;color:#002F6C}
+.lvf-krediitit summary::-webkit-details-marker{display:none}
+.lvf-krediitit summary svg{width:16px;height:16px;transition:transform .2s}
+.lvf-krediitit details[open] summary svg{transform:rotate(180deg)}
+.lvf-krediitit ul{display:grid;gap:4px 32px;padding:0 0 16px!important;font-size:14px;line-height:1.5;color:#334155}
+@media (min-width:768px){.lvf-krediitit ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.lvf-krediitit li{break-inside:avoid;overflow-wrap:anywhere}
+.lvf .lvf-krediitit a{color:#002F6C;text-decoration:underline;text-decoration-color:#9DB4D2;text-underline-offset:3px}
 .lvf-laki{display:grid;grid-template-columns:repeat(2,minmax(min-content,1fr));grid-template-rows:repeat(var(--lvf-rivit),44px);grid-auto-flow:column;gap:0 16px;margin-top:20px!important;padding:6px 0!important;border-block:1px solid #D5E0EE}
 .lvf-laki li{display:flex;min-width:0}
 .lvf .lvf-laki :is(a,button){display:flex;align-items:center;width:100%;min-height:44px;word-break:keep-all;font-size:16px;line-height:1.2;color:#002F6C}
@@ -1099,6 +1109,8 @@ interface SharedFooterProps {
    * so the label and the link target match.
    */
   websiteByHref?: string;
+  /** Sivun omat kuvien tekijätiedot alaosan sisällä avattavana rivinä (laplandactivities 20.12.2026, hubi 23.12.2026, sääntö 121). */
+  photoCredits?: ReactNode;
   /**
    * Optional i18n strings. If omitted, English defaults are used. Sites with
    * a t() context build this from useTranslation('common') and pass it in.
@@ -1301,7 +1313,7 @@ function policyNoticeText(lang: string): string | null {
   return tmpl.replace('{{date}}', date);
 }
 
-export default function SharedFooter({ pillarLinks = defaultPillarLinks, onPillarClick, editorialNote, extraLegalLinks = [], legalPaths, dict, websiteByHref = 'https://yrityspaketit.fi' }: SharedFooterProps) {
+export default function SharedFooter({ pillarLinks = defaultPillarLinks, onPillarClick, editorialNote, extraLegalLinks = [], legalPaths, dict, websiteByHref = 'https://yrityspaketit.fi', photoCredits }: SharedFooterProps) {
   const d = mergeDict(dict);
   // Palstat: verkoston sivustot ja sivuston omat oppaat (pillarLinks). Revontuliopas on Tekemistä-palstan kärjessä kuten mallissa,
   // muut oppaat omana ryhmänään palstojen alla, joten yksikään linkki ei jäänyt pois pinkkien nappien mukana (18.12.2026).
@@ -1571,7 +1583,7 @@ export default function SharedFooter({ pillarLinks = defaultPillarLinks, onPilla
         </svg>
         <div className="lvf-w lvf-yla">
           <div className="lvf-merkki">
-            <img className="lvf-logo" src="/lv-footer-logo.svg" alt="#LaplandVibes" width={1179} height={142} loading="lazy" decoding="async" />
+            <img className="lvf-logo" src="/lv-footer-iso.webp" alt="#LaplandVibes" width={900} height={120} loading="lazy" decoding="async" />
             <p className="lvf-esittely">{d.tagline}</p>
             {/* App CTA: the network's only owned channel into the mobile app, and the footer's only pink button. */}
             <a className="lvf-app" href="https://app.laplandvibes.com" target="_blank" rel="noopener" data-umami-event="app_cta" data-umami-event-surface="footer">
@@ -1623,6 +1635,8 @@ export default function SharedFooter({ pillarLinks = defaultPillarLinks, onPilla
                 absoluuttinen, koska /press on vain hubissa; kielietuliite ja kauttaviiva mitattu kaikilla kielillä (25.9.). */}
             <a className="lvf-kortti" href={localeHref('https://laplandvibes.com/press/', localePrefix)}>{kortti('utu', d.press.title, repliikki.press)}</a>
           </div>
+
+          {photoCredits && <div className="lvf-krediitit">{photoCredits}</div>}
 
           <ul className="lvf-laki" style={{ '--lvf-rivit': Math.ceil(lakirivi.length / 2) } as CSSProperties}>
             {lakirivi.map((l) => (

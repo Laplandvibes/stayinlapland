@@ -168,13 +168,13 @@ const DEFS = {
     url: 'https://www.kemi.fi/asuminen-ja-ymparisto/asuminen/vuokra-asunnot/',
   },
   itatuuli: {
-    fi: 'Kiinteistö Oy Itätuuli: asuntohakemus (voimassa 4 kk) ja vuokraus 0 euron vakuudella (luettu 15.11.2026)',
-    en: 'Kiinteistö Oy Itätuuli: housing application (valid 4 months) and lets with a €0 deposit (read 15 Nov 2026)',
+    fi: 'Kiinteistö Oy Itätuuli: asuntohakemus (voimassa 4 kk) ja vuokraus 0 euron vakuudella (luettu 24.12.2026)',
+    en: 'Kiinteistö Oy Itätuuli: housing application (valid 4 months) and lets with a €0 deposit (read 24 Dec 2026)',
     url: 'https://kiinteistoitatuuli.fi/asuntohakemus/',
   },
   keminmaaVuokra: {
-    fi: 'Keminmaan Vuokra-asunnot Oy: Asunnonhaku (hakemus voimassa 3 kk, vakuus 1 kk:n vuokra) ja kohdesivut (luettu 15.11.2026)',
-    en: 'Keminmaan Vuokra-asunnot Oy: How to apply (application valid 3 months, deposit one month’s rent) and property pages (read 15 Nov 2026)',
+    fi: 'Keminmaan Vuokra-asunnot Oy: Asunnonhaku (hakemus voimassa 3 kk, vakuus 1 kk:n vuokra) ja kohdesivut (luettu 24.12.2026)',
+    en: 'Keminmaan Vuokra-asunnot Oy: How to apply (application valid 3 months, deposit one month’s rent) and property pages (read 24 Dec 2026)',
     url: 'https://www.keminmaanvuokra-asunnot.fi/asunnonhaku.html',
   },
   keminmaa: {
@@ -245,8 +245,8 @@ const DEFS = {
     url: 'https://www.openstreetmap.org/',
   },
   asentopuulaaki: {
-    fi: 'Asentopuulaaki Oy: Asunnot, kohdelista ja huoneistojen vuokrat (luettu 15.11.2026)',
-    en: 'Asentopuulaaki Oy: Properties, with the rent of every flat (read 15 Nov 2026)',
+    fi: 'Asentopuulaaki Oy: Asunnot, kohdelista ja huoneistojen vuokrat (luettu 24.12.2026)',
+    en: 'Asentopuulaaki Oy: Properties, with the rent of every flat (read 24 Dec 2026)',
     url: 'https://www.asentopuulaaki.fi/asunnot/',
   },
   asentopuulaakiHaku: {
@@ -255,8 +255,8 @@ const DEFS = {
     url: 'https://www.asentopuulaaki.fi/asunnon-hakeminen/',
   },
   asentopuulaakiVapaat: {
-    fi: 'Asentopuulaaki Oy: Asuntohaku, vapaat ja vapautuvat asunnot (luettu 15.11.2026)',
-    en: 'Asentopuulaaki Oy: Flat search, free and soon-free flats (read 15 Nov 2026)',
+    fi: 'Asentopuulaaki Oy: Asuntohaku, vapaat ja vapautuvat asunnot (luettu 24.12.2026)',
+    en: 'Asentopuulaaki Oy: Flat search, free and soon-free flats (read 24 Dec 2026)',
     url: 'https://www.asentopuulaaki.fi/asuntohaku/',
   },
   asentopuulaakiMuutto: {

@@ -26,7 +26,8 @@ const copy: HousingPageCopy = {
       'Una guarnición, una mina y una comunidad científica en un solo municipio, donde la larga escasez de vivienda del pueblo principal se ha aliviado con los edificios nuevos. Dónde solicitar y cuánto cuesta.',
   },
   authorNote:
-    'Población de Statistics Finland; número de viviendas de la página del municipio; alquileres, condiciones y apartamentos libres de las páginas de Asentopuulaaki Oy; empleos del Ejército finlandés, Yle y las empresas. Comprobado el 15 de noviembre de 2026.',
+    'Población de Statistics Finland; número de viviendas de la página del municipio; alquileres, condiciones y apartamentos libres de las páginas de Asentopuulaaki Oy; empleos del Ejército finlandés, Yle y las empresas. Comprobado el 24 de diciembre de 2026.',
+  checked: 'Comprobado el 24 de diciembre de 2026',
   intro: [
     'Sodankylä tenía 8095 habitantes a finales de 2025 (Statistics Finland). El municipio posee unas 720 viviendas de alquiler, que gestiona su filial Asentopuulaaki Oy (sodankyla.fi). Casi todos los apartamentos de la lista de la empresa están en el pueblo principal; el resto, en Aska, Orajärvi, Riipi, Torvinen y Vaalajärvi.',
     'Según el municipio, la escasez de vivienda que arrastró Sodankylä durante años se ha aliviado: en el verano de 2025 se terminó Käpyriihi, con 36 viviendas nuevas, junto al río Jeesiöjoki (Municipio de Sodankylä, 2 de julio de 2025). El buscador de apartamentos de la empresa muestra los apartamentos libres o que van a quedar libres en cada momento, con su alquiler y la fecha en que quedan libres (Asentopuulaaki).',
@@ -89,7 +90,7 @@ const copy: HousingPageCopy = {
       h2: 'Hasta 5800 € para los recién graduados.',
       paras: [
         'Sodankylä, Inari y Utsjoki compensan los préstamos de estudios de los recién graduados que se mudan allí y trabajan al menos el 50 por ciento de la jornada completa o como autónomos. La compensación es de 5800 € como máximo, pagada con carácter retroactivo durante un máximo de tres años en periodos de 12 meses (Municipio de Sodankylä).',
-        'Cubre los préstamos de estudios de una titulación de formación profesional de grado medio o de un título de una universidad de ciencias aplicadas o de una universidad, y es necesario haberse graduado en los dos años anteriores. Las solicitudes se tramitan por primera vez en enero de 2027 y, según Yle, el formulario de solicitud se abre el 1 de diciembre de 2026 (Yle, 1 de septiembre de 2026).',
+        'Cubre los préstamos de estudios de una titulación de formación profesional de grado medio o de un título de una universidad de ciencias aplicadas o de una universidad, y es necesario haberse graduado en los dos años anteriores. El formulario de solicitud está en la web del municipio, y las solicitudes se tramitan por primera vez en enero de 2027 (Municipio de Sodankylä).',
       ],
     },
     {

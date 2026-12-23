@@ -21,10 +21,11 @@ const copy: HousingPageCopy = {
       '海岸边的双子城，市政住房公司握有数百套住房，申请在线提交。从哪里入手，租金是多少。',
   },
   authorNote:
-    '住房公司的房屋数量来自凯米、托尔尼奥和凯米恩玛各市镇自己的页面，申请条件来自各公司自己的页面，每平方米租金来自芬兰统计局（拉普兰地区，2026年第3季度）。已于2026年11月15日核对。',
+    '住房公司的房屋数量来自凯米、托尔尼奥和凯米恩玛各市镇自己的页面，申请条件来自各公司自己的页面，每平方米租金来自芬兰统计局（拉普兰地区，2026年第3季度）。已于2026年12月24日核对。',
+  checked: '已于2026年12月24日核对',
   intro: [
     '凯米有19,339位居民，托尔尼奥有20,823位，凯米恩玛有7,576位（芬兰统计局，2025年12月31日）。这三个市镇彼此相邻，所以住的地方和工作的地方可能不在同一个市镇。',
-    '市政住房公司是首选的去处：凯米的市政住房由 Kiinteistö Oy Itätuuli 经营（kemi.fi），它是该市最大的出租住房提供者，房源都在距市中心五公里以内（itatuuli.fi）。Keminmaan Vuokra-asunnot Oy 有18处房产、300多套住房（keminmaa.fi）。两家公司各有自己的在线申请。托尔尼奥的市属住房由 Tornion Krunni Oy 管理，其中包括 Tornion Vuokra-asunnot Oy（tornio.fi）。',
+    '市政住房公司是首选的去处：凯米的市政住房由 Kiinteistö Oy Itätuuli 经营（kemi.fi），它是该市最大的出租住房提供者，房源都在距市中心五公里以内（kiinteistoitatuuli.fi）。Keminmaan Vuokra-asunnot Oy 有18处房产、约300套住房（keminmaa.fi）。两家公司各有自己的在线申请。托尔尼奥的市属住房由 Tornion Krunni Oy 管理，其中包括 Tornion Vuokra-asunnot Oy（tornio.fi）。',
     '芬兰统计局当前的租金表没有单独列出凯米或托尔尼奥，所以下面显示的是拉普兰地区的数字。罗瓦涅米的数字见它自己的页面。',
   ],
   sections: [
@@ -79,7 +80,7 @@ const copy: HousingPageCopy = {
         },
         {
           title: 'Keminmaan Vuokra-asunnot Oy',
-          body: '市镇所有的住房公司：18处房产、300多套住房，房租已含水费和取暖费。它自己的在线申请有效期为三个月，押金为一个月租金。',
+          body: '市镇所有的住房公司：18处房产、约300套住房，房租已含水费和取暖费。它自己的在线申请有效期为三个月，押金为一个月租金。',
           href: 'https://www.keminmaanvuokra-asunnot.fi/asunnonhaku.html',
           linkLabel: 'Keminmaan Vuokra-asunnot：申请方式',
           event: 'keminmaa',
@@ -113,7 +114,7 @@ const copy: HousingPageCopy = {
   faqs: [
     {
       q: '怎样申请凯米的市政住房？',
-      a: '通过 Kiinteistö Oy Itätuuli 自己的在线申请，有效期为四个月。Itätuuli 是凯米最大的出租住房提供者，房源都在距市中心五公里以内，全部房源都不收押金（itatuuli.fi）。Keminmaan Vuokra-asunnot Oy 有自己的申请系统。',
+      a: '通过 Kiinteistö Oy Itätuuli 自己的在线申请，有效期为四个月。Itätuuli 是凯米最大的出租住房提供者，房源都在距市中心五公里以内，全部房源都不收押金（kiinteistoitatuuli.fi）。Keminmaan Vuokra-asunnot Oy 有自己的申请系统。',
     },
     {
       q: '凯米和托尔尼奥的房租是多少？',

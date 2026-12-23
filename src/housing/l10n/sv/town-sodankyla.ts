@@ -26,7 +26,8 @@ const copy: HousingPageCopy = {
       'En garnison, en gruva och ett forskarsamhälle i en och samma kommun, där centralortens långa bostadsbrist har lättat i takt med att nya hus byggts. Var du ansöker och vad det kostar.',
   },
   authorNote:
-    'Folkmängd från Statistikcentralen, antalet bostäder från kommunens sida, hyror, villkor och lediga bostäder från Asentopuulaaki Oy:s egna sidor, jobb från Armén, Yle och företagen. Kontrollerat den 15 november 2026.',
+    'Folkmängd från Statistikcentralen, antalet bostäder från kommunens sida, hyror, villkor och lediga bostäder från Asentopuulaaki Oy:s egna sidor, jobb från Armén, Yle och företagen. Kontrollerat den 24 december 2026.',
+  checked: 'Kontrollerat 24 december 2026',
   intro: [
     'Sodankylä hade 8 095 invånare i slutet av 2025 (Statistikcentralen). Kommunen äger omkring 720 hyresbostäder, som hyrs ut av dotterbolaget Asentopuulaaki Oy (sodankyla.fi). Nästan varje bostad på bolagets lista ligger i centralorten; resten finns i Aska, Orajärvi, Riipi, Torvinen och Vaalajärvi.',
     'Enligt kommunen har den bostadsbrist som i åratal plågat Sodankylä lättat: sommaren 2025 blev Käpyriihi med 36 nya bostäder klart vid Jeesiöjoki (Sodankylä kommun, 2 juli 2025). Bolagets bostadssökning listar de bostäder som är lediga eller snart blir lediga, med hyra och det datum då de blir lediga (Asentopuulaaki).',
@@ -89,7 +90,7 @@ const copy: HousingPageCopy = {
       h2: 'Upp till 5 800 € för nyutexaminerade.',
       paras: [
         'Sodankylä, Inari och Utsjoki kompenserar studielånen för nyutexaminerade som flyttar dit och arbetar minst 50 procent av heltid eller som företagare. Kompensationen är högst 5 800 € och betalas retroaktivt under högst tre år i perioder om 12 månader (Sodankylä kommun).',
-        'Den gäller studielån för en yrkesinriktad examen på andra stadiet eller en yrkeshögskole- eller universitetsexamen, och du måste ha tagit examen under de senaste två åren. Ansökningarna behandlas första gången i januari 2027, och enligt Yle öppnas ansökningsblanketten den 1 december 2026 (Yle, 1 september 2026).',
+        'Den gäller studielån för en yrkesinriktad examen på andra stadiet eller en yrkeshögskole- eller universitetsexamen, och du måste ha tagit examen under de senaste två åren. Ansökningsblanketten finns på kommunens webbplats, och ansökningarna behandlas första gången i januari 2027 (Sodankylä kommun).',
       ],
     },
     {

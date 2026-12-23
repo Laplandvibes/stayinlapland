@@ -26,7 +26,8 @@ const copy: HousingPageCopy = {
       'Una guarnigione, una miniera e una comunità scientifica in un solo comune, dove la lunga carenza di alloggi del villaggio principale si è attenuata con la costruzione di nuovi edifici. Dove fare domanda e quanto costa.',
   },
   authorNote:
-    'Popolazione da Statistics Finland, numero di appartamenti dalla pagina del comune, affitti, condizioni e appartamenti liberi dalle pagine di Asentopuulaaki Oy, lavori dall’Esercito finlandese, da Yle e dalle aziende. Verificato il 15 novembre 2026.',
+    'Popolazione da Statistics Finland, numero di appartamenti dalla pagina del comune, affitti, condizioni e appartamenti liberi dalle pagine di Asentopuulaaki Oy, lavori dall’Esercito finlandese, da Yle e dalle aziende. Verificato il 24 dicembre 2026.',
+  checked: 'Verificato il 24 dicembre 2026',
   intro: [
     'Sodankylä aveva 8.095 abitanti alla fine del 2025 (Statistics Finland). Il comune possiede circa 720 appartamenti in affitto, affittati dalla sua controllata Asentopuulaaki Oy (sodankyla.fi). Quasi tutti gli appartamenti dell’elenco della società sono nel villaggio principale; gli altri sono ad Aska, Orajärvi, Riipi, Torvinen e Vaalajärvi.',
     'Secondo il comune, la carenza di alloggi che per anni ha afflitto Sodankylä si è attenuata: nell’estate 2025 è stato completato Käpyriihi, con 36 nuovi appartamenti, lungo il fiume Jeesiöjoki (Comune di Sodankylä, 2 luglio 2025). La ricerca appartamenti della società elenca di volta in volta gli appartamenti liberi o che si stanno liberando, con il loro affitto e la data in cui si liberano (Asentopuulaaki).',
@@ -89,7 +90,7 @@ const copy: HousingPageCopy = {
       h2: 'Fino a 5.800 € per neodiplomati e neolaureati.',
       paras: [
         'Sodankylä, Inari e Utsjoki compensano i prestiti per studenti dei neodiplomati e neolaureati che si trasferiscono lì e lavorano almeno al 50 percento del tempo pieno o come imprenditori. La compensazione è al massimo di 5.800 €, versata retroattivamente nell’arco di al massimo tre anni, per periodi di 12 mesi (Comune di Sodankylä).',
-        'Copre i prestiti per studenti di una qualifica professionale secondaria superiore o di una laurea di un’università di scienze applicate o di un’università, e ci si deve essere diplomati o laureati negli ultimi due anni. Le domande vengono trattate per la prima volta a gennaio 2027, e secondo Yle il modulo di domanda apre il 1° dicembre 2026 (Yle, 1 settembre 2026).',
+        'Copre i prestiti per studenti di una qualifica professionale secondaria superiore o di una laurea di un’università di scienze applicate o di un’università, e ci si deve essere diplomati o laureati negli ultimi due anni. Il modulo di domanda è sul sito del comune, e le domande vengono trattate per la prima volta a gennaio 2027 (comune di Sodankylä).',
       ],
     },
     {

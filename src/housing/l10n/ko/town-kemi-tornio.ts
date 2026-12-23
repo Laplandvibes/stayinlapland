@@ -21,10 +21,11 @@ const copy: HousingPageCopy = {
       '지자체 주택회사가 수백 채를 보유하고 온라인으로 신청하는 해안의 쌍둥이 도시. 어디서 시작하는지, 월세는 얼마인지 안내합니다.',
   },
   authorNote:
-    '주택회사의 보유 주택 수는 케미, 토르니오, 케민마 지자체의 공식 페이지, 신청 조건은 각 회사의 공식 페이지, ㎡당 월세는 핀란드 통계청(라플란드 광역 지역 2026Q3)을 근거로 했습니다. 2026년 11월 15일에 확인했습니다.',
+    '주택회사의 보유 주택 수는 케미, 토르니오, 케민마 지자체의 공식 페이지, 신청 조건은 각 회사의 공식 페이지, ㎡당 월세는 핀란드 통계청(라플란드 광역 지역 2026Q3)을 근거로 했습니다. 2026년 12월 24일에 확인했습니다.',
+  checked: '2026년 12월 24일 확인',
   intro: [
     '케미의 주민은 19,339명, 토르니오는 20,823명, 케민마는 7,576명입니다(핀란드 통계청, 2025년 12월 31일). 세 지자체가 서로 맞닿아 있어, 집과 직장이 서로 다른 지자체에 있을 수 있습니다.',
-    '지자체 주택회사가 가장 먼저 찾아갈 곳입니다. 케미의 지자체 주택은 도시 최대 임대주택 사업자인 Kiinteistö Oy Itätuuli(kemi.fi)가 운영하며, 중심가에서 다섯 킬로미터 이내에 주택이 있습니다(itatuuli.fi). Keminmaan Vuokra-asunnot Oy는 18개 건물에 300채를 조금 넘게 보유합니다(keminmaa.fi). 회사마다 온라인 신청서가 따로 있습니다. 토르니오에서는 시 소유 주택을 Tornion Krunni Oy가 관리하며, 여기에 Tornion Vuokra-asunnot Oy가 포함됩니다(tornio.fi).',
+    '지자체 주택회사가 가장 먼저 찾아갈 곳입니다. 케미의 지자체 주택은 도시 최대 임대주택 사업자인 Kiinteistö Oy Itätuuli(kemi.fi)가 운영하며, 중심가에서 다섯 킬로미터 이내에 주택이 있습니다(kiinteistoitatuuli.fi). Keminmaan Vuokra-asunnot Oy는 18개 건물에 약 300채를 보유합니다(keminmaa.fi). 회사마다 온라인 신청서가 따로 있습니다. 토르니오에서는 시 소유 주택을 Tornion Krunni Oy가 관리하며, 여기에 Tornion Vuokra-asunnot Oy가 포함됩니다(tornio.fi).',
     '핀란드 통계청의 현재 임대료 표에는 케미나 토르니오의 별도 항목이 없으므로, 아래에는 라플란드 광역 수치를 보여 드립니다. 로바니에미의 수치는 해당 페이지에 있습니다.',
   ],
   sections: [
@@ -79,7 +80,7 @@ const copy: HousingPageCopy = {
         },
         {
           title: 'Keminmaan Vuokra-asunnot Oy(케민마)',
-          body: '지자체가 소유한 주택회사로, 18개 건물에 300채를 조금 넘게 보유하며 수도와 난방이 월세에 포함됩니다. 자체 온라인 신청서는 석 달간 유효하고 보증금은 월세 한 달 치입니다.',
+          body: '지자체가 소유한 주택회사로, 18개 건물에 약 300채를 보유하며 수도와 난방이 월세에 포함됩니다. 자체 온라인 신청서는 석 달간 유효하고 보증금은 월세 한 달 치입니다.',
           href: 'https://www.keminmaanvuokra-asunnot.fi/asunnonhaku.html',
           linkLabel: 'Keminmaan Vuokra-asunnot: 신청 방법',
           event: 'keminmaa',
@@ -113,7 +114,7 @@ const copy: HousingPageCopy = {
   faqs: [
     {
       q: '케미의 지자체 주택은 어떻게 신청합니까?',
-      a: 'Kiinteistö Oy Itätuuli의 자체 온라인 신청서로 신청하며, 넉 달간 유효합니다. Itätuuli는 케미 최대의 임대주택 사업자로 주택이 중심가에서 다섯 킬로미터 이내에 있으며, 모든 주택을 보증금 없이 임대합니다(itatuuli.fi). Keminmaan Vuokra-asunnot Oy는 별도의 신청서가 있습니다.',
+      a: 'Kiinteistö Oy Itätuuli의 자체 온라인 신청서로 신청하며, 넉 달간 유효합니다. Itätuuli는 케미 최대의 임대주택 사업자로 주택이 중심가에서 다섯 킬로미터 이내에 있으며, 모든 주택을 보증금 없이 임대합니다(kiinteistoitatuuli.fi). Keminmaan Vuokra-asunnot Oy는 별도의 신청서가 있습니다.',
     },
     {
       q: '케미와 토르니오의 월세는 얼마입니까?',

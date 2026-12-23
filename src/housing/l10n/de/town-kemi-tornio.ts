@@ -21,10 +21,11 @@ const copy: HousingPageCopy = {
       'Die Zwillingsstädte an der Küste, in denen die kommunalen Wohnungsgesellschaften Hunderte Wohnungen besitzen und Bewerbungen online eingereicht werden. Wo Sie am besten anfangen und was Miete kostet.',
   },
   authorNote:
-    'Wohnungszahlen der Wohnungsgesellschaften von den eigenen Seiten der Gemeinden Kemi, Tornio und Keminmaa, Bewerbungsbedingungen von den eigenen Seiten der Gesellschaften, Mieten pro m² von Statistik Finnland (Region Lappland 2026Q3). Geprüft am 15. November 2026.',
+    'Wohnungszahlen der Wohnungsgesellschaften von den eigenen Seiten der Gemeinden Kemi, Tornio und Keminmaa, Bewerbungsbedingungen von den eigenen Seiten der Gesellschaften, Mieten pro m² von Statistik Finnland (Region Lappland 2026Q3). Geprüft am 24. Dezember 2026.',
+  checked: 'Geprüft am 24. Dezember 2026',
   intro: [
     'Kemi hat 19.339 Einwohner, Tornio 20.823 und Keminmaa 7.576 (Statistik Finnland, 31. Dezember 2025). Die drei Gemeinden grenzen aneinander, die Wohnung kann also in einer anderen Gemeinde liegen als der Arbeitsplatz.',
-    'Die kommunalen Wohnungsgesellschaften sind die erste Adresse: Die kommunalen Wohnungen in Kemi betreibt Kiinteistö Oy Itätuuli (kemi.fi), der größte Anbieter von Mietwohnungen der Stadt, mit Wohnungen im Umkreis von fünf Kilometern um das Zentrum (itatuuli.fi). Keminmaan Vuokra-asunnot Oy hat 18 Objekte mit gut 300 Wohnungen (keminmaa.fi). Jede Gesellschaft hat ihre eigene Online-Bewerbung. In Tornio verwaltet Tornion Krunni Oy, zu der auch Tornion Vuokra-asunnot Oy gehört, die städtischen Wohnungen (tornio.fi).',
+    'Die kommunalen Wohnungsgesellschaften sind die erste Adresse: Die kommunalen Wohnungen in Kemi betreibt Kiinteistö Oy Itätuuli (kemi.fi), der größte Anbieter von Mietwohnungen der Stadt, mit Wohnungen im Umkreis von fünf Kilometern um das Zentrum (kiinteistoitatuuli.fi). Keminmaan Vuokra-asunnot Oy hat 18 Objekte mit rund 300 Wohnungen (keminmaa.fi). Jede Gesellschaft hat ihre eigene Online-Bewerbung. In Tornio verwaltet Tornion Krunni Oy, zu der auch Tornion Vuokra-asunnot Oy gehört, die städtischen Wohnungen (tornio.fi).',
     'In der aktuellen Mietentabelle von Statistik Finnland gibt es keine eigene Zeile für Kemi oder Tornio, deshalb steht unten der Wert für die Region Lappland. Die Zahlen für Rovaniemi stehen auf einer eigenen Seite.',
   ],
   sections: [
@@ -79,7 +80,7 @@ const copy: HousingPageCopy = {
         },
         {
           title: 'Keminmaan Vuokra-asunnot Oy',
-          body: 'Die Wohnungsgesellschaft im Besitz der Gemeinde: 18 Objekte mit gut 300 Wohnungen, Wasser und Heizung sind in der Miete enthalten. Die eigene Online-Bewerbung ist drei Monate gültig, und die Kaution beträgt eine Monatsmiete.',
+          body: 'Die Wohnungsgesellschaft im Besitz der Gemeinde: 18 Objekte mit rund 300 Wohnungen, Wasser und Heizung sind in der Miete enthalten. Die eigene Online-Bewerbung ist drei Monate gültig, und die Kaution beträgt eine Monatsmiete.',
           href: 'https://www.keminmaanvuokra-asunnot.fi/asunnonhaku.html',
           linkLabel: 'Keminmaan Vuokra-asunnot: So bewerben Sie sich',
           event: 'keminmaa',
@@ -113,7 +114,7 @@ const copy: HousingPageCopy = {
   faqs: [
     {
       q: 'Wie bewerbe ich mich um eine kommunale Wohnung in Kemi?',
-      a: 'Mit der eigenen Online-Bewerbung von Kiinteistö Oy Itätuuli, die vier Monate gültig ist. Itätuuli ist Kemis größter Anbieter von Mietwohnungen mit Wohnungen im Umkreis von fünf Kilometern um das Zentrum und vermietet alle ohne Kaution (itatuuli.fi). Keminmaan Vuokra-asunnot Oy hat eine eigene Bewerbung.',
+      a: 'Mit der eigenen Online-Bewerbung von Kiinteistö Oy Itätuuli, die vier Monate gültig ist. Itätuuli ist Kemis größter Anbieter von Mietwohnungen mit Wohnungen im Umkreis von fünf Kilometern um das Zentrum und vermietet alle ohne Kaution (kiinteistoitatuuli.fi). Keminmaan Vuokra-asunnot Oy hat eine eigene Bewerbung.',
     },
     {
       q: 'Was kostet die Miete in Kemi und Tornio?',

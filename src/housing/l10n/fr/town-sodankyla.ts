@@ -26,7 +26,8 @@ const copy: HousingPageCopy = {
       'Une garnison, une mine et une communauté scientifique dans une même commune, où la longue pénurie de logements du bourg principal s’est atténuée avec la construction de nouveaux immeubles. Où déposer un dossier et ce que cela coûte.',
   },
   authorNote:
-    'Population de Statistics Finland, nombre de logements tiré de la page de la commune, loyers, conditions et logements libres tirés des pages d’Asentopuulaaki Oy, emplois tirés de l’armée de terre finlandaise, de Yle et des entreprises. Vérifié le 15 novembre 2026.',
+    'Population de Statistics Finland, nombre de logements tiré de la page de la commune, loyers, conditions et logements libres tirés des pages d’Asentopuulaaki Oy, emplois tirés de l’armée de terre finlandaise, de Yle et des entreprises. Vérifié le 24 décembre 2026.',
+  checked: 'Vérifié le 24 décembre 2026',
   intro: [
     'Sodankylä comptait 8 095 habitants fin 2025 (Statistics Finland). La commune possède environ 720 logements locatifs, loués par sa filiale Asentopuulaaki Oy (sodankyla.fi). Presque tous les logements de la liste de la société sont dans le bourg principal ; les autres sont à Aska, Orajärvi, Riipi, Torvinen et Vaalajärvi.',
     'Selon la commune, la pénurie de logements qui a longtemps pesé sur Sodankylä s’est atténuée : à l’été 2025, Käpyriihi, avec 36 logements neufs, a été achevé au bord de la rivière Jeesiöjoki (commune de Sodankylä, 2 juillet 2025). La recherche de logements de la société tient à jour la liste des logements libres ou sur le point de l’être, avec leur loyer et la date de disponibilité (Asentopuulaaki).',
@@ -89,7 +90,7 @@ const copy: HousingPageCopy = {
       h2: 'Jusqu’à 5 800 € pour les jeunes diplômés.',
       paras: [
         'Sodankylä, Inari et Utsjoki compensent les prêts étudiants des jeunes diplômés qui s’y installent et travaillent au moins à 50 % d’un temps plein ou comme entrepreneur. La compensation est de 5 800 € au maximum, versée rétroactivement sur trois ans au plus par périodes de 12 mois (commune de Sodankylä).',
-        'Elle couvre les prêts étudiants d’un diplôme professionnel de niveau lycée ou d’un diplôme d’école supérieure de sciences appliquées ou d’université, et vous devez avoir obtenu votre diplôme au cours des deux dernières années. Les demandes sont traitées pour la première fois en janvier 2027, et selon Yle, le formulaire ouvre le 1er décembre 2026 (Yle, 1er septembre 2026).',
+        'Elle couvre les prêts étudiants d’un diplôme professionnel de niveau lycée ou d’un diplôme d’école supérieure de sciences appliquées ou d’université, et vous devez avoir obtenu votre diplôme au cours des deux dernières années. Le formulaire de demande est sur le site de la commune, et les demandes sont traitées pour la première fois en janvier 2027 (commune de Sodankylä).',
       ],
     },
     {

@@ -21,10 +21,11 @@ const copy: HousingPageCopy = {
       'Tvillingstäderna vid kusten, där de kommunala hyresbolagen har hundratals bostäder och ansökningarna görs på nätet. Var du ska börja och vad hyran kostar.',
   },
   authorNote:
-    'Antalet bostäder i hyresbolagen från kommunernas egna sidor för Kemi, Torneå och Keminmaa, ansökningsvillkor från bolagens egna sidor, hyror per m² från Statistikcentralen (landskapet Lappland 2026Q3). Kontrollerat den 15 november 2026.',
+    'Antalet bostäder i hyresbolagen från kommunernas egna sidor för Kemi, Torneå och Keminmaa, ansökningsvillkor från bolagens egna sidor, hyror per m² från Statistikcentralen (landskapet Lappland 2026Q3). Kontrollerat den 24 december 2026.',
+  checked: 'Kontrollerat 24 december 2026',
   intro: [
     'Kemi har 19 339 invånare, Torneå 20 823 och Keminmaa 7 576 (Statistikcentralen, 31 dec 2025). De tre kommunerna gränsar till varandra, så bostaden kan ligga i en annan kommun än jobbet.',
-    'De kommunala hyresbolagen är det första stället att vända sig till: Kemis kommunala bostäder drivs av Kiinteistö Oy Itätuuli (kemi.fi), stadens största hyresvärd, med bostäder inom fem kilometer från centrum (itatuuli.fi). Keminmaan Vuokra-asunnot Oy har 18 fastigheter med drygt 300 bostäder (keminmaa.fi). Varje bolag har sin egen webbansökan. I Torneå förvaltas stadens bostäder av Tornion Krunni Oy, dit Tornion Vuokra-asunnot Oy hör (tornio.fi).',
+    'De kommunala hyresbolagen är det första stället att vända sig till: Kemis kommunala bostäder drivs av Kiinteistö Oy Itätuuli (kemi.fi), stadens största hyresvärd, med bostäder inom fem kilometer från centrum (kiinteistoitatuuli.fi). Keminmaan Vuokra-asunnot Oy har 18 fastigheter med omkring 300 bostäder (keminmaa.fi). Varje bolag har sin egen webbansökan. I Torneå förvaltas stadens bostäder av Tornion Krunni Oy, dit Tornion Vuokra-asunnot Oy hör (tornio.fi).',
     'Statistikcentralens aktuella hyrestabell har ingen separat rad för Kemi eller Torneå, så nedan visas siffran för landskapet Lappland. Rovaniemis siffror finns på stadens egen sida.',
   ],
   sections: [
@@ -79,7 +80,7 @@ const copy: HousingPageCopy = {
         },
         {
           title: 'Keminmaan Vuokra-asunnot Oy',
-          body: 'Det kommunägda bostadsbolaget: 18 fastigheter med drygt 300 bostäder, och vatten och uppvärmning ingår i hyran. Bolagets egen webbansökan gäller i tre månader, och depositionen är en månadshyra.',
+          body: 'Det kommunägda bostadsbolaget: 18 fastigheter med omkring 300 bostäder, och vatten och uppvärmning ingår i hyran. Bolagets egen webbansökan gäller i tre månader, och depositionen är en månadshyra.',
           href: 'https://www.keminmaanvuokra-asunnot.fi/asunnonhaku.html',
           linkLabel: 'Keminmaan Vuokra-asunnot: Så ansöker du',
           event: 'keminmaa',
@@ -113,7 +114,7 @@ const copy: HousingPageCopy = {
   faqs: [
     {
       q: 'Hur ansöker jag om en kommunal bostad i Kemi?',
-      a: 'Med Kiinteistö Oy Itätuulis egen webbansökan, som gäller i fyra månader. Itätuuli är Kemis största hyresvärd med bostäder inom fem kilometer från centrum och hyr ut alla utan deposition (itatuuli.fi). Keminmaan Vuokra-asunnot Oy har en egen ansökan.',
+      a: 'Med Kiinteistö Oy Itätuulis egen webbansökan, som gäller i fyra månader. Itätuuli är Kemis största hyresvärd med bostäder inom fem kilometer från centrum och hyr ut alla utan deposition (kiinteistoitatuuli.fi). Keminmaan Vuokra-asunnot Oy har en egen ansökan.',
     },
     {
       q: 'Vad kostar hyran i Kemi och Torneå?',

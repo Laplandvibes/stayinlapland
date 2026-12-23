@@ -26,7 +26,8 @@ const copy: HousingPageCopy = {
       'Eine Garnison, eine Mine und ein Forschungsstandort in einer Gemeinde, in der sich der lange Wohnungsmangel im Hauptort mit neuen Gebäuden entspannt hat. Wo Sie sich bewerben und was es kostet.',
   },
   authorNote:
-    'Einwohnerzahl von Statistik Finnland, Wohnungszahl von der Seite der Gemeinde, Mieten, Bedingungen und freie Wohnungen von den eigenen Seiten von Asentopuulaaki Oy, Arbeitsplätze vom Finnischen Heer, von Yle und von den Unternehmen. Geprüft am 15. November 2026.',
+    'Einwohnerzahl von Statistik Finnland, Wohnungszahl von der Seite der Gemeinde, Mieten, Bedingungen und freie Wohnungen von den eigenen Seiten von Asentopuulaaki Oy, Arbeitsplätze vom Finnischen Heer, von Yle und von den Unternehmen. Geprüft am 24. Dezember 2026.',
+  checked: 'Geprüft am 24. Dezember 2026',
   intro: [
     'Sodankylä hatte Ende 2025 8.095 Einwohner (Statistik Finnland). Der Gemeinde gehören rund 720 Mietwohnungen, die ihre Tochtergesellschaft Asentopuulaaki Oy vermietet (sodankyla.fi). Fast jede Wohnung auf der Liste der Gesellschaft liegt im Hauptort, die übrigen in Aska, Orajärvi, Riipi, Torvinen und Vaalajärvi.',
     'Laut der Gemeinde hat sich der Wohnungsmangel, der Sodankylä jahrelang plagte, entspannt: Im Sommer 2025 wurde am Fluss Jeesiöjoki Käpyriihi mit 36 neuen Wohnungen fertiggestellt (Gemeinde Sodankylä, 2. Juli 2025). Die Wohnungssuche der Gesellschaft führt die jeweils freien oder bald freien Wohnungen mit Miete und Datum der Verfügbarkeit auf (Asentopuulaaki).',
@@ -89,7 +90,7 @@ const copy: HousingPageCopy = {
       h2: 'Bis zu 5.800 € für frische Absolventen.',
       paras: [
         'Sodankylä, Inari und Utsjoki erstatten die Studienkredite frischer Absolventen, die dorthin ziehen und mindestens in Teilzeit mit 50 Prozent oder selbstständig arbeiten. Die Erstattung beträgt höchstens 5.800 €, rückwirkend ausgezahlt über höchstens drei Jahre in 12-Monats-Zeiträumen (Gemeinde Sodankylä).',
-        'Sie umfasst Studienkredite für einen beruflichen Abschluss der Sekundarstufe II oder einen Abschluss an einer Fachhochschule oder Universität, und Sie müssen Ihren Abschluss in den vorangegangenen zwei Jahren gemacht haben. Anträge werden erstmals im Januar 2027 bearbeitet, und laut Yle wird das Antragsformular am 1. Dezember 2026 freigeschaltet (Yle, 1. September 2026).',
+        'Sie umfasst Studienkredite für einen beruflichen Abschluss der Sekundarstufe II oder einen Abschluss an einer Fachhochschule oder Universität, und Sie müssen Ihren Abschluss in den vorangegangenen zwei Jahren gemacht haben. Das Antragsformular steht auf der Website der Gemeinde, und Anträge werden erstmals im Januar 2027 bearbeitet (Gemeinde Sodankylä).',
       ],
     },
     {

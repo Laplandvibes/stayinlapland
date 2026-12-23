@@ -21,10 +21,11 @@ const copy: HousingPageCopy = {
       'De tweelingsteden aan de kust, waar de gemeentelijke woningbedrijven honderden woningen hebben en aanvragen online worden ingediend. Waar u het best begint en wat huur kost.',
   },
   authorNote:
-    'Aantallen woningen van de woningbedrijven van de eigen pagina’s van de gemeenten Kemi, Tornio en Keminmaa, aanvraagvoorwaarden van de eigen pagina’s van de bedrijven, huren per m² van Statistics Finland (regio Lapland 2026Q3). Gecontroleerd op 15 november 2026.',
+    'Aantallen woningen van de woningbedrijven van de eigen pagina’s van de gemeenten Kemi, Tornio en Keminmaa, aanvraagvoorwaarden van de eigen pagina’s van de bedrijven, huren per m² van Statistics Finland (regio Lapland 2026Q3). Gecontroleerd op 24 december 2026.',
+  checked: 'Gecontroleerd op 24 december 2026',
   intro: [
     'Kemi heeft 19.339 inwoners, Tornio 20.823 en Keminmaa 7.576 (Statistics Finland, 31 december 2025). De drie gemeenten grenzen aan elkaar, dus de woning kan in een andere gemeente liggen dan het werk.',
-    'De gemeentelijke woningbedrijven zijn het eerste adres: de gemeentelijke woningen van Kemi worden beheerd door Kiinteistö Oy Itätuuli (kemi.fi), de grootste verhuurder van huurwoningen in de stad, met woningen binnen vijf kilometer van het centrum (itatuuli.fi). Keminmaan Vuokra-asunnot Oy heeft 18 objecten met ruim 300 woningen (keminmaa.fi). Elk bedrijf heeft een eigen onlineaanvraag. In Tornio worden de woningen van de stad beheerd door Tornion Krunni Oy, waartoe Tornion Vuokra-asunnot Oy behoort (tornio.fi).',
+    'De gemeentelijke woningbedrijven zijn het eerste adres: de gemeentelijke woningen van Kemi worden beheerd door Kiinteistö Oy Itätuuli (kemi.fi), de grootste verhuurder van huurwoningen in de stad, met woningen binnen vijf kilometer van het centrum (kiinteistoitatuuli.fi). Keminmaan Vuokra-asunnot Oy heeft 18 objecten met ongeveer 300 woningen (keminmaa.fi). Elk bedrijf heeft een eigen onlineaanvraag. In Tornio worden de woningen van de stad beheerd door Tornion Krunni Oy, waartoe Tornion Vuokra-asunnot Oy behoort (tornio.fi).',
     'De huidige huurtabel van Statistics Finland heeft geen aparte rij voor Kemi of Tornio, dus hieronder staat het regionale cijfer voor Lapland. De cijfers van Rovaniemi staan op een eigen pagina.',
   ],
   sections: [
@@ -79,7 +80,7 @@ const copy: HousingPageCopy = {
         },
         {
           title: 'Keminmaan Vuokra-asunnot Oy',
-          body: 'Het woningbedrijf van de gemeente: 18 objecten met ruim 300 woningen, en water en verwarming zijn bij de huur inbegrepen. De eigen onlineaanvraag is drie maanden geldig, en de waarborgsom is een maand huur.',
+          body: 'Het woningbedrijf van de gemeente: 18 objecten met ongeveer 300 woningen, en water en verwarming zijn bij de huur inbegrepen. De eigen onlineaanvraag is drie maanden geldig, en de waarborgsom is een maand huur.',
           href: 'https://www.keminmaanvuokra-asunnot.fi/asunnonhaku.html',
           linkLabel: 'Keminmaan Vuokra-asunnot: hoe u zich aanmeldt',
           event: 'keminmaa',
@@ -113,7 +114,7 @@ const copy: HousingPageCopy = {
   faqs: [
     {
       q: 'Hoe vraag ik een gemeentelijke woning aan in Kemi?',
-      a: 'Met de eigen onlineaanvraag van Kiinteistö Oy Itätuuli, die vier maanden geldig is. Itätuuli is de grootste verhuurder van huurwoningen in Kemi met woningen binnen vijf kilometer van het centrum, en verhuurt ze allemaal zonder waarborgsom (itatuuli.fi). Keminmaan Vuokra-asunnot Oy heeft een eigen aanvraag.',
+      a: 'Met de eigen onlineaanvraag van Kiinteistö Oy Itätuuli, die vier maanden geldig is. Itätuuli is de grootste verhuurder van huurwoningen in Kemi met woningen binnen vijf kilometer van het centrum, en verhuurt ze allemaal zonder waarborgsom (kiinteistoitatuuli.fi). Keminmaan Vuokra-asunnot Oy heeft een eigen aanvraag.',
     },
     {
       q: 'Wat kost huur in Kemi en Tornio?',

@@ -21,10 +21,11 @@ const copy: HousingPageCopy = {
       'Les villes jumelles de la côte, où les sociétés de logement communales détiennent des centaines de logements et où les demandes se déposent en ligne. Par où commencer et ce que coûte un loyer.',
   },
   authorNote:
-    'Nombre de logements des sociétés tiré des pages des communes de Kemi, de Tornio et de Keminmaa, conditions de demande tirées des pages des sociétés elles-mêmes, loyers au m² de Statistics Finland (région de Laponie 2026T3). Vérifié le 15 novembre 2026.',
+    'Nombre de logements des sociétés tiré des pages des communes de Kemi, de Tornio et de Keminmaa, conditions de demande tirées des pages des sociétés elles-mêmes, loyers au m² de Statistics Finland (région de Laponie 2026T3). Vérifié le 24 décembre 2026.',
+  checked: 'Vérifié le 24 décembre 2026',
   intro: [
     'Kemi compte 19 339 habitants, Tornio 20 823 et Keminmaa 7 576 (Statistics Finland, 31 décembre 2025). Les trois communes sont voisines : le logement peut donc se trouver dans une autre commune que l’emploi.',
-    'Les sociétés de logement communales sont la première adresse : les logements communaux de Kemi sont gérés par Kiinteistö Oy Itätuuli (kemi.fi), le plus grand bailleur de logements locatifs de la ville, avec des appartements à moins de cinq kilomètres du centre (itatuuli.fi). Keminmaan Vuokra-asunnot Oy compte 18 immeubles et un peu plus de 300 logements (keminmaa.fi). Chaque société a sa propre demande en ligne. À Tornio, les logements de la ville sont gérés par Tornion Krunni Oy, qui regroupe Tornion Vuokra-asunnot Oy (tornio.fi).',
+    'Les sociétés de logement communales sont la première adresse : les logements communaux de Kemi sont gérés par Kiinteistö Oy Itätuuli (kemi.fi), le plus grand bailleur de logements locatifs de la ville, avec des appartements à moins de cinq kilomètres du centre (kiinteistoitatuuli.fi). Keminmaan Vuokra-asunnot Oy compte 18 immeubles et environ 300 logements (keminmaa.fi). Chaque société a sa propre demande en ligne. À Tornio, les logements de la ville sont gérés par Tornion Krunni Oy, qui regroupe Tornion Vuokra-asunnot Oy (tornio.fi).',
     'Le tableau actuel des loyers de Statistics Finland n’a pas de ligne distincte pour Kemi ou Tornio ; le chiffre régional de la Laponie est donc affiché ci-dessous. Les chiffres de Rovaniemi sont sur sa propre page.',
   ],
   sections: [
@@ -79,7 +80,7 @@ const copy: HousingPageCopy = {
         },
         {
           title: 'Keminmaan Vuokra-asunnot Oy',
-          body: 'La société de logement appartenant à la commune : 18 immeubles et un peu plus de 300 logements, avec l’eau et le chauffage compris dans le loyer. Sa demande en ligne est valable trois mois, et le dépôt de garantie est d’un mois de loyer.',
+          body: 'La société de logement appartenant à la commune : 18 immeubles et environ 300 logements, avec l’eau et le chauffage compris dans le loyer. Sa demande en ligne est valable trois mois, et le dépôt de garantie est d’un mois de loyer.',
           href: 'https://www.keminmaanvuokra-asunnot.fi/asunnonhaku.html',
           linkLabel: 'Keminmaan Vuokra-asunnot : comment faire une demande',
           event: 'keminmaa',
@@ -113,7 +114,7 @@ const copy: HousingPageCopy = {
   faqs: [
     {
       q: 'Comment demander un logement communal à Kemi ?',
-      a: 'Avec la demande en ligne de Kiinteistö Oy Itätuuli, valable quatre mois. Itätuuli est le plus grand bailleur de logements locatifs de Kemi, avec des appartements à moins de cinq kilomètres du centre, et les loue tous sans dépôt (itatuuli.fi). Keminmaan Vuokra-asunnot Oy a sa propre demande.',
+      a: 'Avec la demande en ligne de Kiinteistö Oy Itätuuli, valable quatre mois. Itätuuli est le plus grand bailleur de logements locatifs de Kemi, avec des appartements à moins de cinq kilomètres du centre, et les loue tous sans dépôt (kiinteistoitatuuli.fi). Keminmaan Vuokra-asunnot Oy a sa propre demande.',
     },
     {
       q: 'Que coûte un loyer à Kemi et à Tornio ?',

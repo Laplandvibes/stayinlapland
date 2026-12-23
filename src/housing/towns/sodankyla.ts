@@ -28,7 +28,8 @@ export const TOWN_SODANKYLA: HousingCopyMap = {
         'Kunnalla on noin 720 vuokra-asuntoa, ja lähes kaikki ovat kirkonkylässä. Mistä asunto haetaan ja mitä se maksaa.',
     },
     authorNote:
-      'Väkiluku Tilastokeskukselta, asuntomäärä kunnan sivulta, vuokrat, ehdot ja vapaat asunnot Asentopuulaaki Oy:n omilta sivuilta, työpaikat Maavoimilta, Yleltä ja yrityksiltä. Tarkistettu 15.11.2026.',
+      'Väkiluku Tilastokeskukselta, asuntomäärä kunnan sivulta, vuokrat, ehdot ja vapaat asunnot Asentopuulaaki Oy:n omilta sivuilta, työpaikat Maavoimilta, Yleltä ja yrityksiltä. Tarkistettu 24.12.2026.',
+    checked: 'Tarkistettu 24.12.2026',
     intro: [
       'Sodankylässä asuu 8 095 ihmistä (Tilastokeskus 31.12.2025). Kunnan noin 720 vuokra-asuntoa vuokraa sen oma yhtiö Asentopuulaaki. Lähes kaikki ovat kirkonkylässä, loput Askassa, Orajärvellä, Riipissä, Torvisessa ja Vaalajärvellä.',
       'Pitkä asuntopula on kunnan mukaan helpottanut. Kesällä 2025 Jeesiöjoen varteen valmistui Käpyriihi, jossa on 36 uutta asuntoa (Sodankylän kunta 2.7.2025).',
@@ -91,7 +92,7 @@ export const TOWN_SODANKYLA: HousingCopyMap = {
         h2: 'Vastavalmistuneelle jopa 5 800 euroa.',
         paras: [
           'Sodankylä, Inari ja Utsjoki hyvittävät opintolainaa vastavalmistuneelle, joka muuttaa kuntaan ja tekee töitä vähintään 50 prosentin työajalla tai yrittäjänä. Hyvitys on enintään 5 800 euroa, ja sitä maksetaan takautuvasti enintään kolmen vuoden ajan 12 kuukauden jaksoissa (Sodankylän kunta).',
-          'Hyvitys koskee opintolainaa ammatillisesta, ammattikorkeakoulu- tai yliopistotutkinnosta, ja valmistumisesta saa olla enintään kaksi vuotta. Hakulomakkeen piti Ylen mukaan aueta 1.12.2026, ja hakemuksia käsitellään ensimmäisen kerran tammikuussa 2027 (Yle 1.9.2026).',
+          'Hyvitys koskee opintolainaa ammatillisesta, ammattikorkeakoulu- tai yliopistotutkinnosta, ja valmistumisesta saa olla enintään kaksi vuotta. Hakulomake on kunnan sivuilla, ja hakemuksia käsitellään ensimmäisen kerran tammikuussa 2027 (Sodankylän kunta).',
         ],
       },
       kelaMuut('fi', 'Sodankylä kuuluu ryhmään ”muut kunnat”.'),
@@ -169,7 +170,8 @@ export const TOWN_SODANKYLA: HousingCopyMap = {
         'A garrison, a mine and a science community in one municipality, where the main village’s long housing shortage has eased as new buildings went up. Where to apply and what it costs.',
     },
     authorNote:
-      'Population from Statistics Finland, the flat count from the municipality’s page, rents, terms and free flats from Asentopuulaaki Oy’s own pages, jobs from the Finnish Army, Yle and the companies. Checked 15 November 2026.',
+      'Population from Statistics Finland, the flat count from the municipality’s page, rents, terms and free flats from Asentopuulaaki Oy’s own pages, jobs from the Finnish Army, Yle and the companies. Checked 24 December 2026.',
+    checked: 'Checked 24 December 2026',
     intro: [
       'Sodankylä had 8,095 residents at the end of 2025 (Statistics Finland). The municipality owns roughly 720 rental flats, let by its subsidiary Asentopuulaaki Oy (sodankyla.fi). Almost every flat on the company’s list is in the main village; the rest are in Aska, Orajärvi, Riipi, Torvinen and Vaalajärvi.',
       'According to the municipality, the housing shortage that dogged Sodankylä for years has eased: in summer 2025 Käpyriihi, with 36 new flats, was completed by the Jeesiöjoki river (Municipality of Sodankylä, 2 Jul 2025). The company’s flat search lists the flats that are free or coming free at any given time, with the rent and the date each one becomes available (Asentopuulaaki).',
@@ -232,7 +234,7 @@ export const TOWN_SODANKYLA: HousingCopyMap = {
         h2: 'Up to €5,800 for recent graduates.',
         paras: [
           'Sodankylä, Inari and Utsjoki compensate the student loans of recent graduates who move there and work at least 50 percent of full time or as an entrepreneur. The compensation is at most €5,800, paid retroactively over at most three years in 12-month periods (Municipality of Sodankylä).',
-          'It covers student loans for a vocational upper secondary qualification or a university of applied sciences or university degree, and you must have graduated within the previous two years. Applications are first processed in January 2027, and according to Yle the application form opens on 1 December 2026 (Yle, 1 Sep 2026).',
+          'It covers student loans for a vocational upper secondary qualification or a university of applied sciences or university degree, and you must have graduated within the previous two years. The application form is on the municipality’s website, and applications are first processed in January 2027 (Municipality of Sodankylä).',
         ],
       },
       {

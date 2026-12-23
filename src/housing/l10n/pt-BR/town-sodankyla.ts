@@ -26,7 +26,8 @@ const copy: HousingPageCopy = {
       'Um quartel, uma mina e uma comunidade científica em um só município, onde a longa falta de moradia do vilarejo principal diminuiu com a construção de prédios novos. Onde se candidatar e quanto custa.',
   },
   authorNote:
-    'População da Statistics Finland, número de apartamentos da página do município, aluguéis, condições e apartamentos livres das páginas da própria Asentopuulaaki Oy, empregos do Exército Finlandês, da Yle e das empresas. Verificado em 15 de novembro de 2026.',
+    'População da Statistics Finland, número de apartamentos da página do município, aluguéis, condições e apartamentos livres das páginas da própria Asentopuulaaki Oy, empregos do Exército Finlandês, da Yle e das empresas. Verificado em 24 de dezembro de 2026.',
+  checked: 'Verificado em 24 de dezembro de 2026',
   intro: [
     'Sodankylä tinha 8.095 habitantes no fim de 2025 (Statistics Finland). O município possui cerca de 720 apartamentos de aluguel, alugados pela sua subsidiária Asentopuulaaki Oy (sodankyla.fi). Quase todos os apartamentos da lista da empresa ficam no vilarejo principal; os demais ficam em Aska, Orajärvi, Riipi, Torvinen e Vaalajärvi.',
     'Segundo o município, a falta de moradia que castigou Sodankylä por anos diminuiu: no verão de 2025, o Käpyriihi, com 36 apartamentos novos, foi concluído junto ao rio Jeesiöjoki (Município de Sodankylä, 2 de julho de 2025). A busca de apartamentos da empresa lista os apartamentos que estão livres ou ficarão livres a cada momento, com o aluguel e a data em que ficam livres (Asentopuulaaki).',
@@ -89,7 +90,7 @@ const copy: HousingPageCopy = {
       h2: 'Até 5.800 € para recém-formados.',
       paras: [
         'Sodankylä, Inari e Utsjoki compensam os empréstimos estudantis de recém-formados que se mudam para lá e trabalham pelo menos 50 por cento de uma jornada integral ou como empreendedores. A compensação é de no máximo 5.800 €, paga retroativamente ao longo de no máximo três anos em períodos de 12 meses (Município de Sodankylä).',
-        'Ela cobre empréstimos estudantis de uma qualificação profissional de ensino médio ou de um curso superior em instituto politécnico ou universidade, e você deve ter se formado nos dois anos anteriores. As candidaturas são processadas pela primeira vez em janeiro de 2027 e, segundo a Yle, o formulário de candidatura abre em 1º de dezembro de 2026 (Yle, 1º de setembro de 2026).',
+        'Ela cobre empréstimos estudantis de uma qualificação profissional de ensino médio ou de um curso superior em instituto politécnico ou universidade, e você deve ter se formado nos dois anos anteriores. O formulário de candidatura está no site do município, e as candidaturas são processadas pela primeira vez em janeiro de 2027 (município de Sodankylä).',
       ],
     },
     {

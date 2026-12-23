@@ -19,7 +19,8 @@ export const TOWN_KEMI_TORNIO: HousingCopyMap = {
         'Rannikon kaksoiskaupunki, jossa kaupunkien omilla vuokrayhtiöillä on satoja asuntoja ja hakemus jätetään verkossa. Mistä aloittaa ja mitä vuokra maksaa.',
     },
     authorNote:
-      'Vuokrayhtiöiden asuntomäärät kuntien omilta sivuilta, hakuehdot yhtiöiltä, neliövuokrat Tilastokeskukselta (Lapin maakunta, heinä-, elo- ja syyskuu 2026) ja Varkesta. Tarkistettu 15.11.2026.',
+      'Vuokrayhtiöiden asuntomäärät kuntien omilta sivuilta, hakuehdot yhtiöiltä, neliövuokrat Tilastokeskukselta (Lapin maakunta, heinä-, elo- ja syyskuu 2026) ja Varkesta. Tarkistettu 24.12.2026.',
+    checked: 'Tarkistettu 24.12.2026',
     intro: [
       'Kemissä asuu 19 339 ja Torniossa 20 823 ihmistä (Tilastokeskus 31.12.2025). Kaupungit ovat naapureita, joten asunto voi olla toisessa ja työpaikka toisessa.',
       'Aloita kaupungin omasta vuokrayhtiöstä. Kemissä se on Kiinteistö Oy Itätuuli, jonka asunnot ovat viiden kilometrin säteellä keskustasta. Torniossa kaupungin asuntoja hallinnoi Tornion Krunni Oy.',
@@ -64,7 +65,7 @@ export const TOWN_KEMI_TORNIO: HousingCopyMap = {
           },
           {
             title: 'Tornion Krunni Oy, Tornio',
-            body: 'Yhtiö hallinnoi kaupungin vuokra-asuntoja, opiskelija-asuntoja ja palveluasuntoja. Asuntoja kysytään puhelimella. Kaupungin sivulta löydät myös yksityiset vuokranantajat ja välittäjät.',
+            body: 'Yhtiö hallinnoi kaupungin vuokra-asuntoja, opiskelija-asuntoja ja palveluasuntoja. Asuntoja kysytään puhelimella. Kaupunki neuvoo kysymään asuntoja myös yksityisiltä vuokranantajilta ja välittäjiltä.',
             href: 'https://www.tornio.fi/asuminen-ja-ymparisto/asuminen/vuokra-asunnot/',
             linkLabel: 'Tornion vuokra-asunnot',
             event: 'tornio_city',
@@ -98,7 +99,7 @@ export const TOWN_KEMI_TORNIO: HousingCopyMap = {
     faqs: [
       {
         q: 'Miten Kemin kaupungin vuokra-asuntoa haetaan?',
-        a: 'Kiinteistö Oy Itätuulen omalla sähköisellä hakemuksella, joka on voimassa neljä kuukautta. Itätuuli on Kemin suurin vuokra-asuntotoimija ja tarjoaa asuntoja viiden kilometrin säteellä keskustasta. Se vuokraa kaikki asuntonsa ilman vakuutta (itatuuli.fi). Keminmaan Vuokra-asunnot Oy:llä on oma hakemuksensa.',
+        a: 'Kiinteistö Oy Itätuulen omalla sähköisellä hakemuksella, joka on voimassa neljä kuukautta. Itätuuli on Kemin suurin vuokra-asuntotoimija ja tarjoaa asuntoja viiden kilometrin säteellä keskustasta. Se vuokraa kaikki asuntonsa ilman vakuutta (kiinteistoitatuuli.fi). Keminmaan Vuokra-asunnot Oy:llä on oma hakemuksensa.',
       },
       {
         q: 'Mitä vuokra maksaa Kemissä ja Torniossa?',
@@ -129,10 +130,11 @@ export const TOWN_KEMI_TORNIO: HousingCopyMap = {
         'The coastal twin towns, where the municipal housing companies hold hundreds of flats and applications are filed online. Where to start and what rent costs.',
     },
     authorNote:
-      'Housing-company flat counts from the municipalities’ own pages for Kemi, Tornio and Keminmaa, application terms from the companies’ own pages, rents per m² from Statistics Finland (Lapland region 2026Q3). Checked 15 November 2026.',
+      'Housing-company flat counts from the municipalities’ own pages for Kemi, Tornio and Keminmaa, application terms from the companies’ own pages, rents per m² from Statistics Finland (Lapland region 2026Q3). Checked 24 December 2026.',
+    checked: 'Checked 24 December 2026',
     intro: [
       'Kemi has 19,339 residents, Tornio 20,823 and Keminmaa 7,576 (Statistics Finland, 31 Dec 2025). The three municipalities border one another, so the flat can sit in a different municipality from the job.',
-      'The municipal housing companies are the first address: Kemi’s municipal flats are run by Kiinteistö Oy Itätuuli (kemi.fi), the town’s largest rental housing provider, with flats within five kilometres of the centre (itatuuli.fi). Keminmaan Vuokra-asunnot Oy has 18 properties with just over 300 flats (keminmaa.fi). Each company has its own online application. In Tornio the city’s flats are managed by Tornion Krunni Oy, which includes Tornion Vuokra-asunnot Oy (tornio.fi).',
+      'The municipal housing companies are the first address: Kemi’s municipal flats are run by Kiinteistö Oy Itätuuli (kemi.fi), the town’s largest rental housing provider, with flats within five kilometres of the centre (kiinteistoitatuuli.fi). Keminmaan Vuokra-asunnot Oy has 18 properties with about 300 flats (keminmaa.fi). Each company has its own online application. In Tornio the city’s flats are managed by Tornion Krunni Oy, which includes Tornion Vuokra-asunnot Oy (tornio.fi).',
       'Statistics Finland’s current rent table has no separate row for Kemi or Tornio, so the Lapland regional figure is shown below. Rovaniemi’s figures are on its own page.',
     ],
     sections: [
@@ -187,7 +189,7 @@ export const TOWN_KEMI_TORNIO: HousingCopyMap = {
           },
           {
             title: 'Keminmaan Vuokra-asunnot Oy',
-            body: 'The municipality-owned housing company: 18 properties with just over 300 flats, and water and heating are included in the rent. Its own online application is valid for three months, and the deposit is one month’s rent.',
+            body: 'The municipality-owned housing company: 18 properties with about 300 flats, and water and heating are included in the rent. Its own online application is valid for three months, and the deposit is one month’s rent.',
             href: 'https://www.keminmaanvuokra-asunnot.fi/asunnonhaku.html',
             linkLabel: 'Keminmaan Vuokra-asunnot: How to apply',
             event: 'keminmaa',
@@ -221,7 +223,7 @@ export const TOWN_KEMI_TORNIO: HousingCopyMap = {
     faqs: [
       {
         q: 'How do I apply for a municipal flat in Kemi?',
-        a: 'With Kiinteistö Oy Itätuuli’s own online application, valid for four months. Itätuuli is Kemi’s largest rental housing provider, with flats within five kilometres of the centre, and it lets all of them with no deposit (itatuuli.fi). Keminmaan Vuokra-asunnot Oy has its own application.',
+        a: 'With Kiinteistö Oy Itätuuli’s own online application, valid for four months. Itätuuli is Kemi’s largest rental housing provider, with flats within five kilometres of the centre, and it lets all of them with no deposit (kiinteistoitatuuli.fi). Keminmaan Vuokra-asunnot Oy has its own application.',
       },
       {
         q: 'What does rent cost in Kemi and Tornio?',

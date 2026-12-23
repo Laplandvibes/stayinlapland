@@ -26,7 +26,8 @@ const copy: HousingPageCopy = {
       'Een garnizoen, een mijn en een wetenschappelijke gemeenschap in één gemeente, waar de lange woningnood in het hoofddorp is afgenomen door nieuwbouw. Waar u zich aanmeldt en wat het kost.',
   },
   authorNote:
-    'Bevolking van Statistics Finland, het aantal woningen van de pagina van de gemeente, huren, voorwaarden en vrije woningen van de eigen pagina’s van Asentopuulaaki Oy, banen van het Finse leger, Yle en de bedrijven. Gecontroleerd op 15 november 2026.',
+    'Bevolking van Statistics Finland, het aantal woningen van de pagina van de gemeente, huren, voorwaarden en vrije woningen van de eigen pagina’s van Asentopuulaaki Oy, banen van het Finse leger, Yle en de bedrijven. Gecontroleerd op 24 december 2026.',
+  checked: 'Gecontroleerd op 24 december 2026',
   intro: [
     'Sodankylä had eind 2025 8.095 inwoners (Statistics Finland). De gemeente bezit ongeveer 720 huurwoningen, die worden verhuurd door haar dochterbedrijf Asentopuulaaki Oy (sodankyla.fi). Bijna elke woning op de lijst van het bedrijf ligt in het hoofddorp; de rest ligt in Aska, Orajärvi, Riipi, Torvinen en Vaalajärvi.',
     'Volgens de gemeente is de woningnood die Sodankylä jarenlang plaagde afgenomen: in de zomer van 2025 werd Käpyriihi, met 36 nieuwe woningen, opgeleverd bij de rivier Jeesiöjoki (gemeente Sodankylä, 2 juli 2025). De zoekfunctie van het bedrijf toont de woningen die op dat moment vrij zijn of binnenkort vrijkomen, met hun huur en de datum waarop ze vrijkomen (Asentopuulaaki).',
@@ -89,7 +90,7 @@ const copy: HousingPageCopy = {
       h2: 'Tot € 5.800 voor pas afgestudeerden.',
       paras: [
         'Sodankylä, Inari en Utsjoki compenseren de studieleningen van pas afgestudeerden die er komen wonen en minstens 50 procent van een volledige werkweek werken, of als ondernemer. De compensatie bedraagt hoogstens € 5.800, met terugwerkende kracht uitgekeerd over hoogstens drie jaar in perioden van 12 maanden (gemeente Sodankylä).',
-        'Ze geldt voor studieleningen voor een beroepskwalificatie in het middelbaar onderwijs of een diploma van een hogeschool of universiteit, en u moet in de voorafgaande twee jaar zijn afgestudeerd. Aanvragen worden voor het eerst in januari 2027 behandeld, en volgens Yle gaat het aanvraagformulier open op 1 december 2026 (Yle, 1 september 2026).',
+        'Ze geldt voor studieleningen voor een beroepskwalificatie in het middelbaar onderwijs of een diploma van een hogeschool of universiteit, en u moet in de voorafgaande twee jaar zijn afgestudeerd. Het aanvraagformulier staat op de website van de gemeente, en aanvragen worden voor het eerst in januari 2027 behandeld (gemeente Sodankylä).',
       ],
     },
     {

@@ -21,10 +21,11 @@ const copy: HousingPageCopy = {
       'Le città gemelle della costa, dove le società comunali di alloggi possiedono centinaia di appartamenti e le domande si presentano online. Da dove cominciare e quanto costa l’affitto.',
   },
   authorNote:
-    'Numero di appartamenti delle società di alloggi dalle pagine dei comuni di Kemi, Tornio e Keminmaa, condizioni di domanda dalle pagine delle società, affitti al m² da Statistics Finland (regione della Lapponia 2026T3). Verificato il 15 novembre 2026.',
+    'Numero di appartamenti delle società di alloggi dalle pagine dei comuni di Kemi, Tornio e Keminmaa, condizioni di domanda dalle pagine delle società, affitti al m² da Statistics Finland (regione della Lapponia 2026T3). Verificato il 24 dicembre 2026.',
+  checked: 'Verificato il 24 dicembre 2026',
   intro: [
     'Kemi ha 19.339 abitanti, Tornio 20.823 e Keminmaa 7.576 (Statistics Finland, 31 dicembre 2025). I tre comuni confinano tra loro, quindi l’appartamento può trovarsi in un comune diverso da quello del lavoro.',
-    'Le società comunali di alloggi sono il primo indirizzo: gli appartamenti comunali di Kemi sono gestiti da Kiinteistö Oy Itätuuli (kemi.fi), il maggiore fornitore di alloggi in affitto della città, con appartamenti entro cinque chilometri dal centro (itatuuli.fi). Keminmaan Vuokra-asunnot Oy ha 18 immobili con poco più di 300 appartamenti (keminmaa.fi). Ogni società ha la propria domanda online. A Tornio gli appartamenti della città sono gestiti da Tornion Krunni Oy, che comprende Tornion Vuokra-asunnot Oy (tornio.fi).',
+    'Le società comunali di alloggi sono il primo indirizzo: gli appartamenti comunali di Kemi sono gestiti da Kiinteistö Oy Itätuuli (kemi.fi), il maggiore fornitore di alloggi in affitto della città, con appartamenti entro cinque chilometri dal centro (kiinteistoitatuuli.fi). Keminmaan Vuokra-asunnot Oy ha 18 immobili con circa 300 appartamenti (keminmaa.fi). Ogni società ha la propria domanda online. A Tornio gli appartamenti della città sono gestiti da Tornion Krunni Oy, che comprende Tornion Vuokra-asunnot Oy (tornio.fi).',
     'L’attuale tabella degli affitti di Statistics Finland non ha una riga separata per Kemi o Tornio, quindi qui sotto è riportato il dato regionale della Lapponia. I dati di Rovaniemi sono nella sua pagina.',
   ],
   sections: [
@@ -79,7 +80,7 @@ const copy: HousingPageCopy = {
         },
         {
           title: 'Keminmaan Vuokra-asunnot Oy',
-          body: 'La società di alloggi di proprietà del comune: 18 immobili con poco più di 300 appartamenti, e acqua e riscaldamento sono compresi nell’affitto. La sua domanda online ha una validità di tre mesi, e il deposito è pari a una mensilità.',
+          body: 'La società di alloggi di proprietà del comune: 18 immobili con circa 300 appartamenti, e acqua e riscaldamento sono compresi nell’affitto. La sua domanda online ha una validità di tre mesi, e il deposito è pari a una mensilità.',
           href: 'https://www.keminmaanvuokra-asunnot.fi/asunnonhaku.html',
           linkLabel: 'Keminmaan Vuokra-asunnot: come fare domanda',
           event: 'keminmaa',
@@ -113,7 +114,7 @@ const copy: HousingPageCopy = {
   faqs: [
     {
       q: 'Come si fa domanda per un appartamento comunale a Kemi?',
-      a: 'Con la domanda online di Kiinteistö Oy Itätuuli, valida quattro mesi. Itätuuli è il maggiore fornitore di alloggi in affitto di Kemi, con appartamenti entro cinque chilometri dal centro, e li affitta tutti senza deposito (itatuuli.fi). Keminmaan Vuokra-asunnot Oy ha una propria domanda.',
+      a: 'Con la domanda online di Kiinteistö Oy Itätuuli, valida quattro mesi. Itätuuli è il maggiore fornitore di alloggi in affitto di Kemi, con appartamenti entro cinque chilometri dal centro, e li affitta tutti senza deposito (kiinteistoitatuuli.fi). Keminmaan Vuokra-asunnot Oy ha una propria domanda.',
     },
     {
       q: 'Quanto costa l’affitto a Kemi e Tornio?',

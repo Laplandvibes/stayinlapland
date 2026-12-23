@@ -21,10 +21,11 @@ const copy: HousingPageCopy = {
       'Las ciudades gemelas de la costa, donde las empresas municipales de vivienda tienen cientos de apartamentos y las solicitudes se presentan en línea. Por dónde empezar y cuánto cuesta el alquiler.',
   },
   authorNote:
-    'Número de viviendas de las empresas municipales según las propias páginas de los municipios de Kemi, Tornio y Keminmaa; condiciones de solicitud de las páginas de las empresas; alquileres por m² de Statistics Finland (región de Laponia, 3.er trimestre de 2026). Comprobado el 15 de noviembre de 2026.',
+    'Número de viviendas de las empresas municipales según las propias páginas de los municipios de Kemi, Tornio y Keminmaa; condiciones de solicitud de las páginas de las empresas; alquileres por m² de Statistics Finland (región de Laponia, 3.er trimestre de 2026). Comprobado el 24 de diciembre de 2026.',
+  checked: 'Comprobado el 24 de diciembre de 2026',
   intro: [
     'Kemi tiene 19 339 habitantes, Tornio 20 823 y Keminmaa 7576 (Statistics Finland, 31 de diciembre de 2025). Los tres municipios son colindantes, así que la vivienda puede estar en un municipio distinto de aquel en el que está el trabajo.',
-    'Las empresas municipales de vivienda son la primera dirección: las viviendas municipales de Kemi las gestiona Kiinteistö Oy Itätuuli (kemi.fi), el mayor proveedor de vivienda de alquiler de la ciudad, con apartamentos a menos de cinco kilómetros del centro (itatuuli.fi). Keminmaan Vuokra-asunnot Oy tiene 18 inmuebles con algo más de 300 viviendas (keminmaa.fi). Cada empresa tiene su propia solicitud en línea. En Tornio las viviendas de la ciudad las administra Tornion Krunni Oy, que incluye a Tornion Vuokra-asunnot Oy (tornio.fi).',
+    'Las empresas municipales de vivienda son la primera dirección: las viviendas municipales de Kemi las gestiona Kiinteistö Oy Itätuuli (kemi.fi), el mayor proveedor de vivienda de alquiler de la ciudad, con apartamentos a menos de cinco kilómetros del centro (kiinteistoitatuuli.fi). Keminmaan Vuokra-asunnot Oy tiene 18 inmuebles con unas 300 viviendas (keminmaa.fi). Cada empresa tiene su propia solicitud en línea. En Tornio las viviendas de la ciudad las administra Tornion Krunni Oy, que incluye a Tornion Vuokra-asunnot Oy (tornio.fi).',
     'La tabla actual de alquileres de Statistics Finland no tiene una fila aparte para Kemi ni para Tornio, por lo que a continuación se muestra la cifra regional de Laponia. Las cifras de Rovaniemi están en su propia página.',
   ],
   sections: [
@@ -79,7 +80,7 @@ const copy: HousingPageCopy = {
         },
         {
           title: 'Keminmaan Vuokra-asunnot Oy',
-          body: 'La empresa de vivienda propiedad del municipio: 18 inmuebles con algo más de 300 viviendas, con el agua y la calefacción incluidas en el alquiler. Su solicitud en línea es válida durante tres meses y la fianza es de un mes de alquiler.',
+          body: 'La empresa de vivienda propiedad del municipio: 18 inmuebles con unas 300 viviendas, con el agua y la calefacción incluidas en el alquiler. Su solicitud en línea es válida durante tres meses y la fianza es de un mes de alquiler.',
           href: 'https://www.keminmaanvuokra-asunnot.fi/asunnonhaku.html',
           linkLabel: 'Keminmaan Vuokra-asunnot: cómo solicitar',
           event: 'keminmaa',
@@ -113,7 +114,7 @@ const copy: HousingPageCopy = {
   faqs: [
     {
       q: '¿Cómo solicito una vivienda municipal en Kemi?',
-      a: 'Con la solicitud en línea de Kiinteistö Oy Itätuuli, válida durante cuatro meses. Itätuuli es el mayor proveedor de vivienda de alquiler de Kemi, con apartamentos a menos de cinco kilómetros del centro, y alquila todos ellos sin fianza (itatuuli.fi). Keminmaan Vuokra-asunnot Oy tiene su propia solicitud.',
+      a: 'Con la solicitud en línea de Kiinteistö Oy Itätuuli, válida durante cuatro meses. Itätuuli es el mayor proveedor de vivienda de alquiler de Kemi, con apartamentos a menos de cinco kilómetros del centro, y alquila todos ellos sin fianza (kiinteistoitatuuli.fi). Keminmaan Vuokra-asunnot Oy tiene su propia solicitud.',
     },
     {
       q: '¿Cuánto cuesta el alquiler en Kemi y Tornio?',

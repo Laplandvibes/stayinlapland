@@ -21,7 +21,8 @@ const copy: HousingPageCopy = {
       'La città più grande della Lapponia, 66.191 abitanti. Quanto costa l’affitto, a chi si fa domanda e quando.',
   },
   authorNote:
-    'Affitti al m² da Statistics Finland (luglio–settembre 2026), locatori dalla pagina sull’abitare della Città di Rovaniemi, dati sulla carenza da Yle. Verificato il 15 novembre 2026.',
+    'Affitti al m² da Statistics Finland (luglio–settembre 2026), locatori dalla pagina sull’abitare della Città di Rovaniemi, dati sulla carenza da Yle. Verificato il 24 dicembre 2026.',
+  checked: 'Verificato il 24 dicembre 2026',
   intro: [
     'Rovaniemi ha 66.191 abitanti (Statistics Finland, 31 dicembre 2025) e una concorrenza feroce per i monolocali: la fondazione per gli alloggi studenteschi DAS ha ricevuto circa 550 domande urgenti nell’estate 2026, il 15 percento in più di un anno prima, e quasi il 90 percento dei richiedenti voleva un monolocale. Inoltre i monolocali della città vengono affittati a breve termine ai turisti per la stagione invernale (Yle, 27 luglio 2026). Secondo l’amministratore delegato della DAS, ad agosto e settembre la fondazione non può offrire un appartamento a ogni richiedente.',
     'Una società di reclutamento che ha portato in Lapponia circa 250 lavoratori li ha alloggiati in una decina di posti diversi a Rovaniemi (Yle, 9 marzo 2026). Lavoratori stagionali, studenti e turisti cercano tutti gli stessi piccoli appartamenti.',

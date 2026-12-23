@@ -21,7 +21,8 @@ const copy: HousingPageCopy = {
       'Il mercato degli affitti più settentrionale della Finlandia: una società comunale, pochi locatori privati e la stagione di Saariselkä. Da dove cominciare.',
   },
   authorNote:
-    'Inarin Vuokra-asunnot Oy e i locatori privati dalla pagina sull’abitare del Comune di Inari, popolazione da Statistics Finland, affitti al m² da Statistics Finland (regione della Lapponia 2026T3). Verificato il 15 novembre 2026.',
+    'Inarin Vuokra-asunnot Oy e i locatori privati dalla pagina sull’abitare del Comune di Inari, popolazione da Statistics Finland, affitti al m² da Statistics Finland (regione della Lapponia 2026T3). Verificato il 24 dicembre 2026.',
+  checked: 'Verificato il 24 dicembre 2026',
   intro: [
     'Il comune di Inari ha 7.244 abitanti (Statistics Finland, 31 dicembre 2025), e secondo il comune l’interesse a viverci è cresciuto, per cui ha compilato sulla sua pagina un elenco dei fornitori di alloggi in affitto (inari.fi).',
     'La società comunale Inarin Vuokra-asunnot Oy affitta oltre 500 appartamenti a Ivalo, Inari, Saariselkä, Nellim e Sevettijärvi, dai monolocali agli appartamenti per famiglie. I locatori privati dell’elenco del comune sono Bilto Oy, Ivalon vuokra-asunnot, IvaloCenter, Rakennusliike Holmberg Oy e Uni Kodit (inari.fi).',

@@ -21,7 +21,8 @@ const copy: HousingPageCopy = {
       'La mayor ciudad de Laponia, con 66 191 habitantes. Cuánto cuesta el alquiler, a quién solicitar y cuándo.',
   },
   authorNote:
-    'Alquileres por m² de Statistics Finland (julio–septiembre de 2026); arrendadores de la propia página de vivienda de la ciudad de Rovaniemi; cifras de escasez de Yle. Comprobado el 15 de noviembre de 2026.',
+    'Alquileres por m² de Statistics Finland (julio–septiembre de 2026); arrendadores de la propia página de vivienda de la ciudad de Rovaniemi; cifras de escasez de Yle. Comprobado el 24 de diciembre de 2026.',
+  checked: 'Comprobado el 24 de diciembre de 2026',
   intro: [
     'Rovaniemi tiene 66 191 habitantes (Statistics Finland, 31 de diciembre de 2025) y una dura competencia por los estudios: la fundación de vivienda estudiantil DAS recibió unas 550 solicitudes urgentes en el verano de 2026, un 15 por ciento más que un año antes, y casi el 90 por ciento de los solicitantes quería un estudio. Además, los estudios de la ciudad se alquilan a corto plazo a turistas durante la temporada de invierno (Yle, 27 de julio de 2026). Según el director gerente de DAS, en agosto y septiembre la fundación no puede ofrecer vivienda a todos los solicitantes.',
     'Una empresa de contratación que llevó a unos 250 trabajadores a Laponia los alojó en una decena de lugares distintos de Rovaniemi (Yle, 9 de marzo de 2026). Trabajadores de temporada, estudiantes y turistas buscan los mismos apartamentos pequeños.',

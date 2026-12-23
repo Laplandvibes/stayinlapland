@@ -24,7 +24,8 @@ const copy: HousingPageCopy = {
       'De noordelijkste stad van Finland, waar de stad 560 huurwoningen bezit en een deel daarvan leegstaat. Waar u zich aanmeldt en wat u moet weten voordat u verhuist.',
   },
   authorNote:
-    'Bevolking van Statistics Finland, aantallen woningen en hoe u zich aanmeldt van de pagina’s van de stad Kemijärvi, huurverhogingen en bezettingsdoelen uit de begroting van de stad voor 2026. Gecontroleerd op 15 november 2026.',
+    'Bevolking van Statistics Finland, aantallen woningen en hoe u zich aanmeldt van de pagina’s van de stad Kemijärvi, huurverhogingen en bezettingsdoelen uit de begroting van de stad voor 2026. Gecontroleerd op 24 december 2026.',
+  checked: 'Gecontroleerd op 24 december 2026',
   intro: [
     'Kemijärvi had eind 2025 6.919 inwoners, 35 minder dan een jaar eerder (Statistics Finland). De stad noemt zichzelf de noordelijkste stad van Finland en zegt dat de voorzieningen in het centrum op loopafstand liggen (kemijarvi.fi).',
     'De twee vastgoedbedrijven van de stad, Kemijärven Vuokratalot en Kemijärven Töveli, bezitten 560 huurwoningen (kemijarvi.fi). De begroting van de stad beschouwt het als een realistisch doel dat 80–85 procent van die woningen verhuurd is, dus er staan echt woningen leeg.',

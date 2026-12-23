@@ -21,7 +21,8 @@ const copy: HousingPageCopy = {
       '핀란드 최북단의 임대 시장. 지자체 회사 하나, 민간 집주인 몇 곳, 그리고 사리셀카의 시즌. 어디서 시작할지 안내합니다.',
   },
   authorNote:
-    'Inarin Vuokra-asunnot Oy와 민간 집주인은 이나리 지자체의 공식 주거 페이지, 인구는 핀란드 통계청, ㎡당 월세는 핀란드 통계청(라플란드 광역 지역 2026Q3)을 근거로 했습니다. 2026년 11월 15일에 확인했습니다.',
+    'Inarin Vuokra-asunnot Oy와 민간 집주인은 이나리 지자체의 공식 주거 페이지, 인구는 핀란드 통계청, ㎡당 월세는 핀란드 통계청(라플란드 광역 지역 2026Q3)을 근거로 했습니다. 2026년 12월 24일에 확인했습니다.',
+  checked: '2026년 12월 24일 확인',
   intro: [
     '이나리 지자체의 주민은 7,244명이며(핀란드 통계청, 2025년 12월 31일), 지자체에 따르면 그곳에 살고 싶다는 관심이 늘어 임대 사업자 목록을 페이지에 정리해 두었습니다(inari.fi).',
     '지자체 회사 Inarin Vuokra-asunnot Oy는 이발로, 이나리, 사리셀카, 넬림, 세베트야르비에서 원룸부터 가족용까지 500채 이상을 임대합니다. 지자체 목록에 있는 민간 집주인은 Bilto Oy, Ivalon vuokra-asunnot, IvaloCenter, Rakennusliike Holmberg Oy, Uni Kodit입니다(inari.fi).',

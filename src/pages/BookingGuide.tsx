@@ -1,10 +1,9 @@
 import PageBreadcrumb from '../components/PageBreadcrumb';
 import Newsletter from '../components/Newsletter';
 import AffiliateCTA from '../components/AffiliateCTA';
-import SourcesDisclosure from '../components/SourcesDisclosure';
 import AirportCarAd from '../components/AirportCarAd';
 import { Nuoli, Ylaosa } from '../components/osat/osat';
-import { sido, sidoLuvut, valinnat } from '../components/osat/apu';
+import { sido, sidoLuvut, taustat, valinnat } from '../components/osat/apu';
 import { pageUrl } from '../lib/meta';
 import { useLang, useLocalPageUrl } from '../i18n/useLang';
 import { getCopy } from '../locales/copy';
@@ -64,7 +63,7 @@ export default function BookingGuide() {
         </Ylaosa>
 
         {/* 🔴 Sivu alkaa asiasta (Vesa 23.9.2026: "apua miten paska alku, jollain varoituksella alkaa?").
-            Tarkistusmerkintä ja komissioilmoitus ovat sivun lopussa suljettuna rivinä. */}
+            Komissioilmoitus on alaosassa. */}
         {b.sections.map((section, i) => {
           const kuva = OSAKUVA[i];
           // Osio 4 on budjetti: neljä majoitushintaa rivikortissa (SAANNOT 111), viimeinen rivi tekstinä.
@@ -101,7 +100,7 @@ export default function BookingGuide() {
           );
         })}
 
-        <section className="ev-osio">
+        <section className="ev-osio" style={taustat('lumi', 'jaa')}>
           <div className="ev-sisus">
             <div className="st-paneeli st-kehotus">
               <div>
@@ -115,8 +114,6 @@ export default function BookingGuide() {
             </div>
           </div>
         </section>
-
-        <SourcesDisclosure summary={t.authorByline.reviewed} note={t.authorByline.defaultNote.replace(/\s*(Lähteet ovat näkyvillä|Sources are visible|Sources are shown)\.?$/, '')} page="booking_guide" />
 
         <Newsletter />
       </div>

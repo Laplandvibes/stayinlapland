@@ -25,9 +25,10 @@ const copy: HousingPageCopy = {
       'Où trouver un appartement à louer, ce qu’il coûte et ce que Kela prend en charge. Commune par commune.',
   },
   authorNote:
-    'Loyers au m² : statistiques des loyers de Statistics Finland, logements locatifs du parc privé, juillet–septembre 2026. Sociétés de logement communales vérifiées sur les sites des communes et des sociétés elles-mêmes le 15 novembre 2026.',
+    'Loyers au m² : statistiques des loyers de Statistics Finland, logements locatifs du parc privé, juillet–septembre 2026. Sociétés de logement communales vérifiées sur les sites des communes et des sociétés elles-mêmes le 24 décembre 2026.',
+  checked: 'Vérifié le 24 décembre 2026',
   intro: [
-    'En Laponie, un appartement à louer vient de l’une de ces trois sources : la société de logement de la commune, les portails nationaux ou les groupes locaux. Commencez par la commune. Ses sociétés possèdent des centaines de logements, par exemple un peu plus de 300 à Keminmaa, environ 720 à Sodankylä, 560 à Kemijärvi et plus de 500 à Inari, et vous pouvez déposer un dossier même quand rien n’est libre pour le moment.',
+    'En Laponie, un appartement à louer vient de l’une de ces trois sources : la société de logement de la commune, les portails nationaux ou les groupes locaux. Commencez par la commune. Ses sociétés possèdent des centaines de logements, par exemple environ 300 à Keminmaa, environ 720 à Sodankylä, 560 à Kemijärvi et plus de 500 à Inari, et vous pouvez déposer un dossier même quand rien n’est libre pour le moment.',
     'Le prix dépend de l’endroit où vous vous installez. À Rovaniemi, un studio de 30 m² coûte en moyenne environ 560 € par mois, et moins ailleurs en Laponie. Dans les villages de fjeld, le loyer suit la saison : pour l’hiver, demandez d’abord à votre employeur s’il propose un logement pour le personnel.',
   ],
   sections: [
@@ -50,7 +51,7 @@ const copy: HousingPageCopy = {
           title: 'Kemi, Keminmaa et Tornio',
           image: { src: '/images/housing-kemi-card-kaupungintalo.webp', alt: 'L’hôtel de ville de Kemi par un matin de janvier enneigé' },
           body:
-            'Les logements communaux de Kemi sont gérés par Kiinteistö Oy Itätuuli, le plus grand bailleur de logements locatifs de la ville, avec des appartements à moins de cinq kilomètres du centre. Keminmaan Vuokra-asunnot Oy possède un peu plus de 300 logements, et chaque société a sa propre demande en ligne. À Tornio, les logements de la ville sont gérés par Tornion Krunni Oy (Tornion Vuokra-asunnot Oy).',
+            'Les logements communaux de Kemi sont gérés par Kiinteistö Oy Itätuuli, le plus grand bailleur de logements locatifs de la ville, avec des appartements à moins de cinq kilomètres du centre. Keminmaan Vuokra-asunnot Oy possède environ 300 logements, et chaque société a sa propre demande en ligne. À Tornio, les logements de la ville sont gérés par Tornion Krunni Oy (Tornion Vuokra-asunnot Oy).',
           href: '/rentals/kemi-tornio',
           linkLabel: 'Louer à Kemi, Tornio et Keminmaa',
         },

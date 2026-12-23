@@ -25,9 +25,10 @@ const copy: HousingPageCopy = {
       'Wo Sie eine Mietwohnung finden, was sie kostet und wie viel Kela übernimmt. Ort für Ort.',
   },
   authorNote:
-    'Mieten pro m²: Mietstatistik von Statistik Finnland, frei finanzierte Mietwohnungen, Juli–September 2026. Angaben zu den kommunalen Wohnungsgesellschaften am 15. November 2026 auf den eigenen Seiten der Gemeinden und Gesellschaften geprüft.',
+    'Mieten pro m²: Mietstatistik von Statistik Finnland, frei finanzierte Mietwohnungen, Juli–September 2026. Angaben zu den kommunalen Wohnungsgesellschaften am 24. Dezember 2026 auf den eigenen Seiten der Gemeinden und Gesellschaften geprüft.',
+  checked: 'Geprüft am 24. Dezember 2026',
   intro: [
-    'In Lappland kommt eine Mietwohnung aus einer von drei Quellen: von der kommunalen Wohnungsgesellschaft, von den landesweiten Portalen oder aus lokalen Gruppen. Beginnen Sie bei der Gemeinde. Deren Gesellschaften besitzen Hunderte Wohnungen, etwa gut 300 in Keminmaa, rund 720 in Sodankylä, 560 in Kemijärvi und über 500 in Inari, und Sie können sich auch bewerben, wenn gerade nichts frei ist.',
+    'In Lappland kommt eine Mietwohnung aus einer von drei Quellen: von der kommunalen Wohnungsgesellschaft, von den landesweiten Portalen oder aus lokalen Gruppen. Beginnen Sie bei der Gemeinde. Deren Gesellschaften besitzen Hunderte Wohnungen, zum Beispiel rund 300 in Keminmaa, rund 720 in Sodankylä, 560 in Kemijärvi und über 500 in Inari, und Sie können sich auch bewerben, wenn gerade nichts frei ist.',
     'Der Preis hängt davon ab, wohin Sie ziehen. In Rovaniemi kostet ein Studio von 30 m² im Durchschnitt etwa 560 € im Monat, im übrigen Lappland weniger. In den Fjäll-Dörfern folgt die Miete der Saison. Fragen Sie für den Winter deshalb zuerst Ihren Arbeitgeber nach einer Personalunterkunft.',
   ],
   sections: [
@@ -50,7 +51,7 @@ const copy: HousingPageCopy = {
           title: 'Kemi, Keminmaa und Tornio',
           image: { src: '/images/housing-kemi-card-kaupungintalo.webp', alt: 'Das Rathaus von Kemi an einem verschneiten Januarmorgen' },
           body:
-            'Die kommunalen Wohnungen in Kemi betreibt Kiinteistö Oy Itätuuli, der größte Anbieter von Mietwohnungen der Stadt, mit Wohnungen im Umkreis von fünf Kilometern um das Zentrum. Keminmaan Vuokra-asunnot Oy hat gut 300 Wohnungen, und jede Gesellschaft hat ihre eigene Online-Bewerbung. In Tornio verwaltet Tornion Krunni Oy (Tornion Vuokra-asunnot Oy) die städtischen Wohnungen.',
+            'Die kommunalen Wohnungen in Kemi betreibt Kiinteistö Oy Itätuuli, der größte Anbieter von Mietwohnungen der Stadt, mit Wohnungen im Umkreis von fünf Kilometern um das Zentrum. Keminmaan Vuokra-asunnot Oy hat rund 300 Wohnungen, und jede Gesellschaft hat ihre eigene Online-Bewerbung. In Tornio verwaltet Tornion Krunni Oy (Tornion Vuokra-asunnot Oy) die städtischen Wohnungen.',
           href: '/rentals/kemi-tornio',
           linkLabel: 'Mietwohnungen in Kemi, Tornio und Keminmaa',
         },

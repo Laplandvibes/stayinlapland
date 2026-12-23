@@ -24,7 +24,8 @@ const copy: HousingPageCopy = {
       'La ville la plus septentrionale de Finlande, où la commune possède 560 logements locatifs et où certains sont vacants. Où déposer un dossier et ce qu’il faut savoir avant de s’installer.',
   },
   authorNote:
-    'Population de Statistics Finland, nombre de logements et marche à suivre tirés des pages de la ville de Kemijärvi, hausses de loyer et objectifs d’occupation tirés du budget 2026 de la ville. Vérifié le 15 novembre 2026.',
+    'Population de Statistics Finland, nombre de logements et marche à suivre tirés des pages de la ville de Kemijärvi, hausses de loyer et objectifs d’occupation tirés du budget 2026 de la ville. Vérifié le 24 décembre 2026.',
+  checked: 'Vérifié le 24 décembre 2026',
   intro: [
     'Kemijärvi comptait 6 919 habitants fin 2025, soit 35 de moins qu’un an plus tôt (Statistics Finland). La ville se présente comme la plus septentrionale de Finlande et indique que les services du centre sont accessibles à pied (kemijarvi.fi).',
     'Les deux sociétés immobilières de la ville, Kemijärven Vuokratalot et Kemijärven Töveli, possèdent 560 logements locatifs (kemijarvi.fi). Le budget de la ville considère comme réaliste un objectif de 80–85 % de ces logements loués : il y a donc bien des logements vacants.',

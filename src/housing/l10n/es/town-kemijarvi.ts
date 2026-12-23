@@ -24,7 +24,8 @@ const copy: HousingPageCopy = {
       'La ciudad más septentrional de Finlandia, donde el ayuntamiento posee 560 viviendas de alquiler y algunas están vacías. Dónde solicitar y qué saber antes de mudarse.',
   },
   authorNote:
-    'Población de Statistics Finland; número de viviendas y cómo solicitar, de las páginas de la ciudad de Kemijärvi; subidas de alquiler y objetivos de ocupación, del presupuesto de 2026 de la ciudad. Comprobado el 15 de noviembre de 2026.',
+    'Población de Statistics Finland; número de viviendas y cómo solicitar, de las páginas de la ciudad de Kemijärvi; subidas de alquiler y objetivos de ocupación, del presupuesto de 2026 de la ciudad. Comprobado el 24 de diciembre de 2026.',
+  checked: 'Comprobado el 24 de diciembre de 2026',
   intro: [
     'Kemijärvi tenía 6919 habitantes a finales de 2025, 35 menos que un año antes (Statistics Finland). La ciudad se define como la más septentrional de Finlandia y dice que los servicios del centro están a poca distancia a pie (kemijarvi.fi).',
     'Las dos empresas inmobiliarias de la ciudad, Kemijärven Vuokratalot y Kemijärven Töveli, poseen 560 viviendas de alquiler (kemijarvi.fi). El presupuesto municipal considera realista un objetivo de que entre el 80 y el 85 por ciento de esas viviendas estén alquiladas, de modo que sí hay viviendas vacías.',

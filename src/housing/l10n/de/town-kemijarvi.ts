@@ -24,7 +24,8 @@ const copy: HousingPageCopy = {
       'Finnlands nördlichste Stadt, in der die Stadt 560 Mietwohnungen besitzt und manche davon leer stehen. Wo Sie sich bewerben und was Sie vor dem Umzug wissen sollten.',
   },
   authorNote:
-    'Einwohnerzahl von Statistik Finnland, Wohnungszahlen und Bewerbung von den Seiten der Stadt Kemijärvi, Mieterhöhungen und Belegungsziele aus dem Haushalt der Stadt für 2026. Geprüft am 15. November 2026.',
+    'Einwohnerzahl von Statistik Finnland, Wohnungszahlen und Bewerbung von den Seiten der Stadt Kemijärvi, Mieterhöhungen und Belegungsziele aus dem Haushalt der Stadt für 2026. Geprüft am 24. Dezember 2026.',
+  checked: 'Geprüft am 24. Dezember 2026',
   intro: [
     'Kemijärvi hatte Ende 2025 6.919 Einwohner, 35 weniger als ein Jahr zuvor (Statistik Finnland). Die Stadt nennt sich selbst Finnlands nördlichste Stadt und sagt, die Dienstleistungen im Zentrum seien zu Fuß erreichbar (kemijarvi.fi).',
     'Die beiden Immobiliengesellschaften der Stadt, Kemijärven Vuokratalot und Kemijärven Töveli, besitzen 560 Mietwohnungen (kemijarvi.fi). Der Haushalt der Stadt sieht es als realistisches Ziel an, 80–85 Prozent dieser Wohnungen zu vermieten, es gibt also tatsächlich leere Wohnungen.',

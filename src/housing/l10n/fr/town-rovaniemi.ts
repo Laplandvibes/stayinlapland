@@ -21,7 +21,8 @@ const copy: HousingPageCopy = {
       'La plus grande ville de Laponie, 66 191 habitants. Ce que coûte un loyer, à qui s’adresser et quand.',
   },
   authorNote:
-    'Loyers au m² de Statistics Finland (juillet–septembre 2026), bailleurs tirés de la page logement de la ville de Rovaniemi, chiffres de la pénurie de Yle. Vérifié le 15 novembre 2026.',
+    'Loyers au m² de Statistics Finland (juillet–septembre 2026), bailleurs tirés de la page logement de la ville de Rovaniemi, chiffres de la pénurie de Yle. Vérifié le 24 décembre 2026.',
+  checked: 'Vérifié le 24 décembre 2026',
   intro: [
     'Rovaniemi compte 66 191 habitants (Statistics Finland, 31 décembre 2025) et une concurrence acharnée pour les studios : la fondation de logement étudiant DAS a reçu environ 550 demandes urgentes à l’été 2026, soit 15 % de plus qu’un an plus tôt, et près de 90 % des demandeurs voulaient un studio. En outre, les studios de la ville sont loués à court terme aux touristes pour la saison d’hiver (Yle, 27 juillet 2026). D’après la direction de DAS, la fondation ne peut pas proposer un logement à chaque demandeur en août et en septembre.',
     'Une entreprise de recrutement qui a fait venir environ 250 travailleurs en Laponie les a logés dans une dizaine d’endroits différents à Rovaniemi (Yle, 9 mars 2026). Saisonniers, étudiants et touristes recherchent tous les mêmes petits logements.',

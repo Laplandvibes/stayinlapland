@@ -25,9 +25,10 @@ const copy: HousingPageCopy = {
       'Waar u een huurwoning vindt, wat die kost en hoeveel Kela vergoedt. Plaats voor plaats.',
   },
   authorNote:
-    'Huren per m²: huurstatistiek van Statistics Finland, vrijesectorhuurwoningen, juli–september 2026. De gemeentelijke woningbedrijven zijn op 15 november 2026 gecontroleerd op de eigen sites van de gemeenten en bedrijven.',
+    'Huren per m²: huurstatistiek van Statistics Finland, vrijesectorhuurwoningen, juli–september 2026. De gemeentelijke woningbedrijven zijn op 24 december 2026 gecontroleerd op de eigen sites van de gemeenten en bedrijven.',
+  checked: 'Gecontroleerd op 24 december 2026',
   intro: [
-    'In Lapland komt een huurwoning uit een van drie bronnen: het woningbedrijf van de gemeente zelf, de landelijke portalen of lokale groepen. Begin bij de gemeente. De gemeentelijke bedrijven bezitten honderden woningen, bijvoorbeeld ruim 300 in Keminmaa, ongeveer 720 in Sodankylä, 560 in Kemijärvi en meer dan 500 in Inari, en u kunt zich ook aanmelden als er nu niets vrij is.',
+    'In Lapland komt een huurwoning uit een van drie bronnen: het woningbedrijf van de gemeente zelf, de landelijke portalen of lokale groepen. Begin bij de gemeente. De gemeentelijke bedrijven bezitten honderden woningen, bijvoorbeeld ongeveer 300 in Keminmaa, ongeveer 720 in Sodankylä, 560 in Kemijärvi en meer dan 500 in Inari, en u kunt zich ook aanmelden als er nu niets vrij is.',
     'De prijs hangt af van waar u gaat wonen. In Rovaniemi kost een studio van 30 m² gemiddeld ongeveer € 560 per maand, elders in Lapland minder. In de fjelddorpen volgt de huur het seizoen, dus vraag voor de winter eerst uw werkgever naar personeelshuisvesting.',
   ],
   sections: [
@@ -50,7 +51,7 @@ const copy: HousingPageCopy = {
           title: 'Kemi, Keminmaa en Tornio',
           image: { src: '/images/housing-kemi-card-kaupungintalo.webp', alt: 'Het stadhuis van Kemi op een besneeuwde ochtend in januari' },
           body:
-            'De gemeentelijke woningen van Kemi worden beheerd door Kiinteistö Oy Itätuuli, de grootste verhuurder van huurwoningen in de stad, met woningen binnen vijf kilometer van het centrum. Keminmaan Vuokra-asunnot Oy heeft ruim 300 woningen, en elk bedrijf heeft een eigen onlineaanvraag. In Tornio worden de woningen van de stad beheerd door Tornion Krunni Oy (Tornion Vuokra-asunnot Oy).',
+            'De gemeentelijke woningen van Kemi worden beheerd door Kiinteistö Oy Itätuuli, de grootste verhuurder van huurwoningen in de stad, met woningen binnen vijf kilometer van het centrum. Keminmaan Vuokra-asunnot Oy heeft ongeveer 300 woningen, en elk bedrijf heeft een eigen onlineaanvraag. In Tornio worden de woningen van de stad beheerd door Tornion Krunni Oy (Tornion Vuokra-asunnot Oy).',
           href: '/rentals/kemi-tornio',
           linkLabel: 'Huren in Kemi, Tornio en Keminmaa',
         },

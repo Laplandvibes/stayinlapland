@@ -7,7 +7,7 @@ import type { HousingCommonCopy } from '../types';
 
 const common: HousingCommonCopy = {
   "sourceLabels": {
-    "tkVuokrat": "Statistics Finland: huren van woningen, vrijesectorhuurwoningen, gemiddelde huur per m² 2026Q3 (tabel 15fa, geraadpleegd op 15 november 2026)",
+    "tkVuokrat": "Statistics Finland: huren van woningen, vrijesectorhuurwoningen, gemiddelde huur per m² 2026Q3 (tabel 15fa, geraadpleegd op 24 december 2026)",
     "tkVaesto": "Statistics Finland: bevolkingsopbouw, bevolking op 31 december 2025 per gemeente (tabel 11ra)",
     "tkSahko": "Statistics Finland: elektriciteitsprijs per type verbruiker, totaalprijs juni 2026 (tabel 13rb, geraadpleegd op 15 november 2026)",
     "tkPolttoaine": "Statistics Finland: consumentenprijzen van vloeibare brandstoffen, juni 2026 (tabel 12ge, geraadpleegd op 15 november 2026)",

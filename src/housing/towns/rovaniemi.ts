@@ -17,7 +17,8 @@ export const TOWN_ROVANIEMI: HousingCopyMap = {
         'Lapin suurin kaupunki, 66 191 asukasta. Mitä vuokra maksaa, keneltä asuntoa haetaan ja milloin.',
     },
     authorNote:
-      'Neliövuokrat Tilastokeskuksen vuokratilastosta (heinä-, elo- ja syyskuu 2026), vuokranantajat Rovaniemen kaupungin omalta Asuminen-sivulta, asuntopulan luvut Ylen uutisista. Tarkistettu 15.11.2026.',
+      'Neliövuokrat Tilastokeskuksen vuokratilastosta (heinä-, elo- ja syyskuu 2026), vuokranantajat Rovaniemen kaupungin omalta Asuminen-sivulta, asuntopulan luvut Ylen uutisista. Tarkistettu 24.12.2026.',
+    checked: 'Tarkistettu 24.12.2026',
     intro: [
       'Rovaniemellä asuu 66 191 ihmistä (Tilastokeskus 31.12.2025), ja yksiöistä on kova kilpailu. Opiskelija-asuntosäätiö DAS sai kesällä 2026 noin 550 kiireellistä hakemusta, ja lähes 90 prosenttia hakijoista halusi yksiön. Osa kaupungin yksiöistä vuokrataan talveksi matkailijoille (Yle 27.7.2026).',
       'Rekrytointiyhtiö, joka toi Lappiin noin 250 työntekijää, majoitti heitä Rovaniemellä kymmeneen eri paikkaan (Yle 9.3.2026). Kausityöntekijät, opiskelijat ja matkailijat hakevat siis samoja pieniä asuntoja.',
@@ -163,7 +164,8 @@ export const TOWN_ROVANIEMI: HousingCopyMap = {
         'Lapland’s largest city, 66,191 residents. What rent costs, who you apply to and when.',
     },
     authorNote:
-      'Rents per m² from Statistics Finland (July–September 2026), landlords from the City of Rovaniemi’s own housing page, shortage figures from Yle. Checked 15 November 2026.',
+      'Rents per m² from Statistics Finland (July–September 2026), landlords from the City of Rovaniemi’s own housing page, shortage figures from Yle. Checked 24 December 2026.',
+    checked: 'Checked 24 December 2026',
     intro: [
       'Rovaniemi has 66,191 residents (Statistics Finland, 31 Dec 2025) and fierce competition for studios. The student housing foundation DAS received about 550 urgent applications in summer 2026, 15 percent more than a year earlier, and nearly 90 percent of applicants wanted a studio. On top of that, the city’s studios are let short-term to tourists for the winter season (Yle, 27 Jul 2026). According to DAS’s managing director, the foundation cannot offer a flat to every applicant in August and September.',
       'A recruitment company that brought about 250 workers to Lapland housed them in some ten different places in Rovaniemi (Yle, 9 Mar 2026). Seasonal workers, students and tourists are all after the same small flats.',

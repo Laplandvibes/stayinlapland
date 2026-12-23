@@ -21,7 +21,8 @@ const copy: HousingPageCopy = {
       'De noordelijkste huurmarkt van Finland: één gemeentelijk bedrijf, een paar particuliere verhuurders en het seizoen in Saariselkä. Waar u het best begint.',
   },
   authorNote:
-    'Inarin Vuokra-asunnot Oy en de particuliere verhuurders van de eigen woonpagina van de gemeente Inari, bevolking van Statistics Finland, huren per m² van Statistics Finland (regio Lapland 2026Q3). Gecontroleerd op 15 november 2026.',
+    'Inarin Vuokra-asunnot Oy en de particuliere verhuurders van de eigen woonpagina van de gemeente Inari, bevolking van Statistics Finland, huren per m² van Statistics Finland (regio Lapland 2026Q3). Gecontroleerd op 24 december 2026.',
+  checked: 'Gecontroleerd op 24 december 2026',
   intro: [
     'De gemeente Inari heeft 7.244 inwoners (Statistics Finland, 31 december 2025), en volgens de gemeente is de belangstelling om er te wonen gegroeid. Daarom heeft ze op haar pagina een lijst met verhuurders samengesteld (inari.fi).',
     'Het gemeentelijke bedrijf Inarin Vuokra-asunnot Oy verhuurt meer dan 500 woningen in Ivalo, Inari, Saariselkä, Nellim en Sevettijärvi, van studio’s tot gezinswoningen. De particuliere verhuurders op de lijst van de gemeente zijn Bilto Oy, Ivalon vuokra-asunnot, IvaloCenter, Rakennusliike Holmberg Oy en Uni Kodit (inari.fi).',

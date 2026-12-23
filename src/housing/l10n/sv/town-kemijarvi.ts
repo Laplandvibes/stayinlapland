@@ -24,7 +24,8 @@ const copy: HousingPageCopy = {
       'Finlands nordligaste stad, där staden äger 560 hyresbostäder och en del av dem står tomma. Var du ansöker och vad du bör veta innan du flyttar.',
   },
   authorNote:
-    'Folkmängd från Statistikcentralen, antal bostäder och ansökan från Kemijärvi stads sidor, hyreshöjningar och uthyrningsmål från stadens budget för 2026. Kontrollerat den 15 november 2026.',
+    'Folkmängd från Statistikcentralen, antal bostäder och ansökan från Kemijärvi stads sidor, hyreshöjningar och uthyrningsmål från stadens budget för 2026. Kontrollerat den 24 december 2026.',
+  checked: 'Kontrollerat 24 december 2026',
   intro: [
     'Kemijärvi hade 6 919 invånare i slutet av 2025, 35 färre än ett år tidigare (Statistikcentralen). Staden kallar sig Finlands nordligaste stad och säger att servicen i centrum ligger inom gångavstånd (kemijarvi.fi).',
     'Stadens två fastighetsbolag, Kemijärven Vuokratalot och Kemijärven Töveli, äger 560 hyresbostäder (kemijarvi.fi). Stadens budget räknar det som ett realistiskt mål att 80–85 procent av bostäderna är uthyrda, så det finns faktiskt lediga bostäder.',

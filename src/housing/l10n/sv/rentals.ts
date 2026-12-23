@@ -25,9 +25,10 @@ const copy: HousingPageCopy = {
       'Var du hittar en hyresbostad, vad den kostar och hur mycket Kela täcker. Stad för stad.',
   },
   authorNote:
-    'Hyror per m²: Statistikcentralens hyresstatistik, fritt finansierade hyresbostäder, juli–september 2026. Uppgifterna om de kommunala hyresbolagen har kontrollerats på kommunernas och bolagens egna webbplatser den 15 november 2026.',
+    'Hyror per m²: Statistikcentralens hyresstatistik, fritt finansierade hyresbostäder, juli–september 2026. Uppgifterna om de kommunala hyresbolagen har kontrollerats på kommunernas och bolagens egna webbplatser den 24 december 2026.',
+  checked: 'Kontrollerat 24 december 2026',
   intro: [
-    'I finska Lappland kommer en hyresbostad från en av tre källor: kommunens eget hyresbolag, de nationella portalerna eller lokala grupper. Börja med kommunen. Kommunernas bolag äger hundratals bostäder, till exempel drygt 300 i Keminmaa, omkring 720 i Sodankylä, 560 i Kemijärvi och över 500 i Inari, och du kan ansöka även när ingenting är ledigt just nu.',
+    'I finska Lappland kommer en hyresbostad från en av tre källor: kommunens eget hyresbolag, de nationella portalerna eller lokala grupper. Börja med kommunen. Kommunernas bolag äger hundratals bostäder, till exempel omkring 300 i Keminmaa, omkring 720 i Sodankylä, 560 i Kemijärvi och över 500 i Inari, och du kan ansöka även när ingenting är ledigt just nu.',
     'Priset beror på var du flyttar. I Rovaniemi kostar en etta på 30 m² i genomsnitt cirka 560 € i månaden, på andra håll i Lappland mindre. I fjällbyarna följer hyran säsongen, så för vintern bör du först fråga din arbetsgivare om personalbostad.',
   ],
   sections: [
@@ -50,7 +51,7 @@ const copy: HousingPageCopy = {
           title: 'Kemi, Keminmaa och Torneå',
           image: { src: '/images/housing-kemi-card-kaupungintalo.webp', alt: 'Kemi stadshus en snöig januarimorgon' },
           body:
-            'Kemis kommunala bostäder drivs av Kiinteistö Oy Itätuuli, stadens största hyresvärd, med bostäder inom fem kilometer från centrum. Keminmaan Vuokra-asunnot Oy har drygt 300 bostäder, och varje bolag har sin egen webbansökan. I Torneå förvaltas stadens bostäder av Tornion Krunni Oy (Tornion Vuokra-asunnot Oy).',
+            'Kemis kommunala bostäder drivs av Kiinteistö Oy Itätuuli, stadens största hyresvärd, med bostäder inom fem kilometer från centrum. Keminmaan Vuokra-asunnot Oy har omkring 300 bostäder, och varje bolag har sin egen webbansökan. I Torneå förvaltas stadens bostäder av Tornion Krunni Oy (Tornion Vuokra-asunnot Oy).',
           href: '/rentals/kemi-tornio',
           linkLabel: 'Hyresbostäder i Kemi, Torneå och Keminmaa',
         },

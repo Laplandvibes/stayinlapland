@@ -21,7 +21,8 @@ const copy: HousingPageCopy = {
       'De grootste stad van Lapland, 66.191 inwoners. Wat huur kost, bij wie u zich aanmeldt en wanneer.',
   },
   authorNote:
-    'Huren per m² van Statistics Finland (juli–september 2026), verhuurders van de eigen woonpagina van de stad Rovaniemi, cijfers over het tekort van Yle. Gecontroleerd op 15 november 2026.',
+    'Huren per m² van Statistics Finland (juli–september 2026), verhuurders van de eigen woonpagina van de stad Rovaniemi, cijfers over het tekort van Yle. Gecontroleerd op 24 december 2026.',
+  checked: 'Gecontroleerd op 24 december 2026',
   intro: [
     'Rovaniemi heeft 66.191 inwoners (Statistics Finland, 31 december 2025) en felle concurrentie om studio’s: de studentenhuisvestingsstichting DAS ontving in de zomer van 2026 ongeveer 550 spoedaanvragen, 15 procent meer dan een jaar eerder, bijna 90 procent van de aanvragers wilde een studio, en de studio’s van de stad worden voor het winterseizoen kortdurend aan toeristen verhuurd (Yle, 27 juli 2026). Volgens de directeur van DAS kan de stichting in augustus en september niet elke aanvrager een woning aanbieden.',
     'Een wervingsbureau dat ongeveer 250 werknemers naar Lapland bracht, huisvestte hen op een tiental verschillende plekken in Rovaniemi (Yle, 9 maart 2026). Seizoenswerkers, studenten en toeristen zijn allemaal op zoek naar dezelfde kleine woningen.',

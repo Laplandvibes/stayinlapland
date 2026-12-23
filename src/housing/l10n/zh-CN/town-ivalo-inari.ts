@@ -21,7 +21,8 @@ const copy: HousingPageCopy = {
       '芬兰最北的租房市场：一家市政公司、几位私人房东，外加萨利色尔卡的雪季。从哪里入手。',
   },
   authorNote:
-    'Inarin Vuokra-asunnot Oy 和私人房东的信息来自伊纳里市镇自己的住房页面，人口来自芬兰统计局，每平方米租金来自芬兰统计局（拉普兰地区，2026年第3季度）。已于2026年11月15日核对。',
+    'Inarin Vuokra-asunnot Oy 和私人房东的信息来自伊纳里市镇自己的住房页面，人口来自芬兰统计局，每平方米租金来自芬兰统计局（拉普兰地区，2026年第3季度）。已于2026年12月24日核对。',
+  checked: '已于2026年12月24日核对',
   intro: [
     '伊纳里市镇有7,244位居民（芬兰统计局，2025年12月31日），据市镇称，人们对来这里居住的兴趣有所增加，所以它在自己的页面上整理了一份出租房提供者名单（inari.fi）。',
     '市属公司 Inarin Vuokra-asunnot Oy 在伊瓦洛、伊纳里、萨利色尔卡、Nellim 和 Sevettijärvi 出租500多套住房，从单间公寓到家庭公寓都有。市镇名单上的私人房东有 Bilto Oy、Ivalon vuokra-asunnot、IvaloCenter、Rakennusliike Holmberg Oy 和 Uni Kodit（inari.fi）。',

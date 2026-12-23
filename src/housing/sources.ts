@@ -10,10 +10,10 @@ type SourceDef = Record<HousingLang, string> & Partial<Record<'fr' | 'nl', strin
 
 const DEFS = {
   tkVuokrat: {
-    fi: 'Tilastokeskus: Vuokrat, vapaarahoitteiset vuokra-asunnot, keskineliövuokra 2026Q3 (taulukko 15fa, luettu 15.11.2026)',
-    en: 'Statistics Finland: Rents of dwellings, free-market rental flats, average rent per m² 2026Q3 (table 15fa, read 15 Nov 2026)',
-    fr: 'Statistics Finland : loyers des logements, logements locatifs du marché libre, loyer moyen au m² 2026Q3 (tableau 15fa, consulté le 15 novembre 2026)',
-    nl: 'Statistics Finland: huren van woningen, vrije-sectorhuurwoningen, gemiddelde huur per m² 2026Q3 (tabel 15fa, geraadpleegd op 15 november 2026)',
+    fi: 'Tilastokeskus: Vuokrat, vapaarahoitteiset vuokra-asunnot, keskineliövuokra 2026Q3 (taulukko 15fa, luettu 24.12.2026)',
+    en: 'Statistics Finland: Rents of dwellings, free-market rental flats, average rent per m² 2026Q3 (table 15fa, read 24 Dec 2026)',
+    fr: 'Statistics Finland : loyers des logements, logements locatifs du marché libre, loyer moyen au m² 2026Q3 (tableau 15fa, consulté le 24 décembre 2026)',
+    nl: 'Statistics Finland: huren van woningen, vrije-sectorhuurwoningen, gemiddelde huur per m² 2026Q3 (tabel 15fa, geraadpleegd op 24 december 2026)',
     url: 'https://pxdata.stat.fi/PxWeb/pxweb/fi/StatFin/StatFin__asvu/15fa.px/',
   },
   tkVaesto: {

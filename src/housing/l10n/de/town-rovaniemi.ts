@@ -21,7 +21,8 @@ const copy: HousingPageCopy = {
       'Die größte Stadt Lapplands, 66.191 Einwohner. Was Miete kostet, bei wem Sie sich bewerben und wann.',
   },
   authorNote:
-    'Mieten pro m² von Statistik Finnland (Juli–September 2026), Vermieter von der Wohnungsseite der Stadt Rovaniemi, Zahlen zum Wohnungsmangel von Yle. Geprüft am 15. November 2026.',
+    'Mieten pro m² von Statistik Finnland (Juli–September 2026), Vermieter von der Wohnungsseite der Stadt Rovaniemi, Zahlen zum Wohnungsmangel von Yle. Geprüft am 24. Dezember 2026.',
+  checked: 'Geprüft am 24. Dezember 2026',
   intro: [
     'Rovaniemi hat 66.191 Einwohner (Statistik Finnland, 31. Dezember 2025) und einen harten Wettbewerb um Studios: Die Studierendenwohnstiftung DAS erhielt im Sommer 2026 rund 550 dringende Bewerbungen, 15 Prozent mehr als ein Jahr zuvor, fast 90 Prozent der Bewerber wollten ein Studio, und die Studios der Stadt werden für die Wintersaison kurzzeitig an Touristen vermietet (Yle, 27. Juli 2026). Laut dem Geschäftsführer von DAS kann die Stiftung im August und September nicht jedem Bewerber eine Wohnung anbieten.',
     'Ein Personalvermittler, der rund 250 Arbeitskräfte nach Lappland holte, brachte sie in Rovaniemi an etwa zehn verschiedenen Orten unter (Yle, 9. März 2026). Saisonkräfte, Studierende und Touristen suchen alle dieselben kleinen Wohnungen.',

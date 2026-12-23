@@ -7,7 +7,7 @@ import type { HousingCommonCopy } from '../types';
 
 const common: HousingCommonCopy = {
   "sourceLabels": {
-    "tkVuokrat": "Statistics Finland : loyers des logements, logements locatifs du parc privé, loyer moyen au m² 2026T3 (tableau 15fa, consulté le 15 novembre 2026)",
+    "tkVuokrat": "Statistics Finland : loyers des logements, logements locatifs du parc privé, loyer moyen au m² 2026T3 (tableau 15fa, consulté le 24 décembre 2026)",
     "tkVaesto": "Statistics Finland : structure de la population, population au 31 décembre 2025 par commune (tableau 11ra)",
     "tkSahko": "Statistics Finland : prix de l’électricité par type de consommateur, prix total en juin 2026 (tableau 13rb, consulté le 15 novembre 2026)",
     "tkPolttoaine": "Statistics Finland : prix à la consommation des carburants liquides, juin 2026 (tableau 12ge, consulté le 15 novembre 2026)",

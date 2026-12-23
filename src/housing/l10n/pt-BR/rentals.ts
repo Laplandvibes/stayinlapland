@@ -25,9 +25,10 @@ const copy: HousingPageCopy = {
       'Onde encontrar um apartamento para alugar, quanto custa e quanto a Kela cobre. Cidade por cidade.',
   },
   authorNote:
-    'Aluguéis por m²: estatísticas de aluguel da Statistics Finland, imóveis de aluguel no mercado livre, de julho a setembro de 2026. Empresas municipais de habitação verificadas nos sites dos próprios municípios e empresas em 15 de novembro de 2026.',
+    'Aluguéis por m²: estatísticas de aluguel da Statistics Finland, imóveis de aluguel no mercado livre, de julho a setembro de 2026. Empresas municipais de habitação verificadas nos sites dos próprios municípios e empresas em 24 de dezembro de 2026.',
+  checked: 'Verificado em 24 de dezembro de 2026',
   intro: [
-    'Na Lapônia, um apartamento para alugar vem de uma de três fontes: a empresa municipal de habitação, os portais nacionais ou os grupos locais. Comece pelo município. As empresas municipais têm centenas de apartamentos, por exemplo pouco mais de 300 em Keminmaa, cerca de 720 em Sodankylä, 560 em Kemijärvi e mais de 500 em Inari, e você pode se candidatar mesmo quando não há nada livre no momento.',
+    'Na Lapônia, um apartamento para alugar vem de uma de três fontes: a empresa municipal de habitação, os portais nacionais ou os grupos locais. Comece pelo município. As empresas municipais têm centenas de apartamentos, por exemplo cerca de 300 em Keminmaa, cerca de 720 em Sodankylä, 560 em Kemijärvi e mais de 500 em Inari, e você pode se candidatar mesmo quando não há nada livre no momento.',
     'O preço depende de onde você se muda. Em Rovaniemi, uma quitinete de 30 m² custa em média cerca de 560 € por mês; no resto da Lapônia, menos. Nos vilarejos dos montes, o aluguel acompanha a temporada, então, para o inverno, pergunte primeiro ao seu empregador sobre moradia para funcionários.',
   ],
   sections: [
@@ -50,7 +51,7 @@ const copy: HousingPageCopy = {
           title: 'Kemi, Keminmaa e Tornio',
           image: { src: '/images/housing-kemi-card-kaupungintalo.webp', alt: 'A prefeitura de Kemi em uma manhã de janeiro com neve' },
           body:
-            'Os apartamentos municipais de Kemi são administrados pela Kiinteistö Oy Itätuuli, a maior locadora residencial da cidade, com imóveis a até cinco quilômetros do centro. A Keminmaan Vuokra-asunnot Oy tem pouco mais de 300 apartamentos, e cada empresa tem a sua própria candidatura on-line. Em Tornio, os apartamentos da cidade são administrados pela Tornion Krunni Oy (Tornion Vuokra-asunnot Oy).',
+            'Os apartamentos municipais de Kemi são administrados pela Kiinteistö Oy Itätuuli, a maior locadora residencial da cidade, com imóveis a até cinco quilômetros do centro. A Keminmaan Vuokra-asunnot Oy tem cerca de 300 apartamentos, e cada empresa tem a sua própria candidatura on-line. Em Tornio, os apartamentos da cidade são administrados pela Tornion Krunni Oy (Tornion Vuokra-asunnot Oy).',
           href: '/rentals/kemi-tornio',
           linkLabel: 'Aluguel em Kemi, Tornio e Keminmaa',
         },

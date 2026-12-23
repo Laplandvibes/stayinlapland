@@ -25,7 +25,8 @@ export const TOWN_KEMIJARVI: HousingCopyMap = {
         'Suomen pohjoisin kaupunki, jossa kaupungilla on 560 vuokra-asuntoa ja osa niistä on tyhjillään. Mistä asunto haetaan ja mitä kannattaa tietää ennen muuttoa.',
     },
     authorNote:
-      'Väkiluku Tilastokeskukselta, asuntomäärä ja hakuohje Kemijärven kaupungin sivuilta, vuokrankorotukset ja käyttöastetavoitteet kaupungin talousarviosta 2026. Tarkistettu 15.11.2026.',
+      'Väkiluku Tilastokeskukselta, asuntomäärä ja hakuohje Kemijärven kaupungin sivuilta, vuokrankorotukset ja käyttöastetavoitteet kaupungin talousarviosta 2026. Tarkistettu 24.12.2026.',
+    checked: 'Tarkistettu 24.12.2026',
     intro: [
       'Kemijärvellä asuu 6 919 ihmistä (Tilastokeskus 31.12.2025). Kaupunki kutsuu itseään Suomen pohjoisimmaksi kaupungiksi, ja keskustan palveluihin pääsee kävellen (kemijarvi.fi).',
       'Kaupungin kahdella yhtiöllä, Vuokrataloilla ja Tövelillä, on 560 vuokra-asuntoa. Vapaita on hyvin. Huhtikuussa 2026 valtion tukemissa asunnoissa oli 77 tyhjää asuntoa eikä yhtään jonottajaa (Varke).',
@@ -145,7 +146,8 @@ export const TOWN_KEMIJARVI: HousingCopyMap = {
         'Finland’s northernmost town, where the city owns 560 rental flats and some of them stand empty. Where to apply and what to know before you move.',
     },
     authorNote:
-      'Population from Statistics Finland, flat numbers and how to apply from the City of Kemijärvi’s pages, rent increases and occupancy targets from the city’s 2026 budget. Checked 15 November 2026.',
+      'Population from Statistics Finland, flat numbers and how to apply from the City of Kemijärvi’s pages, rent increases and occupancy targets from the city’s 2026 budget. Checked 24 December 2026.',
+    checked: 'Checked 24 December 2026',
     intro: [
       'Kemijärvi had 6,919 residents at the end of 2025, 35 fewer than a year earlier (Statistics Finland). The city calls itself Finland’s northernmost town and says the services in the centre are within walking distance (kemijarvi.fi).',
       'The city’s two property companies, Kemijärven Vuokratalot and Kemijärven Töveli, own 560 rental flats (kemijarvi.fi). The city budget treats having 80–85 percent of those flats let as a realistic target, so empty flats do exist.',

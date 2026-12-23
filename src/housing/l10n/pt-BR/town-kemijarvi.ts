@@ -24,7 +24,8 @@ const copy: HousingPageCopy = {
       'A cidade mais ao norte da Finlândia, onde o município possui 560 apartamentos de aluguel e alguns deles estão vazios. Onde se candidatar e o que saber antes de se mudar.',
   },
   authorNote:
-    'População da Statistics Finland, número de apartamentos e como se candidatar nas páginas da Cidade de Kemijärvi, reajustes de aluguel e metas de ocupação do orçamento de 2026 da cidade. Verificado em 15 de novembro de 2026.',
+    'População da Statistics Finland, número de apartamentos e como se candidatar nas páginas da Cidade de Kemijärvi, reajustes de aluguel e metas de ocupação do orçamento de 2026 da cidade. Verificado em 24 de dezembro de 2026.',
+  checked: 'Verificado em 24 de dezembro de 2026',
   intro: [
     'Kemijärvi tinha 6.919 habitantes no fim de 2025, 35 a menos do que um ano antes (Statistics Finland). A cidade se descreve como a mais ao norte da Finlândia e diz que os serviços do centro podem ser acessados a pé (kemijarvi.fi).',
     'As duas empresas imobiliárias da cidade, Kemijärven Vuokratalot e Kemijärven Töveli, possuem 560 apartamentos de aluguel (kemijarvi.fi). O orçamento da cidade trata como meta realista ter de 80 a 85 por cento desses apartamentos alugados, então há apartamentos vazios.',

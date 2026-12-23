@@ -21,7 +21,8 @@ const copy: HousingPageCopy = {
       'Finlands nordligaste hyresmarknad: ett kommunalt bolag, några privata hyresvärdar och Saariselkäs säsong. Var du ska börja.',
   },
   authorNote:
-    'Inarin Vuokra-asunnot Oy och de privata hyresvärdarna från Enare kommuns egen bostadssida, folkmängd från Statistikcentralen, hyror per m² från Statistikcentralen (landskapet Lappland 2026Q3). Kontrollerat den 15 november 2026.',
+    'Inarin Vuokra-asunnot Oy och de privata hyresvärdarna från Enare kommuns egen bostadssida, folkmängd från Statistikcentralen, hyror per m² från Statistikcentralen (landskapet Lappland 2026Q3). Kontrollerat den 24 december 2026.',
+  checked: 'Kontrollerat 24 december 2026',
   intro: [
     'Enare kommun har 7 244 invånare (Statistikcentralen, 31 dec 2025), och enligt kommunen har intresset för att bo där vuxit. Därför har kommunen sammanställt en lista över hyresvärdar på sin sida (inari.fi).',
     'Det kommunala bolaget Inarin Vuokra-asunnot Oy hyr ut över 500 bostäder i Ivalo, Inari, Saariselkä, Nellim och Sevettijärvi, från ettor till familjebostäder. De privata hyresvärdarna på kommunens lista är Bilto Oy, Ivalon vuokra-asunnot, IvaloCenter, Rakennusliike Holmberg Oy och Uni Kodit (inari.fi).',

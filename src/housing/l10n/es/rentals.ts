@@ -25,9 +25,10 @@ const copy: HousingPageCopy = {
       'Dónde encontrar un apartamento de alquiler, cuánto cuesta y qué parte cubre Kela. Localidad por localidad.',
   },
   authorNote:
-    'Alquileres por m²: estadística de alquileres de Statistics Finland, viviendas de alquiler del mercado libre, julio–septiembre de 2026. Empresas municipales de vivienda comprobadas en las páginas de los municipios y de las propias empresas el 15 de noviembre de 2026.',
+    'Alquileres por m²: estadística de alquileres de Statistics Finland, viviendas de alquiler del mercado libre, julio–septiembre de 2026. Empresas municipales de vivienda comprobadas en las páginas de los municipios y de las propias empresas el 24 de diciembre de 2026.',
+  checked: 'Comprobado el 24 de diciembre de 2026',
   intro: [
-    'En Laponia un apartamento de alquiler procede de una de estas tres fuentes: la empresa de vivienda del propio municipio, los portales nacionales o los grupos locales. Empiece por el municipio. Sus empresas poseen cientos de viviendas, por ejemplo algo más de 300 en Keminmaa, unas 720 en Sodankylä, 560 en Kemijärvi y más de 500 en Inari, y se puede solicitar una incluso cuando ahora mismo no hay ninguna libre.',
+    'En Laponia un apartamento de alquiler procede de una de estas tres fuentes: la empresa de vivienda del propio municipio, los portales nacionales o los grupos locales. Empiece por el municipio. Sus empresas poseen cientos de viviendas, por ejemplo unas 300 en Keminmaa, unas 720 en Sodankylä, 560 en Kemijärvi y más de 500 en Inari, y se puede solicitar una incluso cuando ahora mismo no hay ninguna libre.',
     'El precio depende de dónde se mude. En Rovaniemi un estudio de 30 m² cuesta de media unos 560 € al mes; en el resto de Laponia, menos. En los pueblos de montaña el alquiler sigue a la temporada, así que para el invierno pregunte primero a su empleador por el alojamiento para el personal.',
   ],
   sections: [
@@ -50,7 +51,7 @@ const copy: HousingPageCopy = {
           title: 'Kemi, Keminmaa y Tornio',
           image: { src: '/images/housing-kemi-card-kaupungintalo.webp', alt: 'El ayuntamiento de Kemi en una mañana nevada de enero' },
           body:
-            'Las viviendas municipales de Kemi las gestiona Kiinteistö Oy Itätuuli, el mayor proveedor de vivienda de alquiler de la ciudad, con apartamentos a menos de cinco kilómetros del centro. Keminmaan Vuokra-asunnot Oy tiene algo más de 300 viviendas, y cada empresa tiene su propia solicitud en línea. En Tornio las viviendas de la ciudad las administra Tornion Krunni Oy (Tornion Vuokra-asunnot Oy).',
+            'Las viviendas municipales de Kemi las gestiona Kiinteistö Oy Itätuuli, el mayor proveedor de vivienda de alquiler de la ciudad, con apartamentos a menos de cinco kilómetros del centro. Keminmaan Vuokra-asunnot Oy tiene unas 300 viviendas, y cada empresa tiene su propia solicitud en línea. En Tornio las viviendas de la ciudad las administra Tornion Krunni Oy (Tornion Vuokra-asunnot Oy).',
           href: '/rentals/kemi-tornio',
           linkLabel: 'Alquiler en Kemi, Tornio y Keminmaa',
         },

@@ -35,7 +35,7 @@ const common: HousingCommonCopy = {
     "caption": "Ylläs im Juli 2026: Die Schneekanonen warten auf die Saison. Foto: LaplandVibes."
   },
   "sourceLabels": {
-    "tkVuokrat": "Statistik Finnland: Mieten von Wohnungen, frei finanzierte Mietwohnungen, Durchschnittsmiete pro m² 2026Q3 (Tabelle 15fa, abgerufen am 15. November 2026)",
+    "tkVuokrat": "Statistik Finnland: Mieten von Wohnungen, frei finanzierte Mietwohnungen, Durchschnittsmiete pro m² 2026Q3 (Tabelle 15fa, abgerufen am 24. Dezember 2026)",
     "tkVaesto": "Statistik Finnland: Bevölkerungsstruktur, Bevölkerung am 31. Dezember 2025 nach Gemeinde (Tabelle 11ra)",
     "tkSahko": "Statistik Finnland: Strompreis nach Verbrauchertyp, Gesamtpreis Juni 2026 (Tabelle 13rb, abgerufen am 15. November 2026)",
     "tkPolttoaine": "Statistik Finnland: Verbraucherpreise für flüssige Brennstoffe, Juni 2026 (Tabelle 12ge, abgerufen am 15. November 2026)",

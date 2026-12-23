@@ -18,7 +18,8 @@ export const TOWN_IVALO_INARI: HousingCopyMap = {
         'Kunnan yhtiöllä on yli 500 asuntoa, ja niihin on jonoa. Näin haet, ja näiltä yksityisiltä kannattaa kysyä samalla.',
     },
     authorNote:
-      'Inarin Vuokra-asunnot Oy:n ja yksityisten vuokranantajien tiedot Inarin kunnan omalta Asuminen-sivulta, väkiluku Tilastokeskukselta, vuokrat ja hakijat Varkesta. Tarkistettu 15.11.2026.',
+      'Inarin Vuokra-asunnot Oy:n ja yksityisten vuokranantajien tiedot Inarin kunnan omalta Asuminen-sivulta, väkiluku Tilastokeskukselta, vuokrat ja hakijat Varkesta. Tarkistettu 24.12.2026.',
+    checked: 'Tarkistettu 24.12.2026',
     intro: [
       'Inarin kunnassa asuu 7 244 ihmistä (Tilastokeskus 31.12.2025), ja asunnoista on kova kysyntä. Huhtikuussa 2026 valtion tukemissa asunnoissa oli 190 hakijaa eikä yhtään tyhjää asuntoa (Varke).',
       'Kunnan oma yhtiö Inarin Vuokra-asunnot Oy vuokraa yli 500 asuntoa Ivalossa, Inarissa, Saariselällä, Nellimissä ja Sevettijärvellä, yksiöistä perheasuntoihin. Kunnan sivulla on lisäksi lista yksityisistä vuokranantajista.',
@@ -126,7 +127,8 @@ export const TOWN_IVALO_INARI: HousingCopyMap = {
         'Finland’s northernmost rental market: one municipal company, a few private landlords and the Saariselkä season. Where to start.',
     },
     authorNote:
-      'Inarin Vuokra-asunnot Oy and the private landlords from the Municipality of Inari’s own housing page, population from Statistics Finland, rents per m² from Statistics Finland (Lapland region 2026Q3). Checked 15 November 2026.',
+      'Inarin Vuokra-asunnot Oy and the private landlords from the Municipality of Inari’s own housing page, population from Statistics Finland, rents per m² from Statistics Finland (Lapland region 2026Q3). Checked 24 December 2026.',
+    checked: 'Checked 24 December 2026',
     intro: [
       'The municipality of Inari has 7,244 residents (Statistics Finland, 31 Dec 2025), and according to the municipality interest in living there has grown, which is why it has compiled a list of rental providers on its page (inari.fi).',
       'The municipal company Inarin Vuokra-asunnot Oy lets over 500 flats in Ivalo, Inari, Saariselkä, Nellim and Sevettijärvi, from studios to family flats. The private landlords on the municipality’s list are Bilto Oy, Ivalon vuokra-asunnot, IvaloCenter, Rakennusliike Holmberg Oy and Uni Kodit (inari.fi).',

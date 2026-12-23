@@ -21,7 +21,8 @@ const copy: HousingPageCopy = {
       'Finnlands nördlichster Mietmarkt: eine kommunale Gesellschaft, ein paar private Vermieter und die Saison in Saariselkä. Wo Sie am besten anfangen.',
   },
   authorNote:
-    'Inarin Vuokra-asunnot Oy und die privaten Vermieter von der eigenen Wohnungsseite der Gemeinde Inari, Einwohnerzahl von Statistik Finnland, Mieten pro m² von Statistik Finnland (Region Lappland 2026Q3). Geprüft am 15. November 2026.',
+    'Inarin Vuokra-asunnot Oy und die privaten Vermieter von der eigenen Wohnungsseite der Gemeinde Inari, Einwohnerzahl von Statistik Finnland, Mieten pro m² von Statistik Finnland (Region Lappland 2026Q3). Geprüft am 24. Dezember 2026.',
+  checked: 'Geprüft am 24. Dezember 2026',
   intro: [
     'Die Gemeinde Inari hat 7.244 Einwohner (Statistik Finnland, 31. Dezember 2025), und laut der Gemeinde ist das Interesse am Wohnen dort gewachsen. Deshalb hat sie auf ihrer Seite eine Liste von Vermietern zusammengestellt (inari.fi).',
     'Die kommunale Gesellschaft Inarin Vuokra-asunnot Oy vermietet über 500 Wohnungen in Ivalo, Inari, Saariselkä, Nellim und Sevettijärvi, von Studios bis zu Familienwohnungen. Die privaten Vermieter auf der Liste der Gemeinde sind Bilto Oy, Ivalon vuokra-asunnot, IvaloCenter, Rakennusliike Holmberg Oy und Uni Kodit (inari.fi).',

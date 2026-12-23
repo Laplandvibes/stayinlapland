@@ -21,7 +21,8 @@ const copy: HousingPageCopy = {
       'Lapplands största stad, 66 191 invånare. Vad hyran kostar, vem du ansöker hos och när.',
   },
   authorNote:
-    'Hyror per m² från Statistikcentralen (juli–september 2026), hyresvärdar från Rovaniemi stads egen bostadssida, siffror om bristen från Yle. Kontrollerat den 15 november 2026.',
+    'Hyror per m² från Statistikcentralen (juli–september 2026), hyresvärdar från Rovaniemi stads egen bostadssida, siffror om bristen från Yle. Kontrollerat den 24 december 2026.',
+  checked: 'Kontrollerat 24 december 2026',
   intro: [
     'Rovaniemi har 66 191 invånare (Statistikcentralen, 31 dec 2025) och hård konkurrens om ettorna: studentbostadsstiftelsen DAS fick omkring 550 brådskande ansökningar sommaren 2026, 15 procent fler än ett år tidigare, nästan 90 procent av de sökande ville ha en etta, och stadens ettor hyrs ut kortvarigt till turister för vintersäsongen (Yle, 27 juli 2026). Enligt DAS:s verkställande direktör kan stiftelsen inte erbjuda bostad åt alla sökande i augusti och september.',
     'Ett rekryteringsföretag som hämtade omkring 250 arbetare till Lappland inkvarterade dem på ett tiotal olika ställen i Rovaniemi (Yle, 9 mars 2026). Säsongsarbetare, studerande och turister är alla ute efter samma små lägenheter.',

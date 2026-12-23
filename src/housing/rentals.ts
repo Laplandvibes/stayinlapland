@@ -20,7 +20,8 @@ export const RENTALS: HousingCopyMap = {
         'Mistä vuokra-asunnon löytää, mitä se maksaa ja paljonko Kela korvaa. Kunta kerrallaan.',
     },
     authorNote:
-      'Neliövuokrat ovat Tilastokeskuksen vuokratilastosta, vapaarahoitteiset asunnot heinä-, elo- ja syyskuussa 2026. Kuntien vuokrayhtiöt on tarkistettu kuntien ja yhtiöiden omilta sivuilta 15.11.2026.',
+      'Neliövuokrat ovat Tilastokeskuksen vuokratilastosta, vapaarahoitteiset asunnot heinä-, elo- ja syyskuussa 2026. Kuntien vuokrayhtiöt on tarkistettu kuntien ja yhtiöiden omilta sivuilta 24.12.2026.',
+    checked: 'Tarkistettu 24.12.2026',
     // 🔴 Johdanto kertoo, MISTÄ aloittaa (Vesa 23.9.2026: sivu "poukkoilee"). Aiemmat kolme kappaletta
     // olivat kolme eri aihetta (opiskelijat, Levin kausihinnat, kuntien yhtiöt) ennen kuin sivu kertoi
     // mistä asunto löytyy. Esimerkit asuvat nyt osioissa, joihin ne kuuluvat.
@@ -216,9 +217,10 @@ export const RENTALS: HousingCopyMap = {
         'Where to find a rental flat, what it costs and how much Kela covers. Town by town.',
     },
     authorNote:
-      'Rents per m²: Statistics Finland rent statistics, free-market rental flats, July–September 2026. Municipal housing companies checked on the municipalities’ and companies’ own sites on 15 November 2026.',
+      'Rents per m²: Statistics Finland rent statistics, free-market rental flats, July–September 2026. Municipal housing companies checked on the municipalities’ and companies’ own sites on 24 December 2026.',
+    checked: 'Checked 24 December 2026',
     intro: [
-      'In Lapland a rental flat comes from one of three places: the municipality’s own housing company, the national portals or local groups. Start with the municipality. Their companies own hundreds of flats, for example just over 300 in Keminmaa, about 720 in Sodankylä, 560 in Kemijärvi and over 500 in Inari, and you can apply even when nothing is free right now.',
+      'In Lapland a rental flat comes from one of three places: the municipality’s own housing company, the national portals or local groups. Start with the municipality. Their companies own hundreds of flats, for example about 300 in Keminmaa, about 720 in Sodankylä, 560 in Kemijärvi and over 500 in Inari, and you can apply even when nothing is free right now.',
       'The price depends on where you move. In Rovaniemi a 30 m² studio averages about €560 a month, elsewhere in Lapland less. In the fell villages rent follows the season, so for the winter ask your employer about staff housing first.',
     ],
     sections: [
@@ -241,7 +243,7 @@ export const RENTALS: HousingCopyMap = {
             title: 'Kemi and Tornio',
             image: { src: '/images/housing-kemi-card-kaupungintalo.webp', alt: 'Kemi city hall on a snowy January morning' },
             body:
-              'Kemi’s municipal flats are run by Kiinteistö Oy Itätuuli, the town’s largest rental housing provider, with flats within five kilometres of the centre. Keminmaan Vuokra-asunnot Oy has just over 300 flats, and each company has its own online application. In Tornio the city’s flats are managed by Tornion Krunni Oy (Tornion Vuokra-asunnot Oy).',
+              'Kemi’s municipal flats are run by Kiinteistö Oy Itätuuli, the town’s largest rental housing provider, with flats within five kilometres of the centre. Keminmaan Vuokra-asunnot Oy has about 300 flats, and each company has its own online application. In Tornio the city’s flats are managed by Tornion Krunni Oy (Tornion Vuokra-asunnot Oy).',
             href: '/rentals/kemi-tornio',
             linkLabel: 'Rentals in Kemi and Tornio',
           },

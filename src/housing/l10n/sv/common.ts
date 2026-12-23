@@ -35,7 +35,7 @@ const common: HousingCommonCopy = {
     "caption": "Ylläs i juli 2026: snökanonerna väntar på säsongen. Foto: LaplandVibes."
   },
   "sourceLabels": {
-    "tkVuokrat": "Statistikcentralen: Bostadshyror, fritt finansierade hyresbostäder, genomsnittlig hyra per m² 2026Q3 (tabell 15fa, läst 15 nov 2026)",
+    "tkVuokrat": "Statistikcentralen: Bostadshyror, fritt finansierade hyresbostäder, genomsnittlig hyra per m² 2026Q3 (tabell 15fa, läst 24 dec 2026)",
     "tkVaesto": "Statistikcentralen: Befolkningsstruktur, folkmängd 31 dec 2025 efter kommun (tabell 11ra)",
     "tkSahko": "Statistikcentralen: Elpris efter konsumentgrupp, totalpris juni 2026 (tabell 13rb, läst 15 nov 2026)",
     "tkPolttoaine": "Statistikcentralen: Konsumentpriser på flytande bränslen, juni 2026 (tabell 12ge, läst 15 nov 2026)",

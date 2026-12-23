@@ -49,7 +49,7 @@ export const MOVING: HousingCopyMap = {
         image: {
           src: '/images/housing-kittila-airport.webp',
           alt: 'Kittilän lentoaseman terminaali kesäpäivänä',
-          caption: 'Kittilän lentoasema, heinäkuu 2026. Leville ja Ylläkselle lennetään Kittilään, Rovaniemelle omalle kentälle ja Saariselälle Ivaloon. Kuva: LaplandVibes.',
+          caption: 'Kittilän lentoasema, heinäkuu 2026. Leville ja Ylläkselle lennetään Kittilään, Rovaniemelle omalle kentälle ja Saariselälle Ivaloon.',
           ratio: '16/9',
         },
       },
@@ -155,7 +155,7 @@ export const MOVING: HousingCopyMap = {
         image: {
           src: '/images/housing-kittila-airport.webp',
           alt: 'The terminal of Kittilä Airport on a summer day',
-          caption: 'Kittilä Airport, July 2026. Levi and Ylläs are served by Kittilä, Rovaniemi by its own airport and Saariselkä by Ivalo. Photo: LaplandVibes.',
+          caption: 'Kittilä Airport, July 2026. Levi and Ylläs are served by Kittilä, Rovaniemi by its own airport and Saariselkä by Ivalo.',
           ratio: '16/9',
         },
       },

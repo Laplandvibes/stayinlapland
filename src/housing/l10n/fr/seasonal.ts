@@ -118,7 +118,7 @@ const copy: HousingPageCopy = {
         src: '/images/housing-jouninkauppa.webp',
         alt: 'La façade du magasin K-Market Jounin Kauppa à Äkäslompolo, en été',
         caption:
-          'K-Market Jounin Kauppa, Äkäslompolo, juillet 2026. Les propriétaires construisent trois maisons mitoyennes pour leur personnel (Kesko, 17 juin 2026). Photo : LaplandVibes.',
+          'K-Market Jounin Kauppa, Äkäslompolo, juillet 2026. Les propriétaires construisent trois maisons mitoyennes pour leur personnel (Kesko, 17 juin 2026).',
         ratio: '4/3',
       },
     },

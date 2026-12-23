@@ -118,7 +118,7 @@ const copy: HousingPageCopy = {
         src: '/images/housing-jouninkauppa.webp',
         alt: '夏のアカスロンポロにあるK-Market Jounin Kauppaの店頭',
         caption:
-          'K-Market Jounin Kauppa、アカスロンポロ、2026年7月。オーナーは従業員のために長屋を三棟建てています（Kesko、2026年6月17日）。写真：LaplandVibes。',
+          'K-Market Jounin Kauppa、アカスロンポロ、2026年7月。オーナーは従業員のために長屋を三棟建てています（Kesko、2026年6月17日）。',
         ratio: '4/3',
       },
     },

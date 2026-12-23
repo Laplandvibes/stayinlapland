@@ -113,7 +113,7 @@ export const SEASONAL: HousingCopyMap = {
           src: '/images/housing-jouninkauppa.webp',
           alt: 'K-Market Jounin Kaupan julkisivu Äkäslompolossa kesällä',
           caption:
-            'K-Market Jounin Kauppa, Äkäslompolo, heinäkuu 2026. Kauppiaat rakennuttavat kolme rivitaloa työntekijöilleen (Kesko 17.6.2026). Kuva: LaplandVibes.',
+            'K-Market Jounin Kauppa, Äkäslompolo, heinäkuu 2026. Kauppiaat rakennuttavat kolme rivitaloa työntekijöilleen (Kesko 17.6.2026).',
           ratio: '4/3',
         },
       },
@@ -267,7 +267,7 @@ export const SEASONAL: HousingCopyMap = {
           src: '/images/housing-jouninkauppa.webp',
           alt: 'The front of the K-Market Jounin Kauppa store in Äkäslompolo in summer',
           caption:
-            'K-Market Jounin Kauppa, Äkäslompolo, July 2026. The owners are building three row houses for their staff (Kesko, 17 Jun 2026). Photo: LaplandVibes.',
+            'K-Market Jounin Kauppa, Äkäslompolo, July 2026. The owners are building three row houses for their staff (Kesko, 17 Jun 2026).',
           ratio: '4/3',
         },
       },

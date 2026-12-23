@@ -11,9 +11,11 @@ import { uniqueCredits } from '../components/PhotoCredit';
 import { creditFor } from '../data/photoCredits';
 import HousingWorkPromo from '../components/housing/HousingWorkPromo';
 import { KuvaLinkki, Kysymykset, Nuoli, OsionOtsikko, Pari, Ylaosa } from '../components/osat/osat';
-import { ruudut, taustat } from '../components/osat/apu';
+import { korttikuva, sido, taustat } from '../components/osat/apu';
 import { HOME, HOUSING_ROUTES, HOUSING_UI, homeLang, type HousingRouteKey } from '../housing';
 import { HOME_HERO } from '../housing/home';
+
+const STAYS = { target: '_blank', rel: 'noopener', 'data-umami-event': 'housing_out', 'data-umami-event-page': 'home', 'data-umami-event-target': 'laplandstays' } as const;
 
 /**
  * Etusivu asumisen roolissa (lv_permanent_rules §23, Vesa 16.9.2026): suomi, englanti, ranska ja hollanti. Muut kielet näkevät
@@ -34,7 +36,7 @@ export default function HomeHousing() {
 
   const pathHref = (key: HousingRouteKey | 'longStays') => (key === 'longStays' ? '/long-stays' : HOUSING_ROUTES[key]);
   const photoCredits = uniqueCredits(
-    [...h.towns.items.map((t) => t.image), ...h.paths.cards.map((c) => c.image), ...h.life.cards.map((c) => c.image), h.work.image],
+    [...h.towns.items.map((t) => t.image), ...h.paths.cards.map((c) => c.image), ...h.life.cards.map((c) => c.image), h.work.image, ...h.holiday.cards.map((c) => c.image)],
     creditFor,
   );
 
@@ -71,33 +73,38 @@ export default function HomeHousing() {
         }}
       />
 
-      <Ylaosa
-        iso
-        kuva={HOME_HERO.kuva}
-        pieni={HOME_HERO.pieni}
-        suuri={HOME_HERO.suuri}
-        puhelin={HOME_HERO.puhelin}
-        alt={hl === 'fi' ? 'Punainen puutalo lumisella pihalla ja koivut talvipäivänä' : 'A red wooden house in a snowy yard with birches on a winter day'}
-        otsikko={<>{h.hero.h1a}{" "}<small>{h.hero.h1b}</small></>}
-        johdanto={h.hero.lead}
-      >
-        <Link to={localePath(HOUSING_ROUTES.rentals)} className="ev-nappi ev-nappi--teko">{h.hero.ctaPrimary}<Nuoli /></Link>
-        <Link to={localePath(HOUSING_ROUTES.seasonal)} className="ev-nappi st-nappi-reuna">{h.hero.ctaSecondary}</Link>
-      </Ylaosa>
+      {/* Isolla näytöllä yläosan kuva jatkuu tämän kääreen sisällä ensimmäisen otsikon taakse ja loppuu ennen kortteja (st.css, .st-kaari). */}
+      <div className="st-kaari">
+        <Ylaosa
+          iso
+          kuva={HOME_HERO.kuva}
+          pieni={HOME_HERO.pieni}
+          suuri={HOME_HERO.suuri}
+          puhelin={HOME_HERO.puhelin}
+          leve={HOME_HERO.leve}
+          leveSuuri={HOME_HERO.leveSuuri}
+          alt={hl === 'fi' ? 'Punainen puutalo lumisella pihalla ja koivut talvipäivänä' : 'A red wooden house in a snowy yard with birches on a winter day'}
+          otsikko={<>{h.hero.h1a}{" "}<small>{h.hero.h1b}</small></>}
+          johdanto={h.hero.lead}
+        >
+          <Link to={localePath(HOUSING_ROUTES.rentals)} className="ev-nappi ev-nappi--teko">{h.hero.ctaPrimary}<Nuoli /></Link>
+          <Link to={localePath(HOUSING_ROUTES.seasonal)} className="ev-nappi st-nappi-reuna">{h.hero.ctaSecondary}</Link>
+        </Ylaosa>
 
-      {/* 1. Paikkakunnat kuvakortteina: se, mitä haetaan eniten. */}
-      <section className="ev-osio" style={taustat('jaa', 'lumi')}>
-        <div className="ev-sisus">
-          <OsionOtsikko otsikko={<Pari aihe={h.towns.kicker} lause={h.towns.h2} />} johdanto={h.towns.lead}>
-            <Link to={localePath(HOUSING_ROUTES.rentals)} className="ev-linkki">{h.towns.more}<Nuoli /></Link>
-          </OsionOtsikko>
-          <div className="ev-ruudukko ev-rivit st-kortit st-kortit--isot st-rivit">
-            {h.towns.items.map((town) => (
-              <KuvaLinkki key={town.slug} to={localePath(`${HOUSING_ROUTES.rentals}/${town.slug}`)} kuva={town.image} alt={town.alt} sijainti={town.pos} nimi={town.name} teksti={town.body} luvut={town.stats} linkki={h.hero.ctaPrimary} linkkiPitka={town.cta} />
-            ))}
+        {/* 1. Paikkakunnat kuvakortteina: se, mitä haetaan eniten. */}
+        <section className="ev-osio" style={taustat('jaa', 'lumi')}>
+          <div className="ev-sisus">
+            <OsionOtsikko otsikko={<Pari aihe={h.towns.kicker} lause={h.towns.h2} />} johdanto={h.towns.lead}>
+              <Link to={localePath(HOUSING_ROUTES.rentals)} className="ev-linkki">{h.towns.more}<Nuoli /></Link>
+            </OsionOtsikko>
+            <div className="ev-ruudukko ev-rivit st-kortit st-kortit--isot st-rivit">
+              {h.towns.items.map((town) => (
+                <KuvaLinkki key={town.slug} to={localePath(`${HOUSING_ROUTES.rentals}/${town.slug}`)} kuva={town.image} alt={town.alt} sijainti={town.pos} nimi={town.name} teksti={town.body} luvut={town.stats} linkki={h.hero.ctaPrimary} linkkiPitka={town.cta} />
+              ))}
+            </div>
           </div>
-        </div>
-      </section>
+        </section>
+      </div>
 
       {/* 2. Polut leveinä kortteina */}
       <section className="ev-osio" style={taustat('lumi', 'jaa')}>
@@ -144,26 +151,22 @@ export default function HomeHousing() {
       </section>
       <div className="st-mainokset"><HomeAdSlots config={AD_SLOTS} locale={lang} surface="light" /></div>
 
-      {/* Lomalle Lappiin: laplandstays + omat lomasivut */}
+      {/* Lomalle Lappiin: majoitustavat kuvakortteina laplandstaysin omille sivuille. Nappi on puhelimella korttien alla, tietokoneella otsikon rivillä. */}
       <section className="ev-osio" style={taustat('lumi', 'lumi')}>
-        <div className="ev-sisus">
-          <div className="ev-paneeli st-jako">
-            <div className="st-jako-teksti">
-              <h2 className="ev-h2"><Pari aihe={h.holiday.kicker} lause={h.holiday.h2} /></h2>
-              <p>{h.holiday.lead}</p>
-            </div>
-            <div className={ruudut(h.holiday.links.map((l) => l.label))}>
-              {h.holiday.links.map((l, i) =>
-                l.external ? (
-                  <a key={l.href} href={l.href} target="_blank" rel="noopener" className={i === 0 ? 'st-ruutu--teko' : undefined} data-umami-event="housing_out" data-umami-event-page="home" data-umami-event-target="laplandstays">
-                    <span>{l.label}</span><Nuoli suunta="ulos" />
-                  </a>
-                ) : (
-                  <Link key={l.href} to={localePath(l.href)}><span>{l.label}</span><Nuoli /></Link>
-                ),
-              )}
-            </div>
+        <div className="ev-sisus st-loma">
+          <OsionOtsikko otsikko={h.holiday.h2} johdanto={h.holiday.lead} />
+          <div className="st-ruudukko st-kortit">
+            {h.holiday.cards.map((k) => (
+              <a key={k.href} href={k.href} {...STAYS} className="ev-kortti">
+                <div className="ev-kortti-kuva"><img {...korttikuva(k.image)} alt={k.alt} loading="lazy" decoding="async" /></div>
+                <div className="ev-kortti-teksti">
+                  <h3>{sido(k.title)}</h3>
+                  <span className="ev-linkki">{k.link}<Nuoli suunta="ulos" /></span>
+                </div>
+              </a>
+            ))}
           </div>
+          <a href={h.holiday.cta.href} {...STAYS} className="ev-nappi ev-nappi--teko st-loma-nappi">{h.holiday.cta.label}<Nuoli suunta="ulos" /></a>
         </div>
       </section>
 

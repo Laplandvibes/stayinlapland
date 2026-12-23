@@ -141,8 +141,11 @@ export default function Home() {
         }}
       />
 
-      <Hero />
-      <Saatavuus />
+      {/* Isolla näytöllä yläosan kuva jatkuu hakukortin taakse (st.css, .st-kaari). */}
+      <div className="st-kaari st-kaari--haku">
+        <Hero />
+        <Saatavuus />
+      </div>
 
       {/* JÄRJESTYS (Vesa 18.9.2026, tällä sivulla 1.10.2026, sama linja kuin
           asumisetusivulla HomeHousing.tsx): heron alla heti sisältö kuvakortteina

@@ -73,7 +73,7 @@ const sivu: HousingCopyMap = {
           ['Työtilanne', 'Työttömiä oli 6,5 prosenttia työvoimasta vuonna 2024. Koko maassa osuus oli 11,7 prosenttia.'],
           ['Alat', 'Pääelinkeinot ovat matkailu, kylmätestaus ja luonnonvara-alat. Yrityksiä on yli 200.'],
           ['Kunta', 'Kunnassa on töissä 129 ihmistä. Hiihtokeskukset ovat Olos ja Pallas.'],
-        ], ['https://www.kuntarekry.fi/fi/tyonantajat/muonion-kunta/', 'Kunnan avoimet työpaikat', 'muonio_jobs']),
+        ], ['https://kuntarekry.fi/fi/tyonantajat/muonion-kunta/', 'Kunnan avoimet työpaikat', 'muonio_jobs']),
         kortti('fi', 'koulut', [
           ['Päiväkoti', 'Tunturihelmi, Opintie 3. Paikka haetaan neljä kuukautta ennen, äkillisen työn alkaessa kaksi viikkoa ennen.'],
           ['Peruskoulu', 'Muonion yhtenäiskoulussa ovat luokat 1–9 ja 226 oppilasta.'],

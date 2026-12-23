@@ -9,7 +9,7 @@ const OMAT: readonly LisaLahde[] = [
   ['simoVuokra', 'Simon kunta: Vuokra-asunnot, vapaat asunnot ja neliövuokrat (luettu 23.12.2026)', 'Municipality of Simo: Rental flats, free flats and rents per m² (read 23 Dec 2026)', 'https://www.simo.fi/tekniset-palvelut/asuminen/vuokra-asunnot/'],
   ['simoTp', 'Simon kunnan tilinpäätös 2025', 'Municipality of Simo: Financial statements 2025', 'https://simo.oncloudos.com/kokous/2026368-5-14238.PDF'],
   ['simoVauva', 'Simon kunta: Vauvaraha (luettu 23.12.2026)', 'Municipality of Simo: Baby bonus (read 23 Dec 2026)', 'https://www.simo.fi/kunta-ja-hallinto/vauvaraha/'],
-  ['simoLeua', 'Simon kunta: Leuannokan tontit (tilanne 21.12.2026)', 'Municipality of Simo: Plots in Leuannokka (as of 21 Dec 2026)', 'https://www.simo.fi/leuannokka/'],
+  ['simoLeua', 'Simon kunta: Leuannokan tontit (tilanne 21.12.2026)', 'Municipality of Simo: Plots in Leuannokka (as of 21 Dec 2026)', 'https://www.simo.fi/tekniset-palvelut/leuannokka/'],
 ];
 const ARKI: readonly Lahde[] = [
   ['simoVaka', 'Simon kunta: Varhaiskasvatus ja kotihoidontuen kuntalisä (luettu 23.12.2026)', 'Municipality of Simo: Daycare and home care supplement (read 23 Dec 2026)', 'https://www.simo.fi/sivistyspalvelut/varhaiskasvatus/'],
@@ -40,7 +40,7 @@ const sivu: HousingCopyMap = {
         cards: [
           { title: 'Simon kunta ja Simon Vuokratalot Oy', body: 'Asuntoja on Asemakylällä, Simoniemessä, Maksniemessä, Simonkylässä, Alaniemellä ja Ylikärpässä. Hakemus viedään paperilla kunnan tekniseen toimistoon. Luottotiedot tarkistetaan, ja vakuus on yhden kuukauden vuokra.', href: 'https://www.simo.fi/tekniset-palvelut/asuminen/vuokra-asunnot/', linkLabel: 'Vapaat asunnot ja lomake', event: 'simo_muni' },
           { title: 'Oikotie ja Vuokraovi', body: 'Yksityisten ja välittäjien ilmoitukset. Hae myös Kemistä ja Keminmaasta, jos työpaikka on siellä.', href: PORTAALIT('Simo'), linkLabel: 'Oikotie, Simo', event: 'oikotie' },
-          { title: 'Tontti Leuannokasta', body: 'Maksniemen uudella asuinalueella on 33 tonttia, ja jokaiselta näkyy meri. Rantatontti maksaa 45 000 ja muu tontti 30 000 euroa.', href: 'https://www.simo.fi/leuannokka/', linkLabel: 'Leuannokan tontit', event: 'simo_plots' },
+          { title: 'Tontti Leuannokasta', body: 'Maksniemen uudella asuinalueella on 33 tonttia, ja jokaiselta näkyy meri. Rantatontti maksaa 45 000 ja muu tontti 30 000 euroa.', href: 'https://www.simo.fi/tekniset-palvelut/leuannokka/', linkLabel: 'Leuannokan tontit', event: 'simo_plots' },
         ],
       },
       {
@@ -122,7 +122,7 @@ const sivu: HousingCopyMap = {
         cards: [
           { title: 'Municipality of Simo and Simon Vuokratalot Oy', body: 'There are flats in Asemakylä, Simoniemi, Maksniemi, Simonkylä, Alaniemi and Ylikärppä. You take a paper application to the municipal technical office. Credit records are checked, and the deposit is one month’s rent.', href: 'https://www.simo.fi/tekniset-palvelut/asuminen/vuokra-asunnot/', linkLabel: 'Free flats and form (in Finnish)', event: 'simo_muni' },
           { title: 'Oikotie and Vuokraovi', body: 'Listings by private landlords and agencies. Search in Kemi and Keminmaa too if you work there.', href: PORTAALIT('Simo'), linkLabel: 'Oikotie, Simo', event: 'oikotie' },
-          { title: 'A plot in Leuannokka', body: 'The new housing area in Maksniemi has 33 plots, all with a view of the sea. A shore plot costs €45,000 and the others €30,000.', href: 'https://www.simo.fi/leuannokka/', linkLabel: 'Plots in Leuannokka (in Finnish)', event: 'simo_plots' },
+          { title: 'A plot in Leuannokka', body: 'The new housing area in Maksniemi has 33 plots, all with a view of the sea. A shore plot costs €45,000 and the others €30,000.', href: 'https://www.simo.fi/tekniset-palvelut/leuannokka/', linkLabel: 'Plots in Leuannokka (in Finnish)', event: 'simo_plots' },
         ],
       },
       {

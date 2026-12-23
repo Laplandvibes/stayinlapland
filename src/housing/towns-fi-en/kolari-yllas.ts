@@ -122,7 +122,7 @@ const sivu: HousingCopyMap = {
           ['Matkailu', 'Matkailu tuo 53,9 prosenttia yritysten liikevaihdosta ja lähes puolet henkilötyövuosista (2025).'],
           ['Sesongit', 'Suurin sesonki kestää joulukuun alusta vappuun, toinen juhannuksesta syyskuun loppuun (Yle 16.6.2026).'],
           ['Kunta', 'Kunnassa on töissä 206 ihmistä. Avoimet paikat ovat Kuntarekryssä.'],
-        ], ['https://www.kuntarekry.fi/fi/tyonantajat/kolarin-kunta/', 'Kunnan avoimet työpaikat', 'kolari_jobs']),
+        ], ['https://kuntarekry.fi/fi/tyonantajat/kolarin-kunta/', 'Kunnan avoimet työpaikat', 'kolari_jobs']),
         kortti('fi', 'koulut', [
           ['Päiväkodit', 'Kirkonkylällä, Äkäslompolossa ja Ylläsjärvellä. Vuorohoitoa on tarjolla.'],
           ['Milloin haet', 'Neljä kuukautta ennen aloitusta. Äkillisessä työssä tai muutossa käsittely voi kestää kaksi viikkoa.'],

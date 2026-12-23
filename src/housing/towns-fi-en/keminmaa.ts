@@ -71,7 +71,7 @@ const sivu: HousingCopyMap = {
           ['Työtilanne', 'Työttömiä oli 8,6 prosenttia työvoimasta vuonna 2024. Koko maassa osuus oli 11,7 prosenttia.'],
           ['Työnantajat', 'Yksi suurimmista on Outokummun kaivos. Kunnassa on töissä 255 ihmistä.'],
           ['Kauppa', 'Kaupan alueella on yli sata yritystä ja lähes tuhat työpaikkaa.'],
-        ], ['https://www.kuntarekry.fi/fi/tyonantajat/keminmaan-kunta/', 'Kunnan avoimet työpaikat', 'keminmaa_jobs']),
+        ], ['https://kuntarekry.fi/fi/tyonantajat/keminmaan-kunta/', 'Kunnan avoimet työpaikat', 'keminmaa_jobs']),
         kortti('fi', 'koulut', [
           ['Päiväkodit', 'Kellomäki, Kirkonmäki, Lassila, Lautiosaari, Pirpala ja Pölhö sekä yksityinen Pilke Virta.'],
           ['Peruskoulut', 'Alakoulut ovat Kirkonmäki, Lassila ja Pölhö. Keskuskoulu on yläkoulu.'],

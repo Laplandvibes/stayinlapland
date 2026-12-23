@@ -6,7 +6,7 @@ import { PORTAALIT, kelaMuut, omat, type LisaLahde } from '../sivuapu';
 /** Mitattu kysyntä: OpenSEO 23.12.2026, fi/2246: "vuokra-asunnot pelkosenniemi" 110/kk, "vuokra-asunnot pyhätunturi" 50/kk. */
 const SOURCES = ['tkVaesto', 'tkVuokrat', 'kela', 'ahvl', 'rakli'] as const;
 const OMAT: readonly LisaLahde[] = [
-  ['pelkoVuokra', 'Pelkosenniemen kunta: Kunnan vuokra-asunnot ja hakeminen (luettu 23.12.2026)', 'Municipality of Pelkosenniemi: Municipal rental flats and applying (read 23 Dec 2026)', 'https://pelkosenniemi.fi/vuokra-asunnot/kunnan-vuokra-asunnot/'],
+  ['pelkoVuokra', 'Pelkosenniemen kunta: Kunnan vuokra-asunnot ja hakeminen (luettu 23.12.2026)', 'Municipality of Pelkosenniemi: Municipal rental flats and applying (read 23 Dec 2026)', 'https://pelkosenniemi.fi/asuminen-ja-ymparisto/vuokra-asunnot/kunnan-vuokra-asunnot/'],
   ['pelkoLista', 'Pelkosenniemen Vuokratalot Oy: Vapaat ja vapautuvat asunnot kirkonkylällä (2.11.2026)', 'Pelkosenniemen Vuokratalot Oy: Free flats in the village (2 Nov 2026)', 'https://pelkosenniemi.fi/wp-content/uploads/2026/11/01112026_vuokrattavat.pdf'],
   ['pelkoTa', 'Pelkosenniemen kunnan talousarvio 2027, asuntojen käyttöaste', 'Municipality of Pelkosenniemi: Budget 2027, occupancy of the flats', 'https://pelkosenniemi.fi/wp-content/uploads/2026/12/Talousarvio-2027.pdf'],
   ['pelkoTp', 'Pelkosenniemen kunnan tilinpäätös 2025', 'Municipality of Pelkosenniemi: Financial statements 2025', 'https://pelkosenniemi.fi/wp-content/uploads/2026/06/Pelkosenniemen-kunnan-tilinpaatos-ja-toimintakertomus-2025_hyv.-kvalt-15.6.2026.pdf'],
@@ -41,8 +41,8 @@ const sivu: HousingCopyMap = {
       {
         id: 'kanavat', kicker: 'Keneltä asuntoa haetaan', h2: 'Kunnan yhtiöt, yksityiset ja portaalit.',
         cards: [
-          { title: 'Kunnan vuokra-asunnot', body: 'Kirkonkylän ja Pyhän asunnot haetaan Kairan Isännöinti Oy:n kautta. Haku on jatkuva. Luottotiedot tarkistetaan, ja vakuus on yhden kuukauden vuokra.', href: 'https://pelkosenniemi.fi/vuokra-asunnot/kunnan-vuokra-asunnot/', linkLabel: 'Vapaat asunnot ja lomake', event: 'pelko_muni' },
-          { title: 'Yksityiset vuokranantajat', body: 'Kunta kokoaa sivulleen yksityisten ilmoituksia. Tunturin mökkejä ja huoneistoja vuokrataan myös kaudeksi.', href: 'https://pelkosenniemi.fi/vuokra-asunnot/yksityisten-vuokra-asunnot/', linkLabel: 'Yksityisten ilmoitukset', event: 'pelko_private' },
+          { title: 'Kunnan vuokra-asunnot', body: 'Kirkonkylän ja Pyhän asunnot haetaan Kairan Isännöinti Oy:n kautta. Haku on jatkuva. Luottotiedot tarkistetaan, ja vakuus on yhden kuukauden vuokra.', href: 'https://pelkosenniemi.fi/asuminen-ja-ymparisto/vuokra-asunnot/kunnan-vuokra-asunnot/', linkLabel: 'Vapaat asunnot ja lomake', event: 'pelko_muni' },
+          { title: 'Yksityiset vuokranantajat', body: 'Kunta kokoaa sivulleen yksityisten ilmoituksia. Tunturin mökkejä ja huoneistoja vuokrataan myös kaudeksi.', href: 'https://pelkosenniemi.fi/asuminen-ja-ymparisto/vuokra-asunnot/yksityisten-vuokra-asunnot/', linkLabel: 'Yksityisten ilmoitukset', event: 'pelko_private' },
           { title: 'Oikotie ja Vuokraovi', body: 'Välittäjien ja yksityisten ilmoitukset. Hae myös Kemijärveltä ja Sodankylästä, jos kunnasta ei löydy.', href: PORTAALIT('Pelkosenniemi'), linkLabel: 'Oikotie, Pelkosenniemi', event: 'oikotie' },
           { title: 'Tontti', body: 'Kunnalla on omakoti-, rivitalo- ja kerrostalotontteja. Tontin voi ostaa tai vuokrata 50 vuodeksi.', href: 'https://pelkosenniemi.fi/asuminen-ja-ymparisto/tekniset-palvelut/myytavat-tontit-ja-kiinteistot/', linkLabel: 'Kunnan tontit', event: 'pelko_plots' },
         ],
@@ -123,8 +123,8 @@ const sivu: HousingCopyMap = {
       {
         id: 'channels', kicker: 'Who to apply to', h2: 'Municipal companies, private landlords and portals.',
         cards: [
-          { title: 'Municipal rental flats', body: 'You apply for flats in the village and in Pyhä through Kairan Isännöinti Oy. Applications are open all the time. Credit records are checked, and the deposit is one month’s rent.', href: 'https://pelkosenniemi.fi/vuokra-asunnot/kunnan-vuokra-asunnot/', linkLabel: 'Free flats and form (in Finnish)', event: 'pelko_muni' },
-          { title: 'Private landlords', body: 'The municipality lists private rentals on its website. Cabins and flats at the resort are also let for the season.', href: 'https://pelkosenniemi.fi/vuokra-asunnot/yksityisten-vuokra-asunnot/', linkLabel: 'Private rentals (in Finnish)', event: 'pelko_private' },
+          { title: 'Municipal rental flats', body: 'You apply for flats in the village and in Pyhä through Kairan Isännöinti Oy. Applications are open all the time. Credit records are checked, and the deposit is one month’s rent.', href: 'https://pelkosenniemi.fi/asuminen-ja-ymparisto/vuokra-asunnot/kunnan-vuokra-asunnot/', linkLabel: 'Free flats and form (in Finnish)', event: 'pelko_muni' },
+          { title: 'Private landlords', body: 'The municipality lists private rentals on its website. Cabins and flats at the resort are also let for the season.', href: 'https://pelkosenniemi.fi/asuminen-ja-ymparisto/vuokra-asunnot/yksityisten-vuokra-asunnot/', linkLabel: 'Private rentals (in Finnish)', event: 'pelko_private' },
           { title: 'Oikotie and Vuokraovi', body: 'Listings by agencies and private landlords. Search in Kemijärvi and Sodankylä too if you find nothing here.', href: PORTAALIT('Pelkosenniemi'), linkLabel: 'Oikotie, Pelkosenniemi', event: 'oikotie' },
           { title: 'A plot', body: 'The municipality has plots for houses, terraced houses and blocks of flats. You can buy one or rent it for 50 years.', href: 'https://pelkosenniemi.fi/asuminen-ja-ymparisto/tekniset-palvelut/myytavat-tontit-ja-kiinteistot/', linkLabel: 'Municipal plots (in Finnish)', event: 'pelko_plots' },
         ],

@@ -71,7 +71,7 @@ const sivu: HousingCopyMap = {
           ['Työtilanne', 'Työttömiä oli 11,2 prosenttia työvoimasta vuonna 2024. Koko maassa osuus oli 11,7 prosenttia.'],
           ['Työpaikat', 'Työpaikkoja on 1 041. Palveluissa niistä on 71,8, jalostuksessa 17,0 ja alkutuotannossa 8,5 prosenttia.'],
           ['Kunta', 'Kunnan palveluksessa on 79 ihmistä. Avoimet paikat ovat Kuntarekryssä.'],
-        ], ['https://www.kuntarekry.fi/fi/tyonantajat/pellon-kunta/', 'Kunnan avoimet työpaikat', 'pello_jobs']),
+        ], ['https://kuntarekry.fi/fi/tyonantajat/pellon-kunta/', 'Kunnan avoimet työpaikat', 'pello_jobs']),
         kortti('fi', 'koulut', [
           ['Päiväkoti', 'Pellon päiväkoti Koulutiellä ja ryhmäperhepäivähoito Turtolassa. Paikka haetaan neljä kuukautta ennen, työllistyessä kaksi viikkoa ennen.'],
           ['Peruskoulu', 'Kaikki luokat ovat samassa koulutalossa kuin päiväkoti ja lukio.'],

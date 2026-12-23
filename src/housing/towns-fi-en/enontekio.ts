@@ -45,8 +45,8 @@ const sivu: HousingCopyMap = {
         id: 'hinnat', kicker: 'Mitä vuokra maksaa', h2: 'Yksityisillä keskimäärin 8,40 euroa neliöltä.',
         table: {
           caption: 'Keskivuokra €/m²/kk, Enontekiö ja vertailu', head: ['', 'Enontekiö', 'Vertailu'],
-          rows: [['Yksityiset, asukas saa asumistukea', '8,38', '14,04 koko maa'], ['Vapaat markkinat, kaikki asunnot', 'ei tilastoa', '13,14 Lappi']],
-          foot: 'Varke, keskivuokrat marraskuussa 2026 (10 ruokakuntaa). Vapaiden markkinoiden luku on Tilastokeskuksen vuokratilastosta 2026Q3.',
+          rows: [['Yksityiset, asukas saa asumistukea', '8,38', '14,04 koko maa'], ['Tavalliset vuokra-asunnot', 'ei tilastoa', '13,14 Lappi']],
+          foot: 'Varke, keskivuokrat marraskuussa 2026 (10 ruokakuntaa). Tavallisten vuokra-asuntojen luku on Tilastokeskukselta, heinä-, elo- ja syyskuu 2026.',
         },
         paras: [
           'Kunta ei julkaise asuntojensa vuokria. Kysy hinta ennen hakemusta ja tarkista, sisältyykö lämmitys vuokraan, koska talvi on pitkä.',

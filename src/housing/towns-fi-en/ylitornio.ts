@@ -48,8 +48,8 @@ const sivu: HousingCopyMap = {
         id: 'hinnat', kicker: 'Mitä vuokra maksaa', h2: 'Tuetussa asunnossa 8,1 euroa neliöltä.',
         table: {
           caption: 'Keskivuokra €/m²/kk, Ylitornio ja vertailu', head: ['', 'Ylitornio', 'Vertailu'],
-          rows: [['Valtion tukemat asunnot 2026', '8,1', '11,2 Lappi'], ['Yksityiset, asukas saa asumistukea', '7,05', '14,04 koko maa'], ['Vapaat markkinat, kaikki asunnot', 'ei tilastoa', '13,14 Lappi']],
-          foot: 'Varke, asuntomarkkinakatsaus 1/2026 ja keskivuokrat marraskuussa 2026. Vapaiden markkinoiden luku on Tilastokeskuksen vuokratilastosta 2026Q3.',
+          rows: [['Valtion tukemat asunnot 2026', '8,1', '11,2 Lappi'], ['Yksityiset, asukas saa asumistukea', '7,05', '14,04 koko maa'], ['Tavalliset vuokra-asunnot', 'ei tilastoa', '13,14 Lappi']],
+          foot: 'Varke, asuntomarkkinakatsaus 1/2026 ja keskivuokrat marraskuussa 2026. Tavallisten vuokra-asuntojen luku on Tilastokeskukselta, heinä-, elo- ja syyskuu 2026.',
         },
         paras: [
           '<strong>Esimerkki.</strong> 55 neliön kaksio maksaa tuetussa asunnossa keskimäärin noin 446 euroa kuukaudessa (8,1 × 55).',

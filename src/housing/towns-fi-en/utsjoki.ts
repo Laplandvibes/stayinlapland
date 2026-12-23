@@ -48,8 +48,8 @@ const sivu: HousingCopyMap = {
         id: 'hinnat', kicker: 'Mitä vuokra maksaa', h2: 'Yksityisillä keskimäärin 8,80 euroa neliöltä.',
         table: {
           caption: 'Keskivuokra €/m²/kk, Utsjoki ja vertailu', head: ['', 'Utsjoki', 'Vertailu'],
-          rows: [['Yksityiset, asukas saa asumistukea', '8,80', '14,04 koko maa'], ['Vapaat markkinat, kaikki asunnot', 'ei tilastoa', '13,14 Lappi']],
-          foot: 'Varke, keskivuokrat marraskuussa 2026 (14 ruokakuntaa). Vapaiden markkinoiden luku on Tilastokeskuksen vuokratilastosta 2026Q3.',
+          rows: [['Yksityiset, asukas saa asumistukea', '8,80', '14,04 koko maa'], ['Tavalliset vuokra-asunnot', 'ei tilastoa', '13,14 Lappi']],
+          foot: 'Varke, keskivuokrat marraskuussa 2026 (14 ruokakuntaa). Tavallisten vuokra-asuntojen luku on Tilastokeskukselta, heinä-, elo- ja syyskuu 2026.',
         },
         paras: [
           'Kunta ei julkaise asuntojensa vuokria, joten kysy hinta ennen hakemusta. Kysy samalla, sisältyvätkö lämmitys ja vesi vuokraan.',

@@ -82,9 +82,9 @@ const sivu: HousingCopyMap = {
           rows: [
             ['Valtion tukemat asunnot 2026', '10,5', '11,2 Lappi'],
             ['Yksityiset, asukas saa asumistukea', '9,08', '14,04 koko maa'],
-            ['Vapaat markkinat, kaikki asunnot', 'ei tilastoa', '13,14 Lappi'],
+            ['Tavalliset vuokra-asunnot', 'ei tilastoa', '13,14 Lappi'],
           ],
-          foot: 'Varke, asuntomarkkinakatsaus 1/2026 ja keskivuokrat marraskuussa 2026. Vapaiden markkinoiden luku on Tilastokeskuksen vuokratilastosta 2026Q3.',
+          foot: 'Varke, asuntomarkkinakatsaus 1/2026 ja keskivuokrat marraskuussa 2026. Tavallisten vuokra-asuntojen luku on Tilastokeskukselta, heinä-, elo- ja syyskuu 2026.',
         },
         paras: [
           '<strong>Esimerkki.</strong> 50 neliön kaksio maksaa kunnan asunnossa keskimäärin noin 525 euroa kuukaudessa (10,5 × 50). Sähkösopimus tehdään itse, ja sen pitää olla voimassa ennen kuin saat avaimet.',

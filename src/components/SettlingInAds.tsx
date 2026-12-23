@@ -886,7 +886,7 @@ export const WRAP_TEXT: Record<AdContext, Record<HousingLang, AdWrapCopy>> = {
   winter: {
     fi: {
       kicker: "Mainos · ensimmäinen talvi",
-      title: "Lapin talveen: lämmin takki ja pitävät kengät",
+      title: "Lämmin takki ja pitävät kengät Lapin talveen",
       lead: "Pakkasella arjessa tarvitaan lämmin takki ja liukkaalla pitävät kengät. Molemmat kannattaa hankkia ennen kuin kovat pakkaset alkavat.",
       note: "Nämä ovat kumppanilinkkejä. Jos ostat niiden kautta, saamme pienen palkkion. Sinulle hinta on sama.",
     },

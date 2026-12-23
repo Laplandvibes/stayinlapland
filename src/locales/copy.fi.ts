@@ -450,7 +450,7 @@ export const copyFI: SectionCopy = {
         body: [
           'Mökki viikoksi: 140–280 €/yö, nukkuu 4–6.',
           'Boutique-hotelli: 140–420 €/yö, aamupala yleensä sisältyy.',
-          'Lasi-iglu, huippukausi: 400–1500 €/yö kahdelle.',
+          'Lasi-iglu, huippukausi: 400–1\u00a0500 €/yö kahdelle.',
           'Sviitti erämaassa: 220–950 €/yö kohteen mukaan.',
           'Retket maksetaan yleensä erikseen. Huskysafari, kelkkaretki tai revontuliretki maksaa tavallisesti 120–200 € hengeltä.',
         ],

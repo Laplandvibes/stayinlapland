@@ -372,9 +372,24 @@ body { background: #F4F8FD; color: #0F172A; }
 .st-hinnat dd { display: contents; }
 .st-hinnat b { grid-area: 1 / 2 / span 2 / 3; font-size: 17px; font-weight: 750; line-height: 22px; text-align: right; white-space: nowrap; color: #0F172A; }
 .st-hinnat span { grid-area: 2 / 1; margin-top: 2px; font-size: 15px; line-height: 20px; color: #475569; }
-/* Puhelimella hinnat ovat heti otsikon alla ja teksti niiden jälkeen. */
-@media (max-width: 1023.98px) { .st-paneeli--hinnat > div { display: contents; } .st-paneeli--hinnat .st-hinnat { order: 1; margin: 0; } .st-paneeli--hinnat .st-teksti { order: 2; } .st-paneeli--hinnat .st-paneeli-otsake { margin-bottom: 0; } }
-@media (min-width: 1024px) { .st-hinnat { margin-bottom: 0; } .st-hinnat > div { padding: 15px 20px; } .st-hinnat :is(dt, b) { font-size: 18px; line-height: 24px; } }
+/* Hinnat ovat aina otsikon alla ja teksti niiden jälkeen. Tietokoneella neljä hintaa on rinnakkain, joten kortissa ei ole tyhjää puolikasta. */
+.st-paneeli--hinnat > div { display: contents; } .st-paneeli--hinnat .st-hinnat { order: 1; margin: 0; } .st-paneeli--hinnat .st-teksti { order: 2; } .st-paneeli--hinnat .st-paneeli-otsake { margin-bottom: 0; }
+@media (min-width: 1024px) {
+  .st-paneeli--hinnat { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  .st-hinnat { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .st-hinnat > div { grid-row: span 3; grid-template: subgrid / minmax(0, 1fr); align-items: start; padding: 20px 24px; }
+  .st-hinnat > div:nth-child(2) { border-top: 0; }
+  .st-hinnat > div:nth-child(even) { border-left: 1px solid #DBE6F2; }
+  .st-hinnat dt { font-size: 17px; line-height: 23px; }
+  .st-hinnat b { grid-area: 2 / 1; margin-top: 4px; font-size: 24px; line-height: 30px; letter-spacing: -.025em; text-align: left; color: #002F6C; }
+  .st-hinnat span { grid-area: 3 / 1; font-size: 16px; line-height: 22px; }
+}
+@media (min-width: 1280px) {
+  .st-hinnat { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .st-hinnat > div { border-top: 0; }
+  .st-hinnat > div + div { border-left: 1px solid #DBE6F2; }
+}
+@media (min-width: 1500px) { .st-hinnat > div { padding: 24px 28px; } .st-hinnat b { font-size: 28px; line-height: 34px; } }
 
 /* ── Kohdesivu ── */
 .st-tarina { font-size: 18px; line-height: 1.6; text-wrap: pretty; }

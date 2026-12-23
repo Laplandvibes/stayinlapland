@@ -1,7 +1,8 @@
 import { BrowserRouter, Navigate, Routes, Route, useLocation } from 'react-router-dom';
 import { useEffect, useReducer, lazy, Suspense, type ReactNode } from 'react';
 import Nav from './components/Nav';
-import CookieBanner from './shared/CookieBanner';
+import Evastelippu from './shared/evasteet/Evastelippu';
+import { EVASTEET } from './evasteasetukset';
 import Footer from './components/Footer';
 import { ALAOSA_TEKSTIT } from './components/alaosaTekstit';
 import NewsletterPopup from './shared/NewsletterPopup';
@@ -80,11 +81,6 @@ function LocaleSync() {
     document.documentElement.lang = lang;
   }, [lang]);
   return null;
-}
-
-function LocalisedCookieBanner() {
-  const lang = useLang();
-  return <CookieBanner consentKey="stayinlapland_cookie_consent" lang={lang} />;
 }
 
 /**
@@ -187,7 +183,7 @@ function SiteChrome() {
       {/* Tekstit samat kuin laplandvibes.comin alaosassa. Vain omien linkkien otsikko on sivuston oma aihe. */}
       <Footer pillarLinks={buildPillarLinks(lang)} dict={{ ...ALAOSA_TEKSTIT[lang], travelGuideKicker: HOUSING_NAV.housingHome[lang] }} />
 
-      <LocalisedCookieBanner />
+      <Evastelippu asetukset={EVASTEET} />
       {/*
         Signup goes through the same-origin Pages Function `/api/newsletter`
         (functions/api/newsletter.ts), which proxies server-side to Supabase.

@@ -353,6 +353,7 @@ body { background: #F4F8FD; color: #0F172A; }
 
 /* ── Kehotus: teksti ja yksi nappi ── */
 .st-kehotus { display: flex; flex-direction: column; align-items: flex-start; gap: 18px; font-size: 16.5px; line-height: 1.6; }
+.st-kehotus > .ev-nappi { text-wrap: balance; }
 .st-kehotus p { margin-top: 14px; }
 .st-kehotus .ev-nappi { white-space: normal; text-align: center; }
 @media (max-width: 639.98px) { .st-kehotus .ev-nappi { width: 100%; } }
@@ -492,6 +493,8 @@ body { background: #F4F8FD; color: #0F172A; }
 .st-ehdot h2 { font-size: clamp(21px, 19px + .4vw, 26px); }
 .st-ehdot a { color: #002F6C !important; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
 .st-ehdot [class*="bg-"]:not(main, .st-ehdot > div) { background: #F1F6FC; border-color: #B4C7DD; }
+.st-ehdot button[class*="rounded"]:not(main, .st-ehdot > div) { border: 1.5px solid #002F6C; background: #fff; font-size: 16px; font-weight: 700; color: #002F6C; }
+.st-ehdot button[class*="rounded"]:not(main, .st-ehdot > div):hover { background: #E4EDF8; }
 .st-ehdot span[class*="rounded-full"] { font-size: 14px; letter-spacing: 0; text-transform: none; color: #002F6C; }
 .st-ehdot p[class*="uppercase"] { font-size: 15px; letter-spacing: 0; text-transform: none; color: #002F6C; }
 @media (min-width: 640px) { .st-ehdot > * > div { padding-inline: 32px; } .st-ehdot > :is(main, div) { padding-block: 36px 40px; } }
@@ -541,6 +544,12 @@ body { background: #F4F8FD; color: #0F172A; }
 @media (max-width: 1023.98px) { .ev-kirje .ev-kirje-vasen > p { margin-inline: auto; text-align: center; text-wrap: balance; } }
 /* Pitkä otsikko (ranska, italia, hollanti) olisi puhelimella yhdellä rivillä vain 13–16 px, joten siellä se jakautuu kahdelle riville. */
 @media (max-width: 639.98px) { .ev-kirje .ev-kirje-vasen .ev-h2 { font-size: max(24px, min(clamp(26px, 20px + 1.7vw, 52px), var(--kirje-koko, 7cqi))); text-wrap: balance; } }
+
+/* Verkosto-napin kupla kuten hubissa: pinkki pohja ja valkoinen teksti. Ohittaa ylapalkki.css:n vanhat valkoisen kuplan värit. */
+:root .yp.yp .lv-eco-hint-pill { background: #DB2777; box-shadow: 0 14px 28px -12px rgb(131 24 67 / .6), 0 2px 6px rgb(15 23 42 / .18); color: #fff; }
+:root .yp.yp .lv-eco-hint-arrow { background: #DB2777; box-shadow: none; }
+:root .yp.yp .lv-eco-hint-x { background: rgb(131 24 67 / .45); color: #fff; }
+:root .yp.yp .lv-eco-hint-x:hover { background: rgb(131 24 67 / .8); }
 
 /* Korean sana ei katkea keskeltä. Japanissa rivi ei ala pitkän vokaalin merkillä, ja lyhyet tekstit katkeavat fraasien välistä. */
 html:lang(ko) { word-break: keep-all; }

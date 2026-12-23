@@ -692,14 +692,14 @@ html:is(:lang(ja), :lang(zh)) .st-tyo-teksti .ev-h2 { word-break: keep-all; }
 @media (max-width: 639.98px) { .st-paikkavalinta .ev-nuoli { display: none; } }
 @media (max-width: 379.98px) { .st-paikkavalinta > * { padding-inline: 2px; font-size: 14.5px; } }
 .st-tunnusluvut { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
-.st-tunnusluvut > div { display: flex; flex-direction: column-reverse; justify-content: flex-end; gap: 4px; padding: 16px 16px 15px; border-top: 1px solid #DBE6F2; }
+.st-tunnusluvut > div { display: flex; flex-direction: column-reverse; align-items: center; justify-content: flex-end; gap: 4px; padding: 16px 12px 15px; border-top: 1px solid #DBE6F2; text-align: center; }
 .st-tunnusluvut > div:nth-child(-n + 2) { border-top: 0; }
 .st-tunnusluvut > div:nth-child(even) { border-left: 1px solid #DBE6F2; }
 .st-tunnusluvut > div:last-child:nth-child(odd) { grid-column: 1 / -1; }
-.st-tunnusluvut dt { font-size: 15px; line-height: 1.38; color: #334155; text-wrap: pretty; }
+.st-tunnusluvut dt { font-size: 15px; line-height: 1.38; color: #334155; text-wrap: balance; }
 .st-tunnusluvut dt small { display: block; margin-top: 2px; font-size: 14px; }
 .st-tunnusluvut dd { font-size: 27px; font-weight: 780; line-height: 1.05; letter-spacing: -.034em; color: #002F6C; white-space: nowrap; }
-.st-tunnusluvut-ajat { padding: 9px 16px 10px; border-top: 1px solid #DBE6F2; background: #EFF5FC; font-size: 14px; line-height: 1.45; color: #334155; }
+.st-tunnusluvut-ajat { padding: 9px 16px 10px; border-top: 1px solid #DBE6F2; background: #EFF5FC; font-size: 14px; line-height: 1.45; text-align: center; text-wrap: balance; color: #334155; }
 @media (min-width: 640px) and (max-width: 1023.98px) {
   .st-tunnusluvut:has(> :nth-child(3):last-child) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .st-tunnusluvut:has(> :nth-child(3):last-child) > div { grid-column: auto; border-top: 0; }

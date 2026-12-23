@@ -17,11 +17,12 @@ export const pienempi = (kuva: string, leveys: 400 | 768): string => kuva.replac
 /** Korttikuvan osoitteet: puhelimen riveillä 400 px:n kopio, muualla täysi kuva. */
 export const korttikuva = (kuva: string) => ({ src: kuva, srcSet: `${pienempi(kuva, 400)} 400w, ${kuva} 1000w`, sizes: '(max-width: 639px) 250px, 640px' });
 
-/** Luku ja sen yksikkö, pykälämerkki, tuhansien väli, puhelinnumero ja lukuväli (1–9) pysyvät samalla rivillä. Käy myös HTML-tekstiin. */
+/** Luku ja sen yksikkö, pykälämerkki, tuhansien väli, puhelinnumero, katuosoite ja lukuväli (1–9) pysyvät samalla rivillä. Käy myös HTML-tekstiin. */
 export const sidoLuvut = (t: string): string => t
   .replace(/(\d) (?=\d{3}(?!\d))/g, '$1\u00a0')
   .replace(/(\d{3}) (?=\d{4}(?!\d))/g, '$1\u00a0')
   .replace(/(\d)–(?=\d)/g, '$1–\u2060')
+  .replace(/(\p{L}(?:tie|katu|raitti)) (\d+)(?: ([A-Z])(?!\p{L}))?/gu, (_, tie: string, nro: string, rappu?: string) => `${tie}\u00a0${nro}${rappu ? `\u00a0${rappu}` : ''}`)
   .replace(/(\d) (?=(?:€|Std|Min|km|cm|mm|min|h|m²|%|§|°C|kWh)(?![\p{L}\d])|l\/)/gu, '$1\u00a0');
 
 /**

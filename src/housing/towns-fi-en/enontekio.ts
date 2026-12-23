@@ -42,7 +42,7 @@ const sivu: HousingCopyMap = {
         ],
       },
       {
-        id: 'hinnat', kicker: 'Mitä vuokra maksaa', h2: 'Yksityisillä keskimäärin 8,40 euroa neliöltä.',
+        id: 'hinnat', kicker: 'Mitä vuokra maksaa', h2: 'Yksityisillä keskimäärin 8,38 euroa neliöltä.',
         table: {
           caption: 'Keskivuokra €/m²/kk, Enontekiö ja vertailu', head: ['', 'Enontekiö', 'Vertailu'],
           rows: [['Yksityiset, asukas saa asumistukea', '8,38', '14,04 koko maa'], ['Tavalliset vuokra-asunnot', 'ei tilastoa', '13,14 Lappi']],
@@ -122,7 +122,7 @@ const sivu: HousingCopyMap = {
         ],
       },
       {
-        id: 'prices', kicker: 'What rent costs', h2: 'About €8.40 per m² with private landlords.',
+        id: 'prices', kicker: 'What rent costs', h2: 'An average of €8.38 per m² with private landlords.',
         table: {
           caption: 'Average rent €/m²/month, Enontekiö and comparison', head: ['', 'Enontekiö', 'Comparison'],
           rows: [['Private, tenant gets housing allowance', '8.38', '14.04 Finland'], ['Free market, all flats', 'no figure', '13.14 Lapland']],

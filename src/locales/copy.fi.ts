@@ -412,69 +412,69 @@ export const copyFI: SectionCopy = {
   bookingGuide: {
     metaTitle: 'Lapin varausopas: milloin, miten, mitä pakata',
     metaDescription:
-      'Käytännöllinen Lapin varausopas: milloin tulla parhaiden revontulien aikaan, miten päästä perille, mitä pakata, mitä se maksaa ja sisäpiirivinkit.',
+      'Lapin varausopas kertoo, milloin revontulia näkee parhaiten, miten pääset perille, mitä pakkaat, mitä matka maksaa ja mitä peruutusehdoista pitää tietää.',
     breadcrumb: 'Varausopas',
     pageHero: {
-      eyebrow: 'Suunnittele oikea reissu',
+      eyebrow: 'Suunnittele matka',
       title: 'Lapin varausopas.',
       subtitle:
-        'Käytännöllistä, mielipiteellistä neuvontaa. Milloin tulla, miten päästä perille, mitä pakata, mitä se oikeasti maksaa.',
+        'Milloin kannattaa tulla, miten pääset perille, mitä pakkaat ja mitä matka maksaa.',
     },
     sections: [
       {
         title: 'Milloin tulla',
         body: [
-          'Revontulikausi on elokuun lopusta huhtikuun alkuun. Vahvimmat ikkunat ovat syys–lokakuu ja helmi–maaliskuu, jolloin pitkät pimeät yöt limittyvät aktiivisen aurinkosään kanssa.',
-          'Marraskuun lopussa ja joulukuun alussa on pimeää, mutta lumi voi olla vielä ohut, eivätkä kaikki aktiviteetit ole alkaneet. Tarkista kohteen kausi ennen varausta.',
-          'Joulu ja uusivuosi täyttyvät ensimmäisinä, ja silloin hinnat ovat vuoden korkeimmat. Tammikuun jälkipuolisko on rauhallisempi ja kylmempi, ja taivas on vielä pimeä revontulille.',
+          'Revontulia näkee elokuun lopusta huhtikuun alkuun. Parhaat kuukaudet ovat syyskuu, lokakuu, helmikuu ja maaliskuu, jolloin yöt ovat pimeitä ja revontulia on keskimäärin eniten.',
+          'Marraskuun lopussa ja joulukuun alussa on pimeää, mutta lunta voi olla vielä vähän eivätkä kaikki retket ole alkaneet. Tarkista kohteen kausi ennen varausta.',
+          'Joulu ja uusivuosi täyttyvät ensimmäisinä, ja silloin hinnat ovat vuoden korkeimmat. Tammikuun jälkipuolisko on rauhallisempi ja kylmempi, ja yöt ovat yhä pimeitä.',
         ],
       },
       {
         title: 'Miten päästä perille',
         body: [
-          'Kolme Lapin lentokenttää kattaa suurimman osan varauksista. Rovaniemi (RVN) Joulupukin pajakylän ja etelän osalta, Kittilä (KTT) Leville ja Yllässeudulle, Ivalo (IVL) Saariselälle, Inariin ja pohjoiseen.',
-          'Helsinki (HEL) → Lappi on 90 minuutin kotimaanlento. Suorat lennot Lontoosta, Berliinistä ja Pariisista myös joulu–maaliskuussa.',
-          'Junat: Helsinki–Rovaniemi-yövuoro on hidas, mutta matka Perämeren rannikkoa pitkin Kemin kautta on aidosti kaunis ja vaunu on täynnä paikallisia samalla matkalla.',
+          'Useimmat tulevat kolmen lentokentän kautta. Rovaniemi (RVN) on lähin Joulupukin pajakylälle ja Etelä-Lapille, Kittilä (KTT) Leville ja Ylläkselle ja Ivalo (IVL) Saariselälle, Inariin ja pohjoiseen.',
+          'Lento Helsingistä Lappiin kestää noin puolitoista tuntia. Joulukuusta maaliskuuhun Lappiin lennetään suoraan myös Lontoosta, Berliinistä ja Pariisista.',
+          'Yöjuna Helsingistä Rovaniemelle on hitaampi, mutta saat nukkua matkan. Loppumatka kulkee Kemin kautta.',
         ],
       },
       {
         title: 'Mitä pakata',
         body: [
-          'Useimmat kohteet tarjoavat arktiset ulkoiluvaatteet (-30°C-haalarit, kengät, hanskat, pipot) joko sisältyvinä tai pienellä päivämaksulla. Varmista asia ennen kuin lennät perille matkalaukku täynnä hiihtovarusteita.',
-          'Kerrokset ratkaisevat enemmän kuin paksuus, merinoaluskerros + fleece + tuulenpitävä kuori. Puuvilla tappaa.',
-          'Kamerat: pidä vara-akut takin sisällä. Pakkanen tyhjentää ne nopeasti.',
+          'Monesta kohteesta saat talvihaalarin, kengät, hanskat ja pipon lainaksi tai pienellä päivämaksulla. Varmista asia ennen kuin pakkaat laukun täyteen talvivaatteita.',
+          'Monta kerrosta lämmittää paremmin kuin yksi paksu vaate. Laita alle merinovillaa, väliin fleece ja päälle tuulenpitävä takki. Jätä puuvilla pois, koska se kastuu ja kylmettää.',
+          'Pidä kameran ja puhelimen vara-akut takin sisällä, koska pakkanen tyhjentää ne nopeasti.',
         ],
       },
       {
-        title: 'Budjetin realiteetti',
+        title: 'Mitä matka maksaa',
         body: [
-          'Pitkän jakson mökki (viikoittain): 140–280 €/yö, nukkuu 4–6.',
+          'Mökki viikoksi: 140–280 €/yö, nukkuu 4–6.',
           'Boutique-hotelli: 140–420 €/yö, aamupala yleensä sisältyy.',
           'Lasi-iglu, huippukausi: 400–1500 €/yö kahdelle.',
-          'Erämaalodgen sviitti: 220–950 €/yö kohteesta riippuen.',
-          'Aktiviteetit (huskysafari, moottorikelkka, revontulijahti) tyypillisesti 120–200 € hengeltä per kerta päälle.',
+          'Sviitti erämaassa: 220–950 €/yö kohteen mukaan.',
+          'Retket maksetaan yleensä erikseen. Huskysafari, kelkkaretki tai revontuliretki maksaa tavallisesti 120–200 € hengeltä.',
         ],
       },
       {
         title: 'Peruutusehdot',
         body: [
-          'Useimmat Lapin kohteet ovat siirtyneet ei-palautuviin hintoihin huippuviikoiksi. Lue pieni printti ennen Varaa-napin painallusta.',
-          'Matkavakuutus, joka korvaa peruutuksen syystä riippumatta, on aidosti hintansa arvoinen yli 2 000 € matkoilla. Revontulen­metsästäjät peruuttavat sään takia jatkuvasti.',
-          'Varauskumppanimme noudattavat varausvaiheessa näkyviä peruutusehtoja, varaa tämän sivuston uudelleenohjauksen kautta pitääksesi hinnan näkyvänä ja yhdenmukaisena.',
+          'Vilkkaimpina viikkoina moni kohde myy huoneita hinnalla, jota ei palauteta. Lue peruutusehdot ennen kuin painat Varaa-nappia.',
+          'Kalliille matkalle kannattaa ottaa matkavakuutus, jossa on peruutusturva. Tarkista ehdoista, mitkä syyt vakuutus korvaa.',
+          'Voimassa ovat ne peruutusehdot, jotka näet varauspalvelussa ennen maksamista. Ota niistä kuva talteen.',
         ],
       },
       {
-        title: 'Sisäpiirivinkit',
+        title: 'Hyvä tietää',
         body: [
-          'Saariselkä ja Inari ovat kylmempiä, pimeämpiä ja niillä on vahvemmat revontulet kuin Rovaniemellä, mutta Rovaniemellä on lentokenttä, aktiviteetit ja Joulupukin pajakylä. Yhdistele tukikohtia.',
-          'Jos sinulla on vain 3 yötä, tee ne yhdessä paikassa. Lappi on isompi kuin ihmiset luulevat ja siirtymät syövät päiviä.',
-          'Revontuliennusteet (NOAA, Aurora Service Europe) ovat tarkkoja 30–90 minuuttia eteenpäin, ei päiviä. Pysy joustavana.',
+          'Saariselällä ja Inarissa on kylmempää ja pimeämpää kuin Rovaniemellä, ja revontulia näkyy useammin. Rovaniemellä on enemmän retkiä ja Joulupukin pajakylä. Viikossa ehdit molempiin.',
+          'Jos sinulla on vain kolme yötä, pysy yhdessä paikassa. Lapissa välimatkat ovat pitkiä, ja siirtymiin kuluu helposti päivä.',
+          'Revontuliennusteet (NOAA, Aurora Service Europe) ovat tarkkoja 30–90 minuuttia eteenpäin, eivät päiviä. Jätä siksi illoille väljyyttä.',
         ],
       },
     ],
     readyTitle: 'Valmis varaamaan?',
     readyLead:
-      'Selaa käsin valittuja kohteita kategorioittain tai siirry suoraan reaaliaikaiseen saatavuuteen Sembossa.',
+      'Katso vapaat huoneet, mökit ja hinnat suoraan Sembosta.',
     browseAll: 'Selaa kaikkia Lapin majoituksia',
     landscapeAlt: 'Talvimaisema',
   },

@@ -45,7 +45,7 @@ const sivu: HousingCopyMap = {
         ],
       },
       {
-        id: 'hinnat', kicker: 'Mitä vuokra maksaa', h2: 'Kunnan asunnossa 8,50–10,20 euroa neliöltä.',
+        id: 'hinnat', kicker: 'Mitä vuokra maksaa', h2: 'Kunnan asunnossa 8,46–10,20 euroa neliöltä.',
         table: {
           caption: 'Kunnan yhtiöiden keskivuokrat 2025, €/m²/kk', head: ['Yhtiö', 'Asuntoja', 'Keskivuokra'],
           rows: [['Muonion Kotikontu', '29', '8,46–8,70'], ['Muonion Lakka', '10', '9,39'], ['Muonion Hilla', '10', '10,20']],
@@ -126,7 +126,7 @@ const sivu: HousingCopyMap = {
         ],
       },
       {
-        id: 'prices', kicker: 'What rent costs', h2: '€8.50–10.20 per m² in a municipal flat.',
+        id: 'prices', kicker: 'What rent costs', h2: '€8.46–10.20 per m² in a municipal flat.',
         table: {
           caption: 'Average rents of the municipal companies 2025, €/m²/month', head: ['Company', 'Flats', 'Average rent'],
           rows: [['Muonion Kotikontu', '29', '8.46–8.70'], ['Muonion Lakka', '10', '9.39'], ['Muonion Hilla', '10', '10.20']],

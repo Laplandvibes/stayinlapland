@@ -21,7 +21,8 @@ const copy: HousingPageCopy = {
       'Een van de snelstgroeiende gemeenten van Lapland en haar skigebied, waar dezelfde woning in de zomer een maandhuur kost en in de winter een weektarief. Waar u zich aanmeldt en wanneer.',
   },
   authorNote:
-    'Bevolking en groei van Statistics Finland, Kittilän Vuokratalot Oy van de eigen pagina’s van de gemeente en het bedrijf, seizoensprijzen in Levi van Yle, 25 mei 2023. Gecontroleerd op 15 november 2026.',
+    'Bevolking en groei van Statistics Finland, Kittilän Vuokratalot Oy van de eigen pagina’s van de gemeente en het bedrijf, seizoensprijzen in Levi van Yle, 25 mei 2023. Gecontroleerd op 24 december 2026.',
+  checked: 'Gecontroleerd op 24 december 2026',
   intro: [
     'Kittilä had eind 2025 6.973 inwoners en groeide in een jaar met 2,0 procent, de op één na snelste van de gemeenten in Lapland: alleen Pelkosenniemi groeide sneller, met 2,4 procent (Statistics Finland). De motor is Levi: in 2017 schatte Levin Matkailu Oy dat het skigebied voor het winterseizoen ruim 2.000 seizoenswerkers zou aannemen (Yle, 25 oktober 2017).',
     'De huurmarkt van Levi volgt het seizoen: een appartement van 80 m² in een gebouw in alpenstijl vlak bij het centrum kostte € 750 per maand van mei tot november, € 2.000 per week in het hoogseizoen en € 1.650 per maand het hele jaar door (Yle, 25 mei 2023). Bovendien krijgt u in een vakantieappartement mogelijk geen officieel adres.',

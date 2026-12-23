@@ -21,7 +21,8 @@ const copy: HousingPageCopy = {
       'Eine der am schnellsten wachsenden Gemeinden Lapplands und ihr Skigebiet, wo dieselbe Wohnung im Sommer eine Monatsmiete und im Winter einen Wochenpreis kostet. Wo Sie sich bewerben und wann.',
   },
   authorNote:
-    'Einwohnerzahl und Wachstum von Statistik Finnland, Kittilän Vuokratalot Oy von den eigenen Seiten der Gemeinde und der Gesellschaft, Saisonpreise in Levi von Yle, 25. Mai 2023. Geprüft am 15. November 2026.',
+    'Einwohnerzahl und Wachstum von Statistik Finnland, Kittilän Vuokratalot Oy von den eigenen Seiten der Gemeinde und der Gesellschaft, Saisonpreise in Levi von Yle, 25. Mai 2023. Geprüft am 24. Dezember 2026.',
+  checked: 'Geprüft am 24. Dezember 2026',
   intro: [
     'Kittilä hatte Ende 2025 6.973 Einwohner und wuchs binnen eines Jahres um 2,0 Prozent, die zweitschnellste Entwicklung unter den Gemeinden Lapplands: Nur Pelkosenniemi wuchs schneller, mit 2,4 Prozent (Statistik Finnland). Der Motor ist Levi: 2017 schätzte Levin Matkailu Oy, dass das Skigebiet für die Wintersaison gut 2.000 Saisonkräfte einstellen würde (Yle, 25. Oktober 2017).',
     'Levis Mietmarkt folgt der Saison: Eine Wohnung von 80 m² in einem Haus im Alpenstil nahe dem Zentrum kostete von Mai bis November 750 € im Monat, in der Hochsaison 2.000 € pro Woche und ganzjährig 1.650 € im Monat (Yle, 25. Mai 2023). Außerdem können Sie in einer Ferienwohnung womöglich keine amtliche Adresse anmelden.',

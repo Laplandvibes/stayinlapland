@@ -18,7 +18,8 @@ export const TOWN_KITTILA_LEVI: HousingCopyMap = {
         'Kunnan asuntoihin on jonoa, ja Levillä hinta seuraa kautta. Näin löydät asunnon vakituisesti tai talveksi.',
     },
     authorNote:
-      'Väkiluku ja kasvu Tilastokeskukselta, Kittilän Vuokratalot Oy kunnan ja yhtiön omilta sivuilta, Levin kausihinnat Ylen uutisesta 25.5.2023. Tarkistettu 15.11.2026.',
+      'Väkiluku ja kasvu Tilastokeskukselta, Kittilän Vuokratalot Oy kunnan ja yhtiön omilta sivuilta, Levin kausihinnat Ylen uutisesta 25.5.2023. Tarkistettu 24.12.2026.',
+    checked: 'Tarkistettu 24.12.2026',
     intro: [
       'Kittilässä asuu 6 973 ihmistä (Tilastokeskus 31.12.2025), ja väkiluku kasvoi vuodessa 2,0 prosenttia. Kasvu tulee Leviltä, jonne palkataan talveksi reilut 2 000 kausityöntekijää (Levin Matkailun arvio vuodelta 2017, Yle).',
       'Levillä vuokra seuraa kautta. Kesällä asunnon saa kuukaudeksi, talvella se vuokrataan viikoksi kerrallaan. Lomahuoneistoon ei aina saa virallista osoitetta (Yle 25.5.2023).',
@@ -124,7 +125,8 @@ export const TOWN_KITTILA_LEVI: HousingCopyMap = {
         'One of Lapland’s fastest-growing municipalities and its ski resort, where the same flat costs a monthly rent in summer and a weekly rate in winter. Where to apply and when.',
     },
     authorNote:
-      'Population and growth from Statistics Finland, Kittilän Vuokratalot Oy from the municipality’s and the company’s own pages, Levi seasonal prices from Yle, 25 May 2023. Checked 15 November 2026.',
+      'Population and growth from Statistics Finland, Kittilän Vuokratalot Oy from the municipality’s and the company’s own pages, Levi seasonal prices from Yle, 25 May 2023. Checked 24 December 2026.',
+    checked: 'Checked 24 December 2026',
     intro: [
       'Kittilä had 6,973 residents at the end of 2025 and grew 2.0 percent in a year, the second-fastest growth among Lapland’s municipalities: only Pelkosenniemi grew faster, at 2.4 percent (Statistics Finland). The engine is Levi: in 2017 Levin Matkailu Oy estimated that the resort area would hire just over 2,000 seasonal workers for the winter season (Yle, 25 Oct 2017).',
       'Levi’s rental market follows the season: an 80 m² alpine-style flat near the centre cost €750 a month from May to November, €2,000 a week in high season and €1,650 a month year-round (Yle, 25 May 2023). You may also be unable to get an official address at a holiday apartment.',

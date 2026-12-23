@@ -21,7 +21,8 @@ const copy: HousingPageCopy = {
       'L’une des communes de Laponie dont la population croît le plus vite, et sa station de ski, où le même appartement se loue au mois l’été et à la semaine l’hiver. Où déposer un dossier et quand.',
   },
   authorNote:
-    'Population et croissance de Statistics Finland, Kittilän Vuokratalot Oy tiré des pages de la commune et de la société elles-mêmes, prix saisonniers de Levi tirés de Yle, 25 mai 2023. Vérifié le 15 novembre 2026.',
+    'Population et croissance de Statistics Finland, Kittilän Vuokratalot Oy tiré des pages de la commune et de la société elles-mêmes, prix saisonniers de Levi tirés de Yle, 25 mai 2023. Vérifié le 24 décembre 2026.',
+  checked: 'Vérifié le 24 décembre 2026',
   intro: [
     'Kittilä comptait 6 973 habitants fin 2025 et sa population a augmenté de 2,0 % en un an, la deuxième plus forte hausse des communes de Laponie : seule Pelkosenniemi a crû plus vite, de 2,4 % (Statistics Finland). Le moteur, c’est Levi : en 2017, Levin Matkailu Oy estimait que la zone de la station embaucherait un peu plus de 2 000 saisonniers pour la saison d’hiver (Yle, 25 octobre 2017).',
     'Le marché locatif de Levi suit la saison : un appartement de 80 m² de style alpin près du centre coûtait 750 € par mois de mai à novembre, 2 000 € par semaine en haute saison et 1 650 € par mois à l’année (Yle, 25 mai 2023). Il se peut aussi que vous ne puissiez pas obtenir d’adresse officielle dans un appartement de vacances.',

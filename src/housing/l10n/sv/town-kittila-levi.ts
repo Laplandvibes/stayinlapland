@@ -21,7 +21,8 @@ const copy: HousingPageCopy = {
       'En av Lapplands snabbast växande kommuner och dess skidort, där samma lägenhet kostar månadshyra på sommaren och veckopris på vintern. Var du ansöker och när.',
   },
   authorNote:
-    'Folkmängd och tillväxt från Statistikcentralen, Kittilän Vuokratalot Oy från kommunens och bolagets egna sidor, Levis säsongspriser från Yle, 25 maj 2023. Kontrollerat den 15 november 2026.',
+    'Folkmängd och tillväxt från Statistikcentralen, Kittilän Vuokratalot Oy från kommunens och bolagets egna sidor, Levis säsongspriser från Yle, 25 maj 2023. Kontrollerat den 24 december 2026.',
+  checked: 'Kontrollerat 24 december 2026',
   intro: [
     'Kittilä hade 6 973 invånare i slutet av 2025 och växte med 2,0 procent på ett år, näst snabbast av Lapplands kommuner: bara Pelkosenniemi växte snabbare, med 2,4 procent (Statistikcentralen). Motorn är Levi: 2017 uppskattade Levin Matkailu Oy att skidortsområdet skulle anställa drygt 2 000 säsongsarbetare för vintersäsongen (Yle, 25 oktober 2017).',
     'Levis hyresmarknad följer säsongen: en lägenhet på 80 m² i ett fjällhus nära centrum kostade 750 € i månaden från maj till november, 2 000 € i veckan under högsäsong och 1 650 € i månaden året runt (Yle, 25 maj 2023). Dessutom kan det hända att du inte kan få en officiell adress i en semesterlägenhet.',

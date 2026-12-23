@@ -21,7 +21,8 @@ const copy: HousingPageCopy = {
       'Um dos municípios que mais crescem na Lapônia e a sua estação de esqui, onde o mesmo apartamento custa um aluguel mensal no verão e uma tarifa semanal no inverno. Onde se candidatar e quando.',
   },
   authorNote:
-    'População e crescimento da Statistics Finland, Kittilän Vuokratalot Oy nas páginas do município e da própria empresa, preços sazonais de Levi da Yle, 25 de maio de 2023. Verificado em 15 de novembro de 2026.',
+    'População e crescimento da Statistics Finland, Kittilän Vuokratalot Oy nas páginas do município e da própria empresa, preços sazonais de Levi da Yle, 25 de maio de 2023. Verificado em 24 de dezembro de 2026.',
+  checked: 'Verificado em 24 de dezembro de 2026',
   intro: [
     'Kittilä tinha 6.973 habitantes no fim de 2025 e cresceu 2,0 por cento em um ano, o segundo maior crescimento entre os municípios da Lapônia: só Pelkosenniemi cresceu mais, 2,4 por cento (Statistics Finland). O motor é Levi: em 2017, a Levin Matkailu Oy estimou que a área da estação de esqui contrataria pouco mais de 2.000 trabalhadores sazonais para a temporada de inverno (Yle, 25 de outubro de 2017).',
     'O mercado de aluguel de Levi acompanha a temporada: um apartamento de 80 m² em estilo alpino perto do centro custava 750 € por mês de maio a novembro, 2.000 € por semana na alta temporada e 1.650 € por mês o ano todo (Yle, 25 de maio de 2023). Também é possível que você não consiga um endereço oficial em um apartamento de temporada.',

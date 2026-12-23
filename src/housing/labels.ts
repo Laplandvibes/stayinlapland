@@ -227,4 +227,17 @@ export const HOUSING_NAV_SHORT: Record<HousingRouteKey, Record<Lang, string>> = 
 /** Paikkakunnan lyhyt nimi valintanappiin: mahtuu puhelimella yhdelle riville ja on sama kaikilla kielillä. */
 export const TOWN_SHORT: Record<string, string> = {
   rovaniemi: 'Rovaniemi', 'kemi-tornio': 'Kemi, Tornio', kemijarvi: 'Kemijärvi', sodankyla: 'Sodankylä', 'kittila-levi': 'Kittilä, Levi', 'ivalo-inari': 'Ivalo, Inari',
+  'kolari-yllas': 'Kolari, Ylläs',
 };
+
+/**
+ * Paikkakuntasivut, jotka on kirjoitettu vain osalle kielistä (24.12.2026). Muilla kielillä sivu ei ole valikossa eikä luetteloissa,
+ * ja osoite ohjataan vuokrasivulle (HousingPages.tsx ja public/_redirects). Puuttuva rivi = sivu on kaikilla kielillä.
+ */
+const FI_EN: readonly Lang[] = ['fi', 'en'];
+export const RENTAL_TOWN_LANGS: Partial<Record<string, readonly Lang[]>> = {
+  'kolari-yllas': FI_EN,
+};
+/** Valikon ja vuokrasivun paikkakunnat lukijan kielellä. */
+export const townsFor = (lang: Lang): { slug: string; nimi: string }[] =>
+  Object.entries(TOWN_SHORT).filter(([slug]) => RENTAL_TOWN_LANGS[slug]?.includes(lang) ?? true).map(([slug, nimi]) => ({ slug, nimi }));

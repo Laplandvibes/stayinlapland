@@ -78,6 +78,28 @@ export interface AffiliateChip {
   sid: string;
 }
 
+/** Arjen kortti: neljä samankorkuista korttia (työ, koulut, terveys, liikenne). `t` saa sisältää <strong> ja <a>. */
+export interface ArkiKortti {
+  id: 'tyo' | 'koulut' | 'terveys' | 'liikenne';
+  otsikko: string;
+  rivit: readonly { n: string; t: string }[];
+  linkki?: { href: string; label: string; event: string };
+}
+
+/** Paikkakunnan arki. Kuuden vanhan sivun tekstit ovat `src/housing/arki/<sivu>.ts`, uusilla sivuilla ne ovat sivun omassa tiedostossa. */
+export interface TownArki {
+  id: string;
+  kicker: string;
+  h2: string;
+  lead?: string;
+  kortit: readonly ArkiKortti[];
+  /** Sivun vanhat osiot, joiden sisältö on nyt korteissa. */
+  korvaa?: readonly string[];
+  lahteet: readonly Source[];
+}
+
+export type TownArkiMap = Record<HousingLang, TownArki>;
+
 export interface HousingPageCopy {
   metaTitle: string;
   metaDescription: string;
@@ -91,6 +113,7 @@ export interface HousingPageCopy {
   intro: string[];
   sections: Section[];
   faqs?: Faq[];
+  arki?: TownArki;
   cta?: {
     partner: 'hotels' | 'discovercars';
     kicker: string;

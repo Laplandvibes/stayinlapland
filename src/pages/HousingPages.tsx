@@ -1,4 +1,5 @@
-import { useParams } from 'react-router-dom';
+import { use } from 'react';
+import { Navigate, useParams } from 'react-router-dom';
 import HousingPage from '../components/housing/HousingPage';
 import SettlingInAds from '../components/SettlingInAds';
 import CabinCarousel from '../components/housing/CabinCarousel';
@@ -7,9 +8,11 @@ import InsuranceStrip from '../components/housing/InsuranceStrip';
 import PopVakuutusMainos, { POP_PAALLA } from '../components/housing/PopVakuutusMainos';
 import { MainosOsio } from '../components/osat/osat';
 import NotFound from './NotFound';
-import { useLang } from '../i18n/useLang';
+import { useLang, useLocalePath } from '../i18n/useLang';
 import { INSURANCE_HERO } from '../housing/insurance';
-import { HOUSING_PAGES, HOUSING_ROUTES, RENTAL_TOWNS, isRentalTownSlug } from '../housing';
+import { lataaSivu } from '../housing/lataa';
+import { RENTAL_TOWN_LANGS } from '../housing/labels';
+import { HOUSING_PAGES, HOUSING_ROUTES, RENTAL_TOWNS, isRentalTownSlug, type HousingPageKey } from '../housing';
 
 /**
  * Asumissivujen reitit (rooli §23). Yksi runko, sisältö per sivu
@@ -77,19 +80,19 @@ const LONG_STAY_CABINS = {
 };
 
 export function Rentals() {
-  return <HousingPage route={HOUSING_ROUTES.rentals} copy={HOUSING_PAGES.rentals} copyKey="rentals" heroImage="/images/housing-rentals-hero-talvikatu.webp" current="rentals" workPromo="inline" inserts={RENTALS_INSERTS} />;
+  return <HousingPage route={HOUSING_ROUTES.rentals} copy={HOUSING_PAGES.rentals} copyKey="rentals" heroImage="/images/housing-rentals-hero-punainen-auto.webp" heroLeve heroPuhelin="/images/housing-rentals-hero-punainen-auto-puhelin.webp" current="rentals" workPromo="inline" inserts={RENTALS_INSERTS} />;
 }
 
 export function SeasonalWorkerHousing() {
-  return <HousingPage route={HOUSING_ROUTES.seasonal} copy={HOUSING_PAGES.seasonal} copyKey="seasonal" heroImage="/images/housing-seasonal-hero-yllasjarvi.webp" current="seasonal" workPromo="full" inserts={SEASONAL_ADS} />;
+  return <HousingPage route={HOUSING_ROUTES.seasonal} copy={HOUSING_PAGES.seasonal} copyKey="seasonal" heroImage="/images/housing-seasonal-hero-yllasjarvi.webp" heroLeve current="seasonal" workPromo="full" inserts={SEASONAL_ADS} />;
 }
 
 export function MovingToLapland() {
-  return <HousingPage route={HOUSING_ROUTES.moving} copy={HOUSING_PAGES.moving} copyKey="moving" heroImage="/images/housing-moving-hero-talvitie.webp" current="moving" workPromo="inline" inserts={MOVING_ADS} />;
+  return <HousingPage route={HOUSING_ROUTES.moving} copy={HOUSING_PAGES.moving} copyKey="moving" heroImage="/images/housing-moving-hero-talvitie.webp" heroLeve current="moving" workPromo="inline" inserts={MOVING_ADS} />;
 }
 
 export function CostOfLiving() {
-  return <HousingPage route={HOUSING_ROUTES.cost} copy={HOUSING_PAGES.cost} copyKey="cost" heroImage="/images/housing-cost-hero-polttopuut.webp" current="cost" workPromo="none" inserts={COST_ADS} />;
+  return <HousingPage route={HOUSING_ROUTES.cost} copy={HOUSING_PAGES.cost} copyKey="cost" heroImage="/images/housing-cost-hero-polttopuut.webp" heroLeve current="cost" workPromo="none" inserts={COST_ADS} />;
 }
 
 /*
@@ -119,28 +122,27 @@ export function Insurance() {
   );
 }
 
-const TOWN_HERO: Record<string, string> = {
-  rovaniemi: '/images/housing-rovaniemi-hero-talvikatu.webp',
-  'kemi-tornio': '/images/housing-kemi-hero-kaupungintalo.webp',
+/*
+ * Paikkakuntasivun yläkuva: leveä talvikuva paikkakunnalta (24.12.2026, tilaus "lämmin leveä talvikuva paikkakunnalta"). Paikka on
+ * kuvaajan oma merkintä, kuitit ovat tiedostossa src/data/photoCredits.ts (STOCK_RECEIPTS). Jokaisesta on 768, 1920 ja 2560 px:n
+ * kopio sekä puhelimen oma rajaus (<kuva>-puhelin.webp). Kesäkuukausina (touko–syyskuu, sama kausiraja kuin etusivulla) palaavat
+ * vanhat kesäkuvat niille sivuille, joille sellainen on.
+ */
+const TALVI: Record<string, { kuva: string; pos?: string }> = {
+  rovaniemi: { kuva: '/images/housing-rovaniemi-hero-koskikatu.webp', pos: '50% 60%' },
+  'kemi-tornio': { kuva: '/images/housing-kemi-hero-kaupungintalo-talvi.webp', pos: '50% 30%' },
+  kemijarvi: { kuva: '/images/housing-kemijarvi-hero-aamu.webp', pos: '50% 45%' },
+  sodankyla: { kuva: '/images/housing-sodankyla-hero-kiilopaa.webp', pos: '50% 55%' },
+  'kittila-levi': { kuva: '/images/housing-kittila-levi-hero-talvi.webp', pos: '50% 55%' },
+  'ivalo-inari': { kuva: '/images/housing-inari-hero-hirsitalot.webp', pos: '50% 55%' },
+  'kolari-yllas': { kuva: '/images/housing-kolari-hero-yllastunturi.webp', pos: '50% 62%' },
+};
+const KESA: Record<string, string | undefined> = {
   // Oma kuva 18.7.2026 (kerrostalo ja vanha mänty Kemijärvellä), master D:/_puhelin_staging/kuvat/20260718_224029.jpg.
   kemijarvi: '/images/housing-kemijarvi-hero-kerrostalo.webp',
   // Sodankylän vanha kirkko (1689), Wikimedia Commons CC BY-SA 4.0 (EerikLehto). Vain pienennys, ei rajausta.
   sodankyla: '/images/housing-sodankyla-hero-vanha-kirkko.webp',
   'kittila-levi': '/images/housing-kittila-levi-hero-kyla.webp',
-  // Ivalo ilmasta helmikuussa 2017, Wikimedia Commons CC BY-SA 4.0 (Markus Säynevirta). Tekijä piirtyy heroon
-  // automaattisesti src/data/photoCredits.ts:stä.
-  'ivalo-inari': '/images/housing-ivalo-ilmakuva.webp',
-};
-
-/*
- * Talvikauden hero (kuvavaihto 9.10.2026, Vesa 4.10.: sivut joilla on talvella kesäkuva). Sodankylän ja Kemijärven
- * hero on kesäkuva (vanha kirkko, oma heinäkuun kuva); syys–huhtikuussa näytetään talvikuva, toukokuussa kesäkuva palaa.
- * Sama kausiraja kuin etusivun herossa (Hero.tsx isSummerSeason: toukokuu–syyskuu). Talvikuvat ovat paikattomia
- * Pexels-kuvia (kuvaajan paikkatieto ei todista paikkaa), joten heroille ei väitetä paikkaa. Kuitit: STOCK_RECEIPTS.
- */
-const TOWN_HERO_WINTER: Record<string, string | undefined> = {
-  sodankyla: '/images/housing-sodankyla-hero-talvi.webp',
-  kemijarvi: '/images/housing-kemijarvi-hero-talvi.webp',
 };
 const isSummerSeason = () => {
   const m = new Date().getMonth() + 1;
@@ -148,14 +150,24 @@ const isSummerSeason = () => {
 };
 
 export function RentalsTown() {
-  const { town } = useParams<{ town: string }>();
-  if (!town || !isRentalTownSlug(town)) return <NotFound />;
+  const { town = '' } = useParams<{ town: string }>();
+  const lang = useLang();
+  const localePath = useLocalePath();
+  const langs = RENTAL_TOWN_LANGS[town];
+  if (langs && !langs.includes(lang)) return <Navigate to={localePath('/rentals/')} replace />;
+  const copy = isRentalTownSlug(town) ? RENTAL_TOWNS[town] : langs ? use(lataaSivu(town)) : null;
+  if (!copy) return <NotFound />;
+  const kesa = isSummerSeason() ? KESA[town] : undefined;
   return (
     <HousingPage
       route={`${HOUSING_ROUTES.rentals}/${town}`}
-      copy={RENTAL_TOWNS[town]}
-      copyKey={`town-${town}`}
-      heroImage={(!isSummerSeason() && TOWN_HERO_WINTER[town]) || TOWN_HERO[town]}
+      copy={copy}
+      copyKey={`town-${town}` as HousingPageKey}
+      heroImage={kesa ?? TALVI[town].kuva}
+      heroLeve={!kesa}
+      heroPos={kesa ? undefined : TALVI[town].pos}
+      heroPuhelin={kesa ? undefined : TALVI[town].kuva.replace('.webp', '-puhelin.webp')}
+      town={town}
       current="rentals"
       parent={{ route: HOUSING_ROUTES.rentals, key: 'rentals' }}
       workPromo="inline"
@@ -165,5 +177,5 @@ export function RentalsTown() {
 }
 
 export function LongStays() {
-  return <HousingPage route={HOUSING_ROUTES.longStays} copy={HOUSING_PAGES.longStays} copyKey="longstays" heroImage="/images/pillar-long-stays-hero-mokki.webp" current="longStays" workPromo="inline" inserts={LONG_STAY_CABINS} />;
+  return <HousingPage route={HOUSING_ROUTES.longStays} copy={HOUSING_PAGES.longStays} copyKey="longstays" heroImage="/images/pillar-long-stays-hero-mokki.webp" heroLeve current="longStays" workPromo="inline" inserts={LONG_STAY_CABINS} />;
 }

@@ -60,8 +60,8 @@ const KUVAN_KOKO = '(max-width: 1023px) 100vw, 1280px';
  * Puhelimella kuva häipyy vaaleaan taustaan ja teksti on sen alla ilman laatikkoa, kuten hubin etusivulla.
  * Tietokoneella etusivun kuva on koko leveä ja teksti sen päällä (`iso`). Alasivulla teksti on vasemmalla ja kuva oikealla.
  */
-export function Ylaosa({ iso, kuva, pieni, suuri, puhelin, leve, leveSuuri, kuvasarja, alt, sijainti, murut, ylarivi, otsikko, johdanto, children }: {
-  iso?: boolean; /** Puhelimen oma rajaus, jossa aihe näkyy kokonaan. */ puhelin?: string; /** Ison näytön korkeampi rajaus (1920 ja 2560 px), jossa kuvan alaosa jatkuu ensimmäisen osion otsikon taakse. */ leve?: string; leveSuuri?: string;
+export function Ylaosa({ iso, sivu, kuva, pieni, suuri, puhelin, leve, leveSuuri, kuvasarja, alt, sijainti, murut, ylarivi, otsikko, johdanto, children }: {
+  iso?: boolean; /** Leveä kuva alasivulla: matalampi kuin etusivulla, ja sen alareunan päälle tulee sivun etukortti. */ sivu?: boolean; /** Puhelimen oma rajaus, jossa aihe näkyy kokonaan. */ puhelin?: string; /** Ison näytön korkeampi rajaus (1920 ja 2560 px), jossa kuvan alaosa jatkuu ensimmäisen osion otsikon taakse. */ leve?: string; leveSuuri?: string;
   kuva: string; /** Kapea kopio (768 px), oletuksena <kuva>-768.webp. */ pieni?: string; /** 2560 px:n kopio koko leveään kuvaan. */ suuri?: string; kuvasarja?: { avif: string; webp: string }; alt?: string; sijainti?: string; murut?: ReactNode; ylarivi?: string; otsikko: ReactNode; johdanto?: string; children?: ReactNode;
 }) {
   const koot = iso ? '100vw' : KUVAN_KOKO;
@@ -88,7 +88,7 @@ export function Ylaosa({ iso, kuva, pieni, suuri, puhelin, leve, leveSuuri, kuva
     </div>
   );
   return iso ? (
-    <section className="st-hero st-hero--iso">
+    <section className={`st-hero st-hero--iso${sivu ? ' st-hero--sivu' : ''}`}>
       {kuvaosa}
       <div className="ev-sisus">{teksti}</div>
     </section>

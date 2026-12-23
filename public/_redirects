@@ -101,6 +101,29 @@
 /sv/insurance  /sv/moving-to-lapland/  302
 /sv/insurance/  /sv/moving-to-lapland/  302
 
+# Paikkakuntasivut, jotka ovat vain suomeksi ja englanniksi (24.12.2026, src/housing/labels.ts RENTAL_TOWN_LANGS).
+# 302: kun sivu käännetään, sen rivit poistetaan tästä.
+/de/rentals/kolari-yllas  /de/rentals/  302
+/de/rentals/kolari-yllas/  /de/rentals/  302
+/ja/rentals/kolari-yllas  /ja/rentals/  302
+/ja/rentals/kolari-yllas/  /ja/rentals/  302
+/es/rentals/kolari-yllas  /es/rentals/  302
+/es/rentals/kolari-yllas/  /es/rentals/  302
+/br/rentals/kolari-yllas  /br/rentals/  302
+/br/rentals/kolari-yllas/  /br/rentals/  302
+/cn/rentals/kolari-yllas  /cn/rentals/  302
+/cn/rentals/kolari-yllas/  /cn/rentals/  302
+/kr/rentals/kolari-yllas  /kr/rentals/  302
+/kr/rentals/kolari-yllas/  /kr/rentals/  302
+/fr/rentals/kolari-yllas  /fr/rentals/  302
+/fr/rentals/kolari-yllas/  /fr/rentals/  302
+/it/rentals/kolari-yllas  /it/rentals/  302
+/it/rentals/kolari-yllas/  /it/rentals/  302
+/nl/rentals/kolari-yllas  /nl/rentals/  302
+/nl/rentals/kolari-yllas/  /nl/rentals/  302
+/sv/rentals/kolari-yllas  /sv/rentals/  302
+/sv/rentals/kolari-yllas/  /sv/rentals/  302
+
 # Kohdesivut (23.12.2026): lomailijan viisi kohdesivua korvattiin vuokrasivuilla paikkakunnittain. 12 kieltä, vinoviivalla ja ilman.
 /destinations/rovaniemi  /rentals/rovaniemi/  301
 /destinations/rovaniemi/  /rentals/rovaniemi/  301

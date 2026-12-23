@@ -232,6 +232,8 @@ const HOUSING_META_FILES = {
   '/rentals/sodankyla': 'src/housing/towns/sodankyla.ts',
   '/rentals/kittila-levi': 'src/housing/towns/kittila-levi.ts',
   '/rentals/ivalo-inari': 'src/housing/towns/ivalo-inari.ts',
+  // Vain fi ja en (routes.json locales), ei HOUSING_L10N_FILES-riviä.
+  '/rentals/kolari-yllas': 'src/housing/towns-fi-en/kolari-yllas.ts',
   '/seasonal-worker-housing': 'src/housing/seasonal.ts',
   '/moving-to-lapland': 'src/housing/moving.ts',
   '/cost-of-living': 'src/housing/cost.ts',

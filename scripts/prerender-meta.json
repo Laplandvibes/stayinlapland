@@ -599,6 +599,16 @@
       "description": "在伊瓦洛、伊纳里和萨利色尔卡租房：500多套市政住房（Inarin Vuokra-asunnot Oy）、市镇列出的私人房东，以及 Kela 的补贴。"
     }
   },
+  "/rentals/kolari-yllas": {
+    "en": {
+      "title": "Rentals in Kolari, Äkäslompolo and Ylläs",
+      "description": "Where to find a rental flat in Kolari, Äkäslompolo or Ylläsjärvi. About 200 municipal flats, rent levels, how to apply, schools, health and the night train."
+    },
+    "fi": {
+      "title": "Vuokra-asunnot Kolari, Äkäslompolo ja Ylläs",
+      "description": "Mistä vuokra-asunto löytyy Kolarista, Äkäslompolosta tai Ylläsjärveltä. Kunnan noin 200 asuntoa, vuokrataso, hakuohje, koulut, terveys ja yöjuna."
+    }
+  },
   "/seasonal-worker-housing": {
     "en": {
       "title": "Seasonal Worker Housing in Lapland: Levi, Ylläs, Saariselkä",

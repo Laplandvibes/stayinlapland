@@ -8,7 +8,7 @@ import { useLang, useLocalePath, type Lang } from '../i18n/useLang';
 import { getCopy } from '../locales/copy';
 import EcosystemMenu from '../shared/EcosystemMenu';
 import LanguageSwitcher from '../i18n/LanguageSwitcher';
-import { HOUSING_NAV, HOUSING_NAV_SHORT, HOUSING_ROUTES, TOWN_SHORT, routeHasLang } from '../housing/labels';
+import { HOUSING_NAV, HOUSING_NAV_SHORT, HOUSING_ROUTES, routeHasLang, townsFor } from '../housing/labels';
 import { staysHome } from '../lib/movedToStays';
 
 /** Sama sivu loppukauttaviivasta riippumatta: sisääntulo on `/x/`, linkki voi olla `/x` (18.9.2026). */
@@ -22,7 +22,6 @@ const TOWNS_LABEL: Record<Lang, string> = {
   fr: 'Villes', es: 'Localidades', it: 'Città', nl: 'Plaatsen',
   'pt-BR': 'Cidades', ja: 'エリア', ko: '지역', 'zh-CN': '城镇',
 };
-const TOWNS = Object.entries(TOWN_SHORT).map(([slug, name]) => ({ to: `${HOUSING_ROUTES.rentals}/${slug}`, name }));
 
 // 🔴 MITATTU 2026-08-17 (live, 1280 px, `header > div` slack CTA:n oikeaan reunaan):
 // fi/de/nl/es = +24 px eli TASAN container-paddingin verran — rivi on rajalla.
@@ -97,6 +96,7 @@ export default function Nav() {
 
   const osuu = (to: string) => samePath(pathname, localePath(to)) || pathname.startsWith(`${localePath(to)}/`);
   // Paikkakunnan sivulla korostuu Paikkakunnat eikä sen yläsivu Vuokra-asunnot: yksi korostus kerrallaan.
+  const TOWNS = townsFor(lang).map(({ slug, nimi }) => ({ to: `${HOUSING_ROUTES.rentals}/${slug}`, name: nimi }));
   const townsActive = TOWNS.some(({ to }) => osuu(to));
   const nyt = (to: string) => osuu(to) && !(townsActive && to === HOUSING_ROUTES.rentals);
   const linkki = (active: boolean) => `st-navlinkki text-sm${active ? ' lv-nav-nyt' : ''}`;

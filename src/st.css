@@ -671,11 +671,6 @@ html:is(:lang(ja), :lang(zh)) .st-tyo-teksti .ev-h2 { word-break: keep-all; }
   .st-etukortti > .st-valinnat--rivi > :last-child:nth-child(3n + 2) { grid-column: span 2; }
   .st-etukortti > .st-valinnat--rivi > :last-child:nth-child(3n + 1) { grid-column: 1 / -1; }
 }
-@media (min-width: 1280px) {
-  .st-etukortti > .st-valinnat--rivi { display: flex; flex-wrap: wrap; }
-  .st-etukortti > .st-valinnat--rivi > * { flex: 1 1 auto; gap: 6px; padding-inline: 10px; font-size: 16px; }
-}
-@media (min-width: 1500px) { .st-etukortti > .st-valinnat--rivi > * { gap: 8px; padding-inline: 24px; font-size: 16.5px; } .st-kanavat .st-paakanava h3 { font-size: 32px; } }
 /* Paikkakunnat: puhelimella kolme, tietokoneella kuusi tai seitsemän rinnakkain. Ruutuja on 6 tai 21, joten ruudukko menee tasan. */
 .st-paikkavalinta > * { gap: 4px; }
 .st-paikkavalinta--kaikki > a:last-child { background: #EFF5FC; }
@@ -712,6 +707,11 @@ html:is(:lang(ja), :lang(zh)) .st-tyo-teksti .ev-h2 { word-break: keep-all; }
   .st-etukortti > .st-paikkavalinta--kaikki { grid-template-columns: repeat(7, minmax(0, 1fr)); }
   .st-etukortti > .st-paikkavalinta > * { padding-inline: 8px; }
 }
+@media (min-width: 1280px) {
+  .st-etukortti > .st-valinnat--rivi { display: flex; flex-wrap: wrap; }
+  .st-etukortti > .st-valinnat--rivi > * { flex: 1 1 auto; gap: 6px; padding-inline: 13px; font-size: 16px; }
+}
+@media (min-width: 1500px) { .st-etukortti > .st-valinnat--rivi > * { gap: 8px; padding-inline: 24px; font-size: 16.5px; } .st-kanavat .st-paakanava h3 { font-size: 32px; } }
 
 .st-kanavat { display: grid; gap: var(--ev-rako); }
 .st-paakanava { display: flex; flex-direction: column; align-items: flex-start; gap: 14px; padding: 24px 20px 26px; border-radius: 22px; background: #002F6C; color: #fff; box-shadow: var(--ev-varjo-iso); }

@@ -498,19 +498,26 @@ body { background: #F4F8FD; color: #0F172A; }
   .st-kaari .st-hero-kuva { position: relative; inset: auto; order: 0; grid-area: 1 / 1 / 3 / -1; height: auto; margin-bottom: 10px; -webkit-mask-image: linear-gradient(#000 66%, rgb(0 0 0 / .52) 78%, rgb(0 0 0 / .27) 89%, transparent); mask-image: linear-gradient(#000 66%, rgb(0 0 0 / .52) 78%, rgb(0 0 0 / .27) 89%, transparent); }
   .st-kaari .st-hero-kuva img { object-position: 50% calc(100% + clamp(0px, 25svh - 237px, 90px)); }
   .st-kaari .st-hero-kuva::after { background: linear-gradient(90deg, rgb(4 20 48 / .86) 0%, rgb(4 20 48 / .72) 28%, rgb(4 20 48 / .52) 48%, rgb(4 20 48 / .3) 58%, transparent 74%); -webkit-mask-image: linear-gradient(#000 54%, transparent 74%); mask-image: linear-gradient(#000 54%, transparent 74%); }
-  .st-kaari > .st-hero > .ev-sisus { position: relative; display: grid; grid-area: 1 / 2; align-items: center; width: auto; margin-inline: 0; min-height: min(830px, calc(100svh - 370px)); padding-top: 67px; font-family: var(--font-body); }
-  .st-kaari .st-levy { gap: clamp(20px, .45vw + 12.4px, 24px); max-width: 1000px; padding: clamp(30px, calc(1010px - 100svh), 60px) 0 clamp(48px, calc(100svh - 886px), 110px); }
+  .st-kaari > .st-hero > .ev-sisus { position: relative; display: grid; grid-area: 1 / 2; align-items: start; width: auto; margin-inline: 0; min-height: min(830px, calc(100svh - 370px)); padding-top: clamp(123px, 12.6svh + 30.3px, 195px); font-family: var(--font-body); }
+  .st-kaari .st-levy { gap: clamp(20px, .45vw + 12.4px, 24px); max-width: 1000px; margin-top: 0; padding: 0 0 48px; }
   .st-kaari .ev-ots, .st-kaari .st-rivikortti { position: relative; grid-area: 2 / 2; }
   .st-kaari .ev-ots { padding-top: clamp(24px, calc(100svh - 890px), 62px); }
   .st-kaari .ev-ots :is(h2, p) { color: #0F172A; }
   .st-kaari .ev-ruudukko { grid-area: 3 / 2; margin-bottom: calc(var(--ev-vali) / 2); }
   .st-kaari .st-rivikortti { margin: 24px 0 40px; }
-  /* Kahdeksan kielen etusivu: yön kuva pysyy tummana hakukortin yläreunaan asti ja loppuu kortin taakse. */
+  /* Kahdeksan kielen etusivu: revontulikuva jatkuu hakukortin ja ensimmäisen otsikon taakse ja loppuu ennen mökkikortteja. Kuvan
+     tumma alaosa häivytetään ennen otsikkoa, joten tumma teksti erottuu. Rivit: yläosa, hakukortti, otsikko, välilehdet, kortit. */
   .st-kaari--haku { --kaari-ala: var(--ev-jaa); }
-  .st-kaari--haku > .st-hero > .ev-sisus { min-height: min(830px, calc(100svh - 230px)); }
-  .st-kaari--haku .st-hero-kuva { margin-bottom: 62px; -webkit-mask-image: linear-gradient(#000 calc(100% - 110px), transparent); mask-image: linear-gradient(#000 calc(100% - 110px), transparent); }
-  .st-kaari--haku .st-hero-kuva::after { -webkit-mask-image: none; mask-image: none; }
-  .st-kaari--haku .st-hero-kuva img { object-position: 50% 79% !important; } /* metsän reuna näkyy kortin yläpuolella, voittaa Hero.tsx:n oman rajauksen */
+  .st-kaari--haku > .st-hero > .ev-sisus { min-height: min(790px, calc(100svh - 515px)); }
+  .st-kaari--haku > section:not(.st-hero) > .ev-sisus > * { position: relative; grid-column: 2; min-width: 0; }
+  .st-kaari--haku .st-rivikortti { margin: 0 0 clamp(24px, calc(8svh - 56px), 46px); }
+  .st-kaari--haku .st-mokit-otsake { grid-row: 3; }
+  .st-kaari--haku .st-mokit-otsake p { color: #0F172A; }
+  .st-kaari--haku .st-valilehdet { grid-row: 4; }
+  .st-kaari--haku .st-hero-kuva { grid-row: 1 / 5; -webkit-mask-image: linear-gradient(#000 60%, rgb(0 0 0 / .3) 79%, rgb(0 0 0 / .13) 90%, transparent); mask-image: linear-gradient(#000 60%, rgb(0 0 0 / .3) 79%, rgb(0 0 0 / .13) 90%, transparent); }
+  .st-kaari--haku .st-hero-kuva::after { -webkit-mask-image: linear-gradient(#000 50%, transparent 66%); mask-image: linear-gradient(#000 50%, transparent 66%); }
+  .st-kaari--haku .st-hero-kuva img { object-position: 50% 79% !important; } /* metsän reuna näkyy hakukortin yläpuolella, voittaa Hero.tsx:n oman rajauksen */
+  .st-kaari--haku > section:last-child > .ev-sisus > :last-child { margin-bottom: calc(var(--ev-vali) / 2); }
 }
 
 /* ── Muiden kielten etusivu ── */

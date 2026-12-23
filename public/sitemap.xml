@@ -3258,6 +3258,230 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://stayinlapland.com/insurance/" />
   </url>
   <url>
+    <loc>https://stayinlapland.com/rentals/kolari-yllas/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://stayinlapland.com/rentals/kolari-yllas/" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://stayinlapland.com/fi/rentals/kolari-yllas/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stayinlapland.com/rentals/kolari-yllas/" />
+  </url>
+  <url>
+    <loc>https://stayinlapland.com/fi/rentals/kolari-yllas/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://stayinlapland.com/rentals/kolari-yllas/" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://stayinlapland.com/fi/rentals/kolari-yllas/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stayinlapland.com/rentals/kolari-yllas/" />
+  </url>
+  <url>
+    <loc>https://stayinlapland.com/rentals/enontekio/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://stayinlapland.com/rentals/enontekio/" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://stayinlapland.com/fi/rentals/enontekio/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stayinlapland.com/rentals/enontekio/" />
+  </url>
+  <url>
+    <loc>https://stayinlapland.com/fi/rentals/enontekio/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://stayinlapland.com/rentals/enontekio/" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://stayinlapland.com/fi/rentals/enontekio/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stayinlapland.com/rentals/enontekio/" />
+  </url>
+  <url>
+    <loc>https://stayinlapland.com/rentals/keminmaa/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://stayinlapland.com/rentals/keminmaa/" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://stayinlapland.com/fi/rentals/keminmaa/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stayinlapland.com/rentals/keminmaa/" />
+  </url>
+  <url>
+    <loc>https://stayinlapland.com/fi/rentals/keminmaa/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://stayinlapland.com/rentals/keminmaa/" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://stayinlapland.com/fi/rentals/keminmaa/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stayinlapland.com/rentals/keminmaa/" />
+  </url>
+  <url>
+    <loc>https://stayinlapland.com/rentals/muonio/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://stayinlapland.com/rentals/muonio/" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://stayinlapland.com/fi/rentals/muonio/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stayinlapland.com/rentals/muonio/" />
+  </url>
+  <url>
+    <loc>https://stayinlapland.com/fi/rentals/muonio/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://stayinlapland.com/rentals/muonio/" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://stayinlapland.com/fi/rentals/muonio/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stayinlapland.com/rentals/muonio/" />
+  </url>
+  <url>
+    <loc>https://stayinlapland.com/rentals/pelkosenniemi-pyha/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://stayinlapland.com/rentals/pelkosenniemi-pyha/" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://stayinlapland.com/fi/rentals/pelkosenniemi-pyha/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stayinlapland.com/rentals/pelkosenniemi-pyha/" />
+  </url>
+  <url>
+    <loc>https://stayinlapland.com/fi/rentals/pelkosenniemi-pyha/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://stayinlapland.com/rentals/pelkosenniemi-pyha/" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://stayinlapland.com/fi/rentals/pelkosenniemi-pyha/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stayinlapland.com/rentals/pelkosenniemi-pyha/" />
+  </url>
+  <url>
+    <loc>https://stayinlapland.com/rentals/pello/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://stayinlapland.com/rentals/pello/" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://stayinlapland.com/fi/rentals/pello/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stayinlapland.com/rentals/pello/" />
+  </url>
+  <url>
+    <loc>https://stayinlapland.com/fi/rentals/pello/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://stayinlapland.com/rentals/pello/" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://stayinlapland.com/fi/rentals/pello/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stayinlapland.com/rentals/pello/" />
+  </url>
+  <url>
+    <loc>https://stayinlapland.com/rentals/posio/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://stayinlapland.com/rentals/posio/" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://stayinlapland.com/fi/rentals/posio/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stayinlapland.com/rentals/posio/" />
+  </url>
+  <url>
+    <loc>https://stayinlapland.com/fi/rentals/posio/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://stayinlapland.com/rentals/posio/" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://stayinlapland.com/fi/rentals/posio/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stayinlapland.com/rentals/posio/" />
+  </url>
+  <url>
+    <loc>https://stayinlapland.com/rentals/ranua/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://stayinlapland.com/rentals/ranua/" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://stayinlapland.com/fi/rentals/ranua/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stayinlapland.com/rentals/ranua/" />
+  </url>
+  <url>
+    <loc>https://stayinlapland.com/fi/rentals/ranua/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://stayinlapland.com/rentals/ranua/" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://stayinlapland.com/fi/rentals/ranua/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stayinlapland.com/rentals/ranua/" />
+  </url>
+  <url>
+    <loc>https://stayinlapland.com/rentals/salla/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://stayinlapland.com/rentals/salla/" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://stayinlapland.com/fi/rentals/salla/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stayinlapland.com/rentals/salla/" />
+  </url>
+  <url>
+    <loc>https://stayinlapland.com/fi/rentals/salla/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://stayinlapland.com/rentals/salla/" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://stayinlapland.com/fi/rentals/salla/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stayinlapland.com/rentals/salla/" />
+  </url>
+  <url>
+    <loc>https://stayinlapland.com/rentals/savukoski/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://stayinlapland.com/rentals/savukoski/" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://stayinlapland.com/fi/rentals/savukoski/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stayinlapland.com/rentals/savukoski/" />
+  </url>
+  <url>
+    <loc>https://stayinlapland.com/fi/rentals/savukoski/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://stayinlapland.com/rentals/savukoski/" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://stayinlapland.com/fi/rentals/savukoski/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stayinlapland.com/rentals/savukoski/" />
+  </url>
+  <url>
+    <loc>https://stayinlapland.com/rentals/simo/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://stayinlapland.com/rentals/simo/" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://stayinlapland.com/fi/rentals/simo/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stayinlapland.com/rentals/simo/" />
+  </url>
+  <url>
+    <loc>https://stayinlapland.com/fi/rentals/simo/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://stayinlapland.com/rentals/simo/" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://stayinlapland.com/fi/rentals/simo/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stayinlapland.com/rentals/simo/" />
+  </url>
+  <url>
+    <loc>https://stayinlapland.com/rentals/tervola/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://stayinlapland.com/rentals/tervola/" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://stayinlapland.com/fi/rentals/tervola/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stayinlapland.com/rentals/tervola/" />
+  </url>
+  <url>
+    <loc>https://stayinlapland.com/fi/rentals/tervola/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://stayinlapland.com/rentals/tervola/" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://stayinlapland.com/fi/rentals/tervola/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stayinlapland.com/rentals/tervola/" />
+  </url>
+  <url>
+    <loc>https://stayinlapland.com/rentals/utsjoki/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://stayinlapland.com/rentals/utsjoki/" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://stayinlapland.com/fi/rentals/utsjoki/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stayinlapland.com/rentals/utsjoki/" />
+  </url>
+  <url>
+    <loc>https://stayinlapland.com/fi/rentals/utsjoki/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://stayinlapland.com/rentals/utsjoki/" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://stayinlapland.com/fi/rentals/utsjoki/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stayinlapland.com/rentals/utsjoki/" />
+  </url>
+  <url>
+    <loc>https://stayinlapland.com/rentals/ylitornio/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://stayinlapland.com/rentals/ylitornio/" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://stayinlapland.com/fi/rentals/ylitornio/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stayinlapland.com/rentals/ylitornio/" />
+  </url>
+  <url>
+    <loc>https://stayinlapland.com/fi/rentals/ylitornio/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://stayinlapland.com/rentals/ylitornio/" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://stayinlapland.com/fi/rentals/ylitornio/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stayinlapland.com/rentals/ylitornio/" />
+  </url>
+  <url>
     <loc>https://stayinlapland.com/moving-to-lapland/</loc>
     <lastmod>2026-11-15</lastmod>
     <priority>0.8</priority>

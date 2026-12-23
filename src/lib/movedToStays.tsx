@@ -59,7 +59,7 @@ export function MovedToStays({ path }: { path: MovedPath }) {
   useEffect(() => {
     window.location.replace(staysUrl(path, lang));
   }, [path, lang]);
-  return <div className="min-h-screen bg-cream" />;
+  return <div className="min-h-screen bg-lumi" />;
 }
 
 /**

@@ -20,6 +20,8 @@ import { use, type ReactNode } from "react";
 import KampanjaNauha from "../shared/ads/KampanjaNauha";
 import { withKampanja } from "../shared/ads/kampanjat";
 import AdUnit, { type AdLang } from "../shared/ads/AdUnit";
+import { OsionOtsikko } from "./osat/osat";
+import { taustat } from "./osat/apu";
 import haltiSpec from "../shared/ads/advertisers/halti";
 import icebugSpec from "../shared/ads/advertisers/icebug";
 import { KaamosFortumKortti } from "../shared/ads/KampanjaKortti";
@@ -149,7 +151,7 @@ function PartnerAd({
   const badge = (
     <div className="flex items-center gap-3">
       <div
-        className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl ring-1"
+        className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border"
         style={{ backgroundColor: `${accent}1a`, borderColor: `${accent}40` }}
       >
         <IconBadge className="h-5 w-5" style={{ color: ctaColor }} aria-hidden="true" />
@@ -162,12 +164,12 @@ function PartnerAd({
             ei pelkästään kaunis. Tausta jää brändisävyyn, joten lätkä näyttää
             yhä kumppanin väriseltä. */}
         <span
-          className="inline-flex w-fit items-center rounded-full px-2 py-0.5 text-[10px] font-semibold uppercase tracking-[0.16em] text-slate-800"
+          className="inline-flex w-fit items-center rounded-full px-2.5 py-0.5 text-[13px] font-semibold text-slate-800"
           style={{ backgroundColor: `${accent}1a` }}
         >
           {adLabel}
         </span>
-        <p className="text-xs font-semibold uppercase tracking-[0.2em]" style={{ color: ctaColor }}>
+        <p className="text-[15px] font-bold leading-snug" style={{ color: ctaColor }}>
           {eyebrow}
         </p>
       </div>
@@ -180,7 +182,7 @@ function PartnerAd({
   const trustList = (
     <ul className="mt-5 flex flex-wrap gap-x-5 gap-y-2.5">
       {trust.map((t) => (
-        <li key={t.label} className="flex items-center gap-2 text-sm text-slate-700">
+        <li key={t.label} className="flex items-center gap-2 text-[15.5px] text-slate-900">
           <t.icon className="h-4 w-4 shrink-0" style={{ color: ctaColor }} aria-hidden="true" />
           <span>{t.label}</span>
         </li>
@@ -201,7 +203,7 @@ function PartnerAd({
   );
   /* 🔴 slate-400 valkoisella = 2,49:1 (mitattu 2026-08-17), kun 11 px vaatii 4,5:1.
      "Kumppani: X" kertoo kenen mainos tämä on, eli se on osa merkintää. slate-600 = 7,0:1. */
-  const powered = <span className="text-[11px] uppercase tracking-[0.12em] text-slate-600">{poweredBy}</span>;
+  const powered = <span className="text-[14px] text-slate-600">{poweredBy}</span>;
   const wash = (
     <div
       aria-hidden="true"
@@ -209,19 +211,19 @@ function PartnerAd({
       style={{ background: `radial-gradient(closest-side, ${accent}1f, transparent)` }}
     />
   );
-  const shell = "relative overflow-hidden rounded-2xl bg-white text-slate-900 shadow-[0_24px_60px_-28px_rgba(0,0,0,0.55)] ring-1 ring-black/5";
+  const shell = "relative overflow-hidden rounded-[20px] border border-[#B4C7DD] bg-white text-slate-900 shadow-[var(--ev-varjo)]";
 
   if (layout === "row") {
     return (
       <article className={shell} style={{ borderTop: `3px solid ${accent}` }} aria-label={headline}>
         {wash}
-        <div className="relative grid gap-6 p-6 sm:p-8 md:grid-cols-[minmax(0,1fr)_auto] md:gap-10">
+        <div className="relative grid gap-6 p-5 sm:p-7 md:grid-cols-[minmax(0,1fr)_auto] md:gap-10">
           <div className="min-w-0">
             <div className="mb-4">{badge}</div>
-            <h3 className="mb-3 font-heading text-2xl leading-tight tracking-wide text-slate-900 sm:text-[1.7rem] [text-wrap:balance]">
+            <h3 className="mb-3 text-[21px] font-bold leading-tight tracking-[-0.02em] text-slate-900 sm:text-[24px] [text-wrap:balance]">
               {headline}
             </h3>
-            <p className="text-sm leading-relaxed text-slate-600 [text-wrap:pretty]">{sub}</p>
+            <p className="text-base leading-relaxed text-slate-900 [text-wrap:pretty]">{sub}</p>
             {trustList}
             {extra}
           </div>
@@ -240,15 +242,15 @@ function PartnerAd({
   return (
     <article className={`${shell} flex h-full flex-col`} style={{ borderTop: `3px solid ${accent}` }} aria-label={headline}>
       {wash}
-      <div className="relative flex h-full flex-col p-6 sm:p-7">
+      <div className="relative flex h-full flex-col p-5 sm:p-6">
         <div className="mb-4 flex items-start justify-between gap-4">
           {badge}
           {logo}
         </div>
-        <h3 className="mb-3 max-w-xl font-heading text-2xl leading-tight tracking-wide text-slate-900 sm:text-[1.7rem] [text-wrap:balance]">
+        <h3 className="mb-3 max-w-xl text-[21px] font-bold leading-tight tracking-[-0.02em] text-slate-900 sm:text-[24px] [text-wrap:balance]">
           {headline}
         </h3>
-        <p className="max-w-xl text-sm leading-relaxed text-slate-600 [text-wrap:pretty]">{sub}</p>
+        <p className="max-w-xl text-base leading-relaxed text-slate-900 [text-wrap:pretty]">{sub}</p>
         {trustList}
         {extra}
         {/* 🔴 mt-AUTO, ei mt-6: emo on `flex h-full flex-col`, joten mt-auto tasaa rinnakkaisten
@@ -941,24 +943,20 @@ export default function SettlingInAds({
   const rest = kinds.filter((k) => k !== "sahko" && (k !== "moi" || lang === "fi"));
   if (!showKaamos && rest.length === 0) return null;
   const single = rest.length === 1;
-  const narrow = rest.length <= 1;
   const cols = rest.length >= 3 ? "lg:grid-cols-3" : "md:grid-cols-2";
   const layout = single ? "row" : "stack";
+  // Mainosmerkintä on jokaisessa kortissa, joten sitä ei toisteta otsikon yllä.
   return (
-    <section className={`px-5 sm:px-6 py-12 sm:py-16 bg-cream-2/60 border-y border-charcoal/[0.06] ${className}`} aria-label={t.title}>
-      <div className={`mx-auto ${narrow ? "max-w-3xl" : "max-w-6xl"}`}>
-        <p className="mb-3 flex w-fit mx-auto lg:mx-0 rounded-full bg-charcoal/[0.06] px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.18em] text-graphite">
-          {t.kicker}
-        </p>
-        <h2 className="max-w-3xl mx-auto lg:mx-0 text-center lg:text-left font-heading text-3xl sm:text-4xl text-charcoal leading-tight tracking-wide">{t.title}</h2>
-        <p className="mt-3 mb-8 max-w-2xl mx-auto w-fit text-left lg:mx-0 lg:w-auto text-base leading-relaxed text-graphite">{t.lead}</p>
+    <section className={`ev-osio ${className}`.trim()} style={taustat("lumi", "lumi")} aria-label={t.title}>
+      <div className="ev-sisus">
+        <div className="st-otsake"><OsionOtsikko otsikko={t.title} johdanto={t.lead} /></div>
         {showKaamos && (
-          <div className={rest.length > 0 ? "mb-6" : ""}>
+          <div className={rest.length > 0 ? "mb-5" : ""}>
             <KaamosFortumKortti lang={lang} sid={`${sidPrefix}_electricity`} />
           </div>
         )}
         {rest.length > 0 && (
-          <div className={single ? "" : `grid items-stretch gap-5 ${cols}`}>
+          <div className={single ? "st-ads" : `st-ads grid items-stretch gap-5 ${cols}`}>
             {rest.includes("fortum") && <FortumAd sid={`${sidPrefix}_electricity`} lang={lang} layout={layout} />}
             {rest.includes("telia") && <TeliaAd sid={`${sidPrefix}_telecom`} lang={lang} layout={layout} />}
             {rest.includes("moi") && <MoiAd sid={`${sidPrefix}_moi`} layout={layout} />}
@@ -967,7 +965,7 @@ export default function SettlingInAds({
             {rest.includes("icebug") && <AdUnit spec={icebugSpec} sid={`${sidPrefix}_icebug`} lang={lang as AdLang} variant="light" />}
           </div>
         )}
-        <p className="mt-5 max-w-3xl text-[13px] leading-relaxed text-graphite">{note}</p>
+        <p className="st-pieni mt-4">{note}</p>
       </div>
     </section>
   );

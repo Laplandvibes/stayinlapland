@@ -8,15 +8,15 @@ export default function PullQuote({ children, attribution }: PullQuoteProps) {
     <figure className="max-w-3xl mx-auto py-14 sm:py-20 px-4">
       <span
         aria-hidden="true"
-        className="block text-gold/60 font-heading text-7xl sm:text-8xl leading-none mb-2 select-none"
+        className="block text-finland-blue/60 font-heading text-7xl sm:text-8xl leading-none mb-2 select-none"
       >
         &ldquo;
       </span>
-      <blockquote className="font-heading text-2xl sm:text-3xl md:text-4xl leading-snug text-charcoal">
+      <blockquote className="font-heading text-2xl sm:text-3xl md:text-4xl leading-snug text-muste">
         {children}
       </blockquote>
       {attribution && (
-        <figcaption className="mt-6 text-stone text-xs sm:text-sm uppercase tracking-[0.2em]">
+        <figcaption className="mt-6 text-sivu text-xs sm:text-sm uppercase tracking-[0.2em]">
           – {attribution}
         </figcaption>
       )}

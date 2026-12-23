@@ -1,6 +1,5 @@
 import { creditFor, placeFor, PICTURED, PHOTO_BY, type PhotoCredit as Credit } from '../data/photoCredits';
 import { useLang } from '../i18n/useLang';
-import { Erotinrivi } from '../shared/Erotin';
 
 /**
  * Tekijä ja lisenssi kuvan päälle — vain avoimen lisenssin kuville
@@ -86,21 +85,14 @@ export function PhotoCreditList({
 }) {
   if (!credits.length) return null;
   return (
-    <div className="mt-8">
-      <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-graphite mb-2">{heading}</p>
-      <p className="text-graphite text-[15px] leading-relaxed mb-2">{lead}</p>
-      <ul className="space-y-1.5 text-[15px] leading-relaxed">
+    <div>
+      <h3>{heading}</h3>
+      <p>{lead}</p>
+      <ul className="mt-2">
         {credits.map((c) => (
-          <li key={c.sourceUrl} className="text-graphite">
-            <Erotinrivi as="span" osat={[
-              <a href={c.sourceUrl} target="_blank" rel="noopener" className="text-charcoal underline underline-offset-2 hover:text-[#BE185D]">
-                {c.title}
-              </a>,
-              c.author,
-              <a href={c.licenseUrl} target="_blank" rel="license noopener" className="underline underline-offset-2 hover:text-[#BE185D]">
-                {c.license}
-              </a>,
-            ]} />
+          <li key={c.sourceUrl}>
+            <a href={c.sourceUrl} target="_blank" rel="noopener">{c.title}</a>, {c.author},{' '}
+            <a href={c.licenseUrl} target="_blank" rel="license noopener">{c.license}</a>
           </li>
         ))}
       </ul>

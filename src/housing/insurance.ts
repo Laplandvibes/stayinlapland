@@ -150,6 +150,7 @@ export const INSURANCE: HousingCopyMap = {
         id: 'liikenne',
         kicker: 'Liikennevakuutus',
         h2: 'Auto ja moottorikelkka on vakuutettava.',
+        image: { src: '/images/insurance-talvitie-nelostie.webp', alt: 'Luminen nelostie talviaamuna, puut kuurassa tien molemmin puolin' },
         bullets: [
           '<strong>Auto.</strong> Vakuutuksesta vastaavat auton omistaja ja haltija siitä päivästä, jona auto siirtyy heille (liikennevakuutuslaki 6 §). Vakuutusta ei tarvita, jos auto on poistettu liikennekäytöstä eikä sillä ajeta (8 §).',
           '<strong>Moottorikelkka.</strong> Liikennevakuutuksen on oltava voimassa aina, kun kelkalla ajetaan. Sääntö koskee myös metsää, jäätä ja omaa pihaa (Liikennevakuutuskeskus).',
@@ -161,6 +162,7 @@ export const INSURANCE: HousingCopyMap = {
         id: 'koti',
         kicker: 'Kotivakuutus',
         h2: 'Onko kotivakuutus pakollinen? Vuokralla yleensä on.',
+        image: { src: '/images/housing-rovaniemi-card-talvikatu.webp', alt: 'Kerrostaloja ja kävelijöitä lumisella kadulla Rovaniemellä tammikuussa' },
         paras: [
           'Laki ei velvoita ottamaan kotivakuutusta, mutta useimmat vuokranantajat edellyttävät sitä. InfoFinland suosittelee vakuutusta, vaikka sopimus ei sitä vaatisi, ja neuvoo pitämään sen voimassa koko asumisen ajan.',
           'Ilman vakuutusta maksat aiheuttamasi vesivahingon korjauksen itse, ja lasku voi olla monta kymmentä tuhatta euroa (InfoFinland). Rovaniemellä opiskelija-asuntoja vuokraava DAS kehottaa uusia asukkaitaan hankkimaan kotivakuutuksen.',
@@ -193,6 +195,7 @@ export const INSURANCE: HousingCopyMap = {
         id: 'ulkomailta',
         kicker: 'Muutto ulkomailta',
         h2: 'Tilapäisesti asuva saa yleensä kotivakuutuksen.',
+        image: { src: '/images/housing-kittila-airport.webp', alt: 'Kittilän lentoaseman terminaali kesäpäivänä' },
         paras: [
           'Useimmat yhtiöt myöntävät tapaturma- tai sairauskuluvakuutuksen vain, jos asut Suomessa vakituisesti tai kuulut Suomen sosiaaliturvaan. Kotivakuutuksen saa yleensä myös tilapäisesti asuva. Vaatimukset ovat yhtiöiden omia, joten kysy ne ennen muuttoa (Info Pohjola).',
           'Jos ostat auton toisesta ETA-maasta ja tuot sen Suomeen, vakuuta se heti, kun olet hyväksynyt toimituksen. Velvollisuus alkaa jo ennen kuin auto on rekisteröity Suomessa (liikennevakuutuslaki 6 §).',
@@ -243,6 +246,7 @@ export const INSURANCE: HousingCopyMap = {
         id: 'vehicle',
         kicker: 'Car insurance',
         h2: 'Cars and snowmobiles must be insured.',
+        image: { src: '/images/insurance-talvitie-nelostie.webp', alt: 'Highway 4 covered in snow on a winter morning, frosted trees on both sides' },
         bullets: [
           '<strong>Car.</strong> The owner and the holder must insure the car from the day it becomes theirs (Motor Liability Insurance Act, section 6). No insurance is needed if the car has been taken out of traffic use and is not driven (section 8).',
           '<strong>Snowmobile.</strong> Motor liability insurance has to be valid whenever the snowmobile is driven, and that includes forests, lake ice and your own yard (Finnish Motor Insurers’ Centre).',
@@ -254,6 +258,7 @@ export const INSURANCE: HousingCopyMap = {
         id: 'home',
         kicker: 'Home insurance',
         h2: 'Is home insurance mandatory in Finland? For tenants, usually yes.',
+        image: { src: '/images/housing-rovaniemi-card-talvikatu.webp', alt: 'Apartment blocks and people walking on a snowy street in Rovaniemi in January' },
         paras: [
           'No law requires home insurance, but most landlords do. InfoFinland recommends it even when the agreement does not ask for it, and advises keeping it active for as long as you live in the home.',
           'Without insurance you pay for any water damage you cause, and the bill can run to tens of thousands of euros (InfoFinland). In Rovaniemi the student housing foundation DAS tells its new residents to get home insurance.',
@@ -286,6 +291,7 @@ export const INSURANCE: HousingCopyMap = {
         id: 'abroad',
         kicker: 'Moving from abroad',
         h2: 'Temporary residents can usually get home insurance.',
+        image: { src: '/images/housing-kittila-airport.webp', alt: 'The terminal of Kittilä Airport on a summer day' },
         paras: [
           'Most insurers grant accident or private health insurance only if you live in Finland permanently or are covered by Finnish social security. Home insurance is usually available to temporary residents too. Each company sets its own conditions, so ask before you move (Info Norden).',
           'If you buy a car in another EEA country and bring it to Finland, insure it as soon as you have accepted the delivery. The obligation starts before the car is registered in Finland (Motor Liability Insurance Act, section 6).',

@@ -34,7 +34,7 @@ export default function EditorsPick({
           <p className="text-vibe-pink text-[11px] font-semibold tracking-[0.28em] uppercase mb-4">
             {t.kicker}
           </p>
-          <div className="relative aspect-[16/10] overflow-hidden rounded-2xl bg-cream-2">
+          <div className="relative aspect-[16/10] overflow-hidden rounded-2xl bg-jaa">
             <img
               src={imageSrc}
               alt={imageAlt}
@@ -46,26 +46,26 @@ export default function EditorsPick({
         </div>
 
         <div className="lg:col-span-5 lg:pt-12">
-          <h2 className="font-heading text-4xl sm:text-5xl text-charcoal leading-tight tracking-wide mb-2">
+          <h2 className="font-heading text-4xl sm:text-5xl text-muste leading-tight tracking-wide mb-2">
             {name}
           </h2>
-          <p className="text-stone text-sm mb-7 inline-flex items-center gap-2">
+          <p className="text-sivu text-sm mb-7 inline-flex items-center gap-2">
             {location}
-            <span aria-hidden="true" className="text-charcoal/30">·</span>
-            <span className="text-charcoal font-semibold">{priceRange}</span>
-            <span className="text-stone">{t.perNight}</span>
+            <span aria-hidden="true" className="text-muste/30">·</span>
+            <span className="text-muste font-semibold">{priceRange}</span>
+            <span className="text-sivu">{t.perNight}</span>
           </p>
 
-          <div className="space-y-4 text-graphite text-[16px] leading-relaxed">
+          <div className="space-y-4 text-muste text-[16px] leading-relaxed">
             {whyParagraphs.map((p, i) => (
               <p key={i} dangerouslySetInnerHTML={{ __html: p }} />
             ))}
           </div>
 
           {caveat && (
-            <aside className="mt-7 px-5 py-4 bg-cream-2 border-l-2 border-gold rounded-r-md">
-              <p className="text-graphite text-sm leading-relaxed italic">
-                <span className="text-gold not-italic font-semibold uppercase tracking-[0.18em] text-[11px] block mb-1">
+            <aside className="mt-7 px-5 py-4 bg-jaa border-l-2 border-finland-blue rounded-r-md">
+              <p className="text-muste text-sm leading-relaxed italic">
+                <span className="text-finland-blue not-italic font-semibold uppercase tracking-[0.18em] text-[11px] block mb-1">
                   {t.note}
                 </span>
                 {caveat}
@@ -77,7 +77,7 @@ export default function EditorsPick({
             partner="hotels"
             sid={`${sidPrefix}_editors_pick_cta`}
             destination={searchDest(location)}
-            className="mt-8 inline-flex items-center gap-2 px-6 py-3 bg-charcoal hover:bg-[#BE185D] text-white rounded-full font-semibold text-sm transition-colors"
+            className="mt-8 inline-flex items-center gap-2 px-6 py-3 bg-muste hover:bg-[#BE185D] text-white rounded-full font-semibold text-sm transition-colors"
           >
             {t.cta}
             <ArrowUpRight className="w-4 h-4" />

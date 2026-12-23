@@ -80,7 +80,13 @@ const IMG = {
   syksy: '/images/housing-arki-ruska.webp',
 } as const;
 
-export const HOME_HERO_IMAGE = IMG.hero;
+/** Yläkuvan koot. Polut on kirjoitettu auki, koska samat polut ovat public/_headers-tiedoston esilatauksessa. Puhelimella on oma rajaus, jossa talo näkyy kokonaan. */
+export const HOME_HERO = {
+  kuva: '/images/housing-home-hero-talo.webp',
+  pieni: '/images/housing-home-hero-talo-768.webp',
+  suuri: '/images/housing-home-hero-talo-2560.webp',
+  puhelin: '/images/housing-home-hero-talo-puhelin.webp',
+} as const;
 
 export const HOME: Record<HomeLang, HousingHomeCopy> = {
   fi: {

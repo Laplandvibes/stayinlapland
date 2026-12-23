@@ -1,15 +1,25 @@
-import { Fragment } from 'react';
-import PageHero from '../components/PageHero';
+import PageBreadcrumb from '../components/PageBreadcrumb';
 import Newsletter from '../components/Newsletter';
 import AffiliateCTA from '../components/AffiliateCTA';
 import SourcesDisclosure from '../components/SourcesDisclosure';
-import { Calendar, Plane, Snowflake, Wallet, Compass, Lightbulb } from 'lucide-react';
+import AirportCarAd from '../components/AirportCarAd';
+import { Nuoli, Ylaosa } from '../components/osat/osat';
+import { sido, sidoLuvut, valinnat } from '../components/osat/apu';
 import { pageUrl } from '../lib/meta';
 import { useLang, useLocalPageUrl } from '../i18n/useLang';
 import { getCopy } from '../locales/copy';
-import AirportCarAd from '../components/AirportCarAd';
 
-const ICONS = [Calendar, Plane, Snowflake, Wallet, Compass, Lightbulb];
+/** Hintarivi "majoitus: hinta, lisätieto" osiin. Null, jos rivi on tavallinen lause. */
+function hintarivi(rivi: string) {
+  const m = /^([^:：]+?)\s?[:：]\s*(.*\d.*?)[.。]?$/.exec(rivi);
+  if (!m) return null;
+  // Lisätieto alkaa pilkun jälkeen tai heti yksikön jälkeen (400–1500 €/yö kahdelle).
+  const [, hinta = m[2], lisa] = /^(.*?)(?:[、，]|,\s)(.*)$/.exec(m[2]) ?? /^(.*?\/\S+)\s+(.*)$/.exec(m[2]) ?? [];
+  return { nimi: m[1], hinta, lisa };
+}
+
+/** Kuva niiden osioiden viereen, joissa on vain tekstiä. Kaikki ovat omia tai Pexelsin kuvia, joten tekijää ei tarvitse näyttää. */
+const OSAKUVA: Record<number, string> = { 0: 'housing-arki-revontulet', 1: 'housing-kittila-airport', 5: 'dest-inari-band' };
 
 export default function BookingGuide() {
   const lang = useLang();
@@ -46,65 +56,70 @@ export default function BookingGuide() {
         }}
       />
 
-      <PageHero
-        eyebrow={b.pageHero.eyebrow}
-        title={b.pageHero.title}
-        subtitle={b.pageHero.subtitle}
-        imageSrc="/images/bookingguide-hero-tunturi.webp"
-      />
+      <div className="st-sivu">
+        <Ylaosa kuva="/images/bookingguide-hero-tunturi.webp" murut={<PageBreadcrumb />} ylarivi={b.pageHero.eyebrow} otsikko={sido(b.pageHero.title)} johdanto={b.pageHero.subtitle}>
+          <nav className={valinnat(b.sections.map((s) => s.title))} aria-label={b.breadcrumb}>
+            {b.sections.map((s, i) => <a key={s.title} href={`#osa-${i + 1}`}>{s.title}<Nuoli suunta="alas" /></a>)}
+          </nav>
+        </Ylaosa>
 
-      {/* 🔴 Sivu alkaa asiasta (Vesa 23.9.2026: "apua miten paska alku, jollain varoituksella alkaa?").
-          Tarkistusmerkintä ja komissioilmoitus ovat sivun lopussa suljettuna rivinä. */}
-      <section className="py-14 sm:py-20 px-5 sm:px-6 bg-cream-2/60">
-        <div className="max-w-4xl mx-auto space-y-8">
-          {b.sections.map((section, idx) => {
-            const Icon = ICONS[idx] ?? Calendar;
-            return (
-              <Fragment key={section.title}>
-              <div className="bg-white border border-charcoal/8 rounded-2xl p-7 sm:p-9 shadow-sm">
-                <div className="flex items-center gap-3 mb-5">
-                  <div className="w-11 h-11 rounded-xl bg-vibe-pink/10 border border-vibe-pink/30 flex items-center justify-center">
-                    <Icon className="w-5 h-5 text-vibe-pink" />
+        {/* 🔴 Sivu alkaa asiasta (Vesa 23.9.2026: "apua miten paska alku, jollain varoituksella alkaa?").
+            Tarkistusmerkintä ja komissioilmoitus ovat sivun lopussa suljettuna rivinä. */}
+        {b.sections.map((section, i) => {
+          const kuva = OSAKUVA[i];
+          // Osio 4 on budjetti: neljä majoitushintaa rivikortissa (SAANNOT 111), viimeinen rivi tekstinä.
+          const hinnat = i === 3 ? section.body.slice(0, 4).map(hintarivi) : [];
+          const ruutuina = hinnat.length === 4 && hinnat.every(Boolean);
+          const kappaleet = ruutuina ? section.body.slice(4) : section.body;
+          return (
+            <section key={section.title} id={`osa-${i + 1}`} className="ev-osio st-osa">
+              <div className="ev-sisus">
+                <div className={kuva ? 'st-paneeli st-paneeli--jako st-paneeli--kuva' : ruutuina ? 'st-paneeli st-paneeli--jako st-paneeli--hinnat' : 'st-paneeli'}>
+                  <div>
+                    <div className="st-paneeli-otsake"><h2>{sido(section.title)}</h2></div>
+                    <div className={`st-teksti${kuva || ruutuina ? '' : ' st-palstat'}`}>
+                      {kappaleet.map((p, j) => <p key={j} dangerouslySetInnerHTML={{ __html: sidoLuvut(p) }} />)}
+                    </div>
                   </div>
-                  <h2 className="font-heading text-3xl sm:text-4xl text-charcoal">{section.title}</h2>
+                  {ruutuina && (
+                    <dl className="st-hinnat">
+                      {hinnat.map((h) => h && <div key={h.nimi}><dt>{h.nimi}</dt><dd><b>{sidoLuvut(h.hinta)}</b>{h.lisa && <span>{sidoLuvut(h.lisa)}</span>}</dd></div>)}
+                    </dl>
+                  )}
+                  {kuva && (
+                    <div className="st-osakehys">
+                      <div className="st-osakuva">
+                        <img src={`/images/${kuva}.webp`} alt={i === 1 ? (lang === 'fi' ? 'Kittilän lentoasema' : 'Kittilä Airport') : t.destinationPage.landscapeAltGeneric} loading="lazy" decoding="async" />
+                      </div>
+                    </div>
+                  )}
                 </div>
-                <div className="space-y-3">
-                  {section.body.map((p, i) => (
-                    <p
-                      key={i}
-                      className="text-graphite text-base sm:text-[17px] leading-relaxed"
-                      dangerouslySetInnerHTML={{ __html: p }}
-                    />
-                  ))}
-                </div>
+                {/* Osio 2 = "Miten päästä perille": kolme kenttää ⇒ automainos kenttävalinnoin (Vesa 23.9.2026). */}
+                {i === 1 && <AirportCarAd lang={lang} className="mt-5" />}
               </div>
-              {/* Osio 2 = "Miten päästä perille": kolme kenttää ⇒ automainos kenttävalinnoin (Vesa 23.9.2026). */}
-              {idx === 1 && <AirportCarAd lang={lang} />}
-              </Fragment>
-            );
-          })}
+            </section>
+          );
+        })}
 
-          <div className="text-center pt-8">
-            <h2 className="font-heading text-3xl sm:text-4xl text-charcoal mb-3 leading-tight tracking-wide">
-              {b.readyTitle}
-            </h2>
-            <p className="text-graphite max-w-xl mx-auto mb-6 leading-relaxed max-lg:w-fit max-lg:text-left">{b.readyLead}</p>
-            <AffiliateCTA
-              partner="hotels"
-              sid="bg_browse_all_cta"
-              destination="Lapland Finland"
-              className="inline-flex px-7 py-3.5 bg-[#DB2777] hover:bg-[#BE185D] text-white rounded-full font-semibold transition-all"
-            >
-              {b.browseAll}
-            </AffiliateCTA>
+        <section className="ev-osio">
+          <div className="ev-sisus">
+            <div className="st-paneeli st-kehotus">
+              <div>
+                <h2>{sido(b.readyTitle)}</h2>
+                <p>{b.readyLead}</p>
+              </div>
+              <AffiliateCTA partner="hotels" sid="bg_browse_all_cta" destination="Lapland Finland" className="ev-nappi ev-nappi--teko">
+                {b.browseAll}
+                <Nuoli suunta="ulos" />
+              </AffiliateCTA>
+            </div>
           </div>
+        </section>
 
-        </div>
-      </section>
+        <SourcesDisclosure summary={t.authorByline.reviewed} note={t.authorByline.defaultNote.replace(/\s*(Lähteet ovat näkyvillä|Sources are visible|Sources are shown)\.?$/, '')} page="booking_guide" />
 
-      <SourcesDisclosure summary={t.authorByline.reviewed} note={t.authorByline.defaultNote.replace(/\s*(Lähteet ovat näkyvillä|Sources are visible|Sources are shown)\.?$/, '')} page="booking_guide" />
-
-      <Newsletter />
+        <Newsletter />
+      </div>
     </>
   );
 }

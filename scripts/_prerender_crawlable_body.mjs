@@ -478,6 +478,9 @@ const mark =
  * token at all, and a wordmark with no accent still reads correctly.
  */
 function wordmark(siteName) {
+  // Uusi logo (Vesa 20.12.2026, SAANNOT 81 ja 90): virallinen tiedosto, ei fontilla kirjoitettu nimi.
+  if (/^stayinlapland$/i.test(String(siteName || '').trim()))
+    return '<img src="/lv-stay-vaalealle.svg" alt="" width="1260" height="147" style="display:block;width:min(64vw,300px);height:auto">';
   const raw = String(siteName || 'LaplandVibes').trim();
   const pink = 'color:var(--color-vibe-pink,#EC4899)';
   const rest = /^lapland[\s_-]*(.+)$/i.exec(raw);

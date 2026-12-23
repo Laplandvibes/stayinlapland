@@ -1,71 +1,8 @@
-/* Network-canonical type (Vesa 2026-07-26): this was the last site still on
-   the Playfair/Nunito variant — laplandstays, christmas and hoteldeals were all
-   moved to Bebas Neue + DM Sans on 23.–24.7. The cream luxury palette stays;
-   only the typography joins the rest of the network. */
-/* Self-hosted Google Fonts (Bebas Neue + DM Sans variable), 2026-07-26.
-   The old CSS @import to fonts.googleapis.com failed intermittently per
-   page load, rendering whole documents in the fallback sans (Vesa saw blog
-   pages without Bebas). Files live in public/fonts/; rules below are
-   Google's own css2 output with URLs rewritten. */
-/* latin-ext */
-@font-face {
-  font-family: 'Bebas Neue';
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url(/fonts/v16-JTUSjIg69CK48gW7PXoo9Wdhyzbi.woff2) format('woff2');
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-/* latin */
-@font-face {
-  font-family: 'Bebas Neue';
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url(/fonts/v16-JTUSjIg69CK48gW7PXoo9Wlhyw.woff2) format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-/* latin-ext */
-@font-face {
-  font-family: 'DM Sans';
-  font-style: italic;
-  font-weight: 100 1000;
-  font-display: swap;
-  src: url(/fonts/v17-rP2Fp2ywxg089UriCZa4ET-DNl0.woff2) format('woff2');
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-/* latin */
-@font-face {
-  font-family: 'DM Sans';
-  font-style: italic;
-  font-weight: 100 1000;
-  font-display: swap;
-  src: url(/fonts/v17-rP2Fp2ywxg089UriCZa4Hz-D.woff2) format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-/* latin-ext */
-@font-face {
-  font-family: 'DM Sans';
-  font-style: normal;
-  font-weight: 100 1000;
-  font-display: swap;
-  src: url(/fonts/v17-rP2Hp2ywxg089UriCZ2IHSeH.woff2) format('woff2');
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-/* latin */
-@font-face {
-  font-family: 'DM Sans';
-  font-style: normal;
-  font-weight: 100 1000;
-  font-display: swap;
-  src: url(/fonts/v17-rP2Hp2ywxg089UriCZOIHQ.woff2) format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
 @import "tailwindcss";
 @source "./shared/**/*.{ts,tsx,js,jsx}";
 
 @theme {
-  /* LV-canon colours — required for shared/Footer + CookieBanner */
+  /* Verkoston yhteiset värit (alaosa, evästelippu ja muut jaetut osat) */
   --color-vibe-pink: #EC4899;
   --color-arctic-cyan: #06B6D4;
   --color-aurora-green: #10B981;
@@ -73,23 +10,17 @@
   --color-finland-blue: #002F6C;
   --color-snow: #F9FAFB;
 
-  /* Luxury editorial palette */
-  --color-cream: #FAFAF8;
-  --color-cream-2: #F2EFE8;
-  --color-charcoal: #1F2937;
-  --color-graphite: #374151;
-  --color-stone: #6B7280;
-  --color-gold: #C9A464;
-  --color-gold-soft: #E8D9B7;
+  /* Uusi ilme (23.12.2026): vaaleansininen pohja, valkoiset kortit, tummansininen ja pinkki. Sama kuin hubissa (--ev-*). */
+  --color-lumi: #F4F8FD;
+  --color-jaa: #E4EDF8;
+  --color-muste: #0F172A;
+  --color-sivu: #334155;
+  --color-reuna: #B4C7DD;
   --color-night: #0F172A;
 
-  /* Typography */
-  --font-heading: 'Bebas Neue', sans-serif;
-  --font-display: 'Bebas Neue', sans-serif;
-  --font-body: 'DM Sans', sans-serif;
-  /* NETWORK RULE (Vesa 2026-07-24): hashtag wordmark = Bebas Neue on every
-     site, incl. font-variant sites. Only the logo uses this token. */
-  --font-logo: 'Bebas Neue', 'Arial Narrow', sans-serif;
+  /* Schibsted Grotesk kaikkialla, määritelty shared/uusiIlme/fontti.css:ssä. */
+  --font-heading: "LV Otsikko", "Schibsted Grotesk", sans-serif;
+  --font-body: "Schibsted Grotesk", sans-serif;
 }
 
 @layer base {
@@ -112,9 +43,9 @@
 
   body {
     font-family: var(--font-body);
-    color: var(--color-charcoal);
-    background-color: var(--color-cream);
-    font-feature-settings: 'kern', 'liga', 'ss01';
+    color: var(--color-muste);
+    background-color: var(--color-lumi);
+    font-feature-settings: 'kern', 'liga';
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
   }
@@ -133,9 +64,7 @@
        kuten ennen — ei huonone. */
     hyphenate-limit-chars: 12 5 5;
     font-family: var(--font-heading);
-    /* Bebas Neue ships a single weight and is already condensed, so no
-       font-weight and never negative tracking (brand rule: tracking-wide). */
-    color: var(--color-charcoal);
+    color: var(--color-muste);
     letter-spacing: 0.01em;
     /* premium_design_standard §3: tidy heading line-breaks site-wide so long
        multi-word titles wrap evenly instead of leaving a lonely last word. */
@@ -148,8 +77,8 @@
   }
 
   ::selection {
-    background-color: var(--color-gold);
-    color: var(--color-night);
+    background-color: #FBCFE8;
+    color: #0F172A;
   }
 }
 
@@ -229,7 +158,7 @@ h1 > span, h2 > span, h3 > span, h4 > span, button > span, summary > span {
    ohjainten välissä, koko --lv-wm-max (28 px; 768 px:stä --lv-wm-max-md, 30 px) tai pienempi vain sen
    verran, että väli kumpaankin naapuriin on vähintään 11 px.
    Rakenne: rivi .lv-navrivi > vasen ryhmä .lv-navvasen > [verkostonappi, .lv-wm-paikka > linkki > .lv-wm].
-   --lv-wm-k = sanamerkin leveys 1 px:n fontilla (Bebas Neue + tracking-wide), asetetaan .lv-wm:lle.
+   --lv-wm-k = sanamerkin leveys 1 px:n fontilla, asetetaan .lv-wm:lle.
    Valitsimissa kaksi luokkaa: ne voittavat Tailwindin yhden luokan apuluokat (text-*, gap-*, shrink-0)
    myös sivustoilla, joiden @tailwind utilities tulostuu tämän lohkon jälkeen.
    Leikkausraja 1280 px = tämän navin hampurilaisraja. */

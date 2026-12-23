@@ -73,7 +73,7 @@ export default function PrivacyPolicy() {
       <title>{meta.title}</title>
       <meta name="description" content={meta.description} />
       <link rel="canonical" href={localUrl('/privacy')} />
-      <PrivacyContent siteName="StayInLapland" lang={lang} />
+      <div className="st-ehdot"><PrivacyContent siteName="StayInLapland" lang={lang} /></div>
     </>
   );
 }

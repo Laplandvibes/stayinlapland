@@ -73,7 +73,7 @@ export default function CookiePolicy() {
       <title>{meta.title}</title>
       <meta name="description" content={meta.description} />
       <link rel="canonical" href={localUrl('/cookie-policy')} />
-      <CookieContent siteId="stayinlapland" siteName="StayInLapland" lang={lang} />
+      <div className="st-ehdot"><CookieContent siteId="stayinlapland" siteName="StayInLapland" lang={lang} /></div>
     </>
   );
 }

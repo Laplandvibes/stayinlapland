@@ -223,3 +223,8 @@ export const HOUSING_NAV_SHORT: Record<HousingRouteKey, Record<Lang, string>> = 
   /** Ei ylärivillä: suomenkielinen rivi on 1280 px:ssä täynnä (mitattu 18.9.2026). Puhelinvalikossa ja alatunnisteessa on. */
   insurance: HOUSING_NAV.insurance,
 };
+
+/** Paikkakunnan lyhyt nimi valintanappiin: mahtuu puhelimella yhdelle riville ja on sama kaikilla kielillä. */
+export const TOWN_SHORT: Record<string, string> = {
+  rovaniemi: 'Rovaniemi', 'kemi-tornio': 'Kemi, Tornio', kemijarvi: 'Kemijärvi', sodankyla: 'Sodankylä', 'kittila-levi': 'Kittilä, Levi', 'ivalo-inari': 'Ivalo, Inari',
+};

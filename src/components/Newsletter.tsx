@@ -1,9 +1,10 @@
 import { useEffect, useRef, useState } from 'react';
-import { Send, Mail } from 'lucide-react';
+import { CheckCircle } from 'lucide-react';
 import { useLang, useLocalePath } from '../i18n/useLang';
 import { getCopy } from '../locales/copy';
 import FounderByline from '../shared/FounderByline';
-import { Pinorivi } from '../shared/Erotin';
+import { KIRJETEKSTIT } from './kirjeTekstit';
+import KirjeKortti, { KIRJEEN_ALARIVI } from '../shared/uusiIlme/KirjeKortti';
 
 // Uutiskirjeen kieliohje sivun kielestä (ei <html lang>:sta, joka on esirenderöinnissä aina 'en').
 // Kirjeitä lähtee vain suomeksi ja englanniksi, joten fi/en-sivulla ohje toistaisi itsestäänselvää
@@ -144,6 +145,7 @@ export default function Newsletter() {
   const localePath = useLocalePath();
   const t = getCopy(lang).newsletter;
   const c = CONSENT_COPY[lang];
+  const k = KIRJETEKSTIT[lang];
   // [LV-FUNNEL] view = osio vieritetty näkyviin (kerran), start = 1. fokus,
   // blocked kerran per submit-yritys (natiivi invalid laukeaa per kenttä).
   const funnelData = { surface: 'inline', lang };
@@ -211,127 +213,34 @@ export default function Newsletter() {
     }
   }
 
+  // Sama kortti ja samat tekstit kuin laplandvibes.comin etusivulla (SAANNOT 103). Lähetys menee sivuston oman välityksen kautta.
   return (
-    <section className="relative bg-night text-snow" ref={sectionRef}>
-      <div
-        aria-hidden="true"
-        className="absolute -top-px left-0 right-0 h-24 pointer-events-none"
-        style={{ background: 'linear-gradient(to bottom, #FAFAF8, transparent)' }}
+    <section className="ev-osio ev-kirje" ref={sectionRef} id="newsletter" aria-labelledby="ev-kirje-otsikko">
+      <KirjeKortti
+        otsikko={k.otsikko} johdanto={k.johdanto} perustaja={<FounderByline tone="light" lang={lang} />}
+        valmis={status === 'success' ? <><CheckCircle aria-hidden="true" /><p>{t.success}</p></> : undefined}
+        onSubmit={handleSubmit}
+        onEstetty={(e) => {
+          if (blockedTracked.current) return;
+          blockedTracked.current = true;
+          window.setTimeout(() => { blockedTracked.current = false; }, 400);
+          track('nl_blocked', { ...funnelData, reason: (e.target as HTMLInputElement).type === 'checkbox' ? 'consent' : 'email' });
+        }}
+        onAloitus={trackStart}
+        ansa={
+          /* Honeypot: off-screen, not focusable, hidden from the a11y tree. Mirrors shared/NewsletterPopup.tsx. */
+          <input
+            type="text" name="website" value={website} onChange={(e) => setWebsite(e.target.value)}
+            tabIndex={-1} autoComplete="off" aria-hidden="true"
+            style={{ position: 'absolute', left: '-9999px', width: '1px', height: '1px', opacity: 0 }}
+          />
+        }
+        sahkoposti={email} onSahkoposti={setEmail}
+        kentanNimi={EMAIL_LABEL[lang] ?? EMAIL_LABEL.en} esimerkki={NL_EMAIL_EXAMPLE[nlLang(lang)] ?? NL_EMAIL_EXAMPLE.en} kielihuomautus={NL_LANG_NOTICE[nlLang(lang)]}
+        suostumus={consented} onSuostumus={setConsented} suostumusTeksti={c.consent} tietosuoja={{ href: localePath('/privacy/'), teksti: c.privacy }}
+        nappi={k.nappi} odotus={k.odotus} lahettaa={status === 'loading'} alarivi={KIRJEEN_ALARIVI[lang] ?? KIRJEEN_ALARIVI.en}
+        virhe={status === 'error' ? `${t.errorPrefix} ${errorMsg || t.pleaseTryAgain}.` : undefined}
       />
-
-      <div className="relative max-w-3xl mx-auto px-5 py-24 sm:py-28 text-center">
-        <p className="text-gold uppercase tracking-[0.28em] text-[11px] font-semibold mb-5">
-          <Pinorivi text={t.eyebrow} />
-        </p>
-        <h2 className="font-heading font-medium text-snow leading-[1.1] text-4xl sm:text-5xl md:text-6xl mb-5">
-          {t.h2}
-        </h2>
-        <p className="text-snow/75 text-base sm:text-lg leading-relaxed max-w-2xl mx-auto max-lg:w-fit max-lg:text-left mb-9">
-          {t.lead}
-        </p>
-
-        {status === 'success' ? (
-          <div className="bg-snow/10 border border-snow/25 backdrop-blur-sm text-snow px-6 py-5 rounded-2xl max-w-lg mx-auto">
-            {t.success}
-          </div>
-        ) : (
-          <><FounderByline tone="pink" />
-          {/* 4.11.2026 (Vesa: kenttä "leijuu" eikä "anna esimerkkiä taustalle"): Codexin 28.10. tumma laatikko pois, otsikko kentän yllä, kenttä ja nappi samalla rivillä, esimerkkiosoite kentässä. */}
-          {/* 🔴 Osion pohja on tumma bg-night (#0F172A), joten valkoinen teksti käy, mutta tumma deep-night-nappi
-              sulautuisi siihen: nappi pysyy sivuston #BE185D:ssä (valkoinen 5,8:1). */}
-          <form onSubmit={handleSubmit}
-            onInvalidCapture={(e) => {
-              if (blockedTracked.current) return;
-              blockedTracked.current = true;
-              window.setTimeout(() => { blockedTracked.current = false; }, 400);
-              const t = e.target as HTMLInputElement;
-              track('nl_blocked', { ...funnelData, reason: t.type === 'checkbox' ? 'consent' : 'email' });
-            }}
-            className="max-w-lg mx-auto text-left"
-          >
-            {/* Honeypot: off-screen, not focusable, hidden from the a11y tree.
-                Added with the endpoint switch — this form now actually reaches
-                the upstream, so it is a real spam target for the first time.
-                Mirrors shared/NewsletterPopup.tsx. */}
-            <input
-              type="text"
-              name="website"
-              value={website}
-              onChange={(e) => setWebsite(e.target.value)}
-              tabIndex={-1}
-              autoComplete="off"
-              aria-hidden="true"
-              style={{ position: 'absolute', left: '-9999px', width: '1px', height: '1px', opacity: 0 }}
-            />
-            <label htmlFor="nl-inline-email" className="block text-white font-semibold text-sm mb-2">
-              {EMAIL_LABEL[lang] ?? EMAIL_LABEL.en}
-            </label>
-            {NL_LANG_NOTICE[nlLang(lang)] && (
-              <p id="nl-inline-email-lang" className="text-white text-[13px] leading-relaxed -mt-1 mb-2">
-                {NL_LANG_NOTICE[nlLang(lang)]}
-              </p>
-            )}
-            <div className="flex flex-col sm:flex-row gap-3">
-              <div className="relative flex-1 min-w-0">
-                <Mail aria-hidden className="absolute left-4 top-1/2 -translate-y-1/2 w-4 h-4 text-slate-500 pointer-events-none" />
-                <input
-                  id="nl-inline-email"
-                  aria-describedby={NL_LANG_NOTICE[nlLang(lang)] ? 'nl-inline-email-lang' : undefined}
-                  autoComplete="email"
-                  type="email"
-                  required
-                  value={email}
-                  placeholder={NL_EMAIL_EXAMPLE[nlLang(lang)] ?? NL_EMAIL_EXAMPLE.en}
-                  onFocus={trackStart}
-                  onChange={(e) => setEmail(e.target.value)}
-                  className="w-full h-14 bg-white text-slate-900 border border-white rounded-full pl-11 pr-4 text-base placeholder:text-slate-500 focus:outline-none focus:ring-4 focus:ring-white/40 transition-shadow"
-                />
-              </div>
-              {/* 🔴 Nappi #BE185D (pinkkiramppi 700), ei #EC4899: snow-teksti #EC4899:llä on 3,4:1 ja #DB2777:llä 4,4:1, molemmat kaatuvat lomakeportin (audit_lomakkeet 18.9.2026). Valkoinen #BE185D:llä on 5,8:1. */}
-              <button
-                type="submit"
-                disabled={status === 'loading'}
-                className="h-14 shrink-0 bg-[#BE185D] hover:bg-[#9D174D] text-white font-bold px-7 rounded-full shadow-lg transition-colors text-base whitespace-nowrap inline-flex items-center justify-center gap-2 disabled:opacity-60"
-              >
-                <Send className="w-4 h-4" />
-                {status === 'loading' ? t.subscribing : t.subscribe}
-              </button>
-            </div>
-
-            <label className="mt-4 flex items-start gap-3 text-left text-xs leading-relaxed text-white cursor-pointer">
-              <input
-                type="checkbox"
-                checked={consented}
-                onFocus={trackStart}
-                onChange={(e) => setConsented(e.target.checked)}
-                required
-                className="mt-0.5 h-4 w-4 shrink-0 rounded border border-snow/40 bg-snow/12 accent-vibe-pink focus:outline-none focus:ring-2 focus:ring-gold/60"
-              />
-              <span>
-                {c.consent}{' '}
-                <a
-                  href={localePath('/privacy/')}
-                  target="_blank"
-                  rel="noopener"
-                  className="font-semibold text-white underline underline-offset-2"
-                >
-                  {c.privacy}
-                </a>
-              </span>
-            </label>
-          </form></>
-        )}
-
-        {status === 'error' && (
-          <p className="mt-4 text-sm text-snow/70">
-            {t.errorPrefix} {errorMsg || t.pleaseTryAgain}.
-          </p>
-        )}
-
-        <p className="mt-7 text-xs text-snow/75">
-          {t.footnote}
-        </p>
-      </div>
     </section>
   );
 }

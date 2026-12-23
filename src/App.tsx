@@ -3,6 +3,7 @@ import { useEffect, useReducer, lazy, Suspense, type ReactNode } from 'react';
 import Nav from './components/Nav';
 import CookieBanner from './shared/CookieBanner';
 import Footer from './components/Footer';
+import { ALAOSA_TEKSTIT } from './components/alaosaTekstit';
 import NewsletterPopup from './shared/NewsletterPopup';
 import { POPUP_THEME, POPUP_COPY } from './components/newsletterPopupSite';
 
@@ -51,7 +52,8 @@ import { MovedToStays, staysHome } from './lib/movedToStays';
 function MainOrDiv({ children }: { children?: ReactNode }) {
   const { pathname } = useLocation();
   const Tag = /(^|\/)terms\/?$/.test(pathname) ? 'div' : 'main';
-  return <Tag className="pt-16 bg-cream">{children}</Tag>;
+  // Yläosa (.st-hero) varaa itse kiinteän yläpalkin korkeuden, muut sivut saavat sen st-main-luokasta (st.css).
+  return <Tag className="st-main bg-lumi">{children}</Tag>;
 }
 
 function CopyGate({ children }: { children: ReactNode }) {
@@ -62,7 +64,7 @@ function CopyGate({ children }: { children: ReactNode }) {
     if (!isCopyLoaded(lang)) loadCopy(lang).then(() => { if (alive) bump(); });
     return () => { alive = false; };
   }, [lang]);
-  if (!isCopyLoaded(lang)) return <div className="min-h-screen bg-cream" />;
+  if (!isCopyLoaded(lang)) return <div className="min-h-screen bg-lumi" />;
   return <>{children}</>;
 }
 
@@ -95,9 +97,6 @@ function HomeSwitch() {
   const lang = useLang();
   return isHomeLang(lang) ? <HomeHousing /> : <Home />;
 }
-
-const SIDE_STRIPE_BG =
-  'linear-gradient(to right, #002F6C 0 30%, #F8FAFC 30% 70%, #002F6C 70% 100%)';
 
 // Footer pillar links — labels are sourced from the site's localized nav copy
 // (copy.<lang>.ts → nav.*) so the shared Footer renders in the active locale
@@ -132,18 +131,6 @@ export default function App() {
       <LocaleAutoRedirect />
       <LocaleSync />
       <LocaleHead />
-
-      {/* Finnish-flag side stripes (LV spec §11b) */}
-      <div
-        className="fixed left-0 top-0 h-full w-[5px] sm:w-[7px] z-50 pointer-events-none"
-        style={{ background: SIDE_STRIPE_BG }}
-        aria-hidden="true"
-      />
-      <div
-        className="fixed right-0 top-0 h-full w-[5px] sm:w-[7px] z-50 pointer-events-none"
-        style={{ background: SIDE_STRIPE_BG }}
-        aria-hidden="true"
-      />
 
       <CopyGate>
       <Nav />
@@ -197,7 +184,8 @@ function SiteChrome() {
   const lang = useLang();
   return (
     <>
-      <Footer pillarLinks={buildPillarLinks(lang)} />
+      {/* Tekstit samat kuin laplandvibes.comin alaosassa. Vain omien linkkien otsikko on sivuston oma aihe. */}
+      <Footer pillarLinks={buildPillarLinks(lang)} dict={{ ...ALAOSA_TEKSTIT[lang], travelGuideKicker: HOUSING_NAV.housingHome[lang] }} />
 
       <LocalisedCookieBanner />
       {/*

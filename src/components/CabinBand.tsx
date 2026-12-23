@@ -9,7 +9,7 @@ import {
   type CabinsApiData,
 } from '../lib/lomarengas';
 import { useLang, type Lang } from '../i18n/useLang';
-import { KickerChip } from './housing/ui';
+import { sido, taustat } from './osat/apu';
 
 /**
  * Real, bookable cabins for one destination — the only imagery on this site
@@ -191,9 +191,9 @@ const COPY: Record<Lang, BandCopy> = {
 function PriceLine({ tpl, price }: { tpl: string; price: string }) {
   const [before, after = ''] = tpl.split('{price}');
   return (
-    <p className="text-[13px] text-stone">
+    <p className="text-[15px] text-muste">
       {before}
-      <span className="font-semibold text-charcoal">{price}{after}</span>
+      <span className="font-semibold text-muste">{price}{after}</span>
     </p>
   );
 }
@@ -258,32 +258,19 @@ export default function CabinBand({
   const moreHref = buildLomarengasUrl(active, `cabin_more_${active}`, lang);
 
   return (
-    <section className="py-16 sm:py-24 px-5 sm:px-6 bg-cream-2/60">
-      <div className="max-w-6xl mx-auto">
-        <div className="flex flex-col items-center text-center gap-4 mb-4 lg:flex-row lg:flex-wrap lg:items-end lg:justify-between lg:text-left">
-          <div className="min-w-0">
-            <div className="mb-3"><KickerChip tone="pink">{c.eyebrow}</KickerChip></div>
-            <h2 className="font-heading text-4xl sm:text-5xl text-charcoal leading-tight tracking-wide">
-              {c.h2(activeName)}
-            </h2>
+    <section className="ev-osio" style={taustat('jaa', 'jaa')}>
+      <div className="ev-sisus">
+        <div className="st-mokit-otsake">
+          <div>
+            <h2 className="ev-h2">{sido(c.h2(activeName))}</h2>
+            <p>{c.lead}</p>
           </div>
           {/* Lomarengas wordmark stays visible at the placement (programme term) */}
-          <span className="inline-flex items-center bg-white rounded-lg px-3 py-1.5 shrink-0 border border-charcoal/8">
-            <img
-              src="/images/partners/lomarengas.png"
-              alt="Lomarengas"
-              width={472}
-              height={150}
-              loading="lazy"
-              decoding="async"
-              className="h-5 sm:h-6 w-auto"
-            />
-          </span>
+          <img src="/images/partners/lomarengas.png" alt="Lomarengas" width={472} height={150} loading="lazy" decoding="async" />
         </div>
-        <p className="text-graphite text-[16px] leading-relaxed mb-7 max-w-3xl mx-auto w-fit text-left lg:mx-0 lg:w-auto">{c.lead}</p>
 
         {tabs && (
-          <div className="flex flex-wrap justify-center lg:justify-start gap-2 mb-8" role="tablist" aria-label={c.eyebrow}>
+          <div className="st-valilehdet" role="tablist" aria-label={c.eyebrow}>
             {tabs.map((key) => (
               <button
                 key={key}
@@ -291,11 +278,6 @@ export default function CabinBand({
                 role="tab"
                 aria-selected={active === key}
                 onClick={() => setTab(key)}
-                className={`px-4 py-2 min-h-11 rounded-full text-sm font-semibold transition-colors ${
-                  active === key
-                    ? 'bg-[#DB2777] text-white'
-                    : 'bg-white text-charcoal/75 border border-charcoal/15 hover:border-vibe-pink hover:text-vibe-pink'
-                }`}
               >
                 {AREA_NAMES[key]}
               </button>
@@ -313,7 +295,7 @@ export default function CabinBand({
             ? Array.from({ length: 3 }).map((_, i) => (
                 <div
                   key={i}
-                  className="snap-start shrink-0 w-[78%] sm:w-auto sm:shrink rounded-2xl bg-charcoal/5 animate-pulse aspect-[4/5]"
+                  className="snap-start shrink-0 w-[78%] sm:w-auto sm:shrink rounded-2xl bg-muste/5 animate-pulse aspect-[4/5] border border-[#B4C7DD]"
                 />
               ))
             : cabins.map((cab) => {
@@ -331,9 +313,9 @@ export default function CabinBand({
                     href={href}
                     target="_blank"
                     rel="sponsored nofollow noopener"
-                    className="relative snap-start shrink-0 w-[78%] sm:w-auto sm:shrink bg-white rounded-2xl overflow-hidden group border border-charcoal/8 shadow-sm hover:shadow-md transition-shadow"
+                    className="st-mokki relative snap-start shrink-0 w-[78%] sm:w-auto sm:shrink group ev-kortti"
                   >
-                    <div className="aspect-[4/3] overflow-hidden bg-cream-2">
+                    <div className="aspect-[4/3] overflow-hidden bg-jaa">
                       <img
                         src={cab.img}
                         alt={`${cab.name}, ${cab.place}`}
@@ -344,20 +326,20 @@ export default function CabinBand({
                     </div>
                     <div className="p-5">
                       <div className="flex items-baseline justify-between gap-2 mb-0.5">
-                        <h3 className="font-heading text-xl text-charcoal truncate min-w-0">{cab.name}</h3>
+                        <h3 className="truncate min-w-0">{cab.name}</h3>
                         {cab.stars ? (
-                          <span className="text-gold text-[11px] shrink-0" aria-label={`${cab.stars}/5`}>
+                          <span className="text-[#002F6C] text-[13px] shrink-0" aria-label={`${cab.stars}/5`}>
                             {'★'.repeat(cab.stars)}
                           </span>
                         ) : null}
                       </div>
-                      <p className="text-stone text-[13px] mb-3 truncate">
+                      <p className="st-pieni mb-3 truncate">
                         {cab.place === cab.muni ? cab.place : `${cab.place}, ${cab.muni}`}
                       </p>
-                      <div className="flex flex-wrap items-center gap-x-3.5 gap-y-1 text-[13px] text-graphite mb-3.5">
+                      <div className="flex flex-wrap items-center gap-x-3.5 gap-y-1 text-[15px] text-muste mb-3.5">
                         {cab.p != null && (
                           <span className="inline-flex items-center gap-1.5">
-                            <Users className="w-3.5 h-3.5 text-vibe-pink" aria-hidden="true" />
+                            <Users className="w-4 h-4 text-[#002F6C]" aria-hidden="true" />
                             <span className="sr-only">{c.guestsLabel}: </span>
                             {cab.p}
                             {cab.pe ? `+${cab.pe}` : ''}
@@ -365,26 +347,26 @@ export default function CabinBand({
                         )}
                         {cab.br != null && cab.br > 0 && (
                           <span className="inline-flex items-center gap-1.5">
-                            <BedDouble className="w-3.5 h-3.5 text-vibe-pink" aria-hidden="true" />
+                            <BedDouble className="w-4 h-4 text-[#002F6C]" aria-hidden="true" />
                             <span className="sr-only">{c.bedroomsLabel}: </span>
                             {cab.br}
                           </span>
                         )}
                         {cab.sqm != null && (
                           <span className="inline-flex items-center gap-1.5">
-                            <Ruler className="w-3.5 h-3.5 text-vibe-pink" aria-hidden="true" />
+                            <Ruler className="w-4 h-4 text-[#002F6C]" aria-hidden="true" />
                             <span className="sr-only">{c.sizeLabel}: </span>
                             {nf.format(Math.round(cab.sqm))} m²
                           </span>
                         )}
                       </div>
-                      <div className="flex flex-wrap items-center justify-between gap-x-2 gap-y-1 border-t border-charcoal/8 pt-3">
+                      <div className="flex flex-wrap items-center justify-between gap-x-2 gap-y-1 border-t border-[#DCE6F1] pt-3">
                         {cab.weeklyFrom ? (
                           <PriceLine tpl={c.weekFrom} price={nf.format(Math.round(cab.weeklyFrom))} />
                         ) : (
                           <span />
                         )}
-                        <span className="inline-flex items-center gap-1 text-vibe-pink text-[13px] font-semibold">
+                        <span className="ev-linkki !m-0 !p-0">
                           {c.viewCabin}
                           <ArrowRight className="w-3.5 h-3.5 shrink-0" />
                         </span>
@@ -396,17 +378,17 @@ export default function CabinBand({
         </div>
 
         {data && total > 0 && (
-          <div className="mt-8 flex flex-col items-center text-center gap-4 lg:flex-row lg:items-center lg:justify-between lg:text-left">
+          <div className="mt-6 flex flex-col items-start gap-4 lg:flex-row lg:items-center lg:justify-between">
             <a
               href={moreHref}
               target="_blank"
               rel="sponsored nofollow noopener"
-              className="inline-flex max-w-full items-center justify-center gap-1.5 text-sm px-5 py-2.5 rounded-full bg-charcoal hover:bg-vibe-pink text-snow font-semibold transition-colors"
+              className="ev-nappi ev-nappi--toinen max-w-full max-sm:!whitespace-normal text-center sm:shrink-0"
             >
-              <span className="truncate">{c.browseAll.replace('{count}', nf.format(total))}</span>
+              <span>{c.browseAll.replace('{count}', nf.format(total))}</span>
               <ArrowRight className="w-3.5 h-3.5 shrink-0" />
             </a>
-            <p className="text-stone text-[12px] leading-relaxed">{c.dataNote}</p>
+            <p className="st-pieni">{c.dataNote}</p>
           </div>
         )}
       </div>

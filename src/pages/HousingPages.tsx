@@ -4,6 +4,8 @@ import SettlingInAds from '../components/SettlingInAds';
 import CabinCarousel from '../components/housing/CabinCarousel';
 import InsuranceHero from '../components/housing/InsuranceHero';
 import InsuranceStrip from '../components/housing/InsuranceStrip';
+import PopVakuutusMainos, { POP_PAALLA } from '../components/housing/PopVakuutusMainos';
+import { MainosOsio } from '../components/osat/osat';
 import NotFound from './NotFound';
 import { useLang } from '../i18n/useLang';
 import { INSURANCE_HERO } from '../housing/insurance';
@@ -83,7 +85,7 @@ export function SeasonalWorkerHousing() {
 }
 
 export function MovingToLapland() {
-  return <HousingPage route={HOUSING_ROUTES.moving} copy={HOUSING_PAGES.moving} copyKey="moving" heroImage="/images/housing-moving-hero-talvitie.webp" heroScrim="strong" current="moving" workPromo="inline" inserts={MOVING_ADS} />;
+  return <HousingPage route={HOUSING_ROUTES.moving} copy={HOUSING_PAGES.moving} copyKey="moving" heroImage="/images/housing-moving-hero-talvitie.webp" current="moving" workPromo="inline" inserts={MOVING_ADS} />;
 }
 
 export function CostOfLiving() {
@@ -91,14 +93,16 @@ export function CostOfLiving() {
 }
 
 /*
- * Vakuutussivu (22.12.2026), vain fi ja en. Pelkkä opas: 🔴 ei vakuutusyhtiön mainosta eikä linkkiä. Adtraction hylkäsi
- * tämän sivuston omana kanavana 19.8.2026, joten hyväksytyn kanavan linkki täällä olisi sopimuksen mukaan virheellinen
- * klikki, ja vakuutusmainos kumppanilinkillä vaatii lähtökohtaisesti rekisteröinnin (HE 172/2017 vp, ryhmä 2a).
+ * Vakuutussivu (22.12.2026), vain fi ja en. Opas, jossa on suomeksi POP Vakuutuksen mainoksen paikka kotivakuutuksen jälkeen
+ * (Vesa 23.12.2026). 🔴 Mainos ja sen kumppanilinkki ovat pois päältä, ks. kytkimet tiedostossa PopVakuutusMainos.tsx.
  */
+const INSURANCE_ADS = POP_PAALLA ? { koti: <MainosOsio><PopVakuutusMainos /></MainosOsio> } : undefined;
+
 export function Insurance() {
   const lang = useLang() === 'fi' ? 'fi' : 'en';
   const copy = HOUSING_PAGES.insurance;
   const h = INSURANCE_HERO[lang];
+  const muut = copy[lang].sections.filter((s) => !h.answers.some((a) => a.href === `#${s.id}`)).map((s) => ({ href: `#${s.id}`, label: s.kicker ?? s.h2 }));
   return (
     <HousingPage
       route={HOUSING_ROUTES.insurance}
@@ -106,21 +110,16 @@ export function Insurance() {
       copyKey="insurance"
       current="insurance"
       workPromo="none"
-      hero={
-        <InsuranceHero
-          title={copy[lang].hero.title}
-          subtitle={copy[lang].hero.subtitle}
-          answersLabel={h.answersLabel}
-          answers={h.answers}
-          imageSrc="/images/insurance-porot-tiella.webp"
-          imageAlt={h.imageAlt}
-        />
-      }
+      inserts={INSURANCE_ADS}
+      heroImage="/images/insurance-porot-tiella.webp"
+      heroPos="var(--porokuva, 32% 50%)"
+      heroAlt={h.imageAlt}
+      teko={<InsuranceHero label={h.answersLabel} answers={h.answers} muut={muut} />}
     />
   );
 }
 
-const TOWN_HERO: Record<string, string | undefined> = {
+const TOWN_HERO: Record<string, string> = {
   rovaniemi: '/images/housing-rovaniemi-hero-talvikatu.webp',
   'kemi-tornio': '/images/housing-kemi-hero-kaupungintalo.webp',
   // Oma kuva 18.7.2026 (kerrostalo ja vanha mänty Kemijärvellä), master D:/_puhelin_staging/kuvat/20260718_224029.jpg.
@@ -143,8 +142,6 @@ const TOWN_HERO_WINTER: Record<string, string | undefined> = {
   sodankyla: '/images/housing-sodankyla-hero-talvi.webp',
   kemijarvi: '/images/housing-kemijarvi-hero-talvi.webp',
 };
-/* Vaaleat kaupunkiherot (heroteksti-portti 18.10.2026: Kemin kaupungintalon lumikuvan päällä ingressi 2.81:1). */
-const STRONG_SCRIM_TOWNS = new Set(['kemi-tornio']);
 const isSummerSeason = () => {
   const m = new Date().getMonth() + 1;
   return m >= 5 && m <= 9;
@@ -159,7 +156,6 @@ export function RentalsTown() {
       copy={RENTAL_TOWNS[town]}
       copyKey={`town-${town}`}
       heroImage={(!isSummerSeason() && TOWN_HERO_WINTER[town]) || TOWN_HERO[town]}
-      heroScrim={STRONG_SCRIM_TOWNS.has(town) ? 'strong' : undefined}
       current="rentals"
       parent={{ route: HOUSING_ROUTES.rentals, key: 'rentals' }}
       workPromo="inline"
@@ -169,5 +165,5 @@ export function RentalsTown() {
 }
 
 export function LongStays() {
-  return <HousingPage route={HOUSING_ROUTES.longStays} copy={HOUSING_PAGES.longStays} copyKey="longstays" heroImage="/images/pillar-long-stays-hero-mokki.webp" heroScrim="strong" current="longStays" workPromo="inline" inserts={LONG_STAY_CABINS} />;
+  return <HousingPage route={HOUSING_ROUTES.longStays} copy={HOUSING_PAGES.longStays} copyKey="longstays" heroImage="/images/pillar-long-stays-hero-mokki.webp" current="longStays" workPromo="inline" inserts={LONG_STAY_CABINS} />;
 }

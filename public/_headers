@@ -1,9 +1,12 @@
 # >>> LV-LINK-PRELOAD (managed by apply_link_preload_headers.py)
+# 23.12.2026: kasin kirjoitettu. Puhelin lataa oman rajauksensa (91 kt). Samat arvot ovat osat.tsx:n Ylaosassa ja housing/home.ts:ssa.
 /
-  Link: </images/housing-home-hero-talo.webp>; rel=preload; as=image; fetchpriority=high
+  Link: </images/housing-home-hero-talo-puhelin.webp>; rel=preload; as=image; type="image/webp"; fetchpriority=high; media="(max-width: 639.98px)"
+  Link: </images/housing-home-hero-talo.webp>; rel=preload; as=image; type="image/webp"; fetchpriority=high; media="(min-width: 640px)"; imagesrcset="/images/housing-home-hero-talo-768.webp 768w, /images/housing-home-hero-talo.webp 1920w, /images/housing-home-hero-talo-2560.webp 2560w"; imagesizes="100vw"
 
 /index.html
-  Link: </images/housing-home-hero-talo.webp>; rel=preload; as=image; fetchpriority=high
+  Link: </images/housing-home-hero-talo-puhelin.webp>; rel=preload; as=image; type="image/webp"; fetchpriority=high; media="(max-width: 639.98px)"
+  Link: </images/housing-home-hero-talo.webp>; rel=preload; as=image; type="image/webp"; fetchpriority=high; media="(min-width: 640px)"; imagesrcset="/images/housing-home-hero-talo-768.webp 768w, /images/housing-home-hero-talo.webp 1920w, /images/housing-home-hero-talo-2560.webp 2560w"; imagesizes="100vw"
 # <<< LV-LINK-PRELOAD
 
 # >>> LV-PAGESDEV-NOINDEX (managed)

@@ -85,6 +85,21 @@ function visibleText(html) {
   return s.replace(/\s+/g, ' ').trim();
 }
 
+/**
+ * [LV-LASTMOD-LOGO] 23.12.2026: latausnäkymän sanamerkki (#lv-splash) ei ole sivun sisältöä. Kun se vaihtui hubissa tekstistä kuvaksi, jokainen sivu
+ * näytti muuttuneelta. Tiiviste lasketaan ilman sitä; vanhalla tavalla laskettu tila (sanamerkki mukana, tekstinä tai kuvana)
+ * hyväksytään samaksi sisällöksi, joten päivä säilyy. Lisätty: lv-ops scripts/sitemap_logokorjaus.mjs.
+ */
+const SPLASH = /<div id="lv-splash"[^>]*>[\s\S]*?<\/div>/i;
+const ilmanSanamerkkia = (html) => html.replace(SPLASH, ' ');
+function vanhatMuodot(html) {
+  if (!SPLASH.test(html)) return [];
+  const nimi = (html.match(/<meta[^>]*property=["']og:site_name["'][^>]*content=["']([^"']+)/i)?.[1] || '').trim();
+  const loppu = /^lapland[\s._-]*(.+)$/i.exec(nimi)?.[1];
+  const sanamerkki = loppu ? `# LAPLAND ${loppu.toUpperCase()}` : `# ${nimi.toUpperCase()}`;
+  return [html, html.replace(SPLASH, `<div>${sanamerkki}</div>`)].map((x) => createHash('sha1').update(visibleText(x)).digest('hex').slice(0, 16));
+}
+
 function distFileFor(loc) {
   let path;
   try { path = decodeURIComponent(new URL(loc).pathname); } catch { return null; }
@@ -103,16 +118,18 @@ const bumpedList = [];
 
 for (const loc of locs) {
   const file = distFileFor(loc);
-  let h;
+  let h, vanhat = [];
   if (file) {
-    h = createHash('sha1').update(visibleText(readFileSync(file, 'utf8'))).digest('hex').slice(0, 16);
+    const html = readFileSync(file, 'utf8');
+    h = createHash('sha1').update(visibleText(ilmanSanamerkkia(html))).digest('hex').slice(0, 16);
+    vanhat = vanhatMuodot(html);
   } else {
     // Ei prerenderöityä tiedostoa (esim. SPA-reitti) — hash URL:sta, jotta päivä pysyy vakaana.
     h = 'nofile:' + createHash('sha1').update(loc).digest('hex').slice(0, 8);
     missing++;
   }
   const prev = state[loc];
-  if (prev && prev.h === h && /^\d{4}-\d{2}-\d{2}$/.test(prev.d || '')) {
+  if (prev && (prev.h === h || vanhat.includes(prev.h)) && /^\d{4}-\d{2}-\d{2}$/.test(prev.d || '')) {
     next[loc] = { h, d: prev.d };
     kept++;
   } else {

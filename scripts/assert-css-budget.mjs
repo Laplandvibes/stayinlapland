@@ -30,7 +30,8 @@ const DIR = 'dist/assets';
 const MIN_BYTES = 88_000;
 // Luokat jotka tulevat VAIN taman sivuston src/:sta -- ei shared/:sta.
 // Nama olivat kaikki poissa rikkinaisesta buildista.
-const REQUIRED = ['bg-night', 'bg-cream', 'font-logo'];
+// 23.12.2026 uusi ilme: vanhat luokat (bg-night, bg-cream, font-logo) vaihtuivat uusiin.
+const REQUIRED = ['bg-lumi', 'text-muste', 'bg-jaa'];
 
 const files = readdirSync(DIR).filter((f) => /^index-.*\.css$/.test(f));
 if (files.length !== 1) {

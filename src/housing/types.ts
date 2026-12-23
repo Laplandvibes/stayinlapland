@@ -62,7 +62,7 @@ export interface Section {
   table?: FactTable;
   cards?: Card[];
   note?: { label: string; body: string };
-  image?: { src: string; alt: string; caption: string; ratio?: '16/9' | '4/3' };
+  image?: { src: string; alt: string; caption?: string; ratio?: '16/9' | '4/3' };
   band?: boolean;
 }
 

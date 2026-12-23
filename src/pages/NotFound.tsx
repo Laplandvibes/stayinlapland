@@ -5,7 +5,7 @@ import { HOUSING_NAV, HOUSING_ROUTES } from '../housing/labels';
 
 // Thin wrapper around the shared LV-network 404 (see ../../../shared/NotFound.tsx
 // for the design contract). This site is the cream/Playfair editorial variant
-// (see index.css --color-cream, App.tsx `bg-cream`), so it overrides
+// (see index.css --color-cream, App.tsx `bg-lumi`), so it overrides
 // variant="light" rather than the network default deep-night. Supplies this
 // site's language, home path, and a handful of its own pillar pages — reusing
 // the localized nav copy already loaded by <CopyGate> in App.tsx — so an

@@ -250,7 +250,7 @@ export default function LomarengasAd({
     <section
       ref={rootRef}
       data-anim={animState}
-      className={`sl-loma-ad group/ad relative overflow-hidden rounded-3xl bg-white text-charcoal shadow-[0_24px_70px_-30px_rgba(23,46,110,0.4)] ring-1 ring-charcoal/5 ${className}`}
+      className={`sl-loma-ad group/ad relative overflow-hidden rounded-3xl bg-white text-muste shadow-[0_24px_70px_-30px_rgba(23,46,110,0.4)] ring-1 ring-muste/5 ${className}`}
       style={{ borderTop: `3px solid ${LOMA_SUN}` }}
       aria-label={headline}
     >
@@ -325,16 +325,16 @@ export default function LomarengasAd({
 
         <div className="grid lg:grid-cols-[1fr_auto] lg:items-end gap-6">
           <div>
-            <h2 className="sl-rise sl-rise-1 font-heading text-2xl sm:text-3xl text-charcoal leading-tight mb-3 max-w-2xl text-balance">
+            <h2 className="sl-rise sl-rise-1 font-heading text-2xl sm:text-3xl text-muste leading-tight mb-3 max-w-2xl text-balance">
               {headline}
             </h2>
-            <p className="sl-rise sl-rise-2 text-graphite text-sm sm:text-base leading-relaxed max-w-2xl text-pretty">
+            <p className="sl-rise sl-rise-2 text-muste text-sm sm:text-base leading-relaxed max-w-2xl text-pretty">
               {sub}
             </p>
 
             <ul className="sl-rise sl-rise-2 mt-5 flex flex-wrap gap-x-5 gap-y-2.5">
               {trust.map((tp) => (
-                <li key={tp.label} className="flex items-center gap-2 text-graphite text-sm">
+                <li key={tp.label} className="flex items-center gap-2 text-muste text-sm">
                   <tp.icon className="h-4 w-4 shrink-0" style={{ color: LOMA_NAVY }} aria-hidden="true" />
                   <span>{tp.label}</span>
                 </li>
@@ -355,7 +355,7 @@ export default function LomarengasAd({
               {cta}
               <ArrowRight className="h-4 w-4 transition-transform group-hover/cta:translate-x-0.5" aria-hidden="true" />
             </a>
-            <p className="mt-2.5 text-stone text-[11px] uppercase tracking-[0.12em] lg:text-right">{poweredBy}</p>
+            <p className="mt-2.5 text-sivu text-[11px] uppercase tracking-[0.12em] lg:text-right">{poweredBy}</p>
           </div>
         </div>
 

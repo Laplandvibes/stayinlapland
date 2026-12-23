@@ -1,8 +1,8 @@
 import { useParams, Link } from 'react-router-dom';
-import { ArrowRight } from 'lucide-react';
-import PageHero from '../components/PageHero';
+import PageBreadcrumb from '../components/PageBreadcrumb';
+import { Nuoli, OsionOtsikko, Ylaosa } from '../components/osat/osat';
+import { sido } from '../components/osat/apu';
 import Newsletter from '../components/Newsletter';
-import FinnishDivider from '../components/FinnishDivider';
 import SourcesDisclosure from '../components/SourcesDisclosure';
 import AffiliateCTA from '../components/AffiliateCTA';
 import SemboUkCodeStrip from '../components/SemboUkCodeStrip';
@@ -14,8 +14,8 @@ import {
   wilderness,
   stayCardImages,
 } from '../data/properties';
-import ImageBreak from '../components/ImageBreak';
-import { PhotoCreditFor } from '../components/PhotoCredit';
+import { uniqueCredits } from '../components/PhotoCredit';
+import { creditFor, PHOTO_LIST_TEXT } from '../data/photoCredits';
 import { SiteLink } from '../lib/movedToStays';
 import type { Property } from '../data/properties';
 import { useLang, useLocalePath, useLocalPageUrl } from '../i18n/useLang';
@@ -27,7 +27,11 @@ import DestinationAreas from '../components/DestinationAreas';
 import { getDestinationStaying } from '../data/destinationStaying';
 import { isCabinArea } from '../lib/lomarengas';
 import { destTitle, destDescription } from '../data/destMeta.mjs';
-import { Erotinrivi, erotinOsat } from '../shared/Erotin';
+import { erotinOsat } from '../shared/Erotin';
+
+/** Euromerkki luvun perään kielissä, joissa se kirjoitetaan niin (€480–950 → 480–950 €). */
+const EURO_LOPUSSA = new Set(['fi', 'sv', 'de', 'fr', 'es', 'it']);
+const hinta = (h: string, lang: string) => (EURO_LOPUSSA.has(lang) ? h.replace(/^€\s?([\d\s.,–-]+)$/, '$1\u00a0€') : h);
 
 type Bucket = 'long-stays' | 'hotels' | 'glass-igloos' | 'wilderness';
 
@@ -65,18 +69,16 @@ export default function DestinationPage() {
 
   if (!dest) {
     return (
-      <section className="py-32 px-5 max-w-3xl mx-auto text-center">
-        <p className="text-vibe-pink text-[11px] font-semibold tracking-[0.28em] uppercase mb-3">
-          {d.notFoundKicker}
-        </p>
-        <h1 className="font-heading text-4xl sm:text-5xl text-charcoal mb-5">{d.notFoundTitle}</h1>
-        <p className="text-graphite mb-8">{d.notFoundBody}</p>
-        <Link
-          to={localePath('/')}
-          className="inline-flex items-center gap-2 px-6 py-3 bg-charcoal hover:bg-vibe-pink text-snow rounded-full font-semibold transition-colors"
-        >
-          {d.backHome} <ArrowRight className="w-4 h-4" />
-        </Link>
+      <section className="ev-osio">
+        <div className="ev-sisus">
+          <div className="st-paneeli st-kehotus">
+            <div>
+              <h1 className="ev-h2">{d.notFoundTitle}</h1>
+              <p>{d.notFoundBody}</p>
+            </div>
+            <Link to={localePath('/')} className="ev-nappi">{d.backHome}<Nuoli /></Link>
+          </div>
+        </div>
       </section>
     );
   }
@@ -124,6 +126,12 @@ export default function DestinationPage() {
       };
     });
 
+  // Avoimen lisenssin kuvien tekijät yhtenä luettelona sivun lopussa (SAANNOT 15 ja 83).
+  const photoCredits = uniqueCredits(
+    [`/images/dest-${dest.slug}-hero.webp`, `/images/dest-${dest.slug}-band.webp`, ...matched.map((m) => (m.imageBase ? `/images/${m.imageBase}.webp` : undefined))],
+    creditFor,
+  );
+
   return (
     <>
       <title>{metaTitle}</title>
@@ -154,205 +162,108 @@ export default function DestinationPage() {
       />
 
       {/* One winter photograph per destination (hero, home card and band). Since 9.10.2026 these are real photographs
-          (Commons with a verified place, or placeless Pexels for Inari and Levi), not the 17.8.2026 AI renders. Base
-          name is derived from the slug so hero and Home card cannot drift. */}
-      <PageHero
-        eyebrow={d.pageHeroEyebrow}
-        title={destName}
-        subtitle={pitch}
-        imageSrc={`/images/dest-${dest.slug}-hero.webp`}
-        imageAlt={landscapeAlt}
-        scrim="strong"
-      >
-        {/* 18.10.2026 (Vesa: "nämä numerot hero-osiossa ovat todella geneerisen ja AI:n tekemän näköiset"):
-            neljä lasikorttia, numero ja 11 px selite eri riveillä, tilalle lauseen pätkät. Selitteet on kirjoitettu
-            numeron jatkoksi ("11 rinnettä", "140 m pudotusta"), joten ne istuvat numeron kanssa samalla perusviivalla.
-            Yksikkö siirtyy DM Sansiin: Bebas on pelkkiä versaaleja, ja "140 M" luettiin miljooniksi.
-            Faktat rivittyvät pareittain (4 tai 2+2): yksi yhteinen flex-rivi jätti 1440 px:ssä Rovaniemen
-            "140 m pudotusta" yksin toiselle riville, ja Inarin pitkät selitteet mahtuvat yhdelle riville vasta 1260 px:ssä. */}
-        {facts && (
-          <div role="list" className="flex flex-wrap justify-center items-baseline gap-x-9 gap-y-3 max-w-4xl mx-auto">
-            {[facts.stats.slice(0, 2), facts.stats.slice(2)].map((pair, i) => (
-              <div key={i} className="flex flex-wrap justify-center items-baseline gap-x-9 gap-y-3">
-                {pair.map((s) => {
-                  /* A figure with a thousands separator is written differently in
-                     every language, so `value` may be an L12 map — never render it
-                     as one shared string. */
-                  const value = typeof s.value === 'string' ? s.value : (s.value[lang] ?? s.value.en);
-                  const unit = /^(.*\S)[  ](km|m|%)$/.exec(value);
-                  return (
-                    <div
-                      role="listitem"
-                      key={value + (s.label.en ?? '')}
-                      className="sm:whitespace-nowrap text-snow/85 font-body text-[15px] sm:text-base lg:text-lg"
-                      style={{ textShadow: '0 2px 14px rgba(0,0,0,0.8)' }}
-                    >
-                      <span className="font-heading text-snow text-[34px] sm:text-[40px] lg:text-5xl leading-none tracking-wide">
-                        {unit ? unit[1] : value}
-                      </span>{' '}
-                      {unit ? `${unit[2]} ` : ''}{s.label[lang] ?? s.label.en}
-                    </div>
-                  );
-                })}
-              </div>
-            ))}
-          </div>
-        )}
-      </PageHero>
-
-      <section className="py-16 sm:py-20 px-5 sm:px-6">
-        <div className="max-w-4xl mx-auto">
-          {/* Tarkistusmerkintä sivun lopussa suljettuna rivinä (Vesa 23.9.2026), ei sisällön edellä. */}
-          <p className="text-graphite text-[17px] leading-relaxed">{longStayAngle}</p>
-        </div>
-      </section>
-
-      {areas && <DestinationAreas notes={areas} />}
-
-      <FinnishDivider />
-
-      <section className="py-16 sm:py-24 px-5 sm:px-6 bg-cream-2/60">
-        <div className="max-w-5xl mx-auto">
-          <div className="mb-10 max-w-2xl mx-auto text-center lg:mx-0 lg:text-left">
-            <p className="text-vibe-pink text-[11px] font-semibold tracking-[0.28em] uppercase mb-3">
-              {d.recommendedIn(destName)}
-            </p>
-            <h2 className="font-heading text-4xl sm:text-5xl text-charcoal leading-tight tracking-wide">
-              {d.whereToStay}
-            </h2>
-            {/* Names the imagery for what it is. The pictures show the stay type
-                and the local landscape, not the named property's own rooms —
-                saying so is what lets us use them at all. */}
-            <p className="text-stone text-[13px] leading-relaxed mt-4">{d.imageNote}</p>
-          </div>
-
-          <div className="space-y-6 sm:space-y-8">
-            {matched.map(({ p, bucket, imageBase }, i) => {
-              const label = d.bucketLabels[bucket] ?? bucket.replace('-', ' ');
-              return (
-                <article
-                  key={p.slug}
-                  className="group grid grid-cols-1 md:grid-cols-12 overflow-hidden bg-white border border-charcoal/8 rounded-2xl shadow-sm hover:shadow-lg hover:border-charcoal/15 transition-all duration-300"
-                >
-                  {/* Alternating image side gives the list a magazine rhythm
-                      instead of five identical rows. */}
-                  <div
-                    className={`relative md:col-span-5 aspect-[4/3] md:aspect-auto md:min-h-[300px] overflow-hidden bg-cream-2 ${
-                      i % 2 === 1 ? 'md:order-2' : ''
-                    }`}
-                  >
-                    {imageBase ? (
-                      <img
-                        src={`/images/${imageBase}.webp`}
-                        alt={`${label}, ${destName}`}
-                        className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-[1.04]"
-                        loading="lazy"
-                        decoding="async"
-                      />
-                    ) : (
-                      <div
-                        className="absolute inset-0"
-                        style={{
-                          background:
-                            'linear-gradient(135deg, #F2EFE8 0%, #E8D9B7 60%, #C9A464 100%)',
-                        }}
-                      />
-                    )}
-                    <span className="absolute top-4 left-4 inline-flex px-3 py-1.5 rounded-full bg-night/70 backdrop-blur-sm text-snow text-[10px] font-semibold tracking-[0.18em] uppercase">
-                      {label}
-                    </span>
-                    {imageBase && <PhotoCreditFor src={`/images/${imageBase}.webp`} />}
-                  </div>
-
-                  <div className="md:col-span-7 p-6 sm:p-8 flex flex-col">
-                    <Erotinrivi className="text-vibe-pink text-[11px] tracking-[0.18em] uppercase font-semibold mb-2" osat={erotinOsat(p.highlight)} />
-                    <h3 className="font-heading text-3xl sm:text-4xl text-charcoal leading-[1.05] tracking-wide mb-3">
-                      {p.name}
-                    </h3>
-                    <p className="text-graphite text-[15px] leading-relaxed">{p.description}</p>
-
-                    <div className="mt-6 pt-5 border-t border-charcoal/10 flex flex-wrap items-end justify-between gap-x-6 gap-y-4">
-                      <div>
-                        <p className="text-charcoal font-semibold text-xl leading-none">
-                          {p.priceRange}{' '}
-                          <span className="text-stone font-normal text-sm">{d.perNight}</span>
-                        </p>
-                        {p.minStayNights !== undefined && (
-                          <p className="text-stone text-[13px] mt-1.5">
-                            {d.minStayLabel} {t.propertyCard.nights(p.minStayNights)}
-                          </p>
-                        )}
-                      </div>
-                      <div className="flex flex-col items-start sm:items-end gap-2">
-                        <AffiliateCTA
-                          partner="hotels"
-                          sid={`dest_${dest.slug}_card`}
-                          // 🔴 Kohteen aluelista, ei hotellin nimeä: kumppanihaku ei tunnista nimiä, ja nimi putosi
-                          // Sembon etusivulle tai Trip.comin yleiseen hakuun (mitattu 23.9.2026 Workerilta
-                          // X-LV-QA-otsakkeella; Vesa: "ei mitään syvälinkitystä"). Alue avaa aina oikean listan.
-                          destination={dest.searchQuery ?? dest.name}
-                          className="inline-flex justify-center px-5 py-2.5 bg-charcoal hover:bg-vibe-pink text-snow rounded-full text-sm font-semibold transition-colors"
-                        >
-                          {d.checkRates}
-                        </AffiliateCTA>
-                        <SiteLink
-                          path={`/${bucket}`}
-                          className="text-vibe-pink text-[13px] font-semibold hover:underline"
-                        >
-                          {d.seeAll} {label}
-                        </SiteLink>
-                      </div>
-                    </div>
-                  </div>
-                </article>
-              );
-            })}
-          </div>
-          {/* English "check rates" buttons above open sembo.co.uk: Sembo UK's code for November bookings. */}
-          <SemboUkCodeStrip lang={lang} surface={`dest_${dest.slug}`} className="mt-10 max-w-xl mx-auto" />
-        </div>
-      </section>
-
-      {isCabinArea(dest.slug) && <CabinBand area={dest.slug} destName={destName} />}
-
-      {/* Wide landscape band. Rovaniemi and Inari have no CabinBand (the partner
-          feed carries no cabins there), so without this the lower half of those
-          two pages was text only. */}
-      <ImageBreak
-        src={`/images/dest-${dest.slug}-band.webp`}
-        alt={landscapeAlt}
-        ratio="band"
-        objectPosition={BAND_POSITION[dest.slug]}
-      />
-
-      {facts && <DestinationFacts facts={facts} />}
-
-      <FinnishDivider />
-
-      <section className="py-16 sm:py-20 px-5 sm:px-6">
-        <div className="max-w-3xl mx-auto text-center">
-          <h2 className="font-heading text-3xl sm:text-4xl md:text-5xl text-charcoal mb-5 leading-tight tracking-wide">
-            {d.liveAvailabilityIn(destName)}
-          </h2>
-          <p className="text-graphite mb-7 leading-relaxed max-lg:mx-auto max-lg:w-fit max-lg:text-left">
-            {d.networkLeadA}
-            {destName}
-            {d.networkLeadB}
-          </p>
-          <AffiliateCTA
-            partner="hotels"
-            sid={`dest_${dest.slug}_browse_all`}
-            destination={dest.searchQuery ?? dest.name}
-            className="inline-flex items-center gap-2 px-7 py-3.5 bg-[#DB2777] hover:bg-[#BE185D] text-white rounded-full font-semibold transition-all"
-          >
-            {d.browseInDest(destName)}
+          (Commons with a verified place, or placeless Pexels for Inari and Levi). */}
+      <div className="st-sivu">
+        <Ylaosa kuva={`/images/dest-${dest.slug}-hero.webp`} alt={landscapeAlt} murut={<PageBreadcrumb />} ylarivi={d.pageHeroEyebrow} otsikko={destName} johdanto={pitch}>
+          <AffiliateCTA partner="hotels" sid={`dest_${dest.slug}_hero`} destination={dest.searchQuery ?? dest.name} className="ev-nappi ev-nappi--teko">
+            {d.checkRates}
+            <Nuoli suunta="ulos" />
           </AffiliateCTA>
-        </div>
-      </section>
+          {facts && (
+            <dl className="st-luvut">
+              {facts.stats.map((s) => {
+                /* A figure with a thousands separator is written differently in every language, so `value` may be an
+                   L12 map — never render it as one shared string. */
+                const value = typeof s.value === 'string' ? s.value : (s.value[lang] ?? s.value.en);
+                return <div key={value + (s.label.en ?? '')}><dt>{s.label[lang] ?? s.label.en}</dt><dd>{sido(value)}</dd></div>;
+              })}
+            </dl>
+          )}
+        </Ylaosa>
 
-      <SourcesDisclosure summary={t.authorByline.reviewed} note={d.authorNoteFor(destName)} page="destination" />
+        <section className="ev-osio">
+          <div className="ev-sisus">
+            <div className="st-paneeli st-paneeli--jako st-paneeli--tarina">
+              <p className="st-tarina">{longStayAngle}</p>
+              <div className="st-osakuva">
+                <img src={`/images/dest-${dest.slug}-band.webp`} alt={landscapeAlt} style={BAND_POSITION[dest.slug] ? { objectPosition: BAND_POSITION[dest.slug] } : undefined} loading="lazy" decoding="async" />
+              </div>
+            </div>
+          </div>
+        </section>
 
-      <Newsletter />
+        {areas && <DestinationAreas notes={areas} />}
+
+        <section className="ev-osio">
+          <div className="ev-sisus">
+            <div className="st-otsake"><OsionOtsikko otsikko={d.whereToStay} /></div>
+            <div className="st-majoitukset">
+              {matched.map(({ p, bucket, imageBase }) => {
+                const label = d.bucketLabels[bucket] ?? bucket.replace('-', ' ');
+                return (
+                  <article key={p.slug} className="ev-kortti">
+                    <div className="ev-kortti-kuva">
+                      {imageBase && <img src={`/images/${imageBase}.webp`} alt={`${label}, ${destName}`} loading="lazy" decoding="async" />}
+                    </div>
+                    <div className="ev-kortti-teksti">
+                      <h3>{sido(p.name)}</h3>
+                      <p className="st-kausi">{erotinOsat(p.highlight).join(', ')}</p>
+                      <p>{p.description}</p>
+                      <div className="st-majoitus-ala">
+                        <p>
+                          <span><b>{hinta(p.priceRange, lang)}</b> {d.perNight}</span>
+                          {p.minStayNights !== undefined && <small>{d.minStayLabel} {t.propertyCard.nights(p.minStayNights)}</small>}
+                        </p>
+                        {/* 🔴 Kohteen aluelista, ei hotellin nimeä: kumppanihaku ei tunnista nimiä, ja nimi putosi Sembon
+                            etusivulle tai Trip.comin yleiseen hakuun (mitattu 23.9.2026). Alue avaa aina oikean listan. */}
+                        <AffiliateCTA partner="hotels" sid={`dest_${dest.slug}_card`} destination={dest.searchQuery ?? dest.name} className="ev-nappi">
+                          {d.checkRates}
+                          <Nuoli suunta="ulos" />
+                        </AffiliateCTA>
+                      </div>
+                      <SiteLink path={`/${bucket}`} className="ev-linkki">{d.seeAll} {label}<Nuoli /></SiteLink>
+                    </div>
+                  </article>
+                );
+              })}
+            </div>
+            {/* Names the imagery for what it is: the pictures show the stay type and the local landscape. */}
+            <p className="st-pieni mt-4">{d.imageNote}</p>
+            {/* English "check rates" buttons above open sembo.co.uk: Sembo UK's code for November bookings. */}
+            <SemboUkCodeStrip lang={lang} surface={`dest_${dest.slug}`} className="mt-5" />
+          </div>
+        </section>
+
+        {isCabinArea(dest.slug) && <CabinBand area={dest.slug} destName={destName} />}
+
+        {facts && <DestinationFacts facts={facts} />}
+
+        <section className="ev-osio">
+          <div className="ev-sisus">
+            <div className="st-paneeli st-kehotus">
+              <div>
+                <h2>{sido(d.liveAvailabilityIn(destName))}</h2>
+                <p>{d.networkLeadA}{destName}{d.networkLeadB}</p>
+              </div>
+              <AffiliateCTA partner="hotels" sid={`dest_${dest.slug}_browse_all`} destination={dest.searchQuery ?? dest.name} className="ev-nappi ev-nappi--teko">
+                {d.browseInDest(destName)}
+                <Nuoli suunta="ulos" />
+              </AffiliateCTA>
+            </div>
+          </div>
+        </section>
+
+        <SourcesDisclosure
+          summary={t.authorByline.reviewed}
+          note={d.authorNoteFor(destName)}
+          photoCredits={photoCredits}
+          photosHeading={PHOTO_LIST_TEXT[lang].heading}
+          photosLead={PHOTO_LIST_TEXT[lang].lead}
+          page="destination"
+        />
+
+        <Newsletter />
+      </div>
     </>
   );
 }

@@ -48,12 +48,12 @@ export default function AirportCarAd({ lang, className = '' }: { lang: Lang; cla
   const t = TEXT[lang];
   return (
     <aside
-      className={`relative overflow-hidden rounded-2xl bg-white shadow-sm ring-1 ring-black/5 ${className}`}
+      className={`relative overflow-hidden rounded-[22px] border border-[#B4C7DD] bg-white shadow-[var(--ev-varjo-iso)] ${className}`}
       aria-label={t.title}
     >
       <BrandBand band={DISCOVERCARS_BAND} brand="DiscoverCars" eyebrow={t.kicker} headline={t.title} adLabel={t.ad} />
-      <div className="p-7 sm:p-9">
-        <p className="max-w-2xl text-base leading-relaxed text-graphite">{t.lead}</p>
+      <div className="p-5 sm:p-8">
+        <p className="max-w-[80ch] text-[16.5px] leading-relaxed text-muste">{t.lead}</p>
         <div className="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-3">
           {AIRPORTS.map((a) => (
             <AffiliateCTA
@@ -64,16 +64,16 @@ export default function AirportCarAd({ lang, className = '' }: { lang: Lang; cla
               className="group flex min-h-11 items-center justify-between gap-3 rounded-xl bg-[#075985] px-4 py-3 text-left text-white transition-colors hover:bg-[#0A4F75]"
             >
               <span className="flex flex-col">
-                <span className="text-[15px] font-semibold leading-snug">
+                <span className="text-base font-semibold leading-snug">
                   {a.name} ({a.iata})
                 </span>
-                <span className="text-[13px] leading-snug text-white/85">{a[lang]}</span>
+                <span className="text-[14.5px] leading-snug text-white">{a[lang]}</span>
               </span>
               <ArrowUpRight className="h-4 w-4 shrink-0 text-[#FCD34D] transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
             </AffiliateCTA>
           ))}
         </div>
-        <p className="mt-5 text-[13px] leading-relaxed text-graphite">{t.note}</p>
+        <p className="st-pieni mt-4">{t.note}</p>
       </div>
     </aside>
   );

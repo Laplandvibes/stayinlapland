@@ -50,6 +50,8 @@ body { background: #F4F8FD; color: #0F172A; }
   .st-hero--iso .st-levy h1 small { margin-top: 14px; font-size: .42em; color: #DCE9F7; }
   .st-hero--iso .st-levy-johdanto { max-width: 46ch; font-size: 19px; color: #fff; }
 }
+/* Yläosa, jossa on rivikortti (vakuutukset): tekstille leveämpi palsta, jotta otsikko ja rivit mahtuvat ensimmäiseen ruutuun. */
+@media (min-width: 1024px) and (max-width: 1279.98px) { .st-hero-kortti:has(.st-rivikortti) { grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr); } }
 @media (min-width: 1440px) { .st-levy { padding-inline: 52px; } }
 @media (min-width: 1440px) { .st-hero--iso .st-levy { padding-inline: 0; } }
 
@@ -458,13 +460,6 @@ body { background: #F4F8FD; color: #0F172A; }
 
 /* Sovellusmainos kuten hubin etusivulla. */
 .ev-sovellus .lvap { margin: 0; }
-/* Merkin perässä oleva sana APP samoilla kirjaimilla kuin hubissa. Tiedostossa on vain kirjaimet A ja P (Bebas Neue, SIL Open Font License). */
-@font-face { font-family: "LV App"; font-weight: 400; font-display: swap; src: url(/fonts/lv-app-merkki.woff2) format("woff2"); unicode-range: U+41, U+50; }
-/* Mainoksen virallinen sanamerkki tulee yhteisestä osat.css:stä. Täällä vain sanan APP kirjaimet ja kelluvan mainoksen koot kuten hubin index.css:ssä. */
-:root .lvap-wm.notranslate::after { font-family: "LV App", "Arial Narrow", sans-serif; }
-:root .lvap-nudge .lvap-wm.notranslate { --lvap-merkki: 156px; }
-@media (max-width: 359px) { :root .lvap-nudge .lvap-wm.notranslate { --lvap-merkki: 132px; } }
-@media (min-width: 640px) { :root .lvap-nudge .lvap-wm.notranslate { --lvap-merkki: 196px; } }
 @container (max-width: 559.98px) { .ev-sovellus .lvap-lead { text-align: center; text-wrap: balance; } }
 
 /* ── Mainospaikat samassa leveydessä kuin sisältö ── */

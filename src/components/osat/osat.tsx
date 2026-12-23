@@ -103,7 +103,7 @@ export function Ylaosa({ iso, kuva, pieni, suuri, puhelin, kuvasarja, alt, sijai
 
 /** Kuvakortti, joka on kokonaan yksi linkki. Kuvasta on oltava myös 400 px:n kopio <kuva>-400.webp puhelimen riveille. `kausi` on lyhyt tieto nimen alla. Kuvien tekijät ovat sivun lopun luettelossa. */
 export function KuvaLinkki({ to, kuva, alt, sijainti, nimi, kausi, teksti, luvut, linkki, linkkiPitka }: {
-  to: string; kuva: string; alt: string; sijainti?: string; nimi: string; kausi?: string; teksti: string; /** Luvut omilla riveillään samassa kohdassa joka kortissa (SAANNOT 107 ja 108). */ luvut?: readonly { value: string; label: string }[]; linkki: string; /** Koko linkkiteksti niille leveyksille, joilla se mahtuu yhdelle riville. */ linkkiPitka?: string;
+  to: string; kuva: string; alt: string; sijainti?: string; nimi: string; kausi?: string; teksti?: string; /** Luvut omilla riveillään samassa kohdassa joka kortissa (SAANNOT 107 ja 108). */ luvut?: readonly { value: string; label: string }[]; linkki: string; /** Koko linkkiteksti niille leveyksille, joilla se mahtuu yhdelle riville. */ linkkiPitka?: string;
 }) {
   return (
     <Link to={to} className="ev-kortti">
@@ -113,7 +113,7 @@ export function KuvaLinkki({ to, kuva, alt, sijainti, nimi, kausi, teksti, luvut
       <div className="ev-kortti-teksti">
         <h3>{sido(nimi)}</h3>
         {kausi && <p className="st-kausi">{kausi}</p>}
-        <p>{sidoLuvut(teksti)}</p>
+        {teksti && <p>{sidoLuvut(teksti)}</p>}
         {luvut && <ul className="st-kortti-luvut">{luvut.map((l) => <li key={l.label}><b>{sidoLuvut(l.value)}</b> {l.label}</li>)}</ul>}
         <span className="ev-linkki">{linkkiPitka && <span className="st-linkki-pitka">{linkkiPitka}</span>}<span>{linkki}</span><Nuoli /></span>
       </div>

@@ -171,9 +171,6 @@ export const copyEN: SectionCopy = {
     tripKicker: 'Already know roughly what you want?',
     tripH2: 'The local short-cuts.',
     destKicker: 'Five Lapland bases',
-    destH2: 'Where in Lapland?',
-    destLead:
-      'Each destination has a different long-stay rationale. Click through for property recommendations and the case for picking that base over the others.',
     readGuide: 'Read the',
     faqKicker: 'Real questions, real answers',
     faqH2: 'Before you click anything.',
@@ -470,6 +467,7 @@ export const copyEN: SectionCopy = {
     readyLead:
       'Browse hand-picked properties by category, or jump straight to live availability on Sembo or Trip.com.',
     browseAll: 'Browse all Lapland accommodation',
+    landscapeAlt: 'Winter landscape',
   },
   whenToGo: {
     metaTitle: 'When to Visit Lapland, month-by-month guide',
@@ -570,36 +568,6 @@ export const copyEN: SectionCopy = {
       'February and Christmas–New Year fill first, so book them as soon as the property opens its calendar, and keep backup dates in mind. Shoulder weeks (November, late April) are usually available at shorter notice.',
     readGuide: 'Read the booking guide',
     seeLong: 'See long stays',
-  },
-  destinationPage: {
-    metaTitleSuffix: 'Where to Stay',
-    pageHeroEyebrow: 'Lapland destination',
-    notFoundKicker: 'Page not found',
-    notFoundTitle: 'Destination not on the list.',
-    notFoundBody: 'We currently cover Rovaniemi, Levi, Saariselkä, Inari and Ylläs.',
-    backHome: 'Back home',
-    authorNoteFor: (n) => `Long-stay angle for ${n}, written and fact-checked with on-the-ground partners.`,
-    recommendedIn: (n) => `Recommended in ${n}`,
-    whereToStay: 'Where to actually stay.',
-    minStayLabel: 'Min stay:',
-    perNight: '/ night',
-    checkRates: 'Check rates',
-    seeAll: 'See all',
-    liveAvailabilityIn: (n) => `Searching live availability in ${n}?`,
-    networkLeadA: 'The network ranks only 16 properties. Sembo and Trip.com list many more stays in ',
-    networkLeadB: ' this winter, with flexible dates and filters by amenity.',
-    browseInDest: (n) => `Browse ${n} on Sembo or Trip.com`,
-    imageNote:
-      'The pictures are illustrative: they show the type of stay and the surrounding landscape, not the property’s own rooms.',
-    landscapeAlt: (n) => `Winter landscape around ${n}, Finnish Lapland`,
-    // Paikaton aito talvikuva (Pexels): alt ei nimeä paikkaa (kuvavaihto 9.10.2026).
-    landscapeAltGeneric: 'Winter landscape',
-    bucketLabels: {
-      'long-stays': 'long stays',
-      'hotels': 'hotels',
-      'glass-igloos': 'glass igloos',
-      'wilderness': 'wilderness',
-    },
   },
   hotelsData: [
     {
@@ -719,42 +687,6 @@ export const copyEN: SectionCopy = {
       highlight: 'Aurora wake-up service · hotel comforts',
       description:
         'Aurora cabins with full-wall glass facing the surrounding fells. On-site aurora hunters wake guests when activity rises, useful since most aurora windows happen well after midnight. Hotel comforts in a wilderness location.',
-    },
-  ],
-  destinationsData: [
-    {
-      slug: 'rovaniemi',
-      pitch:
-        'The capital of Finnish Lapland, the only Lapland city with a real winter restaurant scene, a working airport hub and a year-round design culture.',
-      longStayAngle:
-        'The right base if your long stay involves work-from-Lapland weekdays and weekend trips north, fast wifi, Stockholm-direct flights, restaurants open in shoulder season.',
-    },
-    {
-      slug: 'levi',
-      pitch:
-        "Finland’s biggest ski resort by lift ticket sales, with 25,000 beds, ski-in/out apartments and a real village high street.",
-      longStayAngle:
-        'Long-stay sense: ski-in/out apartments rent by the week from December through April. The lift system runs daily and the village restaurants open every night, so you can do a proper season here.',
-    },
-    {
-      slug: 'saariselka',
-      pitch:
-        'Higher latitude than Rovaniemi, harder snow, darker sky. The Lapland village that takes winter most seriously.',
-      longStayAngle:
-        'Long-stay sense: rent a hilltop cabin and write a book. Few distractions. Excellent cross-country network, husky kennels nearby, no urban distractions.',
-    },
-    {
-      slug: 'inari',
-      pitch: 'Sami cultural capital, Lake Inari (Finland’s third-largest lake), our northernmost long-stay base.',
-      longStayAngle:
-        'Long-stay sense: the lake itself is the activity. Ice fishing every morning, cross-country across the frozen lake, Inari Sami Museum and SIIDA cultural centre on the doorstep.',
-    },
-    {
-      slug: 'yllas',
-      pitch:
-        'Quieter than Levi, longer ski season, around 300 km of maintained cross-country tracks through a national park.',
-      longStayAngle:
-        'Long-stay sense: the cross-country network is the draw. Cabin rentals here run by the week from late November to early May. The best long-stay choice for skiers who do not need lift-served downhill every day.',
     },
   ],
   allCategoriesSummary: [

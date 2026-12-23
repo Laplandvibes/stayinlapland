@@ -6,18 +6,12 @@
  * first). It covers ONLY the routes whose first-byte meta the generic readers can't
  * express from a single copyKey:
  *
- *   1. /destinations/<slug>  — title and description are composed by
- *      src/data/destMeta.mjs (destTitle, destDescription), the same functions
- *      DestinationPage.tsx calls in the browser, from the already-localized
- *      copy.{lang}.ts (destinationsData + destinationPage.metaTitleSuffix) and the
- *      proper-noun names in src/data/properties.ts.
- *
- *   2. /privacy, /terms, /cookie-policy — meta lives in an inline
+ *   1. /privacy, /terms, /cookie-policy — meta lives in an inline
  *      `const META: Record<Lang, {title, description}>` block inside each page .tsx,
  *      keyed by lang (en/fi/…); the generic per-lang/nested readers key by section
  *      name, not by a META map, so they miss it.
  *
- *   3. The home route and /booking-guide (SECTION_ROUTES: metaTitle/metaDescription
+ *   2. The home route and /booking-guide (SECTION_ROUTES: metaTitle/metaDescription
  *      of a copy.{lang}.ts section) and the housing pages (HOUSING_META_FILES:
  *      src/housing/*.ts). The page components render the same fields.
  *
@@ -38,7 +32,7 @@
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { resolve, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { destTitle, destDescription, descriptionWindowProblem } from '../src/data/destMeta.mjs';
+import { descriptionWindowProblem } from '../src/data/metaWindow.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, '..');
@@ -140,84 +134,6 @@ function readCopySource(loc) {
   return readFileSync(fp, 'utf-8');
 }
 
-/** destinationPage.metaTitleSuffix for a locale. */
-function getMetaTitleSuffix(src) {
-  return readString(src, 'metaTitleSuffix');
-}
-
-/**
- * destinationsData: [ { slug, pitch, longStayAngle, metaDescription? }, … ] for a locale →
- * Map(slug → { pitch, longStayAngle, metaDescription }).
- */
-function getDestinationsData(src) {
-  const out = new Map();
-  const idx = src.indexOf('destinationsData');
-  if (idx < 0) return out;
-  const arrOpen = src.indexOf('[', idx);
-  if (arrOpen < 0) return out;
-  // Walk the array's brackets to bound it, then pull each object literal.
-  let depth = 0, end = -1;
-  for (let i = arrOpen; i < src.length; i++) {
-    const c = src[i];
-    if (c === '[') depth++;
-    else if (c === ']') { depth--; if (depth === 0) { end = i; break; } }
-  }
-  if (end < 0) return out;
-  const arr = src.slice(arrOpen, end);
-  // Each entry begins at a `{`; reuse sliceBlock to capture balanced object bodies.
-  let cursor = 0;
-  while (true) {
-    const open = arr.indexOf('{', cursor);
-    if (open < 0) break;
-    const inner = sliceBlock(arr, open);
-    if (inner == null) break;
-    const slug = readString(inner, 'slug');
-    const locName = readString(inner, 'name');
-    const pitch = readString(inner, 'pitch');
-    const longStayAngle = readString(inner, 'longStayAngle');
-    const metaDescription = readString(inner, 'metaDescription');
-    if (slug) out.set(slug, { pitch, longStayAngle, metaDescription, name: locName });
-    // advance cursor past this object
-    cursor = open + inner.length + 1;
-  }
-  return out;
-}
-
-/** destinations array in src/data/properties.ts → [ { slug, name }, … ] (proper nouns). */
-function getDestinationList() {
-  const fp = resolve(ROOT, 'src', 'data', 'properties.ts');
-  const src = readFileSync(fp, 'utf-8');
-  const idx = src.indexOf('export const destinations');
-  const region = idx >= 0 ? src.slice(idx) : src;
-  // Bound to the array literal that follows the `=` — NOT the `[]` inside the
-  // type annotation (`: DestinationInfo[] =`), which would otherwise be picked
-  // up first and bracket-walk to an empty slice.
-  const eq = region.indexOf('=');
-  const arrOpen = region.indexOf('[', eq >= 0 ? eq : 0);
-  let depth = 0, end = -1;
-  for (let i = arrOpen; i < region.length; i++) {
-    const c = region[i];
-    if (c === '[') depth++;
-    else if (c === ']') { depth--; if (depth === 0) { end = i; break; } }
-  }
-  const arr = region.slice(arrOpen, end < 0 ? undefined : end);
-  const out = [];
-  let cursor = 0;
-  while (true) {
-    const open = arr.indexOf('{', cursor);
-    if (open < 0) break;
-    const inner = sliceBlock(arr, open);
-    if (inner == null) break;
-    const slug = readString(inner, 'slug');
-
-
-    const name = readString(inner, 'name');
-    if (slug && name) out.push({ slug, name });
-    cursor = open + inner.length + 1;
-  }
-  return out;
-}
-
 /**
  * Legal page inline META: const META: Record<Lang, {…}> = { en: {title, description}, … }.
  * Returns Map(lang → {title, description}).
@@ -262,8 +178,6 @@ function set(path, lang, title, description) {
   META[path][lang] = entry;
 }
 
-const destList = getDestinationList();
-
 // route path → top-level section key in copy.{lang}.ts (metaTitle/metaDescription).
 const SECTION_ROUTES = {
   '/': 'home',
@@ -289,27 +203,6 @@ for (const loc of LOCALES) {
   for (const [path, sectionKey] of Object.entries(SECTION_ROUTES)) {
     const sm = getSectionMeta(src, sectionKey);
     if (sm) set(path, loc.lang, sm.title, sm.description);
-  }
-
-  const suffix = getMetaTitleSuffix(src);
-  const destData = getDestinationsData(src);
-
-  // /destinations/<slug> — src/data/destMeta.mjs, the same composer DestinationPage.tsx
-  // calls: "<Name>: <suffix>", and the pitch plus whole longStayAngle sentences that fit
-  // the window (ja/zh joined without a space after 。！？, [LV-CJK-JOIN 2026-09-25]), or
-  // the entry's hand-written metaDescription.
-  for (const { slug, name } of destList) {
-    const dd = destData.get(slug);
-    const title = suffix ? destTitle((dd && dd.name) || name, suffix) : null;
-    const description = dd && dd.pitch
-      ? destDescription({
-          pitch: dd.pitch,
-          longStayAngle: dd.longStayAngle || '',
-          metaDescription: dd.metaDescription || undefined,
-          lang: loc.lang,
-        })
-      : null;
-    set(`/destinations/${slug}`, loc.lang, title, description);
   }
 }
 
@@ -407,7 +300,7 @@ for (const path of Object.keys(META)) {
 }
 console.log(`[gen-meta] wrote ${OUT.replace(ROOT + '\\', '').replace(ROOT + '/', '')} — ${routeCount} routes`);
 console.log(`[gen-meta] per-locale route coverage:`, localeCounts);
-// Surface any locale missing the destination suffix (would mean EN-fallback titles).
+// Surface any locale that covers fewer routes than English (would mean EN-fallback titles).
 const enRoutes = Object.keys(META).filter((p) => META[p].en).length;
 for (const loc of LOCALES) {
   const got = localeCounts[loc.lang] || 0;
@@ -436,7 +329,7 @@ if (outside.length) {
   console.error(
     `[gen-meta] Write the text in the source: titles up to ${MAX_TITLE} characters, descriptions 70–160 ` +
       'characters (or 100–200 width units, a CJK character = 2). Sources: src/locales/copy.<lang>.ts ' +
-      '(sections, destinationsData pitch/longStayAngle/metaDescription), src/housing/*.ts, the META ' +
+      '(sections), src/housing/*.ts, the META ' +
       'block of src/pages/{PrivacyPolicy,Terms,CookiePolicy}.tsx.\n',
   );
   process.exit(1);

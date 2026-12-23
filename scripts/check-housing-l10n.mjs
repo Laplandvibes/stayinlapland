@@ -21,7 +21,7 @@ const WG = await server.ssrLoadModule('/src/housing/whentogo.ts');
 const S = await server.ssrLoadModule('/src/housing/sources.ts');
 const CC = await server.ssrLoadModule('/src/components/housing/CabinCarousel.tsx');
 const SA = await server.ssrLoadModule('/src/components/SettlingInAds.tsx');
-const DM = await server.ssrLoadModule('/src/data/destMeta.mjs');
+const MW = await server.ssrLoadModule('/src/data/metaWindow.mjs');
 
 const EN = {
   rentals: I.HOUSING_PAGES.rentals.en,
@@ -95,7 +95,7 @@ function walk(lang, file, en, tr, path) {
       (/sourceLabels|SourceLabels/.test(path) ? warn : err)(lang, file, path, `kääntämättä: "${en.slice(0, 70)}"`);
     }
     if (key === 'metaTitle' && tr.length > 62) err(lang, file, path, `metaTitle ${tr.length} > 62 merkkiä`);
-    if (key === 'metaDescription') { const p = DM.descriptionWindowProblem(tr); if (p) err(lang, file, path, `metaDescription ${p}`); }
+    if (key === 'metaDescription') { const p = MW.descriptionWindowProblem(tr); if (p) err(lang, file, path, `metaDescription ${p}`); }
     return;
   }
   if (Array.isArray(en)) {

@@ -176,9 +176,6 @@ export const copyDE: SectionCopy = {
     tripKicker: 'Wissen Sie schon, was Sie ungefähr suchen?',
     tripH2: 'Die Abkürzungen der Einheimischen.',
     destKicker: 'Fünf Standorte in Lappland',
-    destH2: 'Wo in Lappland?',
-    destLead:
-      'Jeder Ort hat eine andere Langzeit-Logik. Klicken Sie sich durch zu den Empfehlungen und der Begründung, warum gerade diese Basis.',
     readGuide: 'Lesen Sie den',
     faqKicker: 'Echte Fragen, echte Antworten',
     faqH2: 'Bevor Sie irgendwo klicken.',
@@ -197,7 +194,7 @@ export const copyDE: SectionCopy = {
       },
       {
         q: 'Wo sollte ich übernachten, wenn der Langzeitaufenthalt ortsunabhängiges Arbeiten einschließt?',
-        a: 'Rovaniemi. Die einzige Lappland-Stadt mit zuverlässigem Glasfaser, täglichen Flügen nach Helsinki und Stockholm und einer echten Wintergastronomie, die auch in der Nebensaison öffnet. Arctic TreeHouse Resort und die Ounasvaara Chalets bieten beide Wochenpreise und richtige Schreibtische.',
+        a: 'Rovaniemi. Es ist mit gut 66.000 Einwohnern die größte Stadt in Finnisch-Lappland. Geschäfte und Restaurants haben das ganze Jahr geöffnet, und nach Helsinki gibt es täglich Flüge. Fragen Sie den Gastgeber vor der Buchung nach der Internetverbindung.',
       },
     ],
     fullGuideCta: 'Vollständigen Buchungsleitfaden lesen',
@@ -479,6 +476,7 @@ export const copyDE: SectionCopy = {
     readyLead:
       'Durchsuchen Sie handverlesene Objekte nach Kategorie oder springen Sie direkt zur Live-Verfügbarkeit bei Sembo.',
     browseAll: 'Alle Lappland-Unterkünfte ansehen',
+    landscapeAlt: 'Winterlandschaft',
   },
   whenToGo: {
     metaTitle: 'Reisezeit Lappland, Monat-für-Monat-Leitfaden',
@@ -579,36 +577,6 @@ export const copyDE: SectionCopy = {
       'Spitze Februar: 6 Monate vorab buchen. Ende Januar: 3 Monate. Übergangszeit (November, Ende April): 6–8 Wochen reichen. Weihnachten / Silvester: mindestens 9 Monate, mit Ersatzdaten, die Spitze ist im Frühjahr weg.',
     readGuide: 'Buchungsleitfaden lesen',
     seeLong: 'Langzeitaufenthalte ansehen',
-  },
-  destinationPage: {
-    metaTitleSuffix: 'Wo übernachten',
-    pageHeroEyebrow: 'Lappland-Reiseziel',
-    notFoundKicker: 'Seite nicht gefunden',
-    notFoundTitle: 'Reiseziel nicht in der Liste.',
-    notFoundBody: 'Wir behandeln derzeit Rovaniemi, Levi, Saariselkä, Inari und Ylläs.',
-    backHome: 'Zur Startseite',
-    authorNoteFor: (n) => `Langzeit-Perspektive auf ${n}, verfasst und faktengeprüft mit Partnern vor Ort.`,
-    recommendedIn: (n) => `Empfehlungen in ${n}`,
-    whereToStay: 'Wo tatsächlich übernachten.',
-    minStayLabel: 'Mindestaufenthalt:',
-    perNight: '/ Nacht',
-    checkRates: 'Preise prüfen',
-    seeAll: 'Alle anzeigen',
-    liveAvailabilityIn: (n) => `Live-Verfügbarkeit in ${n} suchen?`,
-    networkLeadA: 'Unser Netzwerk bewertet nur 16 Objekte. Sembo listet viele weitere Unterkünfte in ',
-    networkLeadB: ' in diesem Winter, mit flexiblen Daten und Filtern nach Ausstattung.',
-    browseInDest: (n) => `Unterkünfte in ${n} bei Sembo`,
-    imageNote:
-      'Die Bilder sind Illustrationen: Sie zeigen die Art der Unterkunft und die Landschaft der Region, nicht die Räume des jeweiligen Hauses.',
-    landscapeAlt: (n) => `Winterlandschaft in ${n}, Finnisch-Lappland`,
-    // Paikaton aito talvikuva (Pexels): alt ei nimeä paikkaa (kuvavaihto 9.10.2026).
-    landscapeAltGeneric: 'Winterlandschaft',
-    bucketLabels: {
-      'long-stays': 'Langzeitaufenthalte',
-      'hotels': 'Hotels',
-      'glass-igloos': 'Glasiglus',
-      'wilderness': 'Wildnis',
-    },
   },
   hotelsData: [
     {
@@ -728,45 +696,6 @@ export const copyDE: SectionCopy = {
       highlight: 'Aurora-Weckdienst · Hotelkomfort',
       description:
         'Aurora-Hütten mit raumhoher Verglasung zu den umliegenden Fjells. Vor Ort beschäftigte Nordlichtjäger wecken Gäste bei zunehmender Aktivität, nützlich, da die meisten Polarlicht-Fenster deutlich nach Mitternacht auftreten. Hotelkomfort in Wildnislage.',
-    },
-  ],
-  destinationsData: [
-    {
-      slug: 'rovaniemi',
-      pitch:
-        'Die Hauptstadt Finnisch-Lapplands, die einzige Lappland-Stadt mit echter Wintergastronomie, einem funktionierenden Flughafenknoten und ganzjähriger Designkultur.',
-      longStayAngle:
-        'Die richtige Basis, wenn Ihr Langzeitaufenthalt Werktags-Remote-Work und Wochenendtouren in den Norden einschließt, schnelles WLAN, Direktflüge nach Stockholm, Restaurants auch in der Nebensaison geöffnet.',
-      metaDescription:
-        'Die Hauptstadt Finnisch-Lapplands, die einzige Lappland-Stadt mit echter Wintergastronomie, funktionierendem Flughafenknoten und ganzjähriger Designkultur.',
-    },
-    {
-      slug: 'levi',
-      pitch:
-        'Finnlands größtes Skiresort, gemessen am Liftkartenverkauf, mit 25 000 Betten, Ski-in/out-Apartments und einer echten Dorf-Hauptstraße.',
-      longStayAngle:
-        'Langzeit-Logik: Ski-in/out-Apartments werden von Dezember bis April wöchentlich vermietet. Das Liftsystem läuft täglich, die Dorfrestaurants öffnen jeden Abend, eine echte Saison ist möglich.',
-    },
-    {
-      slug: 'saariselka',
-      pitch:
-        'Höhere Breite als Rovaniemi, härterer Schnee, dunklerer Himmel. Das Lappland-Dorf, das den Winter am ernsthaftesten nimmt.',
-      longStayAngle:
-        'Langzeit-Logik: Mieten Sie eine Hügelhütte und schreiben Sie ein Buch. Wenig Ablenkung. Hervorragendes Langlaufnetz, Husky-Zwinger in der Nähe, keine städtischen Ablenkungen.',
-    },
-    {
-      slug: 'inari',
-      pitch:
-        'Samische Kulturhauptstadt, Inarisee (drittgrößter See Finnlands), unsere nördlichste Langzeitbasis.',
-      longStayAngle:
-        'Langzeit-Logik: Der See selbst ist die Aktivität. Jeden Morgen Eisfischen, Langlauf über den gefrorenen See, Sami-Museum Inari und Kulturzentrum SIIDA direkt vor der Tür.',
-    },
-    {
-      slug: 'yllas',
-      pitch:
-        'Ruhiger als Levi, längere Skisaison, rund 300 km gepflegte Loipen durch einen Nationalpark.',
-      longStayAngle:
-        'Langzeit-Logik: Das Langlaufnetz ist der Magnet. Hüttenmieten laufen hier wöchentlich von Ende November bis Anfang Mai. Die beste Langzeitwahl für Skifahrer, die nicht jeden Tag liftbedientes Alpinfahren brauchen.',
     },
   ],
   allCategoriesSummary: [

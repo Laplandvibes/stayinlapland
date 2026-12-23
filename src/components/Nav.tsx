@@ -6,24 +6,23 @@ import '../shared/uusiIlme/ylapalkki.css';
 import AffiliateCTA from './AffiliateCTA';
 import { useLang, useLocalePath, type Lang } from '../i18n/useLang';
 import { getCopy } from '../locales/copy';
-import { destinations } from '../data/properties';
 import EcosystemMenu from '../shared/EcosystemMenu';
 import LanguageSwitcher from '../i18n/LanguageSwitcher';
-import { HOUSING_NAV, HOUSING_NAV_SHORT, HOUSING_ROUTES, routeHasLang } from '../housing/labels';
+import { HOUSING_NAV, HOUSING_NAV_SHORT, HOUSING_ROUTES, TOWN_SHORT, routeHasLang } from '../housing/labels';
 import { staysHome } from '../lib/movedToStays';
 
 /** Sama sivu loppukauttaviivasta riippumatta: sisääntulo on `/x/`, linkki voi olla `/x` (18.9.2026). */
 const samePath = (a: string, b: string) => a.replace(/\/+$/, '') === b.replace(/\/+$/, '');
 
-// Destination pages had no entry point in the nav at all — the only way in was
-// the grid halfway down the home page, so /destinations/* was effectively a
-// dead end (Vesa 2026-07-26: "miten sinne navigoidaan?"). Label lives here
-// rather than in the 12 copy files: one new string, one file.
-const DESTINATIONS_LABEL: Record<Lang, string> = {
-  en: 'Destinations', fi: 'Kohteet', sv: 'Destinationer', de: 'Reiseziele',
-  fr: 'Destinations', es: 'Destinos', it: 'Destinazioni', nl: 'Bestemmingen',
-  'pt-BR': 'Destinos', ja: 'エリア', ko: '지역', 'zh-CN': '目的地',
+// Paikkakunnat = vuokrasivut paikkakunnittain (/rentals/<paikka>). Ennen 23.12.2026 valikossa olivat lomailijan
+// kohdesivut (/destinations/), jotka ohjataan nyt näille sivuille (public/_redirects). Sana on sama kuin vuokrasivun
+// omassa otsikossa ("Ort für Ort", "Localidad por localidad"). Uusi paikkakunta tulee valikkoon TOWN_SHORTista.
+const TOWNS_LABEL: Record<Lang, string> = {
+  en: 'Towns', fi: 'Paikkakunnat', sv: 'Orter', de: 'Orte',
+  fr: 'Villes', es: 'Localidades', it: 'Città', nl: 'Plaatsen',
+  'pt-BR': 'Cidades', ja: 'エリア', ko: '지역', 'zh-CN': '城镇',
 };
+const TOWNS = Object.entries(TOWN_SHORT).map(([slug, name]) => ({ to: `${HOUSING_ROUTES.rentals}/${slug}`, name }));
 
 // 🔴 MITATTU 2026-08-17 (live, 1280 px, `header > div` slack CTA:n oikeaan reunaan):
 // fi/de/nl/es = +24 px eli TASAN container-paddingin verran — rivi on rajalla.
@@ -41,7 +40,7 @@ const DESTINATIONS_LABEL: Record<Lang, string> = {
 // alle 100 px:n rako ei kestä fonttien varafontteja.
 const WIDE_NAV_LOCALES: ReadonlySet<Lang> = new Set(['fr', 'it', 'nl', 'de']);
 
-/** Suljettava pudotusvalikko (Kohteet, Majoitus). Sama toteutus molemmille. */
+/** Suljettava pudotusvalikko (Majoitus, Paikkakunnat). Sama toteutus molemmille. */
 function useDismissable(open: boolean, close: () => void) {
   const ref = useRef<HTMLDivElement>(null);
   useEffect(() => {
@@ -64,9 +63,9 @@ function useDismissable(open: boolean, close: () => void) {
 
 export default function Nav() {
   const [open, setOpen] = useState(false);
-  const [destOpen, setDestOpen] = useState(false);
+  const [townsOpen, setTownsOpen] = useState(false);
   const [staysOpen, setStaysOpen] = useState(false);
-  const destRef = useDismissable(destOpen, () => setDestOpen(false));
+  const townsRef = useDismissable(townsOpen, () => setTownsOpen(false));
   const staysRef = useDismissable(staysOpen, () => setStaysOpen(false));
 
   const { pathname } = useLocation();
@@ -96,7 +95,10 @@ export default function Nav() {
   ];
   const staysActive = stayLinks.some(({ to }) => !!to && samePath(pathname, localePath(to)));
 
-  const nyt = (to: string) => samePath(pathname, localePath(to)) || pathname.startsWith(`${localePath(to)}/`);
+  const osuu = (to: string) => samePath(pathname, localePath(to)) || pathname.startsWith(`${localePath(to)}/`);
+  // Paikkakunnan sivulla korostuu Paikkakunnat eikä sen yläsivu Vuokra-asunnot: yksi korostus kerrallaan.
+  const townsActive = TOWNS.some(({ to }) => osuu(to));
+  const nyt = (to: string) => osuu(to) && !(townsActive && to === HOUSING_ROUTES.rentals);
   const linkki = (active: boolean) => `st-navlinkki text-sm${active ? ' lv-nav-nyt' : ''}`;
   // Klikkaus logoon etusivulla vie sivun alkuun (ScrollToTop kuuntelee vain osoitteen vaihtumista).
   const alkuun = () => { if (samePath(pathname, localePath('/'))) window.scrollTo({ top: 0, behavior: 'smooth' }); };
@@ -139,16 +141,17 @@ export default function Nav() {
             )}
           </div>
 
-          <div ref={destRef} className="relative">
-            <button type="button" onClick={() => setDestOpen((o) => !o)} aria-haspopup="true" aria-expanded={destOpen} className={linkki(pathname.includes('/destinations/'))}>
-              {DESTINATIONS_LABEL[lang]}
-              <ChevronDown size={13} className={`transition-transform${destOpen ? ' rotate-180' : ''}`} />
+          {/* Paikkakunnat-valikko: vuokrasivut paikkakunnittain */}
+          <div ref={townsRef} className="relative">
+            <button type="button" onClick={() => setTownsOpen((o) => !o)} aria-haspopup="true" aria-expanded={townsOpen} className={linkki(townsActive)}>
+              {TOWNS_LABEL[lang]}
+              <ChevronDown size={13} className={`transition-transform${townsOpen ? ' rotate-180' : ''}`} />
             </button>
-            {destOpen && (
+            {townsOpen && (
               <ul className="st-alavalikko">
-                {destinations.map((d) => (
-                  <li key={d.slug}>
-                    <Link to={localePath(`/destinations/${d.slug}`)} aria-current={nyt(`/destinations/${d.slug}`) ? 'page' : undefined} onClick={() => setDestOpen(false)}>{d.name}</Link>
+                {TOWNS.map(({ to, name }) => (
+                  <li key={to}>
+                    <Link to={localePath(to)} aria-current={nyt(to) ? 'page' : undefined} onClick={() => setTownsOpen(false)}>{name}</Link>
                   </li>
                 ))}
               </ul>
@@ -196,10 +199,10 @@ export default function Nav() {
               ? <a key={href} href={href} {...ulos} onClick={() => setOpen(false)}><span>{label}</span><ArrowUpRight size={16} className="shrink-0" /></a>
               : <Link key={to} to={localePath(to!)} aria-current={nyt(to!) ? 'page' : undefined} onClick={() => setOpen(false)}><span>{label}</span></Link>))}
           </div>
-          <p className="st-valikko-otsake">{DESTINATIONS_LABEL[lang]}</p>
+          <p className="st-valikko-otsake">{TOWNS_LABEL[lang]}</p>
           <div className="st-valikko-ruudut">
-            {destinations.map((d) => (
-              <Link key={d.slug} to={localePath(`/destinations/${d.slug}`)} aria-current={nyt(`/destinations/${d.slug}`) ? 'page' : undefined} onClick={() => setOpen(false)}><span>{d.name}</span></Link>
+            {TOWNS.map(({ to, name }) => (
+              <Link key={to} to={localePath(to)} aria-current={nyt(to) ? 'page' : undefined} onClick={() => setOpen(false)}><span>{name}</span></Link>
             ))}
           </div>
           <AffiliateCTA

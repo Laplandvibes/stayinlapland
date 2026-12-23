@@ -164,9 +164,6 @@ export const copySV: SectionCopy = {
     tripKicker: 'Vet du ungefär vad du vill ha?',
     tripH2: 'Lokalbornas genvägar.',
     destKicker: 'Fem baser i Lappland',
-    destH2: 'Var i Lappland?',
-    destLead:
-      'Varje destination har sin egen logik för en lång vistelse. Klicka dig vidare för rekommendationer och argumentet för att välja just den basen.',
     readGuide: 'Läs',
     faqKicker: 'Riktiga frågor, riktiga svar',
     faqH2: 'Innan du klickar på något.',
@@ -185,7 +182,7 @@ export const copySV: SectionCopy = {
       },
       {
         q: 'Var bör jag helst basera mig om min långa vistelse omfattar distansarbete?',
-        a: 'Rovaniemi. Det är den enda staden i Lappland med pålitlig fiber, dagliga flyg till Helsingfors och Stockholm och en riktig restaurangscen på vintern som håller öppet även under mellansäsongerna. Arctic TreeHouse Resort och Ounasvaara-stugorna erbjuder båda veckopriser och bra arbetsplatser.',
+        a: 'Rovaniemi. Det är den största staden i finska Lappland med drygt 66 000 invånare. Butiker och restauranger har öppet året runt, och det går flyg till Helsingfors varje dag. Fråga värden om internetuppkopplingen innan du bokar.',
       },
     ],
     fullGuideCta: 'Läs hela bokningsguiden',
@@ -466,6 +463,7 @@ export const copySV: SectionCopy = {
     readyLead:
       'Se noga utvalda boenden per kategori, eller hoppa direkt till live tillgänglighet på Sembo.',
     browseAll: 'Se alla boenden i Lappland',
+    landscapeAlt: 'Vinterlandskap',
   },
   whenToGo: {
     metaTitle: 'När du ska besöka Lappland, guide månad för månad',
@@ -566,36 +564,6 @@ export const copySV: SectionCopy = {
       'För peaken i februari: boka 6 månader i förväg. Slutet av januari: 3 månader. Mellansäsong (november, slutet av april): 6–8 veckor räcker. Jul / nyår: minst 9 månader, med reservdatum, topputbudet försvinner på våren.',
     readGuide: 'Läs bokningsguiden',
     seeLong: 'Se långtidsvistelser',
-  },
-  destinationPage: {
-    metaTitleSuffix: 'Var du bor',
-    pageHeroEyebrow: 'Lapplandsdestination',
-    notFoundKicker: 'Sidan hittades inte',
-    notFoundTitle: 'Destinationen finns inte med i listan.',
-    notFoundBody: 'Vi täcker just nu Rovaniemi, Levi, Saariselkä, Inari och Ylläs.',
-    backHome: 'Tillbaka till hem',
-    authorNoteFor: (n) => `Långtidsperspektivet för ${n}, skrivet och kontrollerat med lokala partner.`,
-    recommendedIn: (n) => `Rekommenderas i ${n}`,
-    whereToStay: 'Var du verkligen bor.',
-    minStayLabel: 'Min. vistelse:',
-    perNight: '/ natt',
-    checkRates: 'Se priser',
-    seeAll: 'Se alla',
-    liveAvailabilityIn: (n) => `Söka live tillgänglighet i ${n}?`,
-    networkLeadA: 'Vårt nätverk rangordnar bara 16 boenden. Sembo visar många fler boenden som är öppna i vinter i ',
-    networkLeadB: ', med flexibla datum och filter för bekvämligheter.',
-    browseInDest: (n) => `Se boenden i ${n} på Sembo`,
-    imageNote:
-      'Bilderna är illustrationer: de visar boendetypen och landskapet i området, inte husets egna rum.',
-    landscapeAlt: (n) => `Vinterlandskap i ${n}, finska Lappland`,
-    // Paikaton aito talvikuva (Pexels): alt ei nimeä paikkaa (kuvavaihto 9.10.2026).
-    landscapeAltGeneric: 'Vinterlandskap',
-    bucketLabels: {
-      'long-stays': 'långtidsvistelser',
-      'hotels': 'hotell',
-      'glass-igloos': 'glasigloor',
-      'wilderness': 'vildmark',
-    },
   },
   affiliateDisclosure:
     'Vissa länkar på den här sidan är affiliatelänkar. Bokar du via dem tjänar vi en provision, utan extra kostnad för dig. Boendena väljs på sina meriter, inte efter provision.',
@@ -745,42 +713,6 @@ export const copySV: SectionCopy = {
       highlight: 'Norrskensväckning · hotellkomfort',
       description:
         'Norrskensstugor med glasväggar riktade mot de omgivande fjällen. Norrskensjägare på plats väcker gäster när aktiviteten stiger, användbart eftersom de flesta norrskensfönster infaller långt efter midnatt. Hotellkomfort på ett vildmarksläge.',
-    },
-  ],
-  destinationsData: [
-    {
-      slug: 'rovaniemi',
-      pitch:
-        'Finska Lapplands huvudort, den enda staden i Lappland med en riktig restaurangscen på vintern, en fungerande flygplatshub och en designkultur året runt.',
-      longStayAngle:
-        'Rätt bas om din långa vistelse omfattar distansarbete på vardagar och helgturer norrut, snabbt wifi, direktflyg till Stockholm, restauranger öppna även under mellansäsongen.',
-    },
-    {
-      slug: 'levi',
-      pitch:
-        'Finlands största skidort mätt i liftkortsförsäljning, med 25 000 bäddar, ski-in/out-lägenheter och en riktig bygata.',
-      longStayAngle:
-        'Långtidslogiken: ski-in/out-lägenheter hyrs ut per vecka från december till april. Liftsystemet går dagligen, byns restauranger öppnar varje kväll, du kan göra en riktig säsong här.',
-    },
-    {
-      slug: 'saariselka',
-      pitch:
-        'Högre breddgrad än Rovaniemi, hårdare snö, mörkare himmel. Lapplandsbyn som tar vintern mest på allvar.',
-      longStayAngle:
-        'Långtidslogiken: hyr en stuga på en kulle och skriv en bok. Få distraktioner. Utmärkt längdskidnät, huskygårdar i närheten, ingen stadsdistraktion.',
-    },
-    {
-      slug: 'inari',
-      pitch: 'Samisk kulturhuvudstad, Enare träsk (Finlands tredje största sjö), vår nordligaste långtidsbas.',
-      longStayAngle:
-        'Långtidslogiken: sjön själv är aktiviteten. Pimpelfiske varje morgon, längdskidåkning över den frusna sjön, samiska museet i Inari och kulturcentret SIIDA utanför dörren.',
-    },
-    {
-      slug: 'yllas',
-      pitch:
-        'Lugnare än Levi, längre skidsäsong, omkring 300 km preparerade längdspår genom en nationalpark.',
-      longStayAngle:
-        'Långtidslogiken: längdskidnätet är dragplåstret. Stuguthyrning löper här per vecka från slutet av november till början av maj. Det bästa långtidsvalet för skidåkare som inte behöver alpint med liftar varje dag.',
     },
   ],
 };

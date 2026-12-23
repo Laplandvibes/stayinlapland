@@ -89,7 +89,7 @@ export default function BookingGuide() {
                   {kuva && (
                     <div className="st-osakehys">
                       <div className="st-osakuva">
-                        <img src={`/images/${kuva}.webp`} alt={i === 1 ? (lang === 'fi' ? 'Kittilän lentoasema' : 'Kittilä Airport') : t.destinationPage.landscapeAltGeneric} loading="lazy" decoding="async" />
+                        <img src={`/images/${kuva}.webp`} alt={i === 1 ? (lang === 'fi' ? 'Kittilän lentoasema' : 'Kittilä Airport') : t.bookingGuide.landscapeAlt} loading="lazy" decoding="async" />
                       </div>
                     </div>
                   )}

@@ -100,8 +100,6 @@ export type SectionCopy = {
     tripKicker: string;
     tripH2: string;
     destKicker: string;
-    destH2: string;
-    destLead: string;
     readGuide: string;
     faqKicker: string;
     faqH2: string;
@@ -223,6 +221,8 @@ export type SectionCopy = {
     readyTitle: string;
     readyLead: string;
     browseAll: string;
+    /** Maisemakuvan vaihtoehtoteksti, kun kuvalla ei ole varmistettua paikkaa. */
+    landscapeAlt: string;
   };
   whenToGo: {
     metaTitle: string;
@@ -244,42 +244,10 @@ export type SectionCopy = {
     readGuide: string;
     seeLong: string;
   };
-  destinationPage: {
-    metaTitleSuffix: string;
-    pageHeroEyebrow: string;
-    notFoundKicker: string;
-    notFoundTitle: string;
-    notFoundBody: string;
-    backHome: string;
-    authorNoteFor: (n: string) => string;
-    recommendedIn: (n: string) => string;
-    whereToStay: string;
-    minStayLabel: string;
-    perNight: string;
-    checkRates: string;
-    seeAll: string;
-    liveAvailabilityIn: (n: string) => string;
-    networkLeadA: string;
-    networkLeadB: string;
-    browseInDest: (n: string) => string;
-    bucketLabels: Record<string, string>;
-    /** Says out loud that the card images show a stay type, not the named property. */
-    imageNote: string;
-    /** Alt text for the hero + wide landscape band. */
-    landscapeAlt: (n: string) => string;
-    landscapeAltGeneric: string;
-  };
   hotelsData: { name: string; highlight: string; description: string; location: string }[];
   longStaysData: { name: string; highlight: string; description: string; location: string }[];
   glassIgloosData: { name: string; highlight: string; description: string; location: string }[];
   wildernessData: { name: string; highlight: string; description: string; location: string }[];
-  /**
-   * `metaDescription` (valinnainen): käsin kirjoitettu hakutuloskuvaus, kun pitch yksin on
-   * esirenderöinnin ikkunan ulkopuolella (70–160 merkkiä / CJK 100–200 leveysyksikköä) tai
-   * koottu kuvaus toistaisi itseään. Muuten kuvaus kootaan pitchistä ja longStayAnglen
-   * kokonaisista virkkeistä (src/data/destMeta.mjs).
-   */
-  destinationsData: { slug: string; name?: string; pitch: string; longStayAngle: string; metaDescription?: string }[];
   allCategoriesSummary: { slug: string; description: string }[];
 };
 

@@ -25,12 +25,6 @@ export default function PageBreadcrumb() {
     [`${HOUSING_ROUTES.rentals}/sodankyla`]: 'Sodankylä',
     [`${HOUSING_ROUTES.rentals}/kittila-levi`]: 'Kittilä – Levi',
     [`${HOUSING_ROUTES.rentals}/ivalo-inari`]: 'Ivalo – Inari',
-    // Dynamic /destinations/:slug → static place names (locale-invariant proper nouns).
-    '/destinations/rovaniemi': 'Rovaniemi',
-    '/destinations/levi': 'Levi',
-    '/destinations/saariselka': 'Saariselkä',
-    '/destinations/inari': 'Inari',
-    '/destinations/yllas': 'Ylläs',
   };
   return (
     <Breadcrumbs

@@ -162,9 +162,6 @@ export const copyNL: SectionCopy = {
     tripKicker: 'Weet u ongeveer wat u wilt?',
     tripH2: 'De snelroutes van de locals.',
     destKicker: 'Vijf bases in Lapland',
-    destH2: 'Waar in Lapland?',
-    destLead:
-      'Elke bestemming heeft zijn eigen logica voor een lang verblijf. Klik door voor aanbevelingen en het argument om juist die basis te kiezen.',
     readGuide: 'Lees de',
     faqKicker: 'Echte vragen, echte antwoorden',
     faqH2: 'Voordat u op iets klikt.',
@@ -183,7 +180,7 @@ export const copyNL: SectionCopy = {
       },
       {
         q: 'Waar kan ik me het best baseren als mijn lange verblijf werken op afstand omvat?',
-        a: 'Rovaniemi. Het is de enige stad in Lapland met betrouwbare glasvezel, dagelijkse vluchten naar Helsinki en Stockholm en een echte winterse restaurantscene die ook in de tussenseizoenen open blijft. Arctic TreeHouse Resort en de Ounasvaara-chalets bieden allebei weektarieven en goede werkplekken.',
+        a: 'Rovaniemi. Het is de grootste stad van Fins Lapland, met ruim 66.000 inwoners. Winkels en restaurants zijn het hele jaar open en er zijn dagelijks vluchten naar Helsinki. Vraag de verhuurder vóór het boeken naar de internetverbinding.',
       },
     ],
     fullGuideCta: 'Lees de volledige boekingsgids',
@@ -464,6 +461,7 @@ export const copyNL: SectionCopy = {
     readyLead:
       'Bekijk zorgvuldig gekozen accommodaties per categorie, of spring direct naar live beschikbaarheid op Trip.com.',
     browseAll: 'Bekijk alle Lapland-accommodaties',
+    landscapeAlt: 'Winterlandschap',
   },
   whenToGo: {
     metaTitle: 'Wanneer Lapland bezoeken, maand-voor-maand-gids',
@@ -564,36 +562,6 @@ export const copyNL: SectionCopy = {
       'Voor de piek in februari: boek 6 maanden vooruit. Eind januari: 3 maanden. Schouder (november, eind april): 6–8 weken volstaat. Kerst / Oud-en-Nieuw: minimaal 9 maanden, met reservedata, het piekaanbod verdwijnt in het voorjaar.',
     readGuide: 'Lees de boekingsgids',
     seeLong: 'Bekijk lange verblijven',
-  },
-  destinationPage: {
-    metaTitleSuffix: 'Waar te verblijven',
-    pageHeroEyebrow: 'Lapland-bestemming',
-    notFoundKicker: 'Pagina niet gevonden',
-    notFoundTitle: 'Bestemming niet in de lijst.',
-    notFoundBody: 'We behandelen momenteel Rovaniemi, Levi, Saariselkä, Inari en Ylläs.',
-    backHome: 'Terug naar home',
-    authorNoteFor: (n) => `De lange-verblijfsinvalshoek voor ${n}, geschreven en gecontroleerd met lokale partners.`,
-    recommendedIn: (n) => `Aanbevolen in ${n}`,
-    whereToStay: 'Waar u echt verblijft.',
-    minStayLabel: 'Min. verblijf:',
-    perNight: '/ nacht',
-    checkRates: 'Tarieven bekijken',
-    seeAll: 'Alles bekijken',
-    liveAvailabilityIn: (n) => `Live beschikbaarheid in ${n} zoeken?`,
-    networkLeadA: 'Ons netwerk rangschikt slechts 16 accommodaties. Trip.com toont al het overige dat deze winter opereert in ',
-    networkLeadB: ', flexibele data, filter op voorziening, het volledige aanbod.',
-    browseInDest: (n) => `Bekijk Trip.com, ${n}`,
-    imageNote:
-      'De beelden zijn illustratief: ze tonen het type verblijf en het landschap van de streek, niet de kamers van het huis zelf.',
-    landscapeAlt: (n) => `Winterlandschap bij ${n}, Fins Lapland`,
-    // Paikaton aito talvikuva (Pexels): alt ei nimeä paikkaa (kuvavaihto 9.10.2026).
-    landscapeAltGeneric: 'Winterlandschap',
-    bucketLabels: {
-      'long-stays': 'lange verblijven',
-      'hotels': 'hotels',
-      'glass-igloos': 'glasiglo’s',
-      'wilderness': 'wildernis',
-    },
   },
   affiliateDisclosure:
     'Sommige links op deze pagina zijn affiliate-links. Boekt u via deze links, dan verdienen wij een commissie, zonder extra kosten voor u. De accommodaties zijn gekozen op verdienste, niet op commissie.',
@@ -743,42 +711,6 @@ export const copyNL: SectionCopy = {
       highlight: 'Noorderlicht-wekservice · hotelcomfort',
       description:
         'Noorderlichthutten met glaswanden gericht op de omliggende fjälls. On-site noorderlicht-jagers wekken gasten als de activiteit stijgt, nuttig omdat de meeste noorderlichtvensters ruim na middernacht vallen. Hotelcomfort op een wildernislocatie.',
-    },
-  ],
-  destinationsData: [
-    {
-      slug: 'rovaniemi',
-      pitch:
-        'De hoofdstad van Fins Lapland, de enige Lapland-stad met een echte winterse restaurantscene, een werkende luchthavenhub en een designcultuur het hele jaar door.',
-      longStayAngle:
-        'De juiste basis als uw lange verblijf doordeweeks remote werken en weekendtrips naar het noorden omvat, snelle wifi, directe vluchten op Stockholm, restaurants ook in het tussenseizoen open.',
-    },
-    {
-      slug: 'levi',
-      pitch:
-        'Het grootste skigebied van Finland gemeten in liftkaartverkoop, met 25.000 bedden, ski-in/out-appartementen en een echte dorpsstraat.',
-      longStayAngle:
-        'Logica van het lange verblijf: ski-in/out-appartementen worden van december tot april per week verhuurd. Het liftsysteem draait dagelijks, de dorpsrestaurants openen elke avond, u kunt hier een echt seizoen doen.',
-    },
-    {
-      slug: 'saariselka',
-      pitch:
-        'Hogere breedtegraad dan Rovaniemi, hardere sneeuw, donkerdere hemel. Het Lapland-dorp dat de winter het meest serieus neemt.',
-      longStayAngle:
-        'Logica van het lange verblijf: huur een hut op een heuveltop en schrijf een boek. Weinig afleiding. Uitstekend langlaufnetwerk, husky-kennels in de buurt, geen stadse afleiding.',
-    },
-    {
-      slug: 'inari',
-      pitch: 'Samische culturele hoofdstad, Inarimeer (op twee na grootste meer van Finland), onze noordelijkste lange-verblijfbasis.',
-      longStayAngle:
-        'Logica van het lange verblijf: het meer zelf is de activiteit. Elke ochtend ijsvissen, langlaufen over het bevroren meer, het Samische museum van Inari en het cultuurcentrum SIIDA voor de deur.',
-    },
-    {
-      slug: 'yllas',
-      pitch:
-        'Rustiger dan Levi, langer skiseizoen, zo’n 300 km geprepareerde langlaufloipes door een nationaal park.',
-      longStayAngle:
-        'Logica van het lange verblijf: het langlaufnetwerk is de trekker. Hutverhuur loopt hier per week van eind november tot begin mei. De beste lange-verblijfskeuze voor skiërs die geen alpine met liften elke dag nodig hebben.',
     },
   ],
 };

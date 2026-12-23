@@ -182,9 +182,6 @@ export const copyPTBR: SectionCopy = {
     tripKicker: 'Já tem uma ideia do que quer?',
     tripH2: 'Os atalhos dos locais.',
     destKicker: 'Cinco bases na Lapônia',
-    destH2: 'Onde na Lapônia?',
-    destLead:
-      'Cada destino tem uma lógica diferente para estadia longa. Clique para ver as propriedades recomendadas e por que escolher justamente aquela base em vez das outras.',
     readGuide: 'Ler',
     faqKicker: 'Perguntas reais, respostas reais',
     faqH2: 'Antes de clicar em qualquer botão.',
@@ -203,7 +200,7 @@ export const copyPTBR: SectionCopy = {
       },
       {
         q: 'Onde se basear se a estadia longa envolve trabalho remoto?',
-        a: 'Rovaniemi. É a única cidade da Lapônia com fibra ótica confiável, voos diários para Helsinque e Estocolmo e uma cena gastronômica de inverno que segue aberta nas baixas temporadas. O Arctic TreeHouse Resort e as cabanas de Ounasvaara oferecem tarifa semanal e mesas de trabalho de verdade.',
+        a: 'Rovaniemi. É a maior cidade da Lapônia finlandesa, com pouco mais de 66 mil habitantes. Lojas e restaurantes funcionam o ano todo, e há voos diários para Helsinque. Antes de reservar, vale perguntar ao anfitrião sobre a conexão de internet.',
       },
     ],
     fullGuideCta: 'Ler o guia completo de reservas',
@@ -484,6 +481,7 @@ export const copyPTBR: SectionCopy = {
     readyLead:
       'Explore propriedades escolhidas a dedo por categoria ou vá direto à disponibilidade ao vivo na Trip.com.',
     browseAll: 'Ver todas as hospedagens da Lapônia',
+    landscapeAlt: 'Paisagem de inverno',
   },
   whenToGo: {
     metaTitle: 'Quando visitar a Lapônia, guia mês a mês',
@@ -584,36 +582,6 @@ export const copyPTBR: SectionCopy = {
       'Para o pico de fevereiro: reserve com 6 meses. Fim de janeiro: 3 meses. Média temporada (novembro, fim de abril): 6–8 semanas bastam. Natal / Réveillon: 9 meses no mínimo, e tenha datas alternativas porque a oferta de pico some na primavera.',
     readGuide: 'Ler o guia de reservas',
     seeLong: 'Ver estadias longas',
-  },
-  destinationPage: {
-    metaTitleSuffix: 'Onde ficar',
-    pageHeroEyebrow: 'Destino na Lapônia',
-    notFoundKicker: 'Página não encontrada',
-    notFoundTitle: 'Destino fora da lista.',
-    notFoundBody: 'No momento cobrimos Rovaniemi, Levi, Saariselkä, Inari e Ylläs.',
-    backHome: 'Voltar ao início',
-    authorNoteFor: (n) => `A leitura de estadia longa para ${n}, escrita e checada com parceiros no terreno.`,
-    recommendedIn: (n) => `Recomendado em ${n}`,
-    whereToStay: 'Onde ficar de verdade.',
-    minStayLabel: 'Estadia mín.:',
-    perNight: '/ noite',
-    checkRates: 'Ver tarifas',
-    seeAll: 'Ver tudo',
-    liveAvailabilityIn: (n) => `Buscar disponibilidade ao vivo em ${n}?`,
-    networkLeadA: 'Nossa rede ranqueia apenas 16 propriedades. A Trip.com lista todo o resto que opera em ',
-    networkLeadB: ' neste inverno, datas flexíveis, filtro por comodidade, a oferta completa.',
-    browseInDest: (n) => `Buscar na Trip.com, ${n}`,
-    imageNote:
-      'As imagens são ilustrativas: mostram o tipo de hospedagem e a paisagem da região, não os quartos do próprio estabelecimento.',
-    landscapeAlt: (n) => `Paisagem de inverno em ${n}, Lapônia finlandesa`,
-    // Paikaton aito talvikuva (Pexels): alt ei nimeä paikkaa (kuvavaihto 9.10.2026).
-    landscapeAltGeneric: 'Paisagem de inverno',
-    bucketLabels: {
-      'long-stays': 'estadias longas',
-      'hotels': 'hotéis',
-      'glass-igloos': 'iglus de vidro',
-      'wilderness': 'natureza',
-    },
   },
   hotelsData: [
     {
@@ -733,44 +701,6 @@ export const copyPTBR: SectionCopy = {
       highlight: 'Serviço de despertar-aurora · conforto de hotel',
       description:
         'Cabanas-aurora com vidro de parede inteira voltado para os fjells ao redor. Os caçadores de aurora da própria casa acordam os hóspedes quando a atividade sobe, útil, já que a maioria das janelas de aurora acontece bem depois da meia-noite. Conforto de hotel em local na natureza.',
-    },
-  ],
-  destinationsData: [
-    {
-      slug: 'rovaniemi',
-      pitch:
-        'A capital da Lapônia finlandesa, a única cidade da Lapônia com uma cena gastronômica de inverno de verdade, um hub aeroportuário funcionando e cultura de design o ano todo.',
-      longStayAngle:
-        'A base certa se a sua estadia longa envolve trabalho remoto durante a semana e escapadas ao norte no fim de semana, wifi rápido, voos diretos para Estocolmo, restaurantes abertos na média temporada.',
-      metaDescription:
-        'A capital da Lapônia finlandesa, a única cidade da Lapônia com cena gastronômica de inverno de verdade, aeroporto bem conectado e cultura de design o ano todo.',
-    },
-    {
-      slug: 'levi',
-      pitch:
-        'A maior estação de esqui da Finlândia em venda de passes de teleférico, com 25.000 leitos, apartamentos pé na pista e uma rua de vila de verdade.',
-      longStayAngle:
-        'Lógica da estadia longa: os apartamentos pé na pista são alugados por semana de dezembro a abril. Os teleféricos funcionam todos os dias, os restaurantes da vila abrem toda noite, dá para fazer uma temporada de verdade aqui.',
-    },
-    {
-      slug: 'saariselka',
-      pitch:
-        'Latitude mais alta que Rovaniemi, neve mais dura, céu mais escuro. A vila da Lapônia que leva o inverno mais a sério.',
-      longStayAngle:
-        'Lógica da estadia longa: alugue uma cabana no alto e escreva um livro. Poucas distrações. Excelente rede de cross-country, canis de huskies por perto, nenhuma distração urbana.',
-    },
-    {
-      slug: 'inari',
-      pitch: 'Capital cultural sami, lago Inari (o terceiro maior lago da Finlândia), nossa base de estadia longa mais ao norte.',
-      longStayAngle:
-        'Lógica da estadia longa: o próprio lago é a atividade. Pesca no gelo toda manhã, cross-country atravessando o lago congelado, o Museu Sami de Inari e o centro cultural SIIDA na porta.',
-    },
-    {
-      slug: 'yllas',
-      pitch:
-        'Mais tranquila que Levi, temporada de esqui mais longa, cerca de 300 km de trilhas de esqui nórdico mantidas atravessando um parque nacional.',
-      longStayAngle:
-        'Lógica da estadia longa: a rede de cross-country é o atrativo. Os aluguéis de cabana aqui são por semana de fim de novembro a início de maio. A melhor escolha de estadia longa para esquiadores que não precisam de descida com teleférico todo dia.',
     },
   ],
   allCategoriesSummary: [

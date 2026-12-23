@@ -1,3 +1,4 @@
+import { Suspense, use } from 'react';
 import ProductRail, { type RailLang } from '../shared/ads/ProductRail'
 import finlaysonRail from '../shared/ads/rails/finlayson'
 import finlaysonPicks from '../shared/ads/data/finlaysonPicks'
@@ -7,14 +8,15 @@ import Hero from '../components/Hero';
 import Saatavuus from '../components/Saatavuus';
 import Newsletter from '../components/Newsletter';
 import SourcesDisclosure from '../components/SourcesDisclosure';
-import { KuvaLinkki, Kysymykset, Nuoli, OsionOtsikko } from '../components/osat/osat';
+import { KuvaLinkki, Kysymykset, Nuoli, OsionOtsikko, Pari } from '../components/osat/osat';
 import { korttikuva, sido, taustat } from '../components/osat/apu';
 import TripTypeRecommender from '../components/TripTypeRecommender';
 import WorkInLaplandPromo from '../components/WorkInLaplandPromo';
 import CabinBand from '../components/CabinBand';
 import HomeAdSlots, { MainPartnerBanner } from '../shared/HomeAdSlots';
 import { AD_SLOTS } from '../data/adSlots';
-import { allCategoriesSummary, destinations } from '../data/properties';
+import { allCategoriesSummary } from '../data/properties';
+import { isL10nLang, l10nPage } from '../housing/l10n';
 import { pageUrl } from '../lib/meta';
 import { useLang, useLocalePath, useLocalPageUrl } from '../i18n/useLang';
 import { getCopy } from '../locales/copy';
@@ -30,8 +32,55 @@ const FAQ_LINKS: { route: string; navKey?: 'longStays' | 'glassIgloos'; literal?
   [{ route: '/long-stays', navKey: 'longStays' }],                                                  // 1 what counts as a long stay
   [{ route: '/long-stays', navKey: 'longStays' }, { route: '/glass-igloos', navKey: 'glassIgloos' }], // 2 long stays vs igloos
   [{ route: '/glass-igloos', navKey: 'glassIgloos' }],                                              // 3 Kakslauttanen worth it
-  [{ route: '/destinations/rovaniemi', literal: 'Rovaniemi' }, { route: '/long-stays', navKey: 'longStays' }], // 4 remote-work base
+  [{ route: '/rentals/rovaniemi', literal: 'Rovaniemi' }, { route: '/long-stays', navKey: 'longStays' }], // 4 remote-work base
 ];
+
+/**
+ * Paikkakunnat ovat samat kortit kuin vuokrasivulla (src/housing/l10n/<kieli>/rentals.ts), joten nimi, kuva ja linkki
+ * ovat yhdessä paikassa. Kieli ladataan omasta palastaan: osiot odottavat omalla Suspense-rajallaan, yläosa ei.
+ */
+function useTowns() {
+  const lang = useLang();
+  const page = isL10nLang(lang) ? use(l10nPage(lang, 'rentals')) : null;
+  return page?.sections.find((s) => s.cards?.every((k) => k.href?.startsWith('/')));
+}
+
+function Towns() {
+  const localePath = useLocalePath();
+  const towns = useTowns();
+  if (!towns?.cards) return null;
+  return (
+    <section className="ev-osio" style={taustat('lumi', 'jaa')}>
+      <div className="ev-sisus">
+        <OsionOtsikko otsikko={<Pari aihe={towns.kicker} lause={towns.h2} />} johdanto={towns.lead} />
+        <div className="st-ruudukko st-kohteet ev-rivit st-kortit st-rivit">
+          {towns.cards.map((k) => (
+            <div key={k.title}>
+              <KuvaLinkki to={localePath(k.href!)} kuva={k.image!.src} alt={k.image!.alt} nimi={k.title} linkki={k.linkLabel!} />
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
+
+/** Tarkistusmerkintä ja kuvien tekijät sivun lopussa yhtenä rivinä. Paikkakuntien kuvista osa vaatii tekijän nimen. */
+function Sources() {
+  const lang = useLang();
+  const t = getCopy(lang);
+  const towns = useTowns();
+  return (
+    <SourcesDisclosure
+      summary={t.authorByline.reviewed}
+      note={t.home.authorNote}
+      photoCredits={uniqueCredits([...(towns?.cards ?? []).map((k) => k.image?.src), ...TRIP_IMAGES.map((x) => x.imageSrc)], creditFor)}
+      photosHeading={PHOTO_LIST_TEXT[lang].heading}
+      photosLead={PHOTO_LIST_TEXT[lang].lead}
+      page="home"
+    />
+  );
+}
 
 export default function Home() {
   const lang = useLang();
@@ -51,11 +100,6 @@ export default function Home() {
       name: h.categoryNames[key as keyof typeof h.categoryNames],
       description: h.categoryDescriptions[key as keyof typeof h.categoryDescriptions],
     };
-  });
-
-  const dests = destinations.map((d) => {
-    const dl = t.destinationsData.find((x) => x.slug === d.slug);
-    return { ...d, pitch: dl?.pitch ?? d.pitch };
   });
 
   return (
@@ -102,12 +146,11 @@ export default function Home() {
 
       {/* JÄRJESTYS (Vesa 18.9.2026, tällä sivulla 1.10.2026, sama linja kuin
           asumisetusivulla HomeHousing.tsx): heron alla heti sisältö kuvakortteina
-          (aidot mökit, majoitustavat, kohteet). Pääkumppanin paikka vasta näiden
+          (aidot mökit, majoitustavat, paikkakunnat). Pääkumppanin paikka vasta näiden
           jälkeen, appimainos ja kumppanipaikat UKK:n jälkeen, tarkistusmerkintä
           sivun lopussa. Heron alla ei lukukaistaa ("16 kuratoitua majoitusta ·
           5 tukikohtaa · 4 tapaa · 8 kuukautta"): luvut ovat korteissa, joissa
-          lukija niitä käyttää (majoitusmäärä tapakortissa, kohteet omina
-          kortteinaan). Johdantokappaleet, joissa opas kertoi itsestään, eivät
+          lukija niitä käyttää (majoitusmäärä tapakortissa). Johdantokappaleet, joissa opas kertoi itsestään, eivät
           ole etusivulla. */}
       {/* Real, bookable cabins BEFORE the category grid. These are the only
           photographs on the site of actual, bookable properties; the
@@ -137,19 +180,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Destinations */}
-      <section className="ev-osio" style={taustat('lumi', 'jaa')}>
-        <div className="ev-sisus">
-          <OsionOtsikko otsikko={h.destH2} johdanto={h.destLead} />
-          <div className="st-ruudukko st-kohteet ev-rivit st-kortit st-rivit">
-            {dests.map((d) => (
-              <div key={d.slug}>
-                <KuvaLinkki to={localePath(`/destinations/${d.slug}`)} kuva={d.imageSrc} alt={`${d.name}, Finnish Lapland`} nimi={d.name} teksti={d.pitch} linkki={h.explore} />
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+      <Suspense fallback={null}><Towns /></Suspense>
 
       {/* Pääkumppanin paikka sisällön jälkeen, ei heron alla. */}
       <div className="st-mainokset st-mainokset--jaa"><MainPartnerBanner config={AD_SLOTS} locale={lang} surface="light" /></div>
@@ -200,15 +231,7 @@ export default function Home() {
         </div>
       </div>
 
-      {/* Tarkistusmerkintä ja kuvien tekijät sivun lopussa yhtenä rivinä. */}
-      <SourcesDisclosure
-        summary={t.authorByline.reviewed}
-        note={h.authorNote}
-        photoCredits={uniqueCredits([...dests, ...TRIP_IMAGES].map((x) => x.imageSrc), creditFor)}
-        photosHeading={PHOTO_LIST_TEXT[lang].heading}
-        photosLead={PHOTO_LIST_TEXT[lang].lead}
-        page="home"
-      />
+      <Suspense fallback={null}><Sources /></Suspense>
 
       <Newsletter />
     </>

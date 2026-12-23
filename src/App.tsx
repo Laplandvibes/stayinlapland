@@ -13,7 +13,6 @@ const HomeHousing = lazy(() => import('./pages/HomeHousing'))
 const LongStays = lazy(() => import('./pages/HousingPages').then((m) => ({ default: m.LongStays })))
 const BookingGuide = lazy(() => import('./pages/BookingGuide'))
 const WhenToGo = lazy(() => import('./pages/WhenToGo'))
-const DestinationPage = lazy(() => import('./pages/DestinationPage'))
 const PrivacyPolicy = lazy(() => import('./pages/PrivacyPolicy'))
 const Terms = lazy(() => import('./pages/Terms'))
 const CookiePolicy = lazy(() => import('./pages/CookiePolicy'))
@@ -155,7 +154,6 @@ export default function App() {
             <Route key={`${prefix}-wd`} path={`${prefix}/wilderness`} element={<MovedToStays path="/wilderness" />} />,
             <Route key={`${prefix}-wt`} path={`${prefix}/when-to-go`} element={<WhenToGo />} />,
             <Route key={`${prefix}-bg`} path={`${prefix}/booking-guide`} element={<BookingGuide />} />,
-            <Route key={`${prefix}-ds`} path={`${prefix}/destinations/:slug`} element={<DestinationPage />} />,
             <Route key={`${prefix}-pr`} path={`${prefix}/privacy`} element={<PrivacyPolicy />} />,
             <Route key={`${prefix}-tm`} path={`${prefix}/terms`} element={<Terms />} />,
             <Route key={`${prefix}-ck`} path={`${prefix}/cookie-policy`} element={<CookiePolicy />} />,

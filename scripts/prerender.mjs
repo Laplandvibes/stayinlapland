@@ -12,12 +12,9 @@
 // the static HTML is replaced by the client render on load (no hydrateRoot →
 // no hydration-mismatch). SAFE: if Chrome is missing or preview fails, aborts
 // WITHOUT touching the build output. `npm run build:nossg` is the escape hatch.
-//
-// Dynamic destination slugs are discovered from src/data/properties.ts at run
-// time so the route list never drifts from the app.
 
 import { spawn } from 'node:child_process'
-import { mkdir, writeFile, readFile } from 'node:fs/promises'
+import { mkdir, writeFile } from 'node:fs/promises'
 import { existsSync } from 'node:fs'
 import { dirname, resolve, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
@@ -45,21 +42,6 @@ const STATIC_ROUTES = [
   '/terms',
   '/cookie-policy',
 ]
-
-// ---- Discover dynamic destination slugs from source (never drift) ----------
-async function discoverDestinationSlugs() {
-  try {
-    const src = await readFile(join(ROOT, 'src', 'data', 'properties.ts'), 'utf8')
-    // Only the `destinations` array feeds /destinations/:slug. Slice from its
-    // declaration to the end so we don't pick up property/category slugs above.
-    const idx = src.indexOf('export const destinations')
-    const region = idx >= 0 ? src.slice(idx) : src
-    const slugs = [...region.matchAll(/slug:\s*'([a-z0-9-]+)'/g)].map((m) => m[1])
-    return [...new Set(slugs)]
-  } catch {
-    return []
-  }
-}
 
 // ---- System Chrome discovery (Windows-first, then common *nix paths) -------
 function findChrome() {
@@ -123,14 +105,9 @@ async function main() {
   }
   console.log(`[prerender] using browser: ${chromePath}`)
 
-  const destSlugs = await discoverDestinationSlugs()
-  const ROUTES = [
-    ...STATIC_ROUTES,
-    ...destSlugs.map((s) => `/destinations/${s}`),
-  ]
+  const ROUTES = STATIC_ROUTES
   console.log(
-    `[prerender] routes: ${STATIC_ROUTES.length} static + ${destSlugs.length} destinations = ` +
-      `${ROUTES.length} × ${LOCALE_PREFIXES.length} locales = ` +
+    `[prerender] routes: ${ROUTES.length} × ${LOCALE_PREFIXES.length} locales = ` +
       `${ROUTES.length * LOCALE_PREFIXES.length} pages`,
   )
 

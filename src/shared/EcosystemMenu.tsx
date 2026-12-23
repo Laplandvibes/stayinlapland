@@ -232,7 +232,7 @@ function phrased(text: string, L: string): ReactNode {
 }
 
 /** App tile copy, verbatim from laplandvibes/src/components/AppPromo.tsx COPY (title, stats[0..2], cta). Numbers come from ./appStats, never typed here. */
-const APP_I18N: Record<string, { title: string; stats: string[]; cta: string }> = {"en":{"title":"Everything Lapland. One app.","stats":["destinations","slopes","lifts"],"cta":"Get the free app"},"fi":{"title":"Everything Lapland. Yksi sovellus.","stats":["kohdetta","rinnettä","hissiä"],"cta":"Lataa ilmainen sovellus"},"sv":{"title":"Everything Lapland. En app.","stats":["resmål","backar","liftar"],"cta":"Hämta appen gratis"},"de":{"title":"Everything Lapland. Eine App.","stats":["Ziele","Pisten","Lifte"],"cta":"Kostenlose App holen"},"fr":{"title":"Everything Lapland. Une appli.","stats":["destinations","pistes","remontées"],"cta":"Obtenir l’appli gratuite"},"es":{"title":"Everything Lapland. Una app.","stats":["destinos","pistas","remontes"],"cta":"Consiga la app gratis"},"it":{"title":"Everything Lapland. Un’app.","stats":["destinazioni","piste","impianti"],"cta":"Scarica l’app gratis"},"nl":{"title":"Everything Lapland. Eén app.","stats":["bestemmingen","pistes","liften"],"cta":"Haal de gratis app"},"pt-BR":{"title":"Everything Lapland. Um app.","stats":["destinos","pistas","teleféricos"],"cta":"Baixar o app grátis"},"ja":{"title":"Everything Lapland. ひとつのアプリに。","stats":["目的地","ゲレンデ","リフト"],"cta":"無料アプリを入手"},"ko":{"title":"Everything Lapland. 하나의 앱에.","stats":["목적지","슬로프","리프트"],"cta":"무료 앱 받기"},"zh-CN":{"title":"Everything Lapland. 一个应用。","stats":["目的地","雪道","缆车"],"cta":"免费下载应用"}};
+const APP_I18N: Record<string, { title: string; stats: string[]; cta: string }> = {"en":{"title":"Everything Lapland. One app.","stats":["destinations","slopes","lifts"],"cta":"Get the free app"},"fi":{"title":"Kaikki Lapista. Yksi sovellus.","stats":["kohdetta","rinnettä","hissiä"],"cta":"Lataa ilmainen sovellus"},"sv":{"title":"Everything Lapland. En app.","stats":["resmål","backar","liftar"],"cta":"Hämta appen gratis"},"de":{"title":"Everything Lapland. Eine App.","stats":["Ziele","Pisten","Lifte"],"cta":"Kostenlose App holen"},"fr":{"title":"Everything Lapland. Une appli.","stats":["destinations","pistes","remontées"],"cta":"Obtenir l’appli gratuite"},"es":{"title":"Everything Lapland. Una app.","stats":["destinos","pistas","remontes"],"cta":"Consiga la app gratis"},"it":{"title":"Everything Lapland. Un’app.","stats":["destinazioni","piste","impianti"],"cta":"Scarica l’app gratis"},"nl":{"title":"Everything Lapland. Eén app.","stats":["bestemmingen","pistes","liften"],"cta":"Haal de gratis app"},"pt-BR":{"title":"Everything Lapland. Um app.","stats":["destinos","pistas","teleféricos"],"cta":"Baixar o app grátis"},"ja":{"title":"Everything Lapland. ひとつのアプリに。","stats":["目的地","ゲレンデ","リフト"],"cta":"無料アプリを入手"},"ko":{"title":"Everything Lapland. 하나의 앱에.","stats":["목적지","슬로프","리프트"],"cta":"무료 앱 받기"},"zh-CN":{"title":"Everything Lapland. 一个应用。","stats":["目的地","雪道","缆车"],"cta":"免费下载应用"}};
 const CHROME_I18N: Record<string, Record<string, string>> = {"label":{"de":"Netzwerk","ja":"ネットワーク","es":"Red","pt-BR":"Rede","zh-CN":"站点网络","ko":"네트워크","fr":"Réseau","it":"Rete","nl":"Netwerk","sv":"Nätverk"},"heading":{"de":"Das gesamte Lappland-Netzwerk","ja":"ラップランド・ネットワーク全体","es":"Toda la red de Laponia","pt-BR":"Toda a rede da Lapônia","zh-CN":"整个拉普兰站点网络","ko":"라플란드 네트워크 전체","fr":"Tout le réseau Laponie","it":"Tutta la rete Lapponia","nl":"Het hele Lapland-netwerk","sv":"Hela Lappland-nätverket"},"here":{"de":"Sie sind hier","ja":"現在のページ","es":"Está aquí","pt-BR":"Você está aqui","zh-CN":"当前位置","ko":"현재 위치","fr":"Vous êtes ici","it":"Si trova qui","nl":"U bent hier","sv":"Du är här"},"hint":{"de":"Hier finden Sie Unterkünfte, Touren und Flüge","ja":"宿泊、ツアー、航空券はこちら","es":"Aquí tiene alojamiento, excursiones y vuelos","pt-BR":"Encontre aqui hospedagem, passeios e voos","zh-CN":"住宿、游览和机票都在这里","ko":"숙소, 투어, 항공권은 여기서 찾아보세요","fr":"Hébergements, excursions et vols, c’est ici","it":"Qui trova alloggi, escursioni e voli","nl":"Hier vindt u accommodaties, tours en vluchten","sv":"Här hittar du boende, turer och flyg"},"jump":{"de":"Zu einer Seite wechseln","ja":"サイトへ移動","es":"Ir a un sitio","pt-BR":"Ir para um site","zh-CN":"前往站点","ko":"사이트로 이동","fr":"Aller sur un site","it":"Vai a un sito","nl":"Ga naar een site","sv":"Gå till en sajt"},"search":{"de":"Website suchen…","ja":"サイトを検索…","es":"Buscar sitio…","pt-BR":"Buscar site…","zh-CN":"搜索站点…","ko":"사이트 검색…","fr":"Rechercher un site…","it":"Cerca un sito…","nl":"Site zoeken…","sv":"Sök sajt…"},"noResults":{"de":"Keine Treffer.","ja":"該当なし","es":"Sin resultados.","pt-BR":"Sem resultados.","zh-CN":"无匹配结果","ko":"검색 결과 없음","fr":"Aucun résultat.","it":"Nessun risultato.","nl":"Geen resultaten.","sv":"Inga träffar."},"close":{"de":"Schließen","ja":"閉じる","es":"Cerrar","pt-BR":"Fechar","zh-CN":"关闭","ko":"닫기","fr":"Fermer","it":"Chiudi","nl":"Sluiten","sv":"Stäng"},"getApp":{"de":"App holen","ja":"アプリを入手","es":"Descargar la app","pt-BR":"Baixar o app","zh-CN":"获取应用","ko":"앱 받기","fr":"Obtenir l'app","it":"Scarica l'app","nl":"Download de app","sv":"Hämta appen"},"dismiss":{"de":"Hinweis schließen","ja":"ヒントを閉じる","es":"Cerrar el aviso","pt-BR":"Fechar a dica","zh-CN":"关闭提示","ko":"안내 닫기","fr":"Fermer l’astuce","it":"Chiudi il suggerimento","nl":"Tip sluiten","sv":"Stäng tipset"}};
 
 /**
@@ -320,6 +320,7 @@ const HINT_POLL_MS = 500;    // how often to look whether the cookie prompt has 
 const COOKIE_PROMPT = '[data-lv-cookie-prompt]'; // shared CookieBanner, still waiting for an answer
 // The bubble must never lie on these (Vesa 2026-12-23). If it would, only the ring is shown.
 const HINT_CLEAR_OF = 'main h1, main nav, h1';
+const HINT_CLEAR_PX = 16;    // free space the bubble leaves above a heading: the heading's own card starts above its text
 const HINT_LIFE_MS = 8000;   // the bubble closes itself after this
 const HINT_READ_MS = 1500;   // on screen at least this long = counted as seen
 const HINT_HOLD_MS = 2000;   // re-check interval while hovered, focused or tab hidden
@@ -525,6 +526,7 @@ export default function EcosystemMenu({ currentDomain = HUB, lang, variant = 'da
   // sivulle, mutta se on kyllä tässä todella epäselvä."
   const hubName = siteName(SITES.find((s) => s.domain === HUB) as Site);
 
+  const waitForCookies = useRef<() => void>(() => {});
   // Arm the hint once per browser, and only while the tab is on screen: a page
   // opened in a background tab would otherwise show and retire it unseen.
   useEffect(() => {
@@ -543,6 +545,9 @@ export default function EcosystemMenu({ currentDomain = HUB, lang, variant = 'da
       // the top of a later page: it must not pop up over what they are reading.
       if (window.scrollY <= HINT_TOP_PX) setBubble('in');
     }
+    // The cookie prompt opens only after the page has settled, on a slow connection after the hint. The bubble then steps
+    // aside uncounted and comes back when the reader has answered.
+    waitForCookies.current = () => { window.clearTimeout(id); setHint(false); setBubble('off'); afterCookies(); };
     function afterCookies() {
       id = document.querySelector(COOKIE_PROMPT) ? window.setTimeout(afterCookies, HINT_POLL_MS) : window.setTimeout(show, HINT_DELAY_MS);
     }
@@ -587,9 +592,14 @@ export default function EcosystemMenu({ currentDomain = HUB, lang, variant = 'da
     const covers = Array.from(document.querySelectorAll(HINT_CLEAR_OF)).some((n) => {
       if (n.closest('.lv-eco-wrap')) return false;
       const r = n.getBoundingClientRect();
-      return r.width > 0 && r.height > 0 && r.left < b.right + 4 && r.right > b.left - 4 && r.top < b.bottom + 4 && r.bottom > b.top - 4;
+      return r.width > 0 && r.height > 0 && r.left < b.right + 4 && r.right > b.left - 4 && r.top < b.bottom + HINT_CLEAR_PX && r.bottom > b.top - 4;
     });
     if (covers) setBubble('off');
+  }, [bubble]);
+  useEffect(() => {
+    if (bubble !== 'in') return;
+    const id = window.setInterval(() => { if (document.querySelector(COOKIE_PROMPT)) waitForCookies.current(); }, HINT_POLL_MS / 2);
+    return () => window.clearInterval(id);
   }, [bubble]);
   useEffect(() => {
     if (bubble !== 'in') return;

@@ -176,9 +176,6 @@ export const copyFI: SectionCopy = {
     tripKicker: 'Tiedätkö jo karkeasti mitä haluat?',
     tripH2: 'Paikalliset oikoreitit.',
     destKicker: 'Viisi tukikohtaa Lapissa',
-    destH2: 'Missä päin Lappia?',
-    destLead:
-      'Jokaisella kohteella on oma pitkän jakson logiikkansa. Klikkaa sisään saadaksesi kohdesuositukset ja perustelun, miksi valita juuri tämä tukikohta muiden sijaan.',
     readGuide: 'Lue',
     faqKicker: 'Oikeita kysymyksiä, oikeita vastauksia',
     faqH2: 'Ennen kuin klikkaat mitään.',
@@ -479,6 +476,7 @@ export const copyFI: SectionCopy = {
     readyLead:
       'Selaa käsin valittuja kohteita kategorioittain tai siirry suoraan reaaliaikaiseen saatavuuteen Sembossa.',
     browseAll: 'Selaa kaikkia Lapin majoituksia',
+    landscapeAlt: 'Talvimaisema',
   },
   whenToGo: {
     metaTitle: 'Milloin Lappiin, kuukausi kerrallaan -opas',
@@ -579,36 +577,6 @@ export const copyFI: SectionCopy = {
       'Helmikuu ja joulu–uusivuosi täyttyvät ensin, joten varaa ne heti kun kohteen kalenteri aukeaa, ja pidä varapäivät mielessä. Välikauden viikot (marraskuu, huhtikuun loppu) löytyvät yleensä lyhyemmälläkin varoitusajalla.',
     readGuide: 'Lue varausopas',
     seeLong: 'Katso pitkät jaksot',
-  },
-  destinationPage: {
-    metaTitleSuffix: 'Missä yöpyä',
-    pageHeroEyebrow: 'Lapin kohde',
-    notFoundKicker: 'Sivua ei löytynyt',
-    notFoundTitle: 'Kohde ei ole listalla.',
-    notFoundBody: 'Käsittelemme tällä hetkellä Rovaniemen, Levin, Saariselän, Inarin ja Yllässeudun.',
-    backHome: 'Takaisin etusivulle',
-    authorNoteFor: (n) => `Pitkän jakson näkökulma kohteeseen ${n}, kirjoitettu Suomessa ja faktatarkastettu paikallisten kumppaneiden kanssa.`,
-    recommendedIn: (n) => `Suositukset kohteessa ${n}`,
-    whereToStay: 'Missä todella yöpyä.',
-    minStayLabel: 'Min jakso:',
-    perNight: '/ yö',
-    checkRates: 'Tarkista hinnat',
-    seeAll: 'Katso kaikki',
-    liveAvailabilityIn: (n) => `Etsitkö reaaliaikaista saatavuutta kohteesta ${n}?`,
-    networkLeadA: 'Verkostomme luokittelee vain 16 kohdetta. Sembo listaa kaiken muun, mikä toimii kohteessa ',
-    networkLeadB: ' tänä talvena, joustavat päivät, suodatus varustelun mukaan, koko tarjonta.',
-    browseInDest: (n) => `Selaa Semboa, ${n}`,
-    imageNote:
-      'Kuvat ovat kuvituskuvia: ne esittävät majoitustyyppiä ja seudun maisemaa, eivät kohteen omia tiloja.',
-    landscapeAlt: (n) => `Talvimaisemaa kohteessa ${n}, Suomen Lappi`,
-    // Paikaton aito talvikuva (Pexels): alt ei nimeä paikkaa (kuvavaihto 9.10.2026).
-    landscapeAltGeneric: 'Talvimaisema',
-    bucketLabels: {
-      'long-stays': 'pitkät jaksot',
-      'hotels': 'hotellit',
-      'glass-igloos': 'lasi-iglut',
-      'wilderness': 'erämaa',
-    },
   },
   hotelsData: [
     {
@@ -728,43 +696,6 @@ export const copyFI: SectionCopy = {
       highlight: 'Revontulien herätyspalvelu · hotellin mukavuudet',
       description:
         'Revontulimökit täysseinäisellä lasilla ympäröiviä tuntureita kohti. Paikan päällä toimivat revontuli­metsästäjät herättävät vieraat, kun aktiivisuus nousee, hyödyllistä, koska useimmat revontuli-ikkunat aukeavat hyvin keskiyön jälkeen. Hotellin mukavuudet erämaaolosuhteissa.',
-    },
-  ],
-  destinationsData: [
-    {
-      slug: 'rovaniemi',
-      pitch:
-        'Suomen Lapin pääkaupunki, ainoa Lapin kaupunki, jossa on oikea talviravintolaskene, toimiva lentokenttähub ja ympärivuotinen design-kulttuuri.',
-      longStayAngle:
-        'Oikea tukikohta, jos pitkä jaksosi sisältää työtä-Lapista-arkiviikkoja ja viikonlopputrippejä pohjoiseen, nopea wifi, Tukholman suorat lennot, ravintolat auki välikaudella.',
-    },
-    {
-      slug: 'levi',
-      pitch:
-        'Suomen suurin hiihtokeskus hissilippujen myynnillä mitattuna, 25 000 vuodepaikkaa, ski-in/out-asuntoja ja oikea kylän raitti.',
-      longStayAngle:
-        'Pitkän jakson logiikka: ski-in/out-asunnot vuokrataan viikoittain joulu–huhtikuussa. Hissijärjestelmä toimii päivittäin, kyläravintolat auki joka ilta, voit tehdä oikean hiihtokauden.',
-    },
-    {
-      slug: 'saariselka',
-      pitch:
-        'Pohjoisempana kuin Rovaniemi, kovempi lumi, pimeämpi taivas. Lapin kylä, joka ottaa talven vakavimmin.',
-      longStayAngle:
-        'Pitkän jakson logiikka: vuokraa harjamökki ja kirjoita kirja. Vähän häiriötä. Erinomainen maastohiihtoverkko, huskytarhat lähellä, ei kaupunkiärsykkeitä.',
-    },
-    {
-      slug: 'inari',
-      pitch:
-        'Saamelaisten kulttuuripääkaupunki, Inarijärvi (Suomen kolmanneksi suurin järvi), pohjoisin pitkän jakson tukikohtamme.',
-      longStayAngle:
-        'Pitkän jakson logiikka: itse järvi on aktiviteetti. Pilkkimistä joka aamu, maastohiihto jäätyneen järven yli, Saamelaismuseo ja Siida-keskus kynnyksellä.',
-    },
-    {
-      slug: 'yllas',
-      pitch:
-        'Hiljaisempi kuin Levi, pidempi hiihtokausi, noin 300 km hoidettuja latuja kansallispuiston halki.',
-      longStayAngle:
-        'Pitkän jakson logiikka: maastohiihtoverkko on vetonaula. Mökkivuokraukset täällä menevät viikoittain marraskuun lopusta toukokuun alkuun. Paras pitkä jakso hiihtäjille, jotka eivät tarvitse hissiavusteista laskettelua joka päivä.',
     },
   ],
   allCategoriesSummary: [

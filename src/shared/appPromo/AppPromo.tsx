@@ -48,7 +48,9 @@
  * Poistettu tietoisesti: UUTTA-pilleri (harvennettu versaali, eikä appi ole enää uusi), 2×2-luvut 31/211/105/478 (appin
  * varastolukuja, joista rinteet ja hissit eivät kuulu kelkka- tai majoitussivulle; luku näkyy nyt vain siellä missä se
  * kertoo jotain: hiihtoaiheen rivillä), 7 kohdan yleislista ja vihreä "Ota koko pohjoinen taskuusi" -rivi.
- * "Everything Lapland." kulkee logon mukana englanniksi (brändiohje §1), otsikko on kokonaan sivun kielellä.
+ * "Everything Lapland." kulkee logon mukana englanniksi, suomeksi hyväksytty muoto "Kaikki Lapista." (brändiohje §1, Hero
+ * 23.12.2026). Muita käännöksiä iskulauseesta ei tehdä. Otsikko on kokonaan sivun kielellä. Logo on virallinen tiedosto
+ * public/lv-logo-tumma.svg (Shared\brandi\logo-tummalle.svg) ja fontti sivuston oma (--font-body).
  *
  * 🔴 TYYLIT OVAT TÄSSÄ TIEDOSTOSSA, EI TAILWINDISSA. Kortti renderöidään 28 sivustolla, joista neljä on Tailwind v3:lla
  * (pointer-fine-varianttia ei ole), ja jaettujen kansioiden arbitrary-luokat ovat jääneet emittoimatta ennenkin (26.7.2026).
@@ -150,20 +152,19 @@ function track(placement: string) {
  * selaimelle (gate:kommentit, hubi 6.10.2026). JS-kommentin minifioija poistaa.
  */
 const CSS = `
-.lvap{width:100%;margin:32px 0;font-family:'DM Sans',system-ui,sans-serif;color:#F9FAFB;container-type:inline-size}
+.lvap{width:100%;margin:32px 0;font-family:var(--font-body,'Schibsted Grotesk'),system-ui,sans-serif;color:#F9FAFB;container-type:inline-size}
 .lvap *{box-sizing:border-box}
 .lvap-card{position:relative;overflow:hidden;border-radius:24px;border:1px solid rgba(255,255,255,.16);background:linear-gradient(to bottom right,#3a0e2b,#241a3f,#123152);padding:20px}
 /* Ei sumeita väripalloja. Elementti jää DOMiin, jotta rakenne ei muutu. */
 .lvap-glow{display:none}
 .lvap-in{position:relative;display:grid;grid-template-columns:minmax(0,1fr);gap:20px}
 .lvap-title,.lvap-lead,.lvap-lab,.lvap-line,.lvap-feat{overflow-wrap:break-word}
-.lvap-lockup{margin:0;display:flex;flex-wrap:wrap;align-items:baseline;column-gap:10px;row-gap:2px}
-.lvap-wm{font-family:'Bebas Neue','Arial Narrow',sans-serif;font-size:22px;line-height:1;letter-spacing:.025em;color:#F9FAFB}
-.lvap-wm b{font-weight:400;color:#EC4899}
-.lvap-slogan{font-size:13px;color:rgba(249,250,251,.7)}
-.lvap-title{margin:12px 0 0;font-family:'Bebas Neue','Arial Narrow',sans-serif;font-weight:400;font-size:31px;line-height:.98;letter-spacing:.025em;color:#F9FAFB;text-wrap:balance;text-transform:none}
+.lvap-lockup{margin:0;display:flex;flex-wrap:wrap;align-items:center;column-gap:14px;row-gap:6px}
+.lvap-logo{display:block;width:auto;height:22px;margin:0;max-width:none}
+.lvap-slogan{font-size:15px;font-weight:600;line-height:1.3;color:rgba(249,250,251,.85)}
+.lvap-title{margin:18px 0 0;font-family:inherit;font-weight:750;font-size:clamp(20px,6.4cqi,26px);line-height:1.14;letter-spacing:-.02em;color:#F9FAFB;text-wrap:balance;text-transform:none}
 .lvap-cjk .lvap-title,.lvap-cjk .lvap-lab{word-break:keep-all;overflow-wrap:anywhere;letter-spacing:0;line-height:1.15;font-weight:700}
-.lvap-cjk .lvap-title{font-size:26px}
+.lvap-cjk .lvap-title{font-size:23px}
 .lvap-s{display:inline-block}
 .lvap-col{min-width:0}
 .lvap-lead{margin:12px 0 0;max-width:60ch;font-size:15px;line-height:1.6;color:rgba(249,250,251,.85);text-wrap:pretty}
@@ -178,7 +179,7 @@ const CSS = `
 .lvap-row:hover .lvap-chev{transform:translateX(2px)}
 .lvap .lvap-row:hover,.lvap .lvap-b a:hover{color:#F9FAFB}
 .lvap-txt{min-width:0;flex:1}
-.lvap-lab{display:block;font-family:'Bebas Neue','Arial Narrow',sans-serif;font-size:20px;line-height:1;letter-spacing:.025em;color:#F9FAFB}
+.lvap-lab{display:block;font-family:inherit;font-weight:700;font-size:17px;line-height:1.25;letter-spacing:-.005em;color:#F9FAFB}
 .lvap-line{display:block;margin-top:4px;font-size:13px;line-height:1.4;color:rgba(249,250,251,.75);text-wrap:pretty}
 .lvap-feat{display:block;padding:12px 0;font-size:14px;line-height:1.45;color:rgba(249,250,251,.85)}
 .lvap-chev{flex-shrink:0;width:16px;height:16px;margin-top:2px;color:#BAE6FD;transition:transform .2s cubic-bezier(.22,1,.36,1)}
@@ -189,7 +190,7 @@ const CSS = `
 .lvap-b .lvap-lab{margin-top:14px;display:flex;align-items:center;gap:4px}
 .lvap-side{display:none}
 .lvap-act{display:grid;gap:16px}
-.lvap-cta{display:inline-flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:52px;border-radius:9999px;background:#DB2777;padding:14px 28px;font-family:'DM Sans',system-ui,sans-serif;font-size:16px;font-weight:700;line-height:1.2;color:#fff;text-decoration:none;box-shadow:0 10px 30px -12px rgba(2,6,23,.6);transition:transform .15s ease,background-color .15s ease}
+.lvap-cta{display:inline-flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:52px;border-radius:9999px;background:#DB2777;padding:14px 28px;font-family:var(--font-body,'Schibsted Grotesk'),system-ui,sans-serif;font-size:16px;font-weight:700;line-height:1.2;color:#fff;text-decoration:none;box-shadow:0 10px 30px -12px rgba(2,6,23,.6);transition:transform .15s ease,background-color .15s ease}
 .lvap-cta:hover{background:#BE185D;color:#fff}
 .lvap-cta:active{transform:scale(.98)}
 .lvap-cta svg{width:20px;height:20px;flex-shrink:0}
@@ -214,15 +215,16 @@ const CSS = `
 }
 @container (max-width:319.98px){
  .lvap-card{padding:16px}
- .lvap-title{font-size:27px}
+ .lvap-title{font-size:20px}
  .lvap-a{gap:12px}
  .lvap-a .lvap-phone{width:clamp(120px,44cqi,140px)}
- .lvap-lab{font-size:17px}
+ .lvap-lab{font-size:16px}
 }
 @container (min-width:560px){
  .lvap-card{padding:28px}
- .lvap-title{font-size:38px}
- .lvap-cjk .lvap-title{font-size:32px}
+ .lvap-logo{height:26px}
+ .lvap-title{font-size:31px}
+ .lvap-cjk .lvap-title{font-size:29px}
  .lvap-in{gap:24px}
  .lvap-three .lvap-a{display:none}
  .lvap-three .lvap-b{display:grid;grid-template-columns:repeat(3,minmax(0,224px));justify-content:space-between;gap:20px}
@@ -234,8 +236,8 @@ const CSS = `
  .lvap-cta{width:auto;font-size:18px;white-space:nowrap}
 }
 @container (min-width:680px){
- .lvap-title{font-size:42px}
- .lvap-cjk .lvap-title{font-size:34px}
+ .lvap-title{font-size:34px}
+ .lvap-cjk .lvap-title{font-size:32px}
  .lvap-one .lvap-in{grid-template-columns:minmax(0,1fr) auto;align-items:center;column-gap:32px}
  .lvap-one .lvap-a .lvap-phone{display:none}
  .lvap-one .lvap-side{display:flex;flex-direction:column;align-items:center;gap:20px;grid-row:1/span 3;grid-column:2}
@@ -252,7 +254,8 @@ const CSS = `
 @media (pointer:fine){@container (min-width:560px){.lvap-qr{display:flex}}}
 @container (min-width:900px){
  .lvap-card{padding:36px}
- .lvap-title{font-size:40px}
+ .lvap-logo{height:28px}
+ .lvap-title{font-size:36px}
  .lvap-lead{font-size:16px}
  .lvap-three .lvap-in{grid-template-columns:minmax(0,1fr) auto;column-gap:40px;row-gap:0}
  .lvap-three .lvap-txt0{display:contents}
@@ -268,7 +271,7 @@ const CSS = `
  .lvap-qr img{width:140px;height:140px;padding:10px}
 }
 @container (min-width:1100px){
- .lvap-title{font-size:48px}
+ .lvap-title{font-size:40px}
  .lvap-lead{font-size:18px}
  .lvap-qr img{width:152px;height:152px}
  .lvap-qr span{font-size:15px}
@@ -278,11 +281,11 @@ const CSS = `
 @media (prefers-reduced-motion:reduce){.lvap-chev,.lvap-cta{transition:none}}
 `;
 
-function Lockup() {
+function Lockup({ lang }: { lang: string }) {
   return (
     <p className="lvap-lockup">
-      <span translate="no" className="lvap-wm notranslate"><b>#</b>LAPLAND<b>VIBES</b> APP</span>
-      <span lang="en" className="lvap-slogan">Everything Lapland.</span>
+      <img className="lvap-logo" src="/lv-logo-tumma.svg" alt="LaplandVibes" width={183} height={22} decoding="async" />
+      {lang === 'fi' ? <span className="lvap-slogan">Kaikki Lapista.</span> : <span lang="en" className="lvap-slogan">Everything Lapland.</span>}
     </p>
   );
 }
@@ -360,7 +363,7 @@ export function AppPromoHero({ focus, placement = 'hero' }: Props) {
         <div aria-hidden className="lvap-glow" />
         <div className="lvap-in">
           <div className="lvap-txt0" style={{ minWidth: 0 }}>
-            <Lockup />
+            <Lockup lang={lang} />
             <h2 className="lvap-title"><Lauseet text={title} /></h2>
             <div className="lvap-col">
               <p className="lvap-lead">{lead}</p>

@@ -181,9 +181,6 @@ export const copyFR: SectionCopy = {
     tripKicker: 'Vous savez déjà à peu près ce que vous voulez ?',
     tripH2: 'Les raccourcis des locaux.',
     destKicker: 'Cinq bases en Laponie',
-    destH2: 'Où en Laponie ?',
-    destLead:
-      'Chaque destination a sa propre logique pour un séjour prolongé. Cliquez pour voir les hébergements recommandés et l’argumentaire qui défend cette base par rapport aux autres.',
     readGuide: 'Lire le',
     faqKicker: 'Vraies questions, vraies réponses',
     faqH2: 'Avant de cliquer sur quoi que ce soit.',
@@ -202,7 +199,7 @@ export const copyFR: SectionCopy = {
       },
       {
         q: 'Où loger si mon séjour longue durée inclut du télétravail ?',
-        a: 'Rovaniemi. C’est la seule ville de Laponie avec une fibre fiable, des vols quotidiens vers Helsinki et Stockholm, et une vraie scène de restaurants d’hiver qui reste ouverte en demi-saison. Arctic TreeHouse Resort et les Ounasvaara Chalets proposent tous deux des tarifs hebdomadaires et de vrais bureaux.',
+        a: 'Rovaniemi. C’est la plus grande ville de la Laponie finlandaise, avec un peu plus de 66 000 habitants. Les commerces et les restaurants sont ouverts toute l’année, et il y a des vols quotidiens vers Helsinki. Avant de réserver, renseignez-vous auprès de l’hôte sur la connexion internet.',
       },
     ],
     fullGuideCta: 'Lire le guide de réservation complet',
@@ -480,6 +477,7 @@ export const copyFR: SectionCopy = {
     readyLead:
       'Parcourez nos adresses triées sur le volet par catégorie, ou passez directement aux disponibilités en direct sur Trip.com.',
     browseAll: 'Parcourir tous les hébergements de Laponie',
+    landscapeAlt: 'Paysage hivernal',
   },
   whenToGo: {
     metaTitle: 'Quand visiter la Laponie, guide mois par mois',
@@ -580,36 +578,6 @@ export const copyFR: SectionCopy = {
       'Pour le pic de février : réservez 6 mois à l’avance. Fin janvier : 3 mois. Charnière (novembre, fin avril) : 6 à 8 semaines suffisent. Noël / Nouvel An : 9 mois minimum, avec des dates de repli, les disponibilités de pointe disparaissent dès le printemps.',
     readGuide: 'Lire le guide de réservation',
     seeLong: 'Voir les séjours longue durée',
-  },
-  destinationPage: {
-    metaTitleSuffix: 'Où loger',
-    pageHeroEyebrow: 'Destination Laponie',
-    notFoundKicker: 'Page introuvable',
-    notFoundTitle: 'Destination absente de la liste.',
-    notFoundBody: 'Nous couvrons actuellement Rovaniemi, Levi, Saariselkä, Inari et Ylläs.',
-    backHome: 'Retour à l’accueil',
-    authorNoteFor: (n) => `L’angle longue durée pour ${n}, rédigé et vérifié avec nos partenaires sur place.`,
-    recommendedIn: (n) => `Nos recommandations à ${n}`,
-    whereToStay: 'Où loger pour de vrai.',
-    minStayLabel: 'Séjour min. :',
-    perNight: '/ nuit',
-    checkRates: 'Voir les tarifs',
-    seeAll: 'Voir tout',
-    liveAvailabilityIn: (n) => `Chercher les disponibilités en direct à ${n} ?`,
-    networkLeadA: 'Notre réseau ne classe que 16 adresses. Trip.com référence tout le reste de ce qui ouvre à ',
-    networkLeadB: ' cet hiver, dates flexibles, filtres par équipement, l’offre complète.',
-    browseInDest: (n) => `Parcourir Trip.com, ${n}`,
-    imageNote:
-      'Les images sont illustratives : elles montrent le type d’hébergement et le paysage de la région, pas les chambres de l’établissement.',
-    landscapeAlt: (n) => `Paysage hivernal à ${n}, Laponie finlandaise`,
-    // Paikaton aito talvikuva (Pexels): alt ei nimeä paikkaa (kuvavaihto 9.10.2026).
-    landscapeAltGeneric: 'Paysage hivernal',
-    bucketLabels: {
-      'long-stays': 'séjours longue durée',
-      'hotels': 'hôtels',
-      'glass-igloos': 'igloos de verre',
-      'wilderness': 'pleine nature',
-    },
   },
   hotelsData: [
     {
@@ -729,44 +697,6 @@ export const copyFR: SectionCopy = {
       highlight: 'Service de réveil aurore · confort hôtelier',
       description:
         'Cabanes aurore avec baie vitrée toute hauteur face aux fjälls environnants. Les chasseurs d’aurores sur place réveillent les hôtes quand l’activité monte, utile, puisque la plupart des fenêtres aurore se produisent bien après minuit. Le confort hôtelier en pleine nature.',
-    },
-  ],
-  destinationsData: [
-    {
-      slug: 'rovaniemi',
-      pitch:
-        'La capitale de la Laponie finlandaise, la seule ville de Laponie à avoir une vraie scène gastronomique hivernale, un hub aéroportuaire en activité et une culture du design toute l’année.',
-      longStayAngle:
-        'La bonne base si votre long séjour mêle télétravail en semaine et escapades vers le nord le week-end, wifi rapide, vols directs vers Stockholm, restaurants ouverts en saison charnière.',
-      metaDescription:
-        'Capitale de la Laponie finlandaise, seule ville de Laponie avec une vraie scène gastronomique hivernale, un aéroport bien desservi et une culture du design.',
-    },
-    {
-      slug: 'levi',
-      pitch:
-        'La plus grande station de ski de Finlande en ventes de forfaits, avec 25 000 lits, des appartements ski aux pieds et une vraie rue de village.',
-      longStayAngle:
-        'Logique longue durée : les appartements ski aux pieds se louent à la semaine de décembre à avril. Les remontées tournent tous les jours, les restaurants du village ouvrent chaque soir, on peut y faire une vraie saison.',
-    },
-    {
-      slug: 'saariselka',
-      pitch:
-        'Latitude plus haute que Rovaniemi, neige plus dure, ciel plus sombre. Le village de Laponie qui prend l’hiver le plus au sérieux.',
-      longStayAngle:
-        'Logique longue durée : louez un chalet en haut de colline et écrivez un livre. Peu de distractions. Excellent réseau de ski de fond, chenils de huskies à proximité, aucune distraction urbaine.',
-    },
-    {
-      slug: 'inari',
-      pitch: 'Capitale culturelle same, lac Inari (troisième lac de Finlande), notre base longue durée la plus septentrionale.',
-      longStayAngle:
-        'Logique longue durée : le lac lui-même est l’activité. Pêche blanche chaque matin, ski de fond en travers du lac gelé, musée same d’Inari et centre culturel Siida au pas de la porte.',
-    },
-    {
-      slug: 'yllas',
-      pitch:
-        'Plus calme que Levi, saison de ski plus longue, environ 300 km de pistes de fond entretenues à travers un parc national.',
-      longStayAngle:
-        'Logique longue durée : le réseau de ski de fond est l’attrait. Les locations de chalets s’y font à la semaine de fin novembre à début mai. Le meilleur choix longue durée pour les skieurs qui n’ont pas besoin de descente sur remontées tous les jours.',
     },
   ],
   allCategoriesSummary: [

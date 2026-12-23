@@ -148,9 +148,6 @@ export const copyIT: SectionCopy = {
     tripKicker: 'Ha già un’idea di cosa vuole?',
     tripH2: 'Le scorciatoie dei locali.',
     destKicker: 'Cinque basi in Lapponia',
-    destH2: 'Dove in Lapponia?',
-    destLead:
-      'Ogni destinazione ha una logica diversa per il soggiorno lungo. Clicchi per i consigli sulle strutture e per la ragione di scegliere quella base sulle altre.',
     readGuide: 'Legga la',
     faqKicker: 'Domande vere, risposte vere',
     faqH2: 'Prima di cliccare qualsiasi cosa.',
@@ -169,7 +166,7 @@ export const copyIT: SectionCopy = {
       },
       {
         q: 'Dove dovrei stabilirmi se il mio soggiorno lungo prevede lo smart working?',
-        a: 'Rovaniemi. È l’unica città della Lapponia con fibra affidabile, voli giornalieri per Helsinki e Stoccolma, e una vera scena gastronomica invernale che resta aperta anche in bassa stagione. Arctic TreeHouse Resort e Ounasvaara Chalets offrono entrambi tariffe settimanali e veri scrittoi.',
+        a: 'Rovaniemi. È la città più grande della Lapponia finlandese, con oltre 66.000 abitanti. Negozi e ristoranti sono aperti tutto l’anno e ogni giorno ci sono voli per Helsinki. Prima di prenotare conviene chiedere all’host com’è la connessione internet.',
       },
     ],
     fullGuideCta: 'Legga la guida completa alle prenotazioni',
@@ -459,6 +456,7 @@ export const copyIT: SectionCopy = {
     readyLead:
       'Sfogli strutture selezionate per categoria, oppure salti dritto alla disponibilità in tempo reale su Trip.com.',
     browseAll: 'Esplori tutti gli alloggi in Lapponia',
+    landscapeAlt: 'Paesaggio invernale',
   },
   whenToGo: {
     ...copyEN.whenToGo,
@@ -561,36 +559,6 @@ export const copyIT: SectionCopy = {
         avoidIf: ['Viaggi incentrati sull’aurora'],
       },
     ],
-  },
-  destinationPage: {
-    metaTitleSuffix: 'Dove alloggiare',
-    pageHeroEyebrow: 'Destinazione in Lapponia',
-    notFoundKicker: 'Pagina non trovata',
-    notFoundTitle: 'Destinazione non in elenco.',
-    notFoundBody: 'Al momento copriamo Rovaniemi, Levi, Saariselkä, Inari e Ylläs.',
-    backHome: 'Torni alla home',
-    authorNoteFor: (n) => `La prospettiva del soggiorno lungo per ${n}, scritta e verificata con i partner sul territorio.`,
-    recommendedIn: (n) => `Consigliati a ${n}`,
-    whereToStay: 'Dove alloggiare davvero.',
-    minStayLabel: 'Soggiorno min.:',
-    perNight: '/ notte',
-    checkRates: 'Verifichi le tariffe',
-    seeAll: 'Vedi tutto',
-    liveAvailabilityIn: (n) => `In cerca di disponibilità in tempo reale a ${n}?`,
-    networkLeadA: 'La nostra rete classifica solo 16 strutture. Trip.com elenca tutto il resto che opera a ',
-    networkLeadB: ' quest’inverno, date flessibili, filtri per servizio, l’offerta completa.',
-    browseInDest: (n) => `Sfogli Trip.com, ${n}`,
-    imageNote:
-      'Le immagini sono illustrative: mostrano il tipo di alloggio e il paesaggio della zona, non le stanze della struttura.',
-    landscapeAlt: (n) => `Paesaggio invernale a ${n}, Lapponia finlandese`,
-    // Paikaton aito talvikuva (Pexels): alt ei nimeä paikkaa (kuvavaihto 9.10.2026).
-    landscapeAltGeneric: 'Paesaggio invernale',
-    bucketLabels: {
-      'long-stays': 'soggiorni lunghi',
-      'hotels': 'hotel',
-      'glass-igloos': 'igloo di vetro',
-      'wilderness': 'natura selvaggia',
-    },
   },
   nav: {
     longStays: 'Soggiorni lunghi',
@@ -744,44 +712,6 @@ export const copyIT: SectionCopy = {
       highlight: 'Servizio sveglia aurora · comfort da hotel',
       description:
         'Baite aurora con vetrata a tutta parete rivolta ai fjell circostanti. I cacciatori di aurora della struttura svegliano gli ospiti quando l’attività cresce, utile, dato che la maggior parte delle finestre di aurora arriva ben dopo la mezzanotte. Comfort da hotel in una location nella natura.',
-    },
-  ],
-  destinationsData: [
-    {
-      slug: 'rovaniemi',
-      pitch:
-        'La capitale della Lapponia finlandese, l’unica città della Lapponia con una vera scena gastronomica invernale, un hub aeroportuale funzionante e una cultura del design tutto l’anno.',
-      longStayAngle:
-        'La base giusta se il Suo soggiorno lungo prevede giornate lavorative da remoto in Lapponia e weekend a nord, wifi veloce, voli diretti per Stoccolma, ristoranti aperti in bassa stagione.',
-      metaDescription:
-        'Capitale della Lapponia finlandese, l’unica città della Lapponia con una vera scena gastronomica invernale, un aeroporto ben collegato e una cultura del design.',
-    },
-    {
-      slug: 'levi',
-      pitch:
-        'La più grande stazione sciistica della Finlandia per vendita di skipass, con 25 000 posti letto, appartamenti ski-in/out e una vera via principale di villaggio.',
-      longStayAngle:
-        'Logica del soggiorno lungo: gli appartamenti ski-in/out si affittano a settimana da dicembre ad aprile. Gli impianti vanno ogni giorno, i ristoranti del villaggio aprono ogni sera, qui si può fare una vera stagione.',
-    },
-    {
-      slug: 'saariselka',
-      pitch:
-        'Latitudine più alta di Rovaniemi, neve più dura, cielo più scuro. Il villaggio della Lapponia che prende l’inverno più sul serio.',
-      longStayAngle:
-        'Logica del soggiorno lungo: affitti una baita su una collina e scriva un libro. Poche distrazioni. Eccellente rete di sci di fondo, canili di husky vicini, nessuna distrazione urbana.',
-    },
-    {
-      slug: 'inari',
-      pitch: 'Capitale culturale sami, Lago Inari (terzo lago della Finlandia per grandezza), la nostra base per soggiorni lunghi più a nord.',
-      longStayAngle:
-        'Logica del soggiorno lungo: il lago stesso è l’attività. Pesca sul ghiaccio ogni mattina, sci di fondo attraverso il lago ghiacciato, il Museo Sami di Inari e il centro culturale SIIDA sull’uscio.',
-    },
-    {
-      slug: 'yllas',
-      pitch:
-        'Più tranquillo di Levi, stagione sciistica più lunga, circa 300 km di piste da fondo battute attraverso un parco nazionale.',
-      longStayAngle:
-        'Logica del soggiorno lungo: la rete di sci di fondo è l’attrattiva. Gli affitti di baite qui vanno a settimana da fine novembre a inizio maggio. La migliore scelta per sciatori che non hanno bisogno di discesa con impianti tutti i giorni.',
     },
   ],
   allCategoriesSummary: [

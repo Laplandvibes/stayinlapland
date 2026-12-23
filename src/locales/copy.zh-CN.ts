@@ -181,9 +181,6 @@ export const copyZHCN: SectionCopy = {
     tripKicker: '已经大致知道想要什么了？',
     tripH2: '当地人的捷径。',
     destKicker: '拉普兰的五处大本营',
-    destH2: '想住拉普兰的哪一带？',
-    destLead:
-      '每个目的地都有自己的长期入住逻辑。点进去看具体推荐，以及为何要选这处而不是别处的理由。',
     readGuide: '阅读',
     faqKicker: '真正的问题，真正的答案',
     faqH2: '在您点任何按钮之前。',
@@ -202,7 +199,7 @@ export const copyZHCN: SectionCopy = {
       },
       {
         q: '如果长期入住要兼顾远程办公，该选哪里？',
-        a: '罗瓦涅米。它是拉普兰唯一拥有稳定光纤、每日往返赫尔辛基与斯德哥尔摩航班，以及在淡季仍照常营业的真正冬季餐饮场景的城市。Arctic TreeHouse Resort 与 Ounasvaara 的山间别墅都提供周价，并有像样的办公位。',
+        a: '罗瓦涅米。它是芬兰拉普兰最大的城市，约有 6.6 万居民。商店和餐厅全年营业，每天都有飞往赫尔辛基的航班。预订前请先向房东确认网络情况。',
       },
     ],
     fullGuideCta: '阅读完整预订指南',
@@ -480,6 +477,7 @@ export const copyZHCN: SectionCopy = {
     readyLead:
       '按类别浏览精挑细选的房源，或直接跳到 Trip.com 的实时空房。',
     browseAll: '浏览全部拉普兰住宿',
+    landscapeAlt: '冬季风景',
   },
   whenToGo: {
     metaTitle: 'StayInLapland，拉普兰旅行时机，逐月指南',
@@ -580,36 +578,6 @@ export const copyZHCN: SectionCopy = {
       '二月旺季：提前六个月订。一月下旬：三个月。过渡季（十一月、四月下旬）：六到八周即可。圣诞/跨年：至少九个月，并备好替代日期，因为旺季房源开春就没了。',
     readGuide: '阅读预订指南',
     seeLong: '查看长期入住',
-  },
-  destinationPage: {
-    metaTitleSuffix: '住在哪里',
-    pageHeroEyebrow: '拉普兰目的地',
-    notFoundKicker: '页面未找到',
-    notFoundTitle: '该目的地不在列表中。',
-    notFoundBody: '我们目前覆盖罗瓦涅米、莱维、萨利色尔卡、伊纳里和于拉斯。',
-    backHome: '返回首页',
-    authorNoteFor: (n) => `${n} 的长住视角，与当地合作伙伴共同撰写并核实。`,
-    recommendedIn: (n) => `${n} 的推荐`,
-    whereToStay: '到底住在哪里。',
-    minStayLabel: '最少入住：',
-    perNight: '/ 晚',
-    checkRates: '查看价格',
-    seeAll: '查看全部',
-    liveAvailabilityIn: (n) => `在 ${n} 查实时空房？`,
-    networkLeadA: '我们的网络只排名 16 处房源。Trip.com 列出今冬在 ',
-    networkLeadB: ' 运营的其余一切，灵活改期、按设施筛选、查看全部房源。',
-    browseInDest: (n) => `浏览 Trip.com, ${n}`,
-    imageNote:
-      '图片仅为示意：展示的是住宿类型与当地风景，并非该住处本身的房间。',
-    landscapeAlt: (n) => `${n}的冬季风景，芬兰拉普兰`,
-    // Paikaton aito talvikuva (Pexels): alt ei nimeä paikkaa (kuvavaihto 9.10.2026).
-    landscapeAltGeneric: '冬季风景',
-    bucketLabels: {
-      'long-stays': '长期入住',
-      'hotels': '酒店',
-      'glass-igloos': '玻璃冰屋',
-      'wilderness': '荒野住宿',
-    },
   },
   hotelsData: [
     {
@@ -729,51 +697,6 @@ export const copyZHCN: SectionCopy = {
       highlight: '极光叫醒服务 · 酒店般的舒适',
       description:
         '朝向四周山丘、整面玻璃的极光木屋。现场极光猎人在活动转强时叫醒客人，很实用，因为多数极光窗口都在午夜之后。荒野位置里的酒店般舒适。',
-    },
-  ],
-  destinationsData: [
-    {
-      slug: 'rovaniemi',
-      name: '罗瓦涅米',
-      pitch:
-        '芬兰拉普兰的首府，唯一一座拥有真正冬季餐饮场景、运转中的机场枢纽和全年设计文化的拉普兰城市。',
-      longStayAngle:
-        '若您的长住包含在拉普兰远程办公的工作日和往北的周末出行，这便是合适的大本营，快速 wifi、直飞斯德哥尔摩的航班、淡季照常营业的餐厅。',
-      metaDescription:
-        '芬兰拉普兰的首府，唯一一座拥有真正冬季餐饮场景、运转中的机场枢纽和全年设计文化的拉普兰城市。适合在拉普兰远程办公、周末北上出游的长住大本营。',
-    },
-    {
-      slug: 'levi',
-      name: '莱维',
-      pitch:
-        '按缆车票销售额计芬兰最大的滑雪度假村，25,000 个床位、滑雪进出公寓，还有一条真正的村庄主街。',
-      longStayAngle:
-        '长住逻辑：滑雪进出公寓自十二月至四月按周出租。缆车每天运行，村中餐厅夜夜营业，你可以在这里好好过上一季。',
-    },
-    {
-      slug: 'saariselka',
-      name: '萨利色尔卡',
-      pitch:
-        '纬度比罗瓦涅米更高，雪更硬，天更暗。是最把冬天当回事的拉普兰村庄。',
-      longStayAngle:
-        '长住逻辑：租一栋山丘上的木屋，写一本书。少有干扰。出色的越野滑雪网络、附近的哈士奇农场，没有城市的纷扰。',
-      metaDescription:
-        '纬度比罗瓦涅米更高，雪更硬，天更暗。是最把冬天当回事的拉普兰村庄。长住逻辑：租一栋山丘上的木屋，写一本书。出色的越野滑雪网络、附近的哈士奇农场，没有城市的纷扰。',
-    },
-    {
-      slug: 'inari',
-      name: '伊纳里',
-      pitch: '萨米文化之都，伊纳里湖（芬兰第三大湖），本站最北的长住大本营。',
-      longStayAngle:
-        '长住逻辑：湖本身就是活动。每天清晨冰钓、横穿封冻湖面的越野滑雪、门口的伊纳里萨米博物馆与 SIIDA 文化中心。',
-    },
-    {
-      slug: 'yllas',
-      name: '于莱斯',
-      pitch:
-        '比莱维更安静，雪季更长，约 300 公里维护良好的越野雪道穿越国家公园。',
-      longStayAngle:
-        '长住逻辑：越野滑道网络是看点。这里的木屋租赁自十一月底至五月初按周出租。对不需要每天乘缆车滑高山的滑雪者而言，是最好的长住之选。',
     },
   ],
   allCategoriesSummary: [

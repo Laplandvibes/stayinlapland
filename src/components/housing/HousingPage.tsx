@@ -281,7 +281,7 @@ export default function HousingPage({ route, copy, copyKey, heroImage, heroAlt, 
       publisher: { '@id': `${pageUrl('/')}#organization` },
       mainEntityOfPage: canonical,
       inLanguage: lang,
-      dateModified: c.modified ?? '2026-11-15',
+      dateModified: c.modified ?? '2026-12-24',
     },
     { '@type': 'BreadcrumbList', itemListElement: crumbs },
   ];

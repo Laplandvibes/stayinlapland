@@ -454,6 +454,7 @@ body { background: #F4F8FD; color: #0F172A; }
 .st-valilehdet button { min-height: 46px; padding: 8px 16px; border: 1.5px solid #9DB4D2; border-radius: 12px; background: #fff; font: 700 15.5px/1.2 var(--font-body); color: #002F6C; cursor: pointer; }
 .st-valilehdet button:hover { background: #DCE9F7; border-color: #002F6C; }
 .st-valilehdet button[aria-selected="true"] { border-color: #002F6C; background: #002F6C; color: #fff; }
+@media (max-width: 639.98px) { .st-sivu .st-valilehdet:has(> :nth-child(4):last-child) { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (min-width: 640px) { .st-valilehdet { display: flex; flex-wrap: wrap; } .st-valilehdet button { min-width: 130px; } }
 .st-mokki { height: auto; }
 .st-mokki h3 { font-size: 18px; }

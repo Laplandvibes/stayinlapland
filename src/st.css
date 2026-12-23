@@ -643,7 +643,10 @@ html:is(:lang(ja), :lang(zh)) .st-tyo-teksti .ev-h2 { word-break: keep-all; }
 @media (min-width: 640px) { .st-hero--sivu .st-levy h1 { font-size: 50px; } }
 @media (min-width: 1024px) {
   .st-hero--sivu { min-height: min(660px, calc(100svh - 90px)); align-items: start; }
-  .st-hero--sivu .st-levy { max-width: 780px; padding: 44px 0 150px; gap: 18px; }
+  /* Tummennus ulottuu tekstin oikeaan reunaan asti: valkoisen tekstin kontrasti on kuvasta riippumatta vähintään 4,5 ja otsikon 3
+     (mitattu 24.12.2026, 26 sivua, 1024–2560 px). Otsikko on kahdella rivillä, joten kuvan oikea puoli jää puhtaaksi. */
+  .st-hero--sivu .st-hero-kuva::after { background: linear-gradient(90deg, rgb(4 20 48 / .86) 0%, rgb(4 20 48 / .76) 32%, rgb(4 20 48 / .64) 50%, rgb(4 20 48 / .48) 59%, rgb(4 20 48 / .14) 74%, transparent 90%); }
+  .st-hero--sivu .st-levy { max-width: 560px; padding: 44px 0 150px; gap: 18px; }
   .st-hero--sivu .st-levy h1 { font-size: clamp(50px, 4.6vw, 66px); line-height: 1.03; }
   .st-hero--sivu .st-ylarivi { margin-bottom: 8px; font-size: 17px; color: #DCE9F7; }
   .st-hero--sivu .st-murut nav, .st-hero--sivu .st-murut nav * { color: #E3ECF8; }
@@ -651,9 +654,10 @@ html:is(:lang(ja), :lang(zh)) .st-tyo-teksti .ev-h2 { word-break: keep-all; }
   .st-hero--sivu .st-hero-kuva { -webkit-mask-image: linear-gradient(#000 calc(100% - 190px), rgb(0 0 0 / .55) calc(100% - 90px), transparent); mask-image: linear-gradient(#000 calc(100% - 190px), rgb(0 0 0 / .55) calc(100% - 90px), transparent); }
   .st-sivu .st-etu { padding-top: 0; margin-top: -92px; }
 }
+@media (min-width: 1280px) { .st-hero--sivu .st-levy { max-width: 680px; } }
 @media (min-width: 1680px) {
   .st-hero--sivu { min-height: min(800px, calc(100svh - 250px)); }
-  .st-hero--sivu .st-levy { max-width: 940px; padding: clamp(64px, 9svh, 118px) 0 170px; gap: 22px; }
+  .st-hero--sivu .st-levy { max-width: 860px; padding: clamp(64px, 9svh, 118px) 0 170px; gap: 22px; }
   .st-hero--sivu .st-levy h1 { font-size: 72px; }
 }
 .st-etukortti { overflow: hidden; border: 1px solid var(--ev-reunaviiva); border-radius: 22px; background: #fff; box-shadow: var(--ev-varjo-iso); }

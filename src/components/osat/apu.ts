@@ -42,7 +42,8 @@ const KIELI = /^\/(fi|de|ja|es|br|cn|kr|fr|it|nl|sv)(\/|$)/;
 export function useKieliHtml(): (html: string) => { __html: string } {
   const to = useLocalePath();
   return (html) => ({
-    __html: sidoLuvut(html).replace(/href="(\/[^"]*)"/g, (koko, polku: string) => (polku.startsWith('//') || KIELI.test(polku) ? koko : `href="${to(polku)}"`)),
+    // Kaupan nimi (K-Market, S-market) ei katkea väliviivasta.
+    __html: sidoLuvut(html).replace(/\b[KS]-\p{L}+/gu, '<span class="whitespace-nowrap">$&</span>').replace(/href="(\/[^"]*)"/g, (koko, polku: string) => (polku.startsWith('//') || KIELI.test(polku) ? koko : `href="${to(polku)}"`)),
   });
 }
 

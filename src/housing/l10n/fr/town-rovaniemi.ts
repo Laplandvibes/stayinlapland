@@ -12,7 +12,7 @@ const SOURCES = ['tkVuokrat', 'tkVaesto', 'kela', 'rovaniemi', 'das', 'yle2025da
 const copy: HousingPageCopy = {
   metaTitle: 'Louer à Rovaniemi : loyers, bailleurs et marche à suivre',
   metaDescription:
-    'Louer à Rovaniemi : loyer au m² (Statistics Finland 2026), bailleurs recensés par la ville, DAS pour les étudiants, allocation de Kela et quand déposer.',
+    'Louer à Rovaniemi : loyer au m² (Statistics Finland), bailleurs recensés par la ville, DAS pour les étudiants, allocation de Kela et quand déposer.',
   breadcrumb: 'Rovaniemi',
   hero: {
     eyebrow: 'Rovaniemi, 66 191 habitants',
@@ -31,7 +31,7 @@ const copy: HousingPageCopy = {
     {
       id: 'prices',
       kicker: 'Ce que coûte un loyer',
-      h2: 'Les loyers de Rovaniemi au m², juillet–septembre 2026.',
+      h2: 'Les loyers de Rovaniemi au m².',
       table: {
         caption: 'Loyer moyen en €/m²/mois, logements locatifs du parc privé, Rovaniemi 2026T3',
         head: ['', 'Tous les loyers', 'Nouveaux loyers', 'Ensemble du pays'],

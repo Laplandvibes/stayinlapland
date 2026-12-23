@@ -6,14 +6,14 @@ const SOURCES = ['tkVuokrat', 'tkVaesto', 'kela', 'kemi', 'itatuuli', 'keminmaa'
 /** Mitattu kysyntä (OpenSEO 18.9.2026, fi/2246): "vuokra-asunnot kemi" 3 600/kk, "vuokra-asunnot tornio" 3 600/kk. */
 export const TOWN_KEMI_TORNIO: HousingCopyMap = {
   fi: {
-    // 23.9.2026: Keminmaa otsikkoon (OpenSEO fi: vuokra-asunnot keminmaa 880/kk, sivu kattoi sen jo).
-    metaTitle: 'Vuokra-asunnot Kemi, Tornio ja Keminmaa',
+    // 24.12.2026: Keminmaalla (1 000 hakua/kk, OpenSEO 23.12.2026) on oma sivunsa suomeksi ja englanniksi, joten se ei ole enää tässä otsikossa.
+    metaTitle: 'Vuokra-asunnot Kemi ja Tornio, hinnat ja vuokranantajat',
     metaDescription:
-      'Vuokra-asunnot Kemissä, Torniossa ja Keminmaalla: kuntien vuokrayhtiöt (Itätuuli, Tornion Krunni, Keminmaan Vuokra-asunnot), välittäjät ja Kelan tuki.',
+      'Vuokra-asunnot Kemissä ja Torniossa. Kaupunkien vuokrayhtiöt Itätuuli ja Tornion Krunni, neliöhinnat, välittäjät, Kelan asumistuki ja arjen palvelut.',
     breadcrumb: 'Kemi ja Tornio',
     hero: {
       eyebrow: 'Meri-Lapin rannikko',
-      title: 'Vuokra-asunnot Kemi, Tornio ja Keminmaa.',
+      title: 'Vuokra-asunnot Kemissä ja Torniossa.',
       subtitle:
         'Rannikon kaksoiskaupunki, jossa kaupunkien omilla vuokrayhtiöillä on satoja asuntoja ja hakemus jätetään verkossa. Mistä aloittaa ja mitä vuokra maksaa.',
     },
@@ -28,7 +28,7 @@ export const TOWN_KEMI_TORNIO: HousingCopyMap = {
       {
         id: 'hinnat',
         kicker: 'Mitä vuokra maksaa',
-        h2: 'Lapin maakunnan neliövuokrat, heinä–syyskuu 2026.',
+        h2: 'Lapin maakunnan neliövuokrat.',
         table: {
           caption: 'Keskineliövuokra €/m²/kk, vapaarahoitteiset vuokra-asunnot, 2026Q3',
           head: ['', 'Lappi (maakunta)', 'Rovaniemi', 'Koko maa'],
@@ -130,13 +130,13 @@ export const TOWN_KEMI_TORNIO: HousingCopyMap = {
     sources: pickSources('fi', SOURCES),
   },
   en: {
-    metaTitle: 'Rentals in Kemi, Tornio and Keminmaa: Municipal Flats',
+    metaTitle: 'Rentals in Kemi and Tornio: Rents and Municipal Flats',
     metaDescription:
-      'Renting in Kemi, Tornio and Keminmaa on Lapland’s coast: municipal housing companies such as Itätuuli and Tornion Krunni, private agencies and Kela support.',
+      'Renting in Kemi and Tornio on Lapland’s coast: the municipal companies Itätuuli and Tornion Krunni, rents per m², agencies, Kela support and daily life.',
     breadcrumb: 'Kemi and Tornio',
     hero: {
       eyebrow: 'The coast of Sea Lapland',
-      title: 'Rentals in Kemi, Tornio and Keminmaa.',
+      title: 'Rentals in Kemi and Tornio.',
       subtitle:
         'The coastal twin towns, where the municipal housing companies hold hundreds of flats and applications are filed online. Where to start and what rent costs.',
     },
@@ -151,7 +151,7 @@ export const TOWN_KEMI_TORNIO: HousingCopyMap = {
       {
         id: 'prices',
         kicker: 'What rent costs',
-        h2: 'Lapland regional rents per m², July–September 2026.',
+        h2: 'Lapland regional rents per m².',
         table: {
           caption: 'Average rent €/m²/month, free-market rental flats, 2026Q3',
           head: ['', 'Lapland (region)', 'Rovaniemi', 'Whole country'],

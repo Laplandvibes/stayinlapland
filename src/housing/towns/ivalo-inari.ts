@@ -63,7 +63,7 @@ export const TOWN_IVALO_INARI: HousingCopyMap = {
       {
         id: 'hinnat',
         kicker: 'Mitä vuokra maksaa',
-        h2: 'Lapin maakunnan neliövuokrat, heinä–syyskuu 2026.',
+        h2: 'Lapin maakunnan neliövuokrat.',
         table: {
           caption: 'Keskineliövuokra €/m²/kk, vapaarahoitteiset vuokra-asunnot, 2026Q3',
           head: ['', 'Lappi (maakunta)', 'Koko maa'],
@@ -183,7 +183,7 @@ export const TOWN_IVALO_INARI: HousingCopyMap = {
       {
         id: 'prices',
         kicker: 'What rent costs',
-        h2: 'Lapland regional rents per m², July–September 2026.',
+        h2: 'Lapland regional rents per m².',
         table: {
           caption: 'Average rent €/m²/month, free-market rental flats, 2026Q3',
           head: ['', 'Lapland (region)', 'Whole country'],

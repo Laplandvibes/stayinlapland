@@ -12,7 +12,7 @@ const SOURCES = ['tkVuokrat', 'tkVaesto', 'kela', 'rovaniemi', 'das', 'yle2025da
 const copy: HousingPageCopy = {
   metaTitle: 'Alquiler en Rovaniemi: precios, arrendadores y cómo solicitar',
   metaDescription:
-    'Alquilar en Rovaniemi: precio por m² (Statistics Finland 2026), arrendadores de la ciudad, DAS para estudiantes, ayuda de Kela y cuándo solicitar.',
+    'Alquilar en Rovaniemi: precio por m² (Statistics Finland), arrendadores de la ciudad, DAS para estudiantes, ayuda de Kela y cuándo solicitar.',
   breadcrumb: 'Rovaniemi',
   hero: {
     eyebrow: 'Rovaniemi, 66 191 habitantes',
@@ -31,7 +31,7 @@ const copy: HousingPageCopy = {
     {
       id: 'prices',
       kicker: 'Cuánto cuesta el alquiler',
-      h2: 'Alquileres de Rovaniemi por m², julio–septiembre de 2026.',
+      h2: 'Alquileres de Rovaniemi por m².',
       table: {
         caption: 'Alquiler medio en €/m² al mes, viviendas de alquiler del mercado libre, Rovaniemi, 3.er trimestre de 2026',
         head: ['', 'Todos los alquileres', 'Alquileres nuevos', 'Todo el país'],

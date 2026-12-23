@@ -12,6 +12,7 @@ import { useLang, useLocalePath } from '../i18n/useLang';
 import { INSURANCE_HERO } from '../housing/insurance';
 import { lataaSivu } from '../housing/lataa';
 import { RENTAL_TOWN_LANGS } from '../housing/labels';
+import { KESA, TALVI, isSummerSeason } from '../housing/kuvat';
 import { HOUSING_PAGES, HOUSING_ROUTES, RENTAL_TOWNS, isRentalTownSlug, type HousingPageKey } from '../housing';
 
 /**
@@ -128,27 +129,6 @@ export function Insurance() {
  * kopio sekä puhelimen oma rajaus (<kuva>-puhelin.webp). Kesäkuukausina (touko–syyskuu, sama kausiraja kuin etusivulla) palaavat
  * vanhat kesäkuvat niille sivuille, joille sellainen on.
  */
-const TALVI: Record<string, { kuva: string; pos?: string }> = {
-  rovaniemi: { kuva: '/images/housing-rovaniemi-hero-koskikatu.webp', pos: '50% 60%' },
-  'kemi-tornio': { kuva: '/images/housing-kemi-hero-kaupungintalo-talvi.webp', pos: '50% 30%' },
-  kemijarvi: { kuva: '/images/housing-kemijarvi-hero-aamu.webp', pos: '50% 45%' },
-  sodankyla: { kuva: '/images/housing-sodankyla-hero-kiilopaa.webp', pos: '50% 55%' },
-  'kittila-levi': { kuva: '/images/housing-kittila-levi-hero-talvi.webp', pos: '50% 55%' },
-  'ivalo-inari': { kuva: '/images/housing-inari-hero-hirsitalot.webp', pos: '50% 55%' },
-  'kolari-yllas': { kuva: '/images/housing-kolari-hero-yllastunturi.webp', pos: '50% 62%' },
-};
-const KESA: Record<string, string | undefined> = {
-  // Oma kuva 18.7.2026 (kerrostalo ja vanha mänty Kemijärvellä), master D:/_puhelin_staging/kuvat/20260718_224029.jpg.
-  kemijarvi: '/images/housing-kemijarvi-hero-kerrostalo.webp',
-  // Sodankylän vanha kirkko (1689), Wikimedia Commons CC BY-SA 4.0 (EerikLehto). Vain pienennys, ei rajausta.
-  sodankyla: '/images/housing-sodankyla-hero-vanha-kirkko.webp',
-  'kittila-levi': '/images/housing-kittila-levi-hero-kyla.webp',
-};
-const isSummerSeason = () => {
-  const m = new Date().getMonth() + 1;
-  return m >= 5 && m <= 9;
-};
-
 export function RentalsTown() {
   const { town = '' } = useParams<{ town: string }>();
   const lang = useLang();

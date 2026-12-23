@@ -12,9 +12,9 @@ const SOURCES = [
 ] as const;
 
 const copy: HousingPageCopy = {
-  metaTitle: 'Custo de vida na Lapônia 2026: aluguel, luz e combustível',
+  metaTitle: 'Custo de vida na Lapônia: aluguel, luz e combustível',
   metaDescription:
-    'Quanto custa morar na Lapônia finlandesa: aluguel por m² (Statistics Finland 2026), eletricidade, combustível, auxílio-moradia da Kela e creche.',
+    'Quanto custa morar na Lapônia finlandesa: aluguel por m² (Statistics Finland), eletricidade, combustível, auxílio-moradia da Kela e creche.',
   breadcrumb: 'Custo de vida',
   hero: {
     eyebrow: 'Custo de vida na Lapônia',

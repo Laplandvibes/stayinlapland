@@ -15,7 +15,7 @@ const SOURCES = [
 const copy: HousingPageCopy = {
   metaTitle: 'Hyra bostad i Kemijärvi: stadens 560 lägenheter och ansökan',
   metaDescription:
-    'Hyra bostad i Kemijärvi: stadens 560 hyresbostäder, webbansökan, hyreshöjningarna 2026, radhusen i Vuostimo nära Pyhä och bostadsbidrag från Kela.',
+    'Hyra bostad i Kemijärvi: stadens 560 hyresbostäder, webbansökan, hyreshöjningarna, radhusen i Vuostimo nära Pyhä och bostadsbidrag från Kela.',
   breadcrumb: 'Kemijärvi',
   hero: {
     eyebrow: 'Kemijärvi, 6 919 invånare',

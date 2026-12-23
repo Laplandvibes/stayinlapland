@@ -15,7 +15,7 @@ const SOURCES = [
 const copy: HousingPageCopy = {
   metaTitle: 'Huren in Kemijärvi: de 560 woningen van de stad en aanmelden',
   metaDescription:
-    'Huren in Kemijärvi: de 560 huurwoningen van de stad, de onlineaanvraag, huurverhogingen in 2026, de rijtjeshuizen van Vuostimo bij Pyhä en huurtoeslag van Kela.',
+    'Huren in Kemijärvi: de 560 huurwoningen van de stad, de onlineaanvraag, huurverhogingen, de rijtjeshuizen van Vuostimo bij Pyhä en huurtoeslag van Kela.',
   breadcrumb: 'Kemijärvi',
   hero: {
     eyebrow: 'Kemijärvi, 6.919 inwoners',

@@ -8,7 +8,7 @@ export const TOWN_ROVANIEMI: HousingCopyMap = {
   fi: {
     metaTitle: 'Vuokra-asunnot Rovaniemi: hinnat, hakukanavat, vuokranantajat',
     metaDescription:
-      'Vuokra-asunnot Rovaniemellä: neliövuokrat 2026, kaupungin listaamat vuokranantajat, DAS opiskelijoille, Kelan asumistuen katto ja milloin kannattaa hakea.',
+      'Vuokra-asunnot Rovaniemellä: neliövuokrat, kaupungin listaamat vuokranantajat, DAS opiskelijoille, Kelan asumistuen katto ja milloin kannattaa hakea.',
     breadcrumb: 'Rovaniemi',
     hero: {
       eyebrow: 'Rovaniemi, 66 191 asukasta',
@@ -27,7 +27,7 @@ export const TOWN_ROVANIEMI: HousingCopyMap = {
       {
         id: 'hinnat',
         kicker: 'Mitä vuokra maksaa',
-        h2: 'Rovaniemen neliövuokrat, heinä–syyskuu 2026.',
+        h2: 'Rovaniemen neliövuokrat.',
         table: {
           caption: 'Keskineliövuokra €/m²/kk, vapaarahoitteiset vuokra-asunnot, Rovaniemi 2026Q3',
           head: ['', 'Kaikki vuokrat', 'Uudet vuokrat', 'Koko maa'],
@@ -154,7 +154,7 @@ export const TOWN_ROVANIEMI: HousingCopyMap = {
   en: {
     metaTitle: 'Rentals in Rovaniemi: Rents, Landlords and How to Apply',
     metaDescription:
-      'Renting a flat in Rovaniemi: rent per m² (Statistics Finland 2026), landlords listed by the city, DAS for students, Kela housing allowance and when to apply.',
+      'Renting a flat in Rovaniemi: rent per m² (Statistics Finland), landlords listed by the city, DAS for students, Kela housing allowance and when to apply.',
     breadcrumb: 'Rovaniemi',
     hero: {
       eyebrow: 'Rovaniemi, 66,191 residents',
@@ -173,7 +173,7 @@ export const TOWN_ROVANIEMI: HousingCopyMap = {
       {
         id: 'prices',
         kicker: 'What rent costs',
-        h2: 'Rovaniemi rents per m², July–September 2026.',
+        h2: 'Rovaniemi rents per m².',
         table: {
           caption: 'Average rent €/m²/month, free-market rental flats, Rovaniemi 2026Q3',
           head: ['', 'All rents', 'New rents', 'Whole country'],

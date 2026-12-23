@@ -67,7 +67,7 @@ const copy: HousingPageCopy = {
     {
       id: 'prices',
       kicker: 'Vad hyran kostar',
-      h2: 'Hyror per m² i landskapet Lappland, juli–september 2026.',
+      h2: 'Hyror per m² i landskapet Lappland.',
       table: {
         caption: 'Genomsnittlig hyra €/m²/månad, fritt finansierade hyresbostäder, 2026Q3',
         head: ['', 'Lappland (landskapet)', 'Hela landet'],

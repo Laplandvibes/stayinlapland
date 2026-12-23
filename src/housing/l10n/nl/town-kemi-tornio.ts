@@ -31,7 +31,7 @@ const copy: HousingPageCopy = {
     {
       id: 'prices',
       kicker: 'Wat huur kost',
-      h2: 'Regionale huren in Lapland per m², juli–september 2026.',
+      h2: 'Regionale huren in Lapland per m².',
       table: {
         caption: 'Gemiddelde huur €/m²/maand, vrijesectorhuurwoningen, 2026Q3',
         head: ['', 'Lapland (regio)', 'Rovaniemi', 'Heel Finland'],

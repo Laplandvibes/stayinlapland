@@ -15,7 +15,7 @@ const SOURCES = [
 const copy: HousingPageCopy = {
   metaTitle: 'Mieten in Kemijärvi: 560 städtische Wohnungen und Bewerbung',
   metaDescription:
-    'Mieten in Kemijärvi: 560 städtische Mietwohnungen, Online-Bewerbung, Mieterhöhungen 2026, die Reihenhäuser von Vuostimo nahe Pyhä und Wohngeld von Kela.',
+    'Mieten in Kemijärvi: 560 städtische Mietwohnungen, Online-Bewerbung, Mieterhöhungen, die Reihenhäuser von Vuostimo nahe Pyhä und Wohngeld von Kela.',
   breadcrumb: 'Kemijärvi',
   hero: {
     eyebrow: 'Kemijärvi, 6.919 Einwohner',

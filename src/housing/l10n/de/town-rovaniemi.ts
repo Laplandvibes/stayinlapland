@@ -12,7 +12,7 @@ const SOURCES = ['tkVuokrat', 'tkVaesto', 'kela', 'rovaniemi', 'das', 'yle2025da
 const copy: HousingPageCopy = {
   metaTitle: 'Wohnung mieten in Rovaniemi: Mieten, Vermieter, Bewerbung',
   metaDescription:
-    'Wohnung in Rovaniemi mieten: Miete pro m² (Statistik Finnland 2026), Vermieter laut Stadt, DAS für Studierende, Wohngeld von Kela und wann Sie sich bewerben.',
+    'Wohnung in Rovaniemi mieten: Miete pro m² (Statistik Finnland), Vermieter laut Stadt, DAS für Studierende, Wohngeld von Kela und wann Sie sich bewerben.',
   breadcrumb: 'Rovaniemi',
   hero: {
     eyebrow: 'Rovaniemi, 66.191 Einwohner',
@@ -31,7 +31,7 @@ const copy: HousingPageCopy = {
     {
       id: 'prices',
       kicker: 'Was Miete kostet',
-      h2: 'Mieten in Rovaniemi pro m², Juli–September 2026.',
+      h2: 'Mieten in Rovaniemi pro m².',
       table: {
         caption: 'Durchschnittsmiete in €/m²/Monat, frei finanzierte Mietwohnungen, Rovaniemi 2026Q3',
         head: ['', 'Alle Mieten', 'Neue Mieten', 'Ganz Finnland'],

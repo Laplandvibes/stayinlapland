@@ -228,6 +228,7 @@ export const HOUSING_NAV_SHORT: Record<HousingRouteKey, Record<Lang, string>> = 
 export const TOWN_SHORT: Record<string, string> = {
   rovaniemi: 'Rovaniemi', 'kemi-tornio': 'Kemi, Tornio', kemijarvi: 'Kemijärvi', sodankyla: 'Sodankylä', 'kittila-levi': 'Kittilä, Levi', 'ivalo-inari': 'Ivalo, Inari',
   'kolari-yllas': 'Kolari, Ylläs',
+  enontekio: 'Enontekiö', keminmaa: 'Keminmaa', muonio: 'Muonio', 'pelkosenniemi-pyha': 'Pelkosenniemi', pello: 'Pello', posio: 'Posio', ranua: 'Ranua', salla: 'Salla', savukoski: 'Savukoski', simo: 'Simo', tervola: 'Tervola', utsjoki: 'Utsjoki', ylitornio: 'Ylitornio',
 };
 
 /**
@@ -237,6 +238,7 @@ export const TOWN_SHORT: Record<string, string> = {
 const FI_EN: readonly Lang[] = ['fi', 'en'];
 export const RENTAL_TOWN_LANGS: Partial<Record<string, readonly Lang[]>> = {
   'kolari-yllas': FI_EN,
+  enontekio: FI_EN, keminmaa: FI_EN, muonio: FI_EN, 'pelkosenniemi-pyha': FI_EN, pello: FI_EN, posio: FI_EN, ranua: FI_EN, salla: FI_EN, savukoski: FI_EN, simo: FI_EN, tervola: FI_EN, utsjoki: FI_EN, ylitornio: FI_EN,
 };
 /** Valikon ja vuokrasivun paikkakunnat lukijan kielellä. */
 export const townsFor = (lang: Lang): { slug: string; nimi: string }[] =>

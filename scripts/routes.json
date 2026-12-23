@@ -90,6 +90,162 @@
     "fallbackDescription": "Where to find a rental flat in Kolari, Äkäslompolo or Ylläsjärvi: municipal flats, rents, how to apply, schools, health and the night train."
   },
   {
+    "path": "/rentals/keminmaa",
+    "locales": [
+      "fi",
+      "en"
+    ],
+    "harvestFiles": [
+      "src/housing/towns-fi-en/keminmaa.ts"
+    ],
+    "fallbackTitle": "Rentals in Keminmaa: Rents and How to Apply",
+    "fallbackDescription": "Keminmaa’s municipal company has 300 rental flats next to Kemi. See what a studio, a two-room and a three-room flat cost and how to apply for one."
+  },
+  {
+    "path": "/rentals/muonio",
+    "locales": [
+      "fi",
+      "en"
+    ],
+    "harvestFiles": [
+      "src/housing/towns-fi-en/muonio.ts"
+    ],
+    "fallbackTitle": "Rentals in Muonio: Rents and How to Find a Flat",
+    "fallbackDescription": "Muonio has over a hundred municipal rental flats and many times more applicants. See rents, furnished rooms, free housing advice, schools and health."
+  },
+  {
+    "path": "/rentals/ranua",
+    "locales": [
+      "fi",
+      "en"
+    ],
+    "harvestFiles": [
+      "src/housing/towns-fi-en/ranua.ts"
+    ],
+    "fallbackTitle": "Rentals in Ranua: Free Flats and What They Cost",
+    "fallbackDescription": "Ranua has municipal rental flats you can move into at once. See example rents for two and three rooms, how to apply, and schools, health and transport."
+  },
+  {
+    "path": "/rentals/posio",
+    "locales": [
+      "fi",
+      "en"
+    ],
+    "harvestFiles": [
+      "src/housing/towns-fi-en/posio.ts"
+    ],
+    "fallbackTitle": "Rentals in Posio: Free Flats and What They Cost",
+    "fallbackDescription": "In Posio a studio costs a little over €300 and a three-room flat about €630. See the free flats, how to apply, benefits for newcomers and services."
+  },
+  {
+    "path": "/rentals/ylitornio",
+    "locales": [
+      "fi",
+      "en"
+    ],
+    "harvestFiles": [
+      "src/housing/towns-fi-en/ylitornio.ts"
+    ],
+    "fallbackTitle": "Rentals in Ylitornio: Rents and How to Apply",
+    "fallbackDescription": "Ylitornio has some of Lapland’s lowest subsidised rents, 207 municipal flats and building plots for one euro. See how to apply, schools and trains."
+  },
+  {
+    "path": "/rentals/pello",
+    "locales": [
+      "fi",
+      "en"
+    ],
+    "harvestFiles": [
+      "src/housing/towns-fi-en/pello.ts"
+    ],
+    "fallbackTitle": "Rentals in Pello: Free Flats and What They Cost",
+    "fallbackDescription": "Pello has municipal rental flats you can move into at once, and the night train from Helsinki stops in the centre. See rents, how to apply and services."
+  },
+  {
+    "path": "/rentals/salla",
+    "locales": [
+      "fi",
+      "en"
+    ],
+    "harvestFiles": [
+      "src/housing/towns-fi-en/salla.ts"
+    ],
+    "fallbackTitle": "Rentals in Salla: Rents and How to Apply",
+    "fallbackDescription": "Salla’s municipal company has 243 rental flats, and some are usually free at once. See how to apply, rent levels, local benefits, schools and health."
+  },
+  {
+    "path": "/rentals/enontekio",
+    "locales": [
+      "fi",
+      "en"
+    ],
+    "harvestFiles": [
+      "src/housing/towns-fi-en/enontekio.ts"
+    ],
+    "fallbackTitle": "Rentals in Enontekiö, Hetta and Kilpisjärvi",
+    "fallbackDescription": "The municipal company has over a hundred rental flats in Enontekiö. See how to apply, rent levels, schools in Finnish and Sámi, health and transport."
+  },
+  {
+    "path": "/rentals/utsjoki",
+    "locales": [
+      "fi",
+      "en"
+    ],
+    "harvestFiles": [
+      "src/housing/towns-fi-en/utsjoki.ts"
+    ],
+    "fallbackTitle": "Rentals in Utsjoki, Karigasniemi and Nuorgam",
+    "fallbackDescription": "In Utsjoki you apply to the municipality for a flat in one of three villages. See how, plus rents, student loan compensation, Sámi schools and buses."
+  },
+  {
+    "path": "/rentals/tervola",
+    "locales": [
+      "fi",
+      "en"
+    ],
+    "harvestFiles": [
+      "src/housing/towns-fi-en/tervola.ts"
+    ],
+    "fallbackTitle": "Rentals in Tervola: Free Flats and What They Cost",
+    "fallbackDescription": "Tervola has 224 municipal rental flats, its own railway station and a €6,000 baby bonus. See free flats, rents, how to apply and local services."
+  },
+  {
+    "path": "/rentals/simo",
+    "locales": [
+      "fi",
+      "en"
+    ],
+    "harvestFiles": [
+      "src/housing/towns-fi-en/simo.ts"
+    ],
+    "fallbackTitle": "Rentals in Simo: Free Flats and What They Cost",
+    "fallbackDescription": "Simo has 20 free municipal rental flats, and two rooms start at €401 a month. See rents, how to apply, seaside plots, the baby bonus and local services."
+  },
+  {
+    "path": "/rentals/pelkosenniemi-pyha",
+    "locales": [
+      "fi",
+      "en"
+    ],
+    "harvestFiles": [
+      "src/housing/towns-fi-en/pelkosenniemi-pyha.ts"
+    ],
+    "fallbackTitle": "Rentals in Pelkosenniemi and Pyhä: Rents and How to Apply",
+    "fallbackDescription": "In Pelkosenniemi a studio costs €378 a month, while the municipal flats in Pyhä are nearly always full. See rents, how to apply and local services."
+  },
+  {
+    "path": "/rentals/savukoski",
+    "locales": [
+      "fi",
+      "en"
+    ],
+    "harvestFiles": [
+      "src/housing/towns-fi-en/savukoski.ts"
+    ],
+    "fallbackTitle": "Rentals in Savukoski: Municipal Flats and What They Cost",
+    "fallbackDescription": "The Municipality of Savukoski has 42 rental flats, and a 42 m² studio costs €260 a month. See free flats, how to apply, plots and local services."
+  },
+  {
     "path": "/seasonal-worker-housing",
     "harvestFiles": [
       "src/housing/seasonal.ts",

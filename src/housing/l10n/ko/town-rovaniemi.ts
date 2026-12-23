@@ -12,7 +12,7 @@ const SOURCES = ['tkVuokrat', 'tkVaesto', 'kela', 'rovaniemi', 'das', 'yle2025da
 const copy: HousingPageCopy = {
   metaTitle: '로바니에미 임대: 월세 시세, 집주인, 신청 방법',
   metaDescription:
-    '로바니에미에서 집 구하기. ㎡당 월세(핀란드 통계청 2026), 시가 안내하는 집주인, 학생용 DAS, Kela 주거수당과 신청 시기를 정리했습니다.',
+    '로바니에미에서 집 구하기. ㎡당 월세(핀란드 통계청), 시가 안내하는 집주인, 학생용 DAS, Kela 주거수당과 신청 시기를 정리했습니다.',
   breadcrumb: '로바니에미',
   hero: {
     eyebrow: '로바니에미, 주민 66,191명',
@@ -31,7 +31,7 @@ const copy: HousingPageCopy = {
     {
       id: 'prices',
       kicker: '월세 수준',
-      h2: '로바니에미의 ㎡당 월세, 2026년 7월–9월.',
+      h2: '로바니에미의 ㎡당 월세.',
       table: {
         caption: '평균 월세 €/㎡/월, 자유시장 임대 주택, 로바니에미 2026Q3',
         head: ['', '전체 계약', '신규 계약', '전국'],

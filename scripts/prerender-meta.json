@@ -302,61 +302,61 @@
   "/rentals/rovaniemi": {
     "en": {
       "title": "Rentals in Rovaniemi: Rents, Landlords and How to Apply",
-      "description": "Renting a flat in Rovaniemi: rent per m² (Statistics Finland 2026), landlords listed by the city, DAS for students, Kela housing allowance and when to apply."
+      "description": "Renting a flat in Rovaniemi: rent per m² (Statistics Finland), landlords listed by the city, DAS for students, Kela housing allowance and when to apply."
     },
     "fi": {
       "title": "Vuokra-asunnot Rovaniemi: hinnat, hakukanavat, vuokranantajat",
-      "description": "Vuokra-asunnot Rovaniemellä: neliövuokrat 2026, kaupungin listaamat vuokranantajat, DAS opiskelijoille, Kelan asumistuen katto ja milloin kannattaa hakea."
+      "description": "Vuokra-asunnot Rovaniemellä: neliövuokrat, kaupungin listaamat vuokranantajat, DAS opiskelijoille, Kelan asumistuen katto ja milloin kannattaa hakea."
     },
     "sv": {
       "title": "Hyra bostad i Rovaniemi: hyror, hyresvärdar och ansökan",
-      "description": "Hyra lägenhet i Rovaniemi: hyra per m² (Statistikcentralen 2026), stadens hyresvärdar, DAS för studerande, bostadsbidrag från Kela och när du ska söka."
+      "description": "Hyra lägenhet i Rovaniemi: hyra per m² (Statistikcentralen), stadens hyresvärdar, DAS för studerande, bostadsbidrag från Kela och när du ska söka."
     },
     "de": {
       "title": "Wohnung mieten in Rovaniemi: Mieten, Vermieter, Bewerbung",
-      "description": "Wohnung in Rovaniemi mieten: Miete pro m² (Statistik Finnland 2026), Vermieter laut Stadt, DAS für Studierende, Wohngeld von Kela und wann Sie sich bewerben."
+      "description": "Wohnung in Rovaniemi mieten: Miete pro m² (Statistik Finnland), Vermieter laut Stadt, DAS für Studierende, Wohngeld von Kela und wann Sie sich bewerben."
     },
     "fr": {
       "title": "Louer à Rovaniemi : loyers, bailleurs et marche à suivre",
-      "description": "Louer à Rovaniemi : loyer au m² (Statistics Finland 2026), bailleurs recensés par la ville, DAS pour les étudiants, allocation de Kela et quand déposer."
+      "description": "Louer à Rovaniemi : loyer au m² (Statistics Finland), bailleurs recensés par la ville, DAS pour les étudiants, allocation de Kela et quand déposer."
     },
     "es": {
       "title": "Alquiler en Rovaniemi: precios, arrendadores y cómo solicitar",
-      "description": "Alquilar en Rovaniemi: precio por m² (Statistics Finland 2026), arrendadores de la ciudad, DAS para estudiantes, ayuda de Kela y cuándo solicitar."
+      "description": "Alquilar en Rovaniemi: precio por m² (Statistics Finland), arrendadores de la ciudad, DAS para estudiantes, ayuda de Kela y cuándo solicitar."
     },
     "it": {
       "title": "Affitti a Rovaniemi: prezzi, locatori e come fare domanda",
-      "description": "Appartamento in affitto a Rovaniemi: affitto al m² (Statistics Finland 2026), locatori della città, DAS per gli studenti, sussidio Kela e quando fare domanda."
+      "description": "Appartamento in affitto a Rovaniemi: affitto al m² (Statistics Finland), locatori della città, DAS per gli studenti, sussidio Kela e quando fare domanda."
     },
     "nl": {
       "title": "Huren in Rovaniemi: huurprijzen, verhuurders en aanmelden",
-      "description": "Een woning huren in Rovaniemi: huur per m² (Statistics Finland 2026), verhuurders, DAS voor studenten, huurtoeslag van Kela en wanneer u zich aanmeldt."
+      "description": "Een woning huren in Rovaniemi: huur per m² (Statistics Finland), verhuurders, DAS voor studenten, huurtoeslag van Kela en wanneer u zich aanmeldt."
     },
     "pt-BR": {
       "title": "Aluguel em Rovaniemi: preços, locadores e como se candidatar",
-      "description": "Alugar em Rovaniemi: aluguel por m² (Statistics Finland 2026), locadores listados pela cidade, DAS para estudantes, auxílio-moradia da Kela e prazos."
+      "description": "Alugar em Rovaniemi: aluguel por m² (Statistics Finland), locadores listados pela cidade, DAS para estudantes, auxílio-moradia da Kela e prazos."
     },
     "ja": {
       "title": "ロヴァニエミの賃貸：家賃、貸主、申込み方法",
-      "description": "ロヴァニエミで部屋を借りる方へ。m²あたりの家賃（フィンランド統計局 2026年）、市が掲載する貸主、学生向けのDAS、Kelaの住宅手当、申込みの時期をまとめました。"
+      "description": "ロヴァニエミで部屋を借りる方へ。m²あたりの家賃（フィンランド統計局）、市が掲載する貸主、学生向けのDAS、Kelaの住宅手当、申込みの時期をまとめました。"
     },
     "ko": {
       "title": "로바니에미 임대: 월세 시세, 집주인, 신청 방법",
-      "description": "로바니에미에서 집 구하기. ㎡당 월세(핀란드 통계청 2026), 시가 안내하는 집주인, 학생용 DAS, Kela 주거수당과 신청 시기를 정리했습니다."
+      "description": "로바니에미에서 집 구하기. ㎡당 월세(핀란드 통계청), 시가 안내하는 집주인, 학생용 DAS, Kela 주거수당과 신청 시기를 정리했습니다."
     },
     "zh-CN": {
       "title": "罗瓦涅米租房：租金、房东与申请方式",
-      "description": "在罗瓦涅米租公寓：每平方米租金（芬兰统计局2026年）、市政府列出的房东、面向学生的 DAS、Kela 住房补贴，以及什么时候申请。"
+      "description": "在罗瓦涅米租公寓：每平方米租金（芬兰统计局）、市政府列出的房东、面向学生的 DAS、Kela 住房补贴，以及什么时候申请。"
     }
   },
   "/rentals/kemi-tornio": {
     "en": {
-      "title": "Rentals in Kemi, Tornio and Keminmaa: Municipal Flats",
-      "description": "Renting in Kemi, Tornio and Keminmaa on Lapland’s coast: municipal housing companies such as Itätuuli and Tornion Krunni, private agencies and Kela support."
+      "title": "Rentals in Kemi and Tornio: Rents and Municipal Flats",
+      "description": "Renting in Kemi and Tornio on Lapland’s coast: the municipal companies Itätuuli and Tornion Krunni, rents per m², agencies, Kela support and daily life."
     },
     "fi": {
-      "title": "Vuokra-asunnot Kemi, Tornio ja Keminmaa",
-      "description": "Vuokra-asunnot Kemissä, Torniossa ja Keminmaalla: kuntien vuokrayhtiöt (Itätuuli, Tornion Krunni, Keminmaan Vuokra-asunnot), välittäjät ja Kelan tuki."
+      "title": "Vuokra-asunnot Kemi ja Tornio, hinnat ja vuokranantajat",
+      "description": "Vuokra-asunnot Kemissä ja Torniossa. Kaupunkien vuokrayhtiöt Itätuuli ja Tornion Krunni, neliöhinnat, välittäjät, Kelan asumistuki ja arjen palvelut."
     },
     "sv": {
       "title": "Hyra bostad i Kemi, Torneå och Keminmaa: kommunala bostäder",
@@ -402,51 +402,51 @@
   "/rentals/kemijarvi": {
     "en": {
       "title": "Rentals in Kemijärvi: the City’s 560 Flats and How to Apply",
-      "description": "Renting in Kemijärvi: the city’s 560 rental flats, the online application, 2026 rent increases, the Vuostimo row houses near Pyhä and Kela housing allowance."
+      "description": "The City of Kemijärvi has 560 rental flats, and some stand empty. See the online application, rent increases, row houses near Pyhä and Kela’s allowance."
     },
     "fi": {
       "title": "Vuokra-asunnot Kemijärvi: kaupungin 560 asuntoa ja hakemus",
-      "description": "Vuokra-asunnot Kemijärvellä: kaupungin 560 asuntoa, hakemus verkossa, vuokrankorotukset 2026, Vuostimon rivitalot Pyhän lähellä ja Kelan asumistuki."
+      "description": "Kemijärven kaupungilla on 560 vuokra-asuntoa, ja osa niistä on tyhjillään. Katso hakemus, vuokrankorotukset, Vuostimon rivitalot ja Kelan asumistuki."
     },
     "sv": {
       "title": "Hyra bostad i Kemijärvi: stadens 560 lägenheter och ansökan",
-      "description": "Hyra bostad i Kemijärvi: stadens 560 hyresbostäder, webbansökan, hyreshöjningarna 2026, radhusen i Vuostimo nära Pyhä och bostadsbidrag från Kela."
+      "description": "Hyra bostad i Kemijärvi: stadens 560 hyresbostäder, webbansökan, hyreshöjningarna, radhusen i Vuostimo nära Pyhä och bostadsbidrag från Kela."
     },
     "de": {
       "title": "Mieten in Kemijärvi: 560 städtische Wohnungen und Bewerbung",
-      "description": "Mieten in Kemijärvi: 560 städtische Mietwohnungen, Online-Bewerbung, Mieterhöhungen 2026, die Reihenhäuser von Vuostimo nahe Pyhä und Wohngeld von Kela."
+      "description": "Mieten in Kemijärvi: 560 städtische Mietwohnungen, Online-Bewerbung, Mieterhöhungen, die Reihenhäuser von Vuostimo nahe Pyhä und Wohngeld von Kela."
     },
     "fr": {
       "title": "Louer à Kemijärvi : les 560 logements de la ville",
-      "description": "Louer à Kemijärvi : les 560 logements de la ville, la demande en ligne, les hausses de loyer 2026, les maisons de Vuostimo près de Pyhä et l’allocation de Kela."
+      "description": "Louer à Kemijärvi : les 560 logements de la ville, la demande en ligne, les hausses de loyer, les maisons de Vuostimo près de Pyhä et l’allocation de Kela."
     },
     "es": {
       "title": "Alquiler en Kemijärvi: las 560 viviendas de la ciudad",
-      "description": "Alquilar en Kemijärvi: las 560 viviendas de la ciudad, la solicitud en línea, las subidas de 2026, las casas adosadas de Vuostimo y la ayuda de Kela."
+      "description": "Alquilar en Kemijärvi: las 560 viviendas de la ciudad, la solicitud en línea, las subidas de alquiler, las casas adosadas de Vuostimo y la ayuda de Kela."
     },
     "it": {
       "title": "Affitti a Kemijärvi: 560 appartamenti comunali e domanda",
-      "description": "Affittare a Kemijärvi: i 560 appartamenti della città, la domanda online, gli aumenti del 2026, le case a schiera di Vuostimo vicino a Pyhä e il sussidio Kela."
+      "description": "Affittare a Kemijärvi: i 560 appartamenti comunali, la domanda online, gli aumenti dell’affitto, le case a schiera di Vuostimo presso Pyhä e il sussidio Kela."
     },
     "nl": {
       "title": "Huren in Kemijärvi: de 560 woningen van de stad en aanmelden",
-      "description": "Huren in Kemijärvi: de 560 huurwoningen van de stad, de onlineaanvraag, huurverhogingen in 2026, de rijtjeshuizen van Vuostimo bij Pyhä en huurtoeslag van Kela."
+      "description": "Huren in Kemijärvi: de 560 huurwoningen van de stad, de onlineaanvraag, huurverhogingen, de rijtjeshuizen van Vuostimo bij Pyhä en huurtoeslag van Kela."
     },
     "pt-BR": {
       "title": "Aluguel em Kemijärvi: os 560 apartamentos da cidade",
-      "description": "Alugar em Kemijärvi: os 560 apartamentos da cidade, candidatura on-line, reajustes de 2026, casas de Vuostimo perto de Pyhä e auxílio-moradia da Kela."
+      "description": "Alugar em Kemijärvi: os 560 apartamentos da cidade, candidatura on-line, reajustes do aluguel, casas de Vuostimo perto de Pyhä e auxílio-moradia da Kela."
     },
     "ja": {
       "title": "ケミヤルヴィの賃貸：市営560戸と申込み方法",
-      "description": "ケミヤルヴィの賃貸住宅。市が持つ560戸、オンライン申込み、2026年の家賃引き上げ、ピュハ近くのVuostimoの長屋、Kelaの住宅手当をまとめました。"
+      "description": "ケミヤルヴィの賃貸住宅。市が持つ560戸、オンライン申込み、家賃の引き上げ、ピュハ近くのVuostimoの長屋、Kelaの住宅手当をまとめました。"
     },
     "ko": {
       "title": "케미야르비 임대: 시 소유 주택 560채와 신청 방법",
-      "description": "케미야르비의 임대 안내. 시 소유 임대 주택 560채, 온라인 신청, 2026년 임대료 인상, 퓌해 인근 Vuostimo 연립주택, Kela 주거수당을 정리했습니다."
+      "description": "케미야르비의 임대 안내. 시 소유 임대 주택 560채, 온라인 신청, 임대료 인상, 퓌해 인근 Vuostimo 연립주택, Kela 주거수당을 정리했습니다."
     },
     "zh-CN": {
       "title": "凯米耶尔维租房：市属560套住房及申请方式",
-      "description": "在凯米耶尔维租房：市属560套出租住房、在线申请、2026年的租金上调、皮哈附近的 Vuostimo 联排住宅，以及 Kela 住房补贴。"
+      "description": "在凯米耶尔维租房：市属560套出租住房、在线申请、租金上调、皮哈附近的 Vuostimo 联排住宅，以及 Kela 住房补贴。"
     }
   },
   "/rentals/sodankyla": {
@@ -609,6 +609,136 @@
       "description": "Mistä vuokra-asunto löytyy Kolarista, Äkäslompolosta tai Ylläsjärveltä. Kunnan noin 200 asuntoa, vuokrataso, hakuohje, koulut, terveys ja yöjuna."
     }
   },
+  "/rentals/keminmaa": {
+    "en": {
+      "title": "Rentals in Keminmaa: Rents and How to Apply",
+      "description": "Keminmaa’s municipal company has 300 rental flats next to Kemi. See what a studio, a two-room and a three-room flat cost and how to apply for one."
+    },
+    "fi": {
+      "title": "Vuokra-asunnot Keminmaa, vuokrat ja hakuohje",
+      "description": "Keminmaan kunnan yhtiöllä on 300 vuokra-asuntoa. Katso, mitä yksiö, kaksio ja kolmio maksavat, miten haet ja millaista arki on Kemin naapurissa."
+    }
+  },
+  "/rentals/muonio": {
+    "en": {
+      "title": "Rentals in Muonio: Rents and How to Find a Flat",
+      "description": "Muonio has over a hundred municipal rental flats and many times more applicants. See rents, furnished rooms, free housing advice, schools and health."
+    },
+    "fi": {
+      "title": "Vuokra-asunnot Muonio, vuokrat ja asunnon haku",
+      "description": "Muoniossa on yli sata kunnan vuokra-asuntoa, ja hakijoita on moninkertaisesti. Katso vuokrat, soluasunnot, asumisneuvonta, koulut ja terveys."
+    }
+  },
+  "/rentals/ranua": {
+    "en": {
+      "title": "Rentals in Ranua: Free Flats and What They Cost",
+      "description": "Ranua has municipal rental flats you can move into at once. See example rents for two and three rooms, how to apply, and schools, health and transport."
+    },
+    "fi": {
+      "title": "Vuokra-asunnot Ranua, vapaat asunnot ja vuokrat",
+      "description": "Ranualla on kunnan vuokra-asuntoja heti vapaana. Katso esimerkit kaksion ja kolmion vuokrista, hakuohje sekä koulut, terveys ja matka Rovaniemelle."
+    }
+  },
+  "/rentals/posio": {
+    "en": {
+      "title": "Rentals in Posio: Free Flats and What They Cost",
+      "description": "In Posio a studio costs a little over €300 and a three-room flat about €630. See the free flats, how to apply, benefits for newcomers and services."
+    },
+    "fi": {
+      "title": "Vuokra-asunnot Posio, vapaat asunnot ja vuokrat",
+      "description": "Posiolla yksiön saa reilulla kolmella sadalla ja kolmion noin 630 eurolla. Katso vapaat asunnot, hakuohje, muuttajan edut ja arjen palvelut."
+    }
+  },
+  "/rentals/ylitornio": {
+    "en": {
+      "title": "Rentals in Ylitornio: Rents and How to Apply",
+      "description": "Ylitornio has some of Lapland’s lowest subsidised rents, 207 municipal flats and building plots for one euro. See how to apply, schools and trains."
+    },
+    "fi": {
+      "title": "Vuokra-asunnot Ylitornio, vuokrat ja hakuohje",
+      "description": "Ylitorniolla on Lapin halvimpia tuettuja vuokria, kunnan 207 asuntoa ja tontteja eurolla. Katso hakuohje, vuokrataso, koulut, terveys ja yöjuna."
+    }
+  },
+  "/rentals/pello": {
+    "en": {
+      "title": "Rentals in Pello: Free Flats and What They Cost",
+      "description": "Pello has municipal rental flats you can move into at once, and the night train from Helsinki stops in the centre. See rents, how to apply and services."
+    },
+    "fi": {
+      "title": "Vuokra-asunnot Pello, vapaat asunnot ja vuokrat",
+      "description": "Pellossa on kunnan vuokra-asuntoja heti vapaana ja yöjuna Helsingistä pysähtyy keskustassa. Katso vuokrat, hakuohje, koulut, terveys ja palvelut."
+    }
+  },
+  "/rentals/salla": {
+    "en": {
+      "title": "Rentals in Salla: Rents and How to Apply",
+      "description": "Salla’s municipal company has 243 rental flats, and some are usually free at once. See how to apply, rent levels, local benefits, schools and health."
+    },
+    "fi": {
+      "title": "Vuokra-asunnot Salla, vuokrat ja hakuohje",
+      "description": "Sallassa on kunnan yhtiön 243 vuokra-asuntoa, ja vapaita löytyy yleensä heti. Katso hakuohje, vuokrataso, asukkaan edut, koulut ja terveys."
+    }
+  },
+  "/rentals/enontekio": {
+    "en": {
+      "title": "Rentals in Enontekiö, Hetta and Kilpisjärvi",
+      "description": "The municipal company has over a hundred rental flats in Enontekiö. See how to apply, rent levels, schools in Finnish and Sámi, health and transport."
+    },
+    "fi": {
+      "title": "Vuokra-asunnot Enontekiö, Hetta ja Kilpisjärvi",
+      "description": "Kunnan yhtiöllä on yli sata vuokra-asuntoa Enontekiöllä. Katso hakuohje, vuokrataso, koulut suomeksi ja saameksi, terveys, kaupat ja liikenne."
+    }
+  },
+  "/rentals/utsjoki": {
+    "en": {
+      "title": "Rentals in Utsjoki, Karigasniemi and Nuorgam",
+      "description": "In Utsjoki you apply to the municipality for a flat in one of three villages. See how, plus rents, student loan compensation, Sámi schools and buses."
+    },
+    "fi": {
+      "title": "Vuokra-asunnot Utsjoki, Karigasniemi ja Nuorgam",
+      "description": "Utsjoella vuokra-asuntoa haetaan kunnalta kolmesta kylästä. Katso hakuohje, vuokrataso, opintolainan hyvitys, koulut saameksi ja suomeksi ja yhteydet."
+    }
+  },
+  "/rentals/tervola": {
+    "en": {
+      "title": "Rentals in Tervola: Free Flats and What They Cost",
+      "description": "Tervola has 224 municipal rental flats, its own railway station and a €6,000 baby bonus. See free flats, rents, how to apply and local services."
+    },
+    "fi": {
+      "title": "Vuokra-asunnot Tervola, vapaat asunnot ja vuokrat",
+      "description": "Tervolassa on kunnan 224 vuokra-asuntoa, oma juna-asema ja 6 000 euron vauvaraha. Katso vapaat asunnot, vuokrat, hakuohje ja arjen palvelut."
+    }
+  },
+  "/rentals/simo": {
+    "en": {
+      "title": "Rentals in Simo: Free Flats and What They Cost",
+      "description": "Simo has 20 free municipal rental flats, and two rooms start at €401 a month. See rents, how to apply, seaside plots, the baby bonus and local services."
+    },
+    "fi": {
+      "title": "Vuokra-asunnot Simo, vapaat asunnot ja vuokrat",
+      "description": "Simossa on 20 vapaata kunnan vuokra-asuntoa, ja kaksion saa 401 eurolla kuussa. Katso vuokrat, hakuohje, merenrannan tontit, vauvaraha ja palvelut."
+    }
+  },
+  "/rentals/pelkosenniemi-pyha": {
+    "en": {
+      "title": "Rentals in Pelkosenniemi and Pyhä: Rents and How to Apply",
+      "description": "In Pelkosenniemi a studio costs €378 a month, while the municipal flats in Pyhä are nearly always full. See rents, how to apply and local services."
+    },
+    "fi": {
+      "title": "Vuokra-asunnot Pelkosenniemi ja Pyhä, vuokrat ja haku",
+      "description": "Pelkosenniemellä yksiön saa 378 eurolla kuussa, Pyhällä kunnan asunnot ovat lähes aina täynnä. Katso vuokrat, hakuohje, tontit ja arjen palvelut."
+    }
+  },
+  "/rentals/savukoski": {
+    "en": {
+      "title": "Rentals in Savukoski: Municipal Flats and What They Cost",
+      "description": "The Municipality of Savukoski has 42 rental flats, and a 42 m² studio costs €260 a month. See free flats, how to apply, plots and local services."
+    },
+    "fi": {
+      "title": "Vuokra-asunnot Savukoski, kunnan asunnot ja vuokrat",
+      "description": "Savukosken kunnalla on 42 vuokra-asuntoa, ja 42 neliön yksiö maksaa 260 euroa kuussa. Katso vapaat asunnot, hakulomake, tontit ja arjen palvelut."
+    }
+  },
   "/seasonal-worker-housing": {
     "en": {
       "title": "Seasonal Worker Housing in Lapland: Levi, Ylläs, Saariselkä",
@@ -711,52 +841,52 @@
   },
   "/cost-of-living": {
     "en": {
-      "title": "Cost of Living in Lapland 2026: Rent, Electricity, Fuel",
-      "description": "What living in Finnish Lapland costs: rent per m² (Statistics Finland 2026), electricity, fuel, Kela housing allowance and daycare fees, with worked examples."
+      "title": "Cost of Living in Lapland: Rent, Electricity, Fuel",
+      "description": "What living in Finnish Lapland costs: rent per m² (Statistics Finland), electricity, fuel, Kela housing allowance and daycare fees, with worked examples."
     },
     "fi": {
-      "title": "Elinkustannukset Lapissa 2026: vuokra, sähkö, bensa, tuet",
-      "description": "Mitä eläminen Lapissa maksaa: neliövuokrat Rovaniemellä ja Lapissa (Tilastokeskus 2026), sähkö ja polttoaine, Kelan asumistuen katot ja päiväkotimaksut."
+      "title": "Elinkustannukset Lapissa: vuokra, sähkö, bensa, tuet",
+      "description": "Mitä eläminen Lapissa maksaa: neliövuokrat Rovaniemellä ja Lapissa (Tilastokeskus), sähkö ja polttoaine, Kelan asumistuen katot ja päiväkotimaksut."
     },
     "sv": {
-      "title": "Levnadskostnader i finska Lappland 2026: hyra, el, bränsle",
-      "description": "Vad det kostar att bo i finska Lappland: hyra per m² (Statistikcentralen 2026), el, bränsle, bostadsbidrag från Kela och barnomsorgsavgifter, med räkneexempel."
+      "title": "Levnadskostnader i finska Lappland: hyra, el, bränsle",
+      "description": "Vad det kostar att bo i finska Lappland: hyra per m² (Statistikcentralen), el, bränsle, bostadsbidrag från Kela och barnomsorgsavgifter, med räkneexempel."
     },
     "de": {
-      "title": "Lebenshaltungskosten Lappland 2026: Miete, Strom, Kraftstoff",
-      "description": "Was das Leben in Finnisch-Lappland kostet: Miete pro m² (Statistik Finnland 2026), Strom, Kraftstoff, Wohngeld von Kela und Kita-Gebühren, mit Rechenbeispielen."
+      "title": "Lebenshaltungskosten Lappland: Miete, Strom, Kraftstoff",
+      "description": "Was das Leben in Finnisch-Lappland kostet: Miete pro m² (Statistik Finnland), Strom, Kraftstoff, Wohngeld von Kela und Kita-Gebühren, mit Rechenbeispielen."
     },
     "fr": {
-      "title": "Coût de la vie en Laponie 2026 : loyer, électricité, carburant",
-      "description": "Ce que coûte la vie en Laponie finlandaise : loyer au m² (Statistics Finland 2026), électricité, carburant, allocation de Kela et crèche, avec des exemples."
+      "title": "Coût de la vie en Laponie : loyer, électricité, carburant",
+      "description": "Ce que coûte la vie en Laponie finlandaise : loyer au m² (Statistics Finland), électricité, carburant, allocation de Kela et crèche, avec des exemples."
     },
     "es": {
-      "title": "Costo de vida en Laponia 2026: alquiler, luz y combustible",
-      "description": "Cuánto cuesta vivir en la Laponia finlandesa: alquiler por m² (Statistics Finland 2026), electricidad, combustible, ayuda de Kela y guardería, con ejemplos."
+      "title": "Costo de vida en Laponia: alquiler, luz y combustible",
+      "description": "Cuánto cuesta vivir en la Laponia finlandesa: alquiler por m² (Statistics Finland), electricidad, combustible, ayuda de Kela y guardería, con ejemplos."
     },
     "it": {
-      "title": "Costo della vita in Lapponia 2026: affitto, luce e carburante",
-      "description": "Quanto costa vivere nella Lapponia finlandese: affitto al m² (Statistics Finland 2026), elettricità, carburante, sussidio Kela e rette dell’asilo."
+      "title": "Costo della vita in Lapponia: affitto, luce e carburante",
+      "description": "Quanto costa vivere nella Lapponia finlandese: affitto al m² (Statistics Finland), elettricità, carburante, sussidio Kela e rette dell’asilo."
     },
     "nl": {
-      "title": "Kosten van levensonderhoud in Lapland 2026: huur, stroom",
-      "description": "Wat wonen in Fins Lapland kost: huur per m² (Statistics Finland 2026), stroom, brandstof, huurtoeslag van Kela en kinderopvang, met rekenvoorbeelden."
+      "title": "Kosten van levensonderhoud in Lapland: huur, stroom",
+      "description": "Wat wonen in Fins Lapland kost: huur per m² (Statistics Finland), stroom, brandstof, huurtoeslag van Kela en kinderopvang, met rekenvoorbeelden."
     },
     "pt-BR": {
-      "title": "Custo de vida na Lapônia 2026: aluguel, luz e combustível",
-      "description": "Quanto custa morar na Lapônia finlandesa: aluguel por m² (Statistics Finland 2026), eletricidade, combustível, auxílio-moradia da Kela e creche."
+      "title": "Custo de vida na Lapônia: aluguel, luz e combustível",
+      "description": "Quanto custa morar na Lapônia finlandesa: aluguel por m² (Statistics Finland), eletricidade, combustível, auxílio-moradia da Kela e creche."
     },
     "ja": {
-      "title": "ラップランドの物価と生活費 2026：家賃、電気、燃料",
-      "description": "フィンランド・ラップランドで暮らすと、いくらかかるのか。m²あたりの家賃（フィンランド統計局 2026年）、電気、燃料、Kelaの住宅手当、保育料を、計算例つきで解説します。"
+      "title": "ラップランドの物価と生活費：家賃、電気、燃料",
+      "description": "フィンランド・ラップランドで暮らすと、いくらかかるのか。m²あたりの家賃（フィンランド統計局）、電気、燃料、Kelaの住宅手当、保育料を、計算例つきで解説します。"
     },
     "ko": {
-      "title": "핀란드 라플란드 물가와 생활비 2026: 월세, 전기, 연료",
-      "description": "핀란드 라플란드의 물가와 생활비. ㎡당 월세(핀란드 통계청 2026), 전기·연료 요금, Kela 주거수당, 어린이집 비용을 계산 예시와 함께 정리했습니다."
+      "title": "핀란드 라플란드 물가와 생활비: 월세, 전기, 연료",
+      "description": "핀란드 라플란드의 물가와 생활비. ㎡당 월세(핀란드 통계청), 전기·연료 요금, Kela 주거수당, 어린이집 비용을 계산 예시와 함께 정리했습니다."
     },
     "zh-CN": {
-      "title": "拉普兰生活成本2026：房租、电费、燃油",
-      "description": "在芬兰拉普兰生活要花多少钱：每平方米租金（芬兰统计局2026年）、电费、燃油、Kela 住房补贴和日托费用，附算例。"
+      "title": "拉普兰生活成本：房租、电费、燃油",
+      "description": "在芬兰拉普兰生活要花多少钱：每平方米租金（芬兰统计局）、电费、燃油、Kela 住房补贴和日托费用，附算例。"
     }
   },
   "/insurance": {

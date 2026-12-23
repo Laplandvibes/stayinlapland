@@ -12,7 +12,7 @@ const SOURCES = ['tkVuokrat', 'tkVaesto', 'kela', 'rovaniemi', 'das', 'yle2025da
 const copy: HousingPageCopy = {
   metaTitle: 'ロヴァニエミの賃貸：家賃、貸主、申込み方法',
   metaDescription:
-    'ロヴァニエミで部屋を借りる方へ。m²あたりの家賃（フィンランド統計局 2026年）、市が掲載する貸主、学生向けのDAS、Kelaの住宅手当、申込みの時期をまとめました。',
+    'ロヴァニエミで部屋を借りる方へ。m²あたりの家賃（フィンランド統計局）、市が掲載する貸主、学生向けのDAS、Kelaの住宅手当、申込みの時期をまとめました。',
   breadcrumb: 'ロヴァニエミ',
   hero: {
     eyebrow: 'ロヴァニエミ、住民66,191人',
@@ -31,7 +31,7 @@ const copy: HousingPageCopy = {
     {
       id: 'prices',
       kicker: '家賃の目安',
-      h2: 'ロヴァニエミのm²あたり家賃、2026年7月〜9月。',
+      h2: 'ロヴァニエミのm²あたり家賃。',
       table: {
         caption: '平均家賃 €/m²/月、民間賃貸住宅、ロヴァニエミ 2026年第3四半期',
         head: ['', '全契約', '新規契約', '全国'],

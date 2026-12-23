@@ -15,7 +15,7 @@ const SOURCES = [
 const copy: HousingPageCopy = {
   metaTitle: 'Affitti a Kemijärvi: 560 appartamenti comunali e domanda',
   metaDescription:
-    'Affittare a Kemijärvi: i 560 appartamenti della città, la domanda online, gli aumenti del 2026, le case a schiera di Vuostimo vicino a Pyhä e il sussidio Kela.',
+    'Affittare a Kemijärvi: i 560 appartamenti comunali, la domanda online, gli aumenti dell’affitto, le case a schiera di Vuostimo presso Pyhä e il sussidio Kela.',
   breadcrumb: 'Kemijärvi',
   hero: {
     eyebrow: 'Kemijärvi, 6.919 abitanti',

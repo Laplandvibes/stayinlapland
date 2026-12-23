@@ -31,7 +31,7 @@ const copy: HousingPageCopy = {
     {
       id: 'prices',
       kicker: 'Quanto costa l’affitto',
-      h2: 'Affitti regionali della Lapponia al m², luglio–settembre 2026.',
+      h2: 'Affitti regionali della Lapponia al m².',
       table: {
         caption: 'Affitto medio €/m²/mese, appartamenti in affitto a libero mercato, 2026T3',
         head: ['', 'Lapponia (regione)', 'Rovaniemi', 'Intero paese'],

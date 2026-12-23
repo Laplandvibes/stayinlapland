@@ -31,7 +31,7 @@ const copy: HousingPageCopy = {
     {
       id: 'prices',
       kicker: 'Was Miete kostet',
-      h2: 'Mieten in der Region Lappland pro m², Juli–September 2026.',
+      h2: 'Mieten in der Region Lappland pro m².',
       table: {
         caption: 'Durchschnittsmiete in €/m²/Monat, frei finanzierte Mietwohnungen, 2026Q3',
         head: ['', 'Lappland (Region)', 'Rovaniemi', 'Ganz Finnland'],

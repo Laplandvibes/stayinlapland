@@ -6,7 +6,7 @@ import Newsletter from '../Newsletter';
 import AffiliateCTA from '../AffiliateCTA';
 import HousingWorkPromo from './HousingWorkPromo';
 import SemboUkCodeStrip from '../SemboUkCodeStrip';
-import { Arki, Etukortti, Kanavat, KuntaLista, TukiLuvut } from './Paikkakunta';
+import { Arki, Etukortti, Kanavat, KuntaLista, Lahikunnat, TukiLuvut } from './Paikkakunta';
 import { Kysymykset, Nuoli, OsionOtsikko, Pari, Ylaosa } from '../osat/osat';
 import { ruudut, sido, sidoLuvut, tavuta, useKieliHtml, valinnat } from '../osat/apu';
 import { uniqueCredits } from '../PhotoCredit';
@@ -36,6 +36,7 @@ import {
 import { kuntaLahteet } from '../../housing/kunnat';
 import { townsFor } from '../../housing/labels';
 import { lataaArki } from '../../housing/lataa';
+import { TALVI, isSummerSeason } from '../../housing/kuvat';
 
 /**
  * Asumissivujen yhteinen runko (rooli §23). Sisältö tulee `src/housing/*.ts`-tiedostoista suomeksi ja englanniksi ja
@@ -105,6 +106,18 @@ const KUNNAT_OTSIKKO: Record<Lang, readonly [string, string]> = {
   ko: ['라플란드의 모든 지방자치단체', '빈집이 있는 곳과 대기가 긴 곳.'],
   'zh-CN': ['拉普兰所有市镇', '哪里有空房，哪里要排队。'],
 };
+
+/** Paikkakunnan valinnan viimeinen ruutu: vie kuntien luetteloon, jossa hakijat ja tyhjät asunnot ovat rinnakkain. */
+const VERTAA: Partial<Record<Lang, string>> = { fi: 'Vertaa kuntia', en: 'Compare all' };
+
+/** Vuokrasivun paikkakuntakortit saavat talvella saman kuvan kuin paikkakunnan oma sivu. Kesällä niissä on tekstitiedoston kuva. */
+const talvikuvat = (s: Section): Section => (isSummerSeason() ? s : {
+  ...s,
+  cards: s.cards?.map((k) => {
+    const kuva = TALVI[k.href?.replace(/\/+$/, '').split('/').pop() ?? '']?.kuva;
+    return kuva ? { ...k, image: { src: kuva.replace('.webp', '-768.webp'), alt: '' } } : k;
+  }),
+});
 
 function Table({ t }: { t: FactTable }) {
   return (
@@ -248,7 +261,9 @@ export default function HousingPage({ route, copy, copyKey, heroImage, heroAlt, 
   const html = useKieliHtml();
   // Arjen tekstit: uusilla sivuilla sivun omassa tiedostossa, vanhoilla kuudella omassa tiedostossaan suomeksi ja englanniksi.
   const arki = c.arki ?? (town && !l10n ? use(lataaArki(town))?.[lang as HousingLang] : undefined);
-  const osiot = arki ? c.sections.filter((s) => !arki.korvaa?.includes(s.id)) : c.sections;
+  // Vuokrasivulla valitaan paikkakunta, muilla sivuilla sivun osio.
+  const onPaikkaosio = (s: Section) => current === 'rentals' && !parent && !!s.cards?.every((k) => k.href?.startsWith('/'));
+  const osiot = (arki ? c.sections.filter((s) => !arki.korvaa?.includes(s.id)) : c.sections).map((s) => (onPaikkaosio(s) ? talvikuvat(s) : s));
 
   const crumbs = [
     { '@type': 'ListItem', position: 1, name: t.home.breadcrumbHome, item: localUrl('/') },
@@ -280,7 +295,7 @@ export default function HousingPage({ route, copy, copyKey, heroImage, heroAlt, 
   const siblings = (Object.keys(HOUSING_ROUTES) as HousingRouteKey[]).filter((k) => k !== current && routeHasLang(k, lang));
   // Kaikki sivun avoimen lisenssin kuvat (hero, kortit, osiokuvat) ⇒ luettelo lähteiden alle.
   const photoCredits = uniqueCredits(
-    [heroImage, ...c.sections.flatMap((s) => [...(s.cards ?? []).map((k) => k.image?.src), s.image?.src])],
+    [heroImage, ...osiot.flatMap((s) => [...(s.cards ?? []).map((k) => k.image?.src), s.image?.src])],
     creditFor,
   );
 
@@ -289,8 +304,7 @@ export default function HousingPage({ route, copy, copyKey, heroImage, heroAlt, 
   const loppu = alku === undefined ? c.hero.eyebrow : (c.hero.eyebrow.slice(alku.length).match(/^\s*[,:，、：]\s*(.+)$/)?.[1] ?? '');
   const ylarivi = loppu.charAt(0).toLocaleUpperCase() + loppu.slice(1);
 
-  // Vuokrasivulla valitaan paikkakunta, muilla sivuilla sivun osio.
-  const paikkaosio = current === 'rentals' && !parent ? c.sections.find((s) => s.cards?.every((k) => k.href?.startsWith('/'))) : undefined;
+  const paikkaosio = osiot.find(onPaikkaosio);
   const paikat = paikkaosio?.cards;
   const paa = osiot.find((s) => PAAOSIO.has(s.id)) ?? osiot[0];
   const muut = osiot.filter((s) => s !== paa);
@@ -354,8 +368,9 @@ export default function HousingPage({ route, copy, copyKey, heroImage, heroAlt, 
             <div className="ev-sisus">
               <div className="st-etukortti">
                 <p className="st-etukortti-otsake">{isHomeLang(lang) ? HOME[lang].towns.h2 : (paikkaosio?.kicker ?? paikkaosio?.h2)}</p>
-                <nav className="st-valinnat st-valinnat--rivi" aria-label={c.breadcrumb}>
-                  {townsFor(lang).map((k) => <Link key={k.slug} to={localePath(`${HOUSING_ROUTES.rentals}/${k.slug}`)}>{k.nimi}<Nuoli /></Link>)}
+                <nav className={`st-valinnat st-valinnat--kolme st-paikkavalinta${VERTAA[lang] ? ' st-paikkavalinta--kaikki' : ''}`} aria-label={c.breadcrumb}>
+                  {townsFor(lang).map((k) => <Link key={k.slug} to={localePath(`${HOUSING_ROUTES.rentals}/${k.slug}`)}>{k.nimi}</Link>)}
+                  {VERTAA[lang] && <a href="#kunnat">{VERTAA[lang]}<Nuoli suunta="alas" /></a>}
                 </nav>
               </div>
             </div>
@@ -386,6 +401,8 @@ export default function HousingPage({ route, copy, copyKey, heroImage, heroAlt, 
             {arki && i === arjenPaikka && <Arki a={arki} page={page} />}
           </Fragment>
         ))}
+
+        {town && <Lahikunnat slug={town} />}
 
         {c.cta && (
           <section className="ev-osio">

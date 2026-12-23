@@ -67,7 +67,7 @@ const copy: HousingPageCopy = {
     {
       id: 'prices',
       kicker: 'Ce que coûte un loyer',
-      h2: 'Les loyers régionaux de la Laponie au m², juillet–septembre 2026.',
+      h2: 'Les loyers régionaux de la Laponie au m².',
       table: {
         caption: 'Loyer moyen en €/m²/mois, logements locatifs du parc privé, 2026T3',
         head: ['', 'Laponie (région)', 'Ensemble du pays'],

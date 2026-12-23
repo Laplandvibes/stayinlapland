@@ -15,7 +15,7 @@ export const TOWN_KEMIJARVI: HousingCopyMap = {
   fi: {
     metaTitle: 'Vuokra-asunnot Kemijärvi: kaupungin 560 asuntoa ja hakemus',
     metaDescription:
-      'Vuokra-asunnot Kemijärvellä: kaupungin 560 asuntoa, hakemus verkossa, vuokrankorotukset 2026, Vuostimon rivitalot Pyhän lähellä ja Kelan asumistuki.',
+      'Kemijärven kaupungilla on 560 vuokra-asuntoa, ja osa niistä on tyhjillään. Katso hakemus, vuokrankorotukset, Vuostimon rivitalot ja Kelan asumistuki.',
     breadcrumb: 'Kemijärvi',
     hero: {
       eyebrow: 'Kemijärvi, 6 919 asukasta',
@@ -151,7 +151,7 @@ export const TOWN_KEMIJARVI: HousingCopyMap = {
   en: {
     metaTitle: 'Rentals in Kemijärvi: the City’s 560 Flats and How to Apply',
     metaDescription:
-      'Renting in Kemijärvi: the city’s 560 rental flats, the online application, 2026 rent increases, the Vuostimo row houses near Pyhä and Kela housing allowance.',
+      'The City of Kemijärvi has 560 rental flats, and some stand empty. See the online application, rent increases, row houses near Pyhä and Kela’s allowance.',
     breadcrumb: 'Kemijärvi',
     hero: {
       eyebrow: 'Kemijärvi, 6,919 residents',

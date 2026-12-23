@@ -12,7 +12,7 @@ const SOURCES = ['tkVuokrat', 'tkVaesto', 'kela', 'rovaniemi', 'das', 'yle2025da
 const copy: HousingPageCopy = {
   metaTitle: 'Huren in Rovaniemi: huurprijzen, verhuurders en aanmelden',
   metaDescription:
-    'Een woning huren in Rovaniemi: huur per m² (Statistics Finland 2026), verhuurders, DAS voor studenten, huurtoeslag van Kela en wanneer u zich aanmeldt.',
+    'Een woning huren in Rovaniemi: huur per m² (Statistics Finland), verhuurders, DAS voor studenten, huurtoeslag van Kela en wanneer u zich aanmeldt.',
   breadcrumb: 'Rovaniemi',
   hero: {
     eyebrow: 'Rovaniemi, 66.191 inwoners',
@@ -31,7 +31,7 @@ const copy: HousingPageCopy = {
     {
       id: 'prices',
       kicker: 'Wat huur kost',
-      h2: 'Huren in Rovaniemi per m², juli–september 2026.',
+      h2: 'Huren in Rovaniemi per m².',
       table: {
         caption: 'Gemiddelde huur €/m²/maand, vrijesectorhuurwoningen, Rovaniemi 2026Q3',
         head: ['', 'Alle huren', 'Nieuwe huren', 'Heel Finland'],

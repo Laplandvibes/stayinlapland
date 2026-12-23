@@ -12,7 +12,7 @@ const SOURCES = ['tkVuokrat', 'tkVaesto', 'kela', 'rovaniemi', 'das', 'yle2025da
 const copy: HousingPageCopy = {
   metaTitle: 'Hyra bostad i Rovaniemi: hyror, hyresvärdar och ansökan',
   metaDescription:
-    'Hyra lägenhet i Rovaniemi: hyra per m² (Statistikcentralen 2026), stadens hyresvärdar, DAS för studerande, bostadsbidrag från Kela och när du ska söka.',
+    'Hyra lägenhet i Rovaniemi: hyra per m² (Statistikcentralen), stadens hyresvärdar, DAS för studerande, bostadsbidrag från Kela och när du ska söka.',
   breadcrumb: 'Rovaniemi',
   hero: {
     eyebrow: 'Rovaniemi, 66 191 invånare',
@@ -31,7 +31,7 @@ const copy: HousingPageCopy = {
     {
       id: 'prices',
       kicker: 'Vad hyran kostar',
-      h2: 'Hyror per m² i Rovaniemi, juli–september 2026.',
+      h2: 'Hyror per m² i Rovaniemi.',
       table: {
         caption: 'Genomsnittlig hyra €/m²/månad, fritt finansierade hyresbostäder, Rovaniemi 2026Q3',
         head: ['', 'Alla hyror', 'Nya hyror', 'Hela landet'],

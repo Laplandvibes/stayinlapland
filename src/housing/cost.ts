@@ -7,9 +7,9 @@ const SOURCES = [
 
 export const COST: HousingCopyMap = {
   fi: {
-    metaTitle: 'Elinkustannukset Lapissa 2026: vuokra, sähkö, bensa, tuet',
+    metaTitle: 'Elinkustannukset Lapissa: vuokra, sähkö, bensa, tuet',
     metaDescription:
-      'Mitä eläminen Lapissa maksaa: neliövuokrat Rovaniemellä ja Lapissa (Tilastokeskus 2026), sähkö ja polttoaine, Kelan asumistuen katot ja päiväkotimaksut.',
+      'Mitä eläminen Lapissa maksaa: neliövuokrat Rovaniemellä ja Lapissa (Tilastokeskus), sähkö ja polttoaine, Kelan asumistuen katot ja päiväkotimaksut.',
     breadcrumb: 'Elinkustannukset',
     hero: {
       eyebrow: 'Elinkustannukset Lapissa',
@@ -140,9 +140,9 @@ export const COST: HousingCopyMap = {
     sources: pickSources('fi', SOURCES),
   },
   en: {
-    metaTitle: 'Cost of Living in Lapland 2026: Rent, Electricity, Fuel',
+    metaTitle: 'Cost of Living in Lapland: Rent, Electricity, Fuel',
     metaDescription:
-      'What living in Finnish Lapland costs: rent per m² (Statistics Finland 2026), electricity, fuel, Kela housing allowance and daycare fees, with worked examples.',
+      'What living in Finnish Lapland costs: rent per m² (Statistics Finland), electricity, fuel, Kela housing allowance and daycare fees, with worked examples.',
     breadcrumb: 'Cost of living',
     hero: {
       eyebrow: 'Cost of living in Lapland',

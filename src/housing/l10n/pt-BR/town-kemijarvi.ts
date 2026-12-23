@@ -15,7 +15,7 @@ const SOURCES = [
 const copy: HousingPageCopy = {
   metaTitle: 'Aluguel em Kemijärvi: os 560 apartamentos da cidade',
   metaDescription:
-    'Alugar em Kemijärvi: os 560 apartamentos da cidade, candidatura on-line, reajustes de 2026, casas de Vuostimo perto de Pyhä e auxílio-moradia da Kela.',
+    'Alugar em Kemijärvi: os 560 apartamentos da cidade, candidatura on-line, reajustes do aluguel, casas de Vuostimo perto de Pyhä e auxílio-moradia da Kela.',
   breadcrumb: 'Kemijärvi',
   hero: {
     eyebrow: 'Kemijärvi, 6.919 habitantes',

@@ -12,9 +12,9 @@ const SOURCES = [
 ] as const;
 
 const copy: HousingPageCopy = {
-  metaTitle: 'Costo della vita in Lapponia 2026: affitto, luce e carburante',
+  metaTitle: 'Costo della vita in Lapponia: affitto, luce e carburante',
   metaDescription:
-    'Quanto costa vivere nella Lapponia finlandese: affitto al m² (Statistics Finland 2026), elettricità, carburante, sussidio Kela e rette dell’asilo.',
+    'Quanto costa vivere nella Lapponia finlandese: affitto al m² (Statistics Finland), elettricità, carburante, sussidio Kela e rette dell’asilo.',
   breadcrumb: 'Costo della vita',
   hero: {
     eyebrow: 'Costo della vita in Lapponia',

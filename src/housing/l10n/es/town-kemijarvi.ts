@@ -15,7 +15,7 @@ const SOURCES = [
 const copy: HousingPageCopy = {
   metaTitle: 'Alquiler en Kemijärvi: las 560 viviendas de la ciudad',
   metaDescription:
-    'Alquilar en Kemijärvi: las 560 viviendas de la ciudad, la solicitud en línea, las subidas de 2026, las casas adosadas de Vuostimo y la ayuda de Kela.',
+    'Alquilar en Kemijärvi: las 560 viviendas de la ciudad, la solicitud en línea, las subidas de alquiler, las casas adosadas de Vuostimo y la ayuda de Kela.',
   breadcrumb: 'Kemijärvi',
   hero: {
     eyebrow: 'Kemijärvi, 6919 habitantes',

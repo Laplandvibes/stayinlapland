@@ -12,9 +12,9 @@ const SOURCES = [
 ] as const;
 
 const copy: HousingPageCopy = {
-  metaTitle: 'Kosten van levensonderhoud in Lapland 2026: huur, stroom',
+  metaTitle: 'Kosten van levensonderhoud in Lapland: huur, stroom',
   metaDescription:
-    'Wat wonen in Fins Lapland kost: huur per m² (Statistics Finland 2026), stroom, brandstof, huurtoeslag van Kela en kinderopvang, met rekenvoorbeelden.',
+    'Wat wonen in Fins Lapland kost: huur per m² (Statistics Finland), stroom, brandstof, huurtoeslag van Kela en kinderopvang, met rekenvoorbeelden.',
   breadcrumb: 'Kosten van levensonderhoud',
   hero: {
     eyebrow: 'Kosten van levensonderhoud in Lapland',

@@ -2,9 +2,9 @@ import { BriefcaseBusiness, Bus, GraduationCap, HeartPulse } from 'lucide-react'
 import { Link } from 'react-router-dom';
 import { Nuoli, OsionOtsikko, Pari } from '../osat/osat';
 import { sido, useKieliHtml, valinnat } from '../osat/apu';
-import { useLang, useLocalePath } from '../../i18n/useLang';
+import { useLang, useLocalePath, type Lang } from '../../i18n/useLang';
 import { KUNNAT, KUNTA_TEKSTIT, kunnatSivulla, luku } from '../../housing/kunnat';
-import { RENTAL_TOWN_LANGS } from '../../housing/labels';
+import { RENTAL_TOWN_LANGS, TOWN_SHORT } from '../../housing/labels';
 import type { ArkiKortti, Card, Section, TownArki } from '../../housing/types';
 
 /** Paikkakuntasivun ja vuokrasivun omat osat: lukukortti, hakukanavat, arki ja kaikkien kuntien luettelo. */
@@ -142,29 +142,85 @@ export function TukiLuvut({ rivit }: { rivit: readonly string[][] }) {
   );
 }
 
+/** Yksi kunta luettelossa: väkiluku, hakijat ja tyhjät asunnot. Ilman osoitetta rivi ei ole linkki. */
+function KuntaRivi({ nimi, vaki, hakijat, tyhjat, to }: { nimi: string; vaki: number; hakijat: number | null; tyhjat: number | null; to?: string }) {
+  const lang = useLang();
+  const t = KUNTA_TEKSTIT[lang];
+  const sisus = (
+    <>
+      <span><b>{nimi}</b><small>{luku(vaki, lang)} {t.asukasta}</small></span>
+      <span>{hakijat === null || tyhjat === null ? t.eiTietoa : t.rivi(luku(hakijat, lang), luku(tyhjat, lang))}</span>
+      {to && <Nuoli />}
+    </>
+  );
+  return <li>{to ? <Link to={to}>{sisus}</Link> : <div>{sisus}</div>}</li>;
+}
+
 /** Kaikki 21 kuntaa. Oma sivu avautuu nimestä. Kunta, jolla ei ole omaa sivua lukijan kielellä, on luettelossa ilman linkkiä. */
 export function KuntaLista({ otsikko, lause, johdanto }: { otsikko: string; lause: string; johdanto?: string }) {
   const lang = useLang();
   const localePath = useLocalePath();
-  const t = KUNTA_TEKSTIT[lang];
   return (
     <section id="kunnat" className="ev-osio st-osa">
       <div className="ev-sisus">
         <div className="st-otsake"><OsionOtsikko otsikko={<Pari aihe={otsikko} lause={lause} />} johdanto={johdanto} /></div>
         <ul className="st-kunnat">
-          {KUNNAT.map((k) => {
-            const auki = k.sivu && (RENTAL_TOWN_LANGS[k.sivu]?.includes(lang) ?? true);
-            const sisus = (
-              <>
-                <span><b>{k.nimi}</b><small>{luku(k.vaki, lang)} {t.asukasta}</small></span>
-                <span>{k.hakijat === null || k.tyhjat === null ? t.eiTietoa : t.rivi(luku(k.hakijat, lang), luku(k.tyhjat, lang))}</span>
-                {auki && <Nuoli />}
-              </>
-            );
-            return <li key={k.nimi}>{auki ? <Link to={localePath(`/rentals/${k.sivu}`)}>{sisus}</Link> : <div>{sisus}</div>}</li>;
+          {KUNNAT.map((k) => (
+            <KuntaRivi key={k.nimi} nimi={k.nimi} vaki={k.vaki} hakijat={k.hakijat} tyhjat={k.tyhjat} to={k.sivu && (RENTAL_TOWN_LANGS[k.sivu]?.includes(lang) ?? true) ? localePath(`/rentals/${k.sivu}`) : undefined} />
+          ))}
+        </ul>
+        <p className="st-pieni mt-4">{KUNTA_TEKSTIT[lang].listaAjat}</p>
+      </div>
+    </section>
+  );
+}
+
+/** Kolme lähikuntaa sivun lopussa, koska asunto voi löytyä naapurista. Kunnat ovat rajanaapureita, Utsjoella vain Inari on. */
+const LAHIKUNNAT: Record<string, readonly string[]> = {
+  rovaniemi: ['kemijarvi', 'ranua', 'tervola'],
+  'kemi-tornio': ['keminmaa', 'simo', 'tervola'],
+  kemijarvi: ['pelkosenniemi-pyha', 'salla', 'posio'],
+  sodankyla: ['pelkosenniemi-pyha', 'kittila-levi', 'ivalo-inari'],
+  'kittila-levi': ['kolari-yllas', 'muonio', 'sodankyla'],
+  'ivalo-inari': ['utsjoki', 'sodankyla', 'enontekio'],
+  'kolari-yllas': ['muonio', 'kittila-levi', 'pello'],
+  enontekio: ['muonio', 'kittila-levi', 'ivalo-inari'],
+  keminmaa: ['kemi-tornio', 'tervola', 'simo'],
+  muonio: ['kolari-yllas', 'kittila-levi', 'enontekio'],
+  'pelkosenniemi-pyha': ['kemijarvi', 'sodankyla', 'savukoski'],
+  pello: ['kolari-yllas', 'ylitornio', 'rovaniemi'],
+  posio: ['ranua', 'kemijarvi', 'salla'],
+  ranua: ['rovaniemi', 'posio', 'simo'],
+  salla: ['kemijarvi', 'savukoski', 'posio'],
+  savukoski: ['pelkosenniemi-pyha', 'salla', 'sodankyla'],
+  simo: ['kemi-tornio', 'keminmaa', 'ranua'],
+  tervola: ['keminmaa', 'rovaniemi', 'ylitornio'],
+  utsjoki: ['ivalo-inari', 'sodankyla', 'enontekio'],
+  ylitornio: ['pello', 'kemi-tornio', 'tervola'],
+};
+/** Vain kielillä, joilla jokaisella kunnalla on oma sivu. */
+const LAHI_OTSIKKO: Partial<Record<Lang, readonly [string, string]>> = {
+  fi: ['Lähikunnat', 'Asunto voi löytyä naapurista.'],
+  en: ['Nearby municipalities', 'Your flat may be next door.'],
+};
+export function Lahikunnat({ slug }: { slug: string }) {
+  const lang = useLang();
+  const localePath = useLocalePath();
+  const otsikko = LAHI_OTSIKKO[lang];
+  const lahi = LAHIKUNNAT[slug];
+  if (!otsikko || !lahi) return null;
+  return (
+    <section id="lahikunnat" className="ev-osio st-osa">
+      <div className="ev-sisus">
+        <div className="st-otsake"><OsionOtsikko otsikko={<Pari aihe={otsikko[0]} lause={otsikko[1]} />} /></div>
+        <ul className="st-kunnat st-kunnat--lahi">
+          {lahi.map((s) => {
+            const k = kunnatSivulla(s);
+            const summa = (f: (x: (typeof k)[number]) => number | null) => (k.some((x) => f(x) === null) ? null : k.reduce((a, x) => a + f(x)!, 0));
+            return <KuntaRivi key={s} nimi={TOWN_SHORT[s]} vaki={summa((x) => x.vaki)!} hakijat={summa((x) => x.hakijat)} tyhjat={summa((x) => x.tyhjat)} to={localePath(`/rentals/${s}`)} />;
           })}
         </ul>
-        <p className="st-pieni mt-4">{t.ajat}</p>
+        <p className="st-pieni mt-4">{KUNTA_TEKSTIT[lang].listaAjat}</p>
       </div>
     </section>
   );

@@ -31,7 +31,7 @@ const copy: HousingPageCopy = {
     {
       id: 'prices',
       kicker: 'Cuánto cuesta el alquiler',
-      h2: 'Alquileres regionales de Laponia por m², julio–septiembre de 2026.',
+      h2: 'Alquileres regionales de Laponia por m².',
       table: {
         caption: 'Alquiler medio en €/m² al mes, viviendas de alquiler del mercado libre, 3.er trimestre de 2026',
         head: ['', 'Laponia (región)', 'Rovaniemi', 'Todo el país'],

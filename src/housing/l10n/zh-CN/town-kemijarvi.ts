@@ -15,7 +15,7 @@ const SOURCES = [
 const copy: HousingPageCopy = {
   metaTitle: '凯米耶尔维租房：市属560套住房及申请方式',
   metaDescription:
-    '在凯米耶尔维租房：市属560套出租住房、在线申请、2026年的租金上调、皮哈附近的 Vuostimo 联排住宅，以及 Kela 住房补贴。',
+    '在凯米耶尔维租房：市属560套出租住房、在线申请、租金上调、皮哈附近的 Vuostimo 联排住宅，以及 Kela 住房补贴。',
   breadcrumb: '凯米耶尔维',
   hero: {
     eyebrow: '凯米耶尔维，6,919位居民',

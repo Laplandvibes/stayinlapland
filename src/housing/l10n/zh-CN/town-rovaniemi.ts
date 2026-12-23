@@ -12,7 +12,7 @@ const SOURCES = ['tkVuokrat', 'tkVaesto', 'kela', 'rovaniemi', 'das', 'yle2025da
 const copy: HousingPageCopy = {
   metaTitle: '罗瓦涅米租房：租金、房东与申请方式',
   metaDescription:
-    '在罗瓦涅米租公寓：每平方米租金（芬兰统计局2026年）、市政府列出的房东、面向学生的 DAS、Kela 住房补贴，以及什么时候申请。',
+    '在罗瓦涅米租公寓：每平方米租金（芬兰统计局）、市政府列出的房东、面向学生的 DAS、Kela 住房补贴，以及什么时候申请。',
   breadcrumb: '罗瓦涅米',
   hero: {
     eyebrow: '罗瓦涅米，人口66,191',
@@ -31,7 +31,7 @@ const copy: HousingPageCopy = {
     {
       id: 'prices',
       kicker: '租金多少',
-      h2: '2026年7月至9月罗瓦涅米每平方米租金。',
+      h2: '罗瓦涅米每平方米租金。',
       table: {
         caption: '平均租金（欧元/平方米/月），自由市场出租公寓，罗瓦涅米，2026年第3季度',
         head: ['', '全部租约', '新签租约', '全国'],

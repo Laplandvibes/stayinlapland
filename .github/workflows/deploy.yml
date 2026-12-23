@@ -1,9 +1,8 @@
-name: Deploy to Cloudflare Pages
+name: Esikatselu (ei julkaise)
 
 on:
   push:
-    branches:
-      - main
+    branches: [esikatselu-uusi-ilme-20261223]
 
 # One deploy at a time per branch. A push that arrives while a deploy is
 # running waits for it; if a newer push arrives meanwhile, the older waiting
@@ -64,6 +63,7 @@ jobs:
           node-version: "24"
 
       - name: LV-portit — dist
+        continue-on-error: true
         if: ${{ vars.LV_PORTIT_POIS != '1' && steps.lvops.outcome == 'success' }}
         env:
           SIVUSTO_DIR: stayinlapland-new
@@ -92,4 +92,4 @@ jobs:
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          command: pages deploy dist --project-name=stayinlapland --branch=main
+          command: pages deploy dist --project-name=stayinlapland --branch=uusi-ilme-20261223

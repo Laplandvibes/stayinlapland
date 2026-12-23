@@ -51,12 +51,7 @@ const copy: HousingPageCopy = {
         '<strong>Distâncias</strong> das rotas de carro do LaplandVibes: Oulu–Kemi 105 km, Kemi–Rovaniemi 118 km, Rovaniemi–Ylläs (Äkäslompolo) 175 km, Sodankylä–Saariselkä 130 km, Levi–Kilpisjärvi 258 km. A Lapônia é maior do que parece no mapa.',
         '<strong>Aquecedor do motor e do interior do carro.</strong> No frio intenso, o carro é aquecido antes de você sair; um poste de aquecimento no estacionamento é equipamento padrão na Lapônia. Faça constar no contrato de locação uma vaga com poste.',
       ],
-      image: {
-        src: '/images/housing-kittila-airport.webp',
-        alt: 'O terminal do aeroporto de Kittilä em um dia de verão',
-        caption: 'Aeroporto de Kittilä, julho de 2026. Levi e Ylläs são atendidos por Kittilä, Rovaniemi pelo próprio aeroporto e Saariselkä por Ivalo.',
-        ratio: '16/9',
-      },
+      image: { src: '/images/housing-talvitie-kaarre.webp', alt: 'Estrada nevada que faz uma curva pela floresta congelada' },
     },
     {
       id: 'children',

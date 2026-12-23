@@ -50,6 +50,8 @@ type ApiData = { updatedAt: string; totals: Record<string, number>; groups: Reco
 const REDIRECT = 'https://go.laplandvibes.com';
 const CABINS_API = `${REDIRECT}/_cabins`;
 const TABS: GroupKey[] = ['levi', 'yllas', 'saariselka', 'lapland'];
+/** Napin teksti suomeksi: "Kaikki 216 mökkiä Levillä". */
+const ALUEELLA: Record<GroupKey, string> = { levi: 'Levillä', yllas: 'Ylläksellä', saariselka: 'Saariselällä', lapland: 'muualla Lapissa' };
 const CARDS_SHOWN = 6;
 
 /** Lomarenkaan aluehaku; ei koskaan etusivu (verkoston sääntö: syvin tunnettu parametri). */
@@ -72,7 +74,7 @@ export const TEXT: Record<HousingLang, CabinTextCopy> = {
   fi: {
     ad: 'Mainos',
     kicker: 'Mökki viikoiksi',
-    h2: 'Vapaat mökit kuvineen.',
+    h2: 'Vapaat mökit kuvineen',
     lead: 'Mökin voi vuokrata viikko kerrallaan, myös useaksi viikoksi. Tiedot tulevat Lomarenkaan tuotesyötteestä ja päivittyvät vuorokauden välein.',
     tabs: { levi: 'Levi', yllas: 'Ylläs', saariselka: 'Saariselkä', lapland: 'Muu Lappi' },
     weekFrom: 'viikko alkaen {price} €',
@@ -80,7 +82,7 @@ export const TEXT: Record<HousingLang, CabinTextCopy> = {
     bedrooms: 'Makuuhuoneita',
     size: 'Pinta-ala',
     view: 'Katso mökki',
-    browseAll: 'Kaikki {count} mökkiä: {area}',
+    browseAll: 'Kaikki {count} mökkiä {area}',
     note: 'Nämä ovat kumppanilinkkejä. Jos varaat Lomarenkaan kautta, saamme pienen palkkion. Sinulle hinta on sama. Avaa mökki, niin näet vapaat viikot ja oman viikkosi hinnan.',
     updated: 'Syöte päivitetty',
   },
@@ -276,7 +278,7 @@ export default function CabinCarousel({ sidPrefix, id }: { sidPrefix: string; id
               rel="sponsored nofollow noopener"
               className="ev-nappi ev-nappi--toinen max-w-full max-sm:!whitespace-normal text-center sm:shrink-0"
             >
-              <span>{t.browseAll.replace('{count}', nf.format(total)).replace('{area}', t.tabs[tab])}</span>
+              <span>{t.browseAll.replace('{count}', nf.format(total)).replace('{area}', lang === 'fi' ? ALUEELLA[tab] : t.tabs[tab])}</span>
               <ArrowRight className="w-3.5 h-3.5 shrink-0" />
             </a>
             {updated && <p className="st-pieni">{t.updated} {updated}</p>}

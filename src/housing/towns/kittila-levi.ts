@@ -15,7 +15,7 @@ export const TOWN_KITTILA_LEVI: HousingCopyMap = {
       eyebrow: 'Kittilä, 6 973 asukasta',
       title: 'Vuokra-asunnot Kittilässä ja Levillä.',
       subtitle:
-        'Yksi Lapin nopeimmin kasvavista kunnista ja sen hiihtokeskus, jossa sama asunto maksaa kesällä kuukausivuokran ja talvella viikkohinnan. Mistä asunto haetaan ja milloin.',
+        'Kunnan asuntoihin on jonoa, ja Levillä hinta seuraa kautta. Näin löydät asunnon vakituisesti tai talveksi.',
     },
     authorNote:
       'Väkiluku ja kasvu Tilastokeskukselta, Kittilän Vuokratalot Oy kunnan ja yhtiön omilta sivuilta, Levin kausihinnat Ylen uutisesta 25.5.2023. Tarkistettu 15.11.2026.',

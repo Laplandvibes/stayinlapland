@@ -36,7 +36,7 @@ import {
 import { kuntaLahteet } from '../../housing/kunnat';
 import { townsFor } from '../../housing/labels';
 import { lataaArki } from '../../housing/lataa';
-import { TALVI, isSummerSeason } from '../../housing/kuvat';
+import { TALVI, TALVIKORTIT, isSummerSeason } from '../../housing/kuvat';
 
 /**
  * Asumissivujen yhteinen runko (rooli §23). Sisältö tulee `src/housing/*.ts`-tiedostoista suomeksi ja englanniksi ja
@@ -110,11 +110,11 @@ const KUNNAT_OTSIKKO: Record<Lang, readonly [string, string]> = {
 /** Paikkakunnan valinnan viimeinen ruutu: vie kuntien luetteloon, jossa hakijat ja tyhjät asunnot ovat rinnakkain. */
 const VERTAA: Partial<Record<Lang, string>> = { fi: 'Vertaa kuntia', en: 'Compare all' };
 
-/** Vuokrasivun paikkakuntakortit saavat talvella saman kuvan kuin paikkakunnan oma sivu. Kesällä niissä on tekstitiedoston kuva. */
-const talvikuvat = (s: Section): Section => (isSummerSeason() ? s : {
+/** Paikkakuntakortit saavat talvella saman kuvan kuin paikkakunnan oma sivu. Kesällä niissä on tekstitiedoston kuva. */
+const talvikuvat = (s: Section, paikat: boolean): Section => (!s.cards || isSummerSeason() ? s : {
   ...s,
-  cards: s.cards?.map((k) => {
-    const kuva = TALVI[k.href?.replace(/\/+$/, '').split('/').pop() ?? '']?.kuva;
+  cards: s.cards.map((k) => {
+    const kuva = (k.image && TALVIKORTIT[k.image.src]) || (paikat ? TALVI[k.href?.replace(/\/+$/, '').split('/').pop() ?? '']?.kuva : undefined);
     return kuva ? { ...k, image: { src: kuva.replace('.webp', '-768.webp'), alt: '' } } : k;
   }),
 });
@@ -220,7 +220,7 @@ function SectionBlock({ s, page }: { s: Section; page: string }) {
               <div className="st-paneeli-otsake"><h2><Pari aihe={s.kicker} lause={s.h2} /></h2></div>
               {s.lead && <p className="st-teksti mb-4">{sidoLuvut(s.lead)}</p>}
               {teksti(false)}
-              {s.table && TUKIOSIO.has(s.id) && s.table.head.length === 2 && <TukiLuvut rivit={s.table.rows} />}
+              {s.table && TUKIOSIO.has(s.id) && <TukiLuvut taulu={s.table} />}
               {!s.table && vinkki}
             </div>
             {s.table ? (
@@ -263,7 +263,7 @@ export default function HousingPage({ route, copy, copyKey, heroImage, heroAlt, 
   const arki = c.arki ?? (town && !l10n ? use(lataaArki(town))?.[lang as HousingLang] : undefined);
   // Vuokrasivulla valitaan paikkakunta, muilla sivuilla sivun osio.
   const onPaikkaosio = (s: Section) => current === 'rentals' && !parent && !!s.cards?.every((k) => k.href?.startsWith('/'));
-  const osiot = (arki ? c.sections.filter((s) => !arki.korvaa?.includes(s.id)) : c.sections).map((s) => (onPaikkaosio(s) ? talvikuvat(s) : s));
+  const osiot = (arki ? c.sections.filter((s) => !arki.korvaa?.includes(s.id)) : c.sections).map((s) => talvikuvat(s, onPaikkaosio(s)));
 
   const crumbs = [
     { '@type': 'ListItem', position: 1, name: t.home.breadcrumbHome, item: localUrl('/') },

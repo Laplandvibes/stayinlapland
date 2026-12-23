@@ -51,12 +51,7 @@ const copy: HousingPageCopy = {
         'LaplandVibes 운전 경로 기준 <strong>거리</strong>: 오울루–케미 105km, 케미–로바니에미 118km, 로바니에미–윌래스(애캐슬롬폴로) 175km, 소단퀼래–사리셀카 130km, 레비–킬피스야르비 258km. 라플란드는 지도에서 보이는 것보다 넓습니다.',
         '<strong>엔진 블록 히터와 실내 히터.</strong> 한파에는 출발 전에 차를 데워 둡니다. 주차장의 히팅 포스트(전원 콘센트)는 라플란드의 기본 설비입니다. 히팅 포스트가 있는 주차 공간을 계약서에 명시하세요.',
       ],
-      image: {
-        src: '/images/housing-kittila-airport.webp',
-        alt: '여름날 키틸래 공항 터미널',
-        caption: '키틸래 공항, 2026년 7월. 레비와 윌래스는 키틸래, 로바니에미는 자체 공항, 사리셀카는 이발로 공항을 이용합니다.',
-        ratio: '16/9',
-      },
+      image: { src: '/images/housing-talvitie-kaarre.webp', alt: '서리 내린 숲을 지나는 눈길' },
     },
     {
       id: 'children',

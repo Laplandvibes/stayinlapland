@@ -5,7 +5,7 @@ import { sido, useKieliHtml, valinnat } from '../osat/apu';
 import { useLang, useLocalePath, type Lang } from '../../i18n/useLang';
 import { KUNNAT, KUNTA_TEKSTIT, kunnatSivulla, luku } from '../../housing/kunnat';
 import { RENTAL_TOWN_LANGS, TOWN_SHORT } from '../../housing/labels';
-import type { ArkiKortti, Card, Section, TownArki } from '../../housing/types';
+import type { ArkiKortti, Card, FactTable, Section, TownArki } from '../../housing/types';
 
 /** Paikkakuntasivun ja vuokrasivun omat osat: lukukortti, hakukanavat, arki ja kaikkien kuntien luettelo. */
 
@@ -125,18 +125,25 @@ export function Arki({ a, page }: { a: TownArki; page: string }) {
   );
 }
 
-/** Suurin mahdollinen asumistuki yhdelle ja kahdelle: 70 prosenttia taulukon katosta. Lasku näkyy lukijalle. */
-export function TukiLuvut({ rivit }: { rivit: readonly string[][] }) {
+/**
+ * Suurin mahdollinen asumistuki: 70 prosenttia taulukon katosta. Lasku näkyy lukijalle. Paikkakunnan sivulla luvut ovat yhdelle ja
+ * kahdelle, vuokra- ja kulusivulla yhdelle Rovaniemellä ja muualla Lapissa (taulukossa on silloin kaksi lukupalstaa).
+ */
+export function TukiLuvut({ taulu }: { taulu: FactTable }) {
   const lang = useLang();
   const t = KUNTA_TEKSTIT[lang];
-  const katot = rivit.slice(0, 2).map((r) => Number(r[1]));
-  if (katot.length < 2 || katot.some((x) => !Number.isFinite(x))) return null;
+  const [yksi, kaksi] = taulu.rows;
+  const kahdestiYhdelle = taulu.head.length === 3;
+  const luvut = kahdestiYhdelle
+    ? [1, 2].map((i) => ({ katto: Number(yksi?.[i]), nimi: t.tuki1, paikka: taulu.head[i] }))
+    : [{ katto: Number(yksi?.[1]), nimi: t.tuki1, paikka: '' }, { katto: Number(kaksi?.[1]), nimi: t.tuki2, paikka: '' }];
+  if (luvut.some((x) => !Number.isFinite(x.katto))) return null;
   return (
     <dl className="st-tukiluvut">
-      {katot.map((k, i) => (
-        <div key={k}>
-          <dt>{i === 0 ? t.tuki1 : t.tuki2}<small>{`70\u00a0% × ${k}\u00a0€`}</small></dt>
-          <dd>{luku(Math.round(k * 0.7), lang)}&nbsp;€</dd>
+      {luvut.map((x) => (
+        <div key={x.nimi + x.paikka}>
+          <dt>{x.nimi}{x.paikka && <small>{x.paikka}</small>}<small>{`70\u00a0% × ${x.katto}\u00a0€`}</small></dt>
+          <dd>{luku(Math.round(x.katto * 0.7), lang)}&nbsp;€</dd>
         </div>
       ))}
     </dl>

@@ -21,6 +21,13 @@ export const TALVI: Record<string, { kuva: string; pos?: string }> = {
   'pelkosenniemi-pyha': { kuva: '/images/housing-pelkosenniemi-hero-jarvi.webp', pos: '50% 60%' },
   savukoski: { kuva: '/images/housing-savukoski-hero-latu.webp', pos: '50% 55%' },
 };
+/** Kausityösivun paikkakuntakortit talvella: kesäkuvan tilalle saman paikan talvikuva (768 px:n kopio). */
+export const TALVIKORTIT: Record<string, string> = {
+  '/images/housing-levi-keskusta-card.webp': TALVI['kittila-levi'].kuva,
+  '/images/housing-seasonal-card-yllas-tunturi.webp': TALVI['kolari-yllas'].kuva,
+  '/images/housing-rovaniemi-lappia-card.webp': TALVI.rovaniemi.kuva,
+  '/images/housing-ruka-kyla-card.webp': '/images/housing-ruka-talvi.webp',
+};
 /** Kesäkuukausina palaavat vanhat kesäkuvat niille sivuille, joille sellainen on. */
 export const KESA: Record<string, string | undefined> = {
   // Oma kuva 18.7.2026 (kerrostalo ja vanha mänty Kemijärvellä), master D:/_puhelin_staging/kuvat/20260718_224029.jpg.

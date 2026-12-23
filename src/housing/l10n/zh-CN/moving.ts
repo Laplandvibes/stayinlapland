@@ -51,12 +51,7 @@ const copy: HousingPageCopy = {
         '<strong>距离</strong>来自 LaplandVibes 自驾路线：奥卢–凯米105公里，凯米–罗瓦涅米118公里，罗瓦涅米–于拉斯（阿卡斯隆波洛）175公里，索丹屈莱–萨利色尔卡130公里，莱维–基尔皮斯耶尔维258公里。拉普兰比地图上看起来大得多。',
         '<strong>发动机预热器与车内加热器。</strong>严寒中，出发前要先给车预热；停车场里的预热电源桩是拉普兰的标准配置。请让租约写明包含一个带电源桩的车位。',
       ],
-      image: {
-        src: '/images/housing-kittila-airport.webp',
-        alt: '夏日里基蒂莱机场的航站楼',
-        caption: '基蒂莱机场，2026年7月。莱维和于拉斯由基蒂莱机场服务，罗瓦涅米有自己的机场，萨利色尔卡则由伊瓦洛机场服务。',
-        ratio: '16/9',
-      },
+      image: { src: '/images/housing-talvitie-kaarre.webp', alt: '穿过雾凇森林的积雪弯道' },
     },
     {
       id: 'children',

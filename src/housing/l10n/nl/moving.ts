@@ -51,12 +51,7 @@ const copy: HousingPageCopy = {
         '<strong>Afstanden</strong> uit de autoroutes van LaplandVibes: Oulu–Kemi 105 km, Kemi–Rovaniemi 118 km, Rovaniemi–Ylläs (Äkäslompolo) 175 km, Sodankylä–Saariselkä 130 km, Levi–Kilpisjärvi 258 km. Lapland is groter dan het op de kaart lijkt.',
         '<strong>Motorverwarming en interieurverwarming.</strong> Bij strenge vorst wordt de auto voor vertrek voorverwarmd; een verwarmingspaal op de parkeerplaats is in Lapland standaarduitrusting. Laat een parkeerplaats met paal in het huurcontract opnemen.',
       ],
-      image: {
-        src: '/images/housing-kittila-airport.webp',
-        alt: 'De terminal van de luchthaven van Kittilä op een zomerse dag',
-        caption: 'Luchthaven Kittilä, juli 2026. Levi en Ylläs worden bediend door Kittilä, Rovaniemi door de eigen luchthaven en Saariselkä door Ivalo.',
-        ratio: '16/9',
-      },
+      image: { src: '/images/housing-talvitie-kaarre.webp', alt: 'Besneeuwde weg die door een berijpt bos slingert' },
     },
     {
       id: 'children',

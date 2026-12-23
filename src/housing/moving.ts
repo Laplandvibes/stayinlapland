@@ -46,12 +46,7 @@ export const MOVING: HousingCopyMap = {
           '<strong>Matkat ovat pitkiä.</strong> Oulusta Kemiin on 105, Kemistä Rovaniemelle 118, Rovaniemeltä Äkäslompoloon 175, Sodankylästä Saariselälle 130 ja Leviltä Kilpisjärvelle 258 kilometriä.',
           '<strong>Lohkolämmitin ja sisätilanlämmitin.</strong> Pakkasella auto lämmitetään ennen lähtöä, ja lämmitystolppa on Lapissa lähes joka taloyhtiössä. Pyydä autopaikka tolpalla vuokrasopimukseen.',
         ],
-        image: {
-          src: '/images/housing-kittila-airport.webp',
-          alt: 'Kittilän lentoaseman terminaali kesäpäivänä',
-          caption: 'Kittilän lentoasema, heinäkuu 2026. Leville ja Ylläkselle lennetään Kittilään, Rovaniemelle omalle kentälle ja Saariselälle Ivaloon.',
-          ratio: '16/9',
-        },
+        image: { src: '/images/housing-talvitie-kaarre.webp', alt: 'Luminen tie kaartuu huurteisen metsän läpi' },
       },
       {
         id: 'lapset',
@@ -152,12 +147,7 @@ export const MOVING: HousingCopyMap = {
           '<strong>Distances</strong> from the LaplandVibes driving routes: Oulu–Kemi 105 km, Kemi–Rovaniemi 118 km, Rovaniemi–Ylläs (Äkäslompolo) 175 km, Sodankylä–Saariselkä 130 km, Levi–Kilpisjärvi 258 km. Lapland is bigger than it looks on the map.',
           '<strong>Engine block heater and cabin heater.</strong> In hard frost the car is warmed before you leave; a heating post in the car park is standard equipment in Lapland. Get a parking space with a post written into the lease.',
         ],
-        image: {
-          src: '/images/housing-kittila-airport.webp',
-          alt: 'The terminal of Kittilä Airport on a summer day',
-          caption: 'Kittilä Airport, July 2026. Levi and Ylläs are served by Kittilä, Rovaniemi by its own airport and Saariselkä by Ivalo.',
-          ratio: '16/9',
-        },
+        image: { src: '/images/housing-talvitie-kaarre.webp', alt: 'A snowy road curving through frosty forest' },
       },
       {
         id: 'children',

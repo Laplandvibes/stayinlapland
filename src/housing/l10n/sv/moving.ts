@@ -51,12 +51,7 @@ const copy: HousingPageCopy = {
         '<strong>Avstånd</strong> enligt LaplandVibes körrutter: Uleåborg–Kemi 105 km, Kemi–Rovaniemi 118 km, Rovaniemi–Ylläs (Äkäslompolo) 175 km, Sodankylä–Saariselkä 130 km, Levi–Kilpisjärvi 258 km. Lappland är större än det ser ut på kartan.',
         '<strong>Motorvärmare och kupévärmare.</strong> Vid hård kyla värms bilen innan du åker; ett värmeuttag på parkeringen är standardutrustning i Lappland. Se till att en parkeringsplats med uttag skrivs in i hyresavtalet.',
       ],
-      image: {
-        src: '/images/housing-kittila-airport.webp',
-        alt: 'Terminalbyggnaden vid Kittilä flygplats en sommardag',
-        caption: 'Kittilä flygplats, juli 2026. Levi och Ylläs trafikeras av Kittilä, Rovaniemi av sin egen flygplats och Saariselkä av Ivalo.',
-        ratio: '16/9',
-      },
+      image: { src: '/images/housing-talvitie-kaarre.webp', alt: 'En snöig väg som svänger genom frostig skog' },
     },
     {
       id: 'children',

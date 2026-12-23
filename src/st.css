@@ -645,7 +645,7 @@ html:is(:lang(ja), :lang(zh)) .st-tyo-teksti .ev-h2 { word-break: keep-all; }
   .st-hero--sivu { min-height: min(660px, calc(100svh - 90px)); align-items: start; }
   /* Tummennus ulottuu tekstin oikeaan reunaan asti: valkoisen tekstin kontrasti on kuvasta riippumatta vähintään 4,5 ja otsikon 3
      (mitattu 24.12.2026, 26 sivua, 1024–2560 px). Otsikko on kahdella rivillä, joten kuvan oikea puoli jää puhtaaksi. */
-  .st-hero--sivu .st-hero-kuva::after { background: linear-gradient(90deg, rgb(4 20 48 / .86) 0%, rgb(4 20 48 / .76) 32%, rgb(4 20 48 / .64) 50%, rgb(4 20 48 / .48) 59%, rgb(4 20 48 / .14) 74%, transparent 90%); }
+  .st-hero--sivu .st-hero-kuva::after { background: linear-gradient(90deg, rgb(4 20 48 / .86) 0%, rgb(4 20 48 / .79) 32%, rgb(4 20 48 / .68) 50%, rgb(4 20 48 / .5) 59%, rgb(4 20 48 / .14) 74%, transparent 90%); }
   .st-hero--sivu .st-levy { max-width: 560px; padding: 44px 0 150px; gap: 18px; }
   .st-hero--sivu .st-levy h1 { font-size: clamp(50px, 4.6vw, 66px); line-height: 1.03; }
   .st-hero--sivu .st-ylarivi { margin-bottom: 8px; font-size: 17px; color: #DCE9F7; }

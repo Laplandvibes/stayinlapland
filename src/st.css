@@ -672,9 +672,9 @@ html:is(:lang(ja), :lang(zh)) .st-tyo-teksti .ev-h2 { word-break: keep-all; }
 }
 @media (min-width: 1280px) {
   .st-etukortti > .st-valinnat--rivi { display: flex; flex-wrap: wrap; }
-  .st-etukortti > .st-valinnat--rivi > * { flex: 1 1 auto; padding-inline: 14px; }
+  .st-etukortti > .st-valinnat--rivi > * { flex: 1 1 auto; gap: 6px; padding-inline: 10px; font-size: 16px; }
 }
-@media (min-width: 1500px) { .st-etukortti > .st-valinnat--rivi > * { padding-inline: 24px; } .st-kanavat .st-paakanava h3 { font-size: 32px; } }
+@media (min-width: 1500px) { .st-etukortti > .st-valinnat--rivi > * { gap: 8px; padding-inline: 24px; font-size: 16.5px; } .st-kanavat .st-paakanava h3 { font-size: 32px; } }
 /* Paikkakunnat: puhelimella kolme, tietokoneella kuusi tai seitsemän rinnakkain. Ruutuja on 6 tai 21, joten ruudukko menee tasan. */
 .st-paikkavalinta > * { gap: 4px; }
 .st-paikkavalinta--kaikki > a:last-child { background: #EFF5FC; }

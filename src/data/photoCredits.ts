@@ -56,6 +56,29 @@ export type PhotoCredit = {
 };
 
 export const PHOTO_CREDITS: Record<string, PhotoCredit> = {
+  // Sovelluksen puhelinkuvissa (sovelluskortti ja verkostovalikko) näkyvät avoimen lisenssin kuvat, ks. SOVELLUSKUVAT.
+  '/images/app-promo/near-fi.webp': {
+    author: 'themadpenguin',
+    license: 'CC BY 2.0',
+    licenseUrl: 'https://creativecommons.org/licenses/by/2.0/',
+    sourceUrl: 'https://commons.wikimedia.org/wiki/File:Rovaniemi_Lumberjack%E2%80%99s_Candle_Bridge.jpg',
+    title: 'Rovaniemi Lumberjack’s Candle Bridge.jpg',
+    taken: 'katso tiedostosivu',
+    changes: 'Sovelluksen Lähellä-näkymän yläkuva, näkyy puhelinkuvassa rajattuna.',
+    fetched: '2026-12-24',
+    cost: '0 €',
+  },
+  '/images/app-promo/now-fi.webp': {
+    author: 'Thomas Hubauer',
+    license: 'CC BY 2.0',
+    licenseUrl: 'https://creativecommons.org/licenses/by/2.0/',
+    sourceUrl: 'https://www.flickr.com/photos/drth80/11480214216/',
+    title: 'Panting Joy',
+    taken: '2013-12-21',
+    changes: 'Sovelluksen etusivun huskykortti, näkyy puhelinkuvassa rajattuna.',
+    fetched: '2026-12-24',
+    cost: '0 €',
+  },
   '/images/housing-sodankyla-jaamerentie.webp': {
     author: 'Leonhard Lenz',
     license: 'CC0 1.0',
@@ -531,6 +554,9 @@ const bare = (p: string) => p.split('?')[0];
 const BY_PATH: Record<string, PhotoCredit> = Object.fromEntries(
   Object.entries(PHOTO_CREDITS).map(([k, v]) => [bare(k), v]),
 );
+
+/** Puhelinkuvat, joissa näkyy avoimen lisenssin kuva. Tekijät ovat kotisivun lopun kuvaluettelossa. Päivitä, kun puhelinkuvat otetaan uudelleen. */
+export const SOVELLUSKUVAT = ['/images/app-promo/near-fi.webp', '/images/app-promo/now-fi.webp'];
 
 /** Kuvan tekijätieto polun perusteella (polku voi sisältää ?v=-versiotunnisteen). */
 export function creditFor(src?: string): PhotoCredit | undefined {

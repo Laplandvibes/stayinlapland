@@ -22,7 +22,7 @@ import { useLang, useLocalePath, useLocalPageUrl } from '../i18n/useLang';
 import { getCopy } from '../locales/copy';
 import { AppPromoHero } from '../components/AppPromo';
 import { uniqueCredits } from '../components/PhotoCredit';
-import { creditFor, PHOTO_LIST_TEXT } from '../data/photoCredits';
+import { creditFor, PHOTO_LIST_TEXT, SOVELLUSKUVAT } from '../data/photoCredits';
 import { TRIP_IMAGES } from '../data/tripImages';
 
 // Per-question links to the pages that back each FAQ answer (Vesa 2026-07-07:
@@ -74,7 +74,7 @@ function Sources() {
     <SourcesDisclosure
       summary={t.authorByline.reviewed}
       note={t.home.authorNote}
-      photoCredits={uniqueCredits([...(towns?.cards ?? []).map((k) => k.image?.src), ...TRIP_IMAGES.map((x) => x.imageSrc)], creditFor)}
+      photoCredits={uniqueCredits([...(towns?.cards ?? []).map((k) => k.image?.src), ...TRIP_IMAGES.map((x) => x.imageSrc), ...SOVELLUSKUVAT], creditFor)}
       photosHeading={PHOTO_LIST_TEXT[lang].heading}
       photosLead={PHOTO_LIST_TEXT[lang].lead}
       page="home"

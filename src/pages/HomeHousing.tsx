@@ -8,7 +8,7 @@ import { useLang, useLocalePath, useLocalPageUrl } from '../i18n/useLang';
 import { getCopy } from '../locales/copy';
 import { AppPromoHero } from '../components/AppPromo';
 import { uniqueCredits } from '../components/PhotoCredit';
-import { creditFor } from '../data/photoCredits';
+import { creditFor, SOVELLUSKUVAT } from '../data/photoCredits';
 import HousingWorkPromo from '../components/housing/HousingWorkPromo';
 import { KuvaLinkki, Kysymykset, Nuoli, OsionOtsikko, Pari, Ylaosa } from '../components/osat/osat';
 import { korttikuva, sido, taustat } from '../components/osat/apu';
@@ -36,7 +36,7 @@ export default function HomeHousing() {
 
   const pathHref = (key: HousingRouteKey | 'longStays') => (key === 'longStays' ? '/long-stays' : HOUSING_ROUTES[key]);
   const photoCredits = uniqueCredits(
-    [...h.towns.items.map((t) => t.image), ...h.paths.cards.map((c) => c.image), ...h.life.cards.map((c) => c.image), h.work.image, ...h.holiday.cards.map((c) => c.image)],
+    [...h.towns.items.map((t) => t.image), ...h.paths.cards.map((c) => c.image), ...h.life.cards.map((c) => c.image), h.work.image, ...h.holiday.cards.map((c) => c.image), ...SOVELLUSKUVAT],
     creditFor,
   );
 

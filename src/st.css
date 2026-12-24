@@ -474,9 +474,15 @@ body { background: #F4F8FD; color: #0F172A; }
 .st-mokki { height: auto; }
 .st-mokki h3 { font-size: 18px; }
 
-/* Sovellusmainos kuten hubin etusivulla. */
+/* Sovellusmainos kuten hubin etusivulla: otsikko samalla fontilla ja samoilla mitoilla. */
 .ev-sovellus .lvap { margin: 0; }
-@container (max-width: 559.98px) { .ev-sovellus .lvap-lead { text-align: center; text-wrap: balance; } }
+.ev-sovellus .lvap .lvap-title { font-family: var(--font-body) !important; font-weight: 740; font-size: clamp(26px, 20px + 1.6vw, 48px); line-height: 1.08 !important; }
+.ev-sovellus .lvap:not(.lvap-cjk) .lvap-title { letter-spacing: -.03em !important; }
+/* Matala puhelinkortti: kumpikin lause pysyy omalla rivillään, ja kolme nimeä mahtuu samalle riville. */
+@container (max-width: 559.98px) {
+  .ev-sovellus .lvap-three .lvap-title { font-size: clamp(16px, min(5.95cqi, (100cqi - 42px) / (var(--lvap-em, 14) * 1.09)), 24px); line-height: 1.13 !important; }
+  .ev-sovellus .lvap-three .lvap-a .lvap-lab { font-size: 14px !important; line-height: 17px !important; }
+}
 
 /* ── Lomalle Lappiin ── Kolme kuvakorttia palstan levyisinä. Nappi on tietokoneella otsikon rivillä, puhelimella korttien alla. */
 .st-loma { display: grid; }

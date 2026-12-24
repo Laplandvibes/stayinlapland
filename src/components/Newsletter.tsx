@@ -21,6 +21,21 @@ const NL_EMAIL_EXAMPLE: Record<string, string> = {
   es: 'nombre@ejemplo.es', pt: 'nome@exemplo.com.br', zh: 'name@example.com', ko: 'name@example.com',
   fr: 'nom@exemple.fr', it: 'nome@esempio.it', nl: 'naam@voorbeeld.nl', sv: 'namn@exempel.se',
 };
+// Virheteksti lukijan kielellä, samat lauseet kuin yhteisessä uutiskirjekortissa. Palvelimen oma teksti menee vain konsoliin.
+const NL_VIRHE: Record<string, string> = {
+  en: 'Failed to subscribe. Please try again.',
+  fi: 'Tilaus ei mennyt läpi. Kokeile vielä kerran.',
+  de: 'Das Abonnement ist nicht durchgegangen. Bitte versuchen Sie es erneut.',
+  ja: '登録に失敗しました。もう一度お試しください。',
+  es: 'Algo salió mal. Inténtelo de nuevo.',
+  pt: 'Algo deu errado. Tente novamente.',
+  zh: '出错了，请重试。',
+  ko: '구독에 실패했습니다. 다시 시도해 주세요.',
+  fr: "Une erreur s'est produite. Veuillez réessayer.",
+  it: 'Qualcosa è andato storto. Riprovi.',
+  nl: 'Er is iets misgegaan. Probeert u het opnieuw.',
+  sv: 'Prenumerationen gick inte igenom. Försök igen.',
+};
 const nlLang = (l?: string): string => {
   const x = (l || 'en').toLowerCase();
   return x === 'br' ? 'pt' : x === 'cn' ? 'zh' : x === 'kr' ? 'ko' : x === 'jp' ? 'ja' : x.split('-')[0];
@@ -140,7 +155,6 @@ export default function Newsletter() {
   const [website, setWebsite] = useState(''); // honeypot, humans leave blank
   const [consented, setConsented] = useState(false);
   const [status, setStatus] = useState<Status>('idle');
-  const [errorMsg, setErrorMsg] = useState('');
   const lang = useLang();
   const localePath = useLocalePath();
   const t = getCopy(lang).newsletter;
@@ -178,7 +192,6 @@ export default function Newsletter() {
       return;
     }
     setStatus('loading');
-    setErrorMsg('');
     track('nl_submit', funnelData);
 
     try {
@@ -203,12 +216,12 @@ export default function Newsletter() {
         }),
       });
       const data = await res.json().catch(() => ({}));
-      if (!res.ok) throw new Error(data.error || 'Subscribe failed');
+      if (!res.ok) throw new Error(data.error || `HTTP ${res.status}`);
       setStatus('success');
       track('nl_success', funnelData);
     } catch (err) {
       setStatus('error');
-      setErrorMsg(err instanceof Error ? err.message : 'Subscribe failed');
+      console.warn('[newsletter]', err);
       track('nl_error', funnelData);
     }
   }
@@ -239,7 +252,7 @@ export default function Newsletter() {
         kentanNimi={EMAIL_LABEL[lang] ?? EMAIL_LABEL.en} esimerkki={NL_EMAIL_EXAMPLE[nlLang(lang)] ?? NL_EMAIL_EXAMPLE.en} kielihuomautus={NL_LANG_NOTICE[nlLang(lang)]}
         suostumus={consented} onSuostumus={setConsented} suostumusTeksti={c.consent} tietosuoja={{ href: localePath('/privacy/'), teksti: c.privacy }}
         nappi={k.nappi} odotus={k.odotus} lahettaa={status === 'loading'} alarivi={KIRJEEN_ALARIVI[lang] ?? KIRJEEN_ALARIVI.en}
-        virhe={status === 'error' ? `${t.errorPrefix} ${errorMsg || t.pleaseTryAgain}.` : undefined}
+        virhe={status === 'error' ? NL_VIRHE[nlLang(lang)] ?? NL_VIRHE.en : undefined}
       />
     </section>
   );

@@ -1095,7 +1095,7 @@ export default function NewsletterPopup({
       });
 
       const data = await res.json();
-      if (!res.ok) throw new Error(data.error || D.errorGeneric);
+      if (!res.ok) throw new Error(data.error || `HTTP ${res.status}`);
 
       if (data.alreadySubscribed) {
         setStatus('already');
@@ -1108,7 +1108,9 @@ export default function NewsletterPopup({
       writeStored(storageKey, { subscribed: Date.now() });
       setEmail('');
     } catch (err: any) {
-      setErrorMsg(err?.message || D.errorGeneric);
+      // Lukijalle aina oma teksti hänen kielellään. Palvelimen tai selaimen oma virheteksti menee vain konsoliin.
+      console.warn('[newsletter]', err);
+      setErrorMsg(D.errorGeneric);
       setStatus('error');
       track('nl_error', funnelData);
     }

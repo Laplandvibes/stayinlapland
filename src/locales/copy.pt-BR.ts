@@ -452,11 +452,11 @@ export const copyPTBR: SectionCopy = {
       {
         title: 'A real do orçamento',
         body: [
-          'Cabana por uma semana: 800–1.700 €, para 4–6 pessoas em janeiro.',
-          'Hotel em Rovaniemi: 240–400 €/noite, para dois em janeiro.',
-          'Iglu de vidro: 765–1.850 €/noite, para dois no inverno.',
-          'Hotel na natureza: 480–1.450 €/noite, para dois em janeiro.',
-          'Nas férias de esqui finlandesas, no início de março, uma cabana parecida custa 1.600–3.300 €. O café da manhã está incluído no iglu de vidro e no hotel na natureza.',
+          'Cabana por semana: 800–1.700 €, para 4–6 pessoas em janeiro.',
+          'Hotel em Rovaniemi: 240–400 €, por noite para dois em janeiro.',
+          'Iglu de vidro: 765–1.850 €, por noite para dois no inverno.',
+          'Hotel na natureza: 480–1.450 €, por noite para dois em janeiro.',
+          'Em Levi e Ylläs, uma cabana parecida custa 1.600–3.300 € nas férias de esqui finlandesas, no início de março. O café da manhã está incluído no iglu de vidro e no hotel na natureza.',
           'Os passeios são pagos à parte. Um passeio para ver a aurora custa 119–159 € por adulto, um safári de huskies cerca de 170 € e um safári de snowmobile de dia inteiro 259 €.',
           'Consultamos esses preços em 24 de dezembro de 2026 nos sites da Lomarengas, da Sembo, do Ranua Resort e dos organizadores. Eles mudam todos os dias, então confira as suas datas antes de reservar.',
         ],

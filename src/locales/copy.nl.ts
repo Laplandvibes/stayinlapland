@@ -432,11 +432,11 @@ export const copyNL: SectionCopy = {
       {
         title: 'Realiteitscheck van het budget',
         body: [
-          'Blokhut voor een week: €800–1.700, voor 4–6 personen in januari.',
-          'Hotel in Rovaniemi: €240–400/nacht, voor twee in januari.',
-          'Glasiglo: €765–1.850/nacht, voor twee in de winter.',
-          'Hotel in de wildernis: €480–1.450/nacht, voor twee in januari.',
-          'In de Finse skivakantie begin maart kost een vergelijkbare hut €1.600–3.300. Bij de glasiglo en het hotel in de wildernis is het ontbijt inbegrepen.',
+          'Blokhut per week: €800–1.700, voor 4–6 personen in januari.',
+          'Hotel in Rovaniemi: €240–400, per nacht voor twee, januari.',
+          'Glasiglo: €765–1.850, per nacht voor twee, winter.',
+          'Hotel in de wildernis: €480–1.450, per nacht voor twee, januari.',
+          'In Levi en Ylläs kost een vergelijkbare hut €1.600–3.300 in de Finse skivakantie begin maart. Bij de glasiglo en het hotel in de wildernis is het ontbijt inbegrepen.',
           'Excursies betaalt u apart. Een noorderlichttour kost €119–159 per volwassene, een huskysafari ongeveer €170 en een sneeuwscootersafari van een hele dag €259.',
           'We lazen deze prijzen op 24 december 2026 op de websites van Lomarengas, Sembo, Ranua Resort en de aanbieders van de excursies. Ze veranderen dagelijks, dus controleer uw eigen data voordat u boekt.',
         ],

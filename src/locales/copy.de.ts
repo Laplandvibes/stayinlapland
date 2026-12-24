@@ -447,11 +447,11 @@ export const copyDE: SectionCopy = {
       {
         title: 'Budget-Realität',
         body: [
-          'Blockhütte für eine Woche: 800–1\u00a0700 €, für 4–6 Personen im Januar.',
-          'Hotel in Rovaniemi: 240–400 €/Nacht, für zwei im Januar.',
-          'Glasiglu: 765–1\u00a0850 €/Nacht, für zwei im Winter.',
-          'Wildnishotel: 480–1\u00a0450 €/Nacht, für zwei im Januar.',
-          'In den finnischen Skiferien Anfang März kostet eine vergleichbare Hütte 1\u00a0600–3\u00a0300 €. Bei Glasiglu und Wildnishotel ist das Frühstück inbegriffen.',
+          'Blockhütte pro Woche: 800–1\u00a0700 €, für 4–6 Personen im Januar.',
+          'Hotel in Rovaniemi: 240–400 €, pro Nacht für zwei im Januar.',
+          'Glasiglu: 765–1\u00a0850 €, pro Nacht für zwei im Winter.',
+          'Wildnishotel: 480–1\u00a0450 €, pro Nacht für zwei im Januar.',
+          'In Levi und Ylläs kostet eine vergleichbare Hütte in den finnischen Skiferien Anfang März 1\u00a0600–3\u00a0300 €. Bei Glasiglu und Wildnishotel ist das Frühstück inbegriffen.',
           'Ausflüge bezahlen Sie extra. Eine Nordlichttour kostet 119–159 € pro Erwachsenem, eine Huskysafari rund 170 € und eine ganztägige Schneemobilsafari 259 €.',
           'Wir haben die Preise am 24. Dezember 2026 auf den Websites von Lomarengas, Sembo, Ranua Resort und der Veranstalter gelesen. Sie ändern sich täglich. Prüfen Sie deshalb vor der Buchung Ihren eigenen Termin.',
         ],

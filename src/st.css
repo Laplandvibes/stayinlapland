@@ -366,12 +366,12 @@ body { background: #F4F8FD; color: #0F172A; }
 
 /* ── Hinnat riveinä (varausopas): majoitus ja lisätieto vasemmalla, hinta aina samassa palstassa oikealla ── */
 .st-hinnat { overflow: hidden; margin-bottom: 20px; border: 1px solid #AFC3DE; border-radius: 18px; background: #fff; }
-.st-hinnat > div { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; column-gap: 16px; padding: 12px 16px; border-top: 1px solid #DBE6F2; }
+.st-hinnat > div { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: baseline; column-gap: 12px; padding: 12px 16px; border-top: 1px solid #DBE6F2; }
 .st-hinnat > div:first-child { border-top: 0; }
 .st-hinnat dt { grid-area: 1 / 1; font-size: 17px; font-weight: 700; line-height: 22px; color: #0F172A; text-wrap: balance; }
 .st-hinnat dd { display: contents; }
-.st-hinnat b { grid-area: 1 / 2 / span 2 / 3; font-size: 17px; font-weight: 750; line-height: 22px; text-align: right; white-space: nowrap; color: #0F172A; }
-.st-hinnat span { grid-area: 2 / 1; margin-top: 2px; font-size: 15px; line-height: 20px; color: #475569; }
+.st-hinnat b { grid-area: 1 / 2; font-size: 17px; font-weight: 750; line-height: 22px; text-align: right; white-space: nowrap; color: #0F172A; }
+.st-hinnat span { grid-area: 2 / 1 / 3 / 3; margin-top: 2px; font-size: 15px; line-height: 20px; color: #475569; }
 /* Hinnat ovat aina otsikon alla ja teksti niiden jälkeen. Tietokoneella neljä hintaa on rinnakkain, joten kortissa ei ole tyhjää puolikasta. */
 .st-paneeli--hinnat > div { display: contents; } .st-paneeli--hinnat .st-hinnat { order: 1; margin: 0; } .st-paneeli--hinnat .st-teksti { order: 2; } .st-paneeli--hinnat .st-paneeli-otsake { margin-bottom: 0; }
 @media (min-width: 1024px) {

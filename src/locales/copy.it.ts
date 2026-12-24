@@ -427,11 +427,11 @@ export const copyIT: SectionCopy = {
       {
         title: 'Verifica del budget',
         body: [
-          'Baita per una settimana: 800–1\u00a0700 €, per 4–6 persone a gennaio.',
-          'Hotel a Rovaniemi: 240–400 €/notte, per due a gennaio.',
-          'Igloo di vetro: 765–1\u00a0850 €/notte, per due in inverno.',
-          'Hotel nella natura: 480–1\u00a0450 €/notte, per due a gennaio.',
-          'Durante le vacanze finlandesi sulla neve, a inizio marzo, una baita simile costa 1\u00a0600–3\u00a0300 €. La colazione è inclusa nel prezzo dell’igloo di vetro e dell’hotel nella natura.',
+          'Baita a settimana: 800–1\u00a0700 €, per 4–6 persone a gennaio.',
+          'Hotel a Rovaniemi: 240–400 €, a notte per due a gennaio.',
+          'Igloo di vetro: 765–1\u00a0850 €, a notte per due in inverno.',
+          'Hotel nella natura: 480–1\u00a0450 €, a notte per due a gennaio.',
+          'A Levi e Ylläs una baita simile costa 1\u00a0600–3\u00a0300 € durante le vacanze finlandesi sulla neve, a inizio marzo. La colazione è inclusa nel prezzo dell’igloo di vetro e dell’hotel nella natura.',
           'Le escursioni si pagano a parte. Un’uscita per l’aurora costa 119–159 € per adulto, un safari con gli husky circa 170 € e un safari in motoslitta di un’intera giornata 259 €.',
           'Abbiamo letto questi prezzi il 24 dicembre 2026 sui siti di Lomarengas, Sembo, Ranua Resort e degli organizzatori. Cambiano ogni giorno, quindi controlli le Sue date prima di prenotare.',
         ],

@@ -303,11 +303,11 @@ export const copyES: SectionCopy = {
       {
         title: 'El presupuesto, sin rodeos',
         body: [
-          'Cabaña para una semana: 800–1700 €, para 4–6 personas en enero.',
-          'Hotel en Rovaniemi: 240–400 €/noche, para dos en enero.',
-          'Iglú de cristal: 765–1850 €/noche, para dos en invierno.',
-          'Hotel en plena naturaleza: 480–1450 €/noche, para dos en enero.',
-          'En las vacaciones de esquí finlandesas, a principios de marzo, una cabaña similar cuesta 1600–3300 €. El desayuno está incluido en el iglú de cristal y en el hotel en plena naturaleza.',
+          'Cabaña por semana: 800–1700 €, para 4–6 personas en enero.',
+          'Hotel en Rovaniemi: 240–400 €, por noche para dos en enero.',
+          'Iglú de cristal: 765–1850 €, por noche para dos en invierno.',
+          'Hotel de naturaleza: 480–1450 €, por noche para dos en enero.',
+          'En Levi y Ylläs, una cabaña similar cuesta 1600–3300 € en las vacaciones de esquí finlandesas, a principios de marzo. El desayuno está incluido en el iglú de cristal y en el hotel de naturaleza.',
           'Las excursiones se pagan aparte. Una salida para ver auroras cuesta 119–159 € por adulto, un safari de huskies unos 170 € y un safari en motonieve de día completo 259 €.',
           'Consultamos estos precios el 24 de diciembre de 2026 en las webs de Lomarengas, Sembo, Ranua Resort y los organizadores. Cambian a diario, así que compruebe sus propias fechas antes de reservar.',
         ],

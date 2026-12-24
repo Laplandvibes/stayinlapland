@@ -448,11 +448,11 @@ export const copyFR: SectionCopy = {
       {
         title: 'Budget, le point honnête',
         body: [
-          'Chalet pour une semaine : 800–1\u00a0700 €, pour 4 à 6 personnes en janvier.',
-          'Hôtel à Rovaniemi : 240–400 €/nuit, pour deux en janvier.',
-          'Igloo de verre : 765–1\u00a0850 €/nuit, pour deux en hiver.',
-          'Hôtel en pleine nature : 480–1\u00a0450 €/nuit, pour deux en janvier.',
-          'Pendant les vacances de ski finlandaises, début mars, un chalet comparable coûte 1\u00a0600–3\u00a0300 €. Le petit-déjeuner est compris pour l’igloo de verre et l’hôtel en pleine nature.',
+          'Chalet à la semaine : 800–1\u00a0700 €, pour 4 à 6 personnes en janvier.',
+          'Hôtel à Rovaniemi : 240–400 €, la nuit pour deux en janvier.',
+          'Igloo de verre : 765–1\u00a0850 €, la nuit pour deux en hiver.',
+          'Hôtel dans la nature : 480–1\u00a0450 €, la nuit pour deux en janvier.',
+          'À Levi et à Ylläs, un chalet comparable coûte 1\u00a0600–3\u00a0300 € pendant les vacances de ski finlandaises, début mars. Le petit-déjeuner est compris pour l’igloo de verre et l’hôtel dans la nature.',
           'Les sorties se paient à part. Une sortie aurores boréales coûte 119–159 € par adulte, un safari en traîneau à huskies environ 170 € et un safari en motoneige d’une journée entière 259 €.',
           'Nous avons relevé ces prix le 24 décembre 2026 sur les sites de Lomarengas, de Sembo, de Ranua Resort et des organisateurs. Ils changent chaque jour. Vérifiez donc vos propres dates avant de réserver.',
         ],

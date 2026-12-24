@@ -1,0 +1,22 @@
+name: Linkkitarkistus (ei julkaise)
+on:
+  push:
+    branches: [linkit-esikatselu]
+concurrency:
+  group: linkit
+  cancel-in-progress: true
+jobs:
+  linkit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    permissions:
+      contents: read
+    env:
+      URL: https://laplandactivities.fi
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - run: mkdir ../k && cp .github/kuvat/* ../k/ && cd ../k && npm init -y > /dev/null && npm i --no-audit --no-fund playwright-core@1.56
+      - run: cd ../k && node linkit.mjs "$URL"

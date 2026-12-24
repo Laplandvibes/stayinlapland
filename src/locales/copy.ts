@@ -18,7 +18,6 @@ export type SectionCopy = {
     h1Line1: string;
     h1Line2: string;
     lead: string;
-    leadPriceRange: string;
     liveLabel: string;
     browseLongStays: string;
     seeHotels: string;

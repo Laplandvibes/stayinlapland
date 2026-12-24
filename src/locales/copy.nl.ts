@@ -23,8 +23,7 @@ export const copyNL: SectionCopy = {
     h1Line1: 'Lapland is meer dan',
     h1Line2: 'een weekje vakantie.',
     lead:
-      'Hutten per week, designhotels in Rovaniemi, glasiglo’s voor de bucketlist-nachten, en de wildernislodges voorbij de laatste weg. Geverifieerde tarieven van',
-    leadPriceRange: '€140 tot €1.500',
+      'Hutten per week, designhotels in Rovaniemi, glasiglo’s voor de bucketlist-nachten, en de wildernislodges voorbij de laatste weg.',
     liveLabel: 'Live beschikbaarheid · Trip.com-zoekopdracht',
     browseLongStays: 'Lange verblijven bekijken',
     seeHotels: 'Hotels bekijken',
@@ -433,18 +432,20 @@ export const copyNL: SectionCopy = {
       {
         title: 'Realiteitscheck van het budget',
         body: [
-          'Lange-verblijfshut (weektarief): €140–280/nacht, slaapt 4–6.',
-          'Boutiquehotel: €140–420/nacht, ontbijt meestal inbegrepen.',
-          'Glasiglo, hoogseizoen: €400–1.500/nacht voor twee.',
-          'Wildernislodge-suite: €220–950/nacht afhankelijk van de accommodatie.',
-          'Activiteiten (husky-safari, sneeuwscooter, noorderlichtjacht) doorgaans €120–200 per persoon per uitstap erbovenop.',
+          'Blokhut voor een week: €800–1.700, voor 4–6 personen in januari.',
+          'Hotel in Rovaniemi: €240–400/nacht, voor twee in januari.',
+          'Glasiglo: €765–1.850/nacht, voor twee in de winter.',
+          'Hotel in de wildernis: €480–1.450/nacht, voor twee in januari.',
+          'In de Finse skivakantie begin maart kost een vergelijkbare hut €1.600–3.300. Bij de glasiglo en het hotel in de wildernis is het ontbijt inbegrepen.',
+          'Excursies betaalt u apart. Een noorderlichttour kost €119–159 per volwassene, een huskysafari ongeveer €170 en een sneeuwscootersafari van een hele dag €259.',
+          'We lazen deze prijzen op 24 december 2026 op de websites van Lomarengas, Sembo, Ranua Resort en de aanbieders van de excursies. Ze veranderen dagelijks, dus controleer uw eigen data voordat u boekt.',
         ],
       },
       {
         title: 'Annuleringsvoorwaarden',
         body: [
           'De meeste Lapland-accommodaties zijn voor de piekweken overgestapt op niet-restitueerbare tarieven. Lees de kleine lettertjes voordat u op "boeken" klikt.',
-          'Een reisverzekering met "annuleer-om-elke-reden"-dekking is écht de moeite waard voor reizen boven €2.000. Noorderlichtjagers annuleren voortdurend vanwege het weer.',
+          'Voor een dure reis is een reisverzekering met annuleringsdekking verstandig. Kijk in de voorwaarden welke redenen ze vergoedt.',
           'Onze boekingspartners respecteren de annuleringsvoorwaarden die bij het boeken worden getoond, boek via de redirect op deze site om het tarief zichtbaar en consistent te houden.',
         ],
       },

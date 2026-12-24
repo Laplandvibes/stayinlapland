@@ -25,8 +25,7 @@ export const copySV: SectionCopy = {
     h1Line1: 'Lappland är mer än',
     h1Line2: 'en veckas semester.',
     lead:
-      'Stugor per vecka, designhotell i Rovaniemi, glasigloor för bucketlist-nätterna och vildmarkslodgerna bortom sista vägen. Verifierade priser från',
-    leadPriceRange: '140 € till 1 500 €',
+      'Stugor per vecka, designhotell i Rovaniemi, glasigloor för bucketlist-nätterna och vildmarkslodgerna bortom sista vägen.',
     liveLabel: 'Live tillgänglighet · Sembo-sökning',
     browseLongStays: 'Se långtidsvistelser',
     seeHotels: 'Se hotell',
@@ -435,18 +434,20 @@ export const copySV: SectionCopy = {
       {
         title: 'Verklighetskoll för budgeten',
         body: [
-          'Långtidsstuga (veckopris): 140–280 €/natt, plats för 4–6.',
-          'Boutiquehotell: 140–420 €/natt, frukost oftast inkluderad.',
-          'Glasigloo, högsäsong: 400–1 500 €/natt för två.',
-          'Vildmarkslodge-svit: 220–950 €/natt beroende på boendet.',
-          'Aktiviteter (huskysafari, snöskoter, norrskensjakt) oftast 120–200 € per person och tur utöver detta.',
+          'Stuga i en vecka: 800–1\u00a0700 €, för 4–6 personer i januari.',
+          'Hotell i Rovaniemi: 240–400 €/natt, för två i januari.',
+          'Glasigloo: 765–1\u00a0850 €/natt, för två på vintern.',
+          'Vildmarkshotell: 480–1\u00a0450 €/natt, för två i januari.',
+          'Under det finska sportlovet i början av mars kostar en liknande stuga 1\u00a0600–3\u00a0300 €. Frukost ingår i priset för glasigloo och vildmarkshotell.',
+          'Utflykter betalas separat. En norrskenstur kostar 119–159 € per vuxen, en huskysafari omkring 170 € och en heldagssafari med snöskoter 259 €.',
+          'Vi läste priserna den 24 december 2026 på webbplatserna för Lomarengas, Sembo, Ranua Resort och arrangörerna. De ändras dagligen, så kontrollera dina egna datum innan du bokar.',
         ],
       },
       {
         title: 'Avbokningsvillkor',
         body: [
           'De flesta boenden i Lappland har för toppveckorna gått över till återbetalningsfria priser. Läs det finstilta innan du klickar på ”boka”.',
-          'En reseförsäkring med ”avboka av vilken anledning som helst”-skydd är verkligen värd det för resor över 2 000 €. Norrskensjägare avbokar hela tiden på grund av vädret.',
+          'Till en dyr resa lönar det sig att ta en reseförsäkring med avbeställningsskydd. Läs i villkoren vilka orsaker försäkringen ersätter.',
           'Våra bokningspartner respekterar de avbokningsvillkor som visas vid bokningen, boka via omdirigeringen på den här sidan för att hålla priset synligt och konsekvent.',
         ],
       },

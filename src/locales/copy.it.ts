@@ -11,8 +11,7 @@ export const copyIT: SectionCopy = {
     h1Line1: 'La Lapponia è più',
     h1Line2: 'di una settimana di vacanza.',
     lead:
-      'Baite a settimana, design hotel a Rovaniemi, igloo di vetro per le notti da non perdere, e i lodge nella natura selvaggia oltre l’ultima strada. Tariffe verificate da',
-    leadPriceRange: '140 € a 1 500 €',
+      'Baite a settimana, design hotel a Rovaniemi, igloo di vetro per le notti da non perdere, e i lodge nella natura selvaggia oltre l’ultima strada.',
     liveLabel: 'Disponibilità in tempo reale · Ricerca Trip.com',
     browseLongStays: 'Sfogli i soggiorni lunghi',
     seeHotels: 'Veda gli hotel',
@@ -428,18 +427,20 @@ export const copyIT: SectionCopy = {
       {
         title: 'Verifica del budget',
         body: [
-          'Baita per soggiorno lungo (settimanale): 140–280 €/notte, può ospitare 4–6 persone.',
-          'Hotel boutique: 140–420 €/notte, di solito colazione inclusa.',
-          'Igloo di vetro, alta stagione: 400–1 500 €/notte per due.',
-          'Suite in lodge nella natura: 220–950 €/notte a seconda della struttura.',
-          'Attività (safari con gli husky, motoslitta, caccia all’aurora) di solito 120–200 € per persona per uscita in aggiunta.',
+          'Baita per una settimana: 800–1\u00a0700 €, per 4–6 persone a gennaio.',
+          'Hotel a Rovaniemi: 240–400 €/notte, per due a gennaio.',
+          'Igloo di vetro: 765–1\u00a0850 €/notte, per due in inverno.',
+          'Hotel nella natura: 480–1\u00a0450 €/notte, per due a gennaio.',
+          'Durante le vacanze finlandesi sulla neve, a inizio marzo, una baita simile costa 1\u00a0600–3\u00a0300 €. La colazione è inclusa nel prezzo dell’igloo di vetro e dell’hotel nella natura.',
+          'Le escursioni si pagano a parte. Un’uscita per l’aurora costa 119–159 € per adulto, un safari con gli husky circa 170 € e un safari in motoslitta di un’intera giornata 259 €.',
+          'Abbiamo letto questi prezzi il 24 dicembre 2026 sui siti di Lomarengas, Sembo, Ranua Resort e degli organizzatori. Cambiano ogni giorno, quindi controlli le Sue date prima di prenotare.',
         ],
       },
       {
         title: 'Politiche di cancellazione',
         body: [
           'La maggior parte delle strutture in Lapponia è passata a tariffe non rimborsabili per le settimane di picco. Legga le clausole prima di cliccare "prenota".',
-          'L’assicurazione di viaggio con copertura "cancella per qualsiasi motivo" vale davvero per viaggi sopra i 2 000 €. I cacciatori di aurora cancellano per maltempo di continuo.',
+          'Per un viaggio costoso conviene un’assicurazione di viaggio che copra l’annullamento. Controlli nelle condizioni quali motivi sono coperti.',
           'I nostri partner di prenotazione rispettano le condizioni di cancellazione mostrate al momento della prenotazione, prenoti tramite il reindirizzamento di questo sito per mantenere visibili e coerenti le tariffe.',
         ],
       },

@@ -18,8 +18,7 @@ export const copyDE: SectionCopy = {
     h1Line1: 'Lappland ist mehr',
     h1Line2: 'als eine Woche Urlaub.',
     lead:
-      'Blockhütten zur Wochenmiete, Designhotels in Rovaniemi, Glasiglus für die Nächte auf der Wunschliste und Wildnishütten jenseits der letzten Straße. Geprüfte Preise von',
-    leadPriceRange: '140 € bis 1 500 €',
+      'Blockhütten zur Wochenmiete, Designhotels in Rovaniemi, Glasiglus für die Nächte auf der Wunschliste und Wildnishütten jenseits der letzten Straße.',
     liveLabel: 'Live-Verfügbarkeit · Sembo-Suche',
     browseLongStays: 'Langzeitaufenthalte ansehen',
     seeHotels: 'Hotels anzeigen',
@@ -448,18 +447,20 @@ export const copyDE: SectionCopy = {
       {
         title: 'Budget-Realität',
         body: [
-          'Langzeit-Blockhütte (Woche): 140–280 €/Nacht, Platz für 4–6.',
-          'Boutique-Hotel: 140–420 €/Nacht, Frühstück meist inklusive.',
-          'Glasiglu, Hochsaison: 400–1 500 €/Nacht für zwei.',
-          'Wildnishütten-Suite: 220–950 €/Nacht je nach Haus.',
-          'Aktivitäten (Husky-Safari, Schneemobil, Nordlichtjagd) typisch 120–200 € pro Person und Ausflug obendrauf.',
+          'Blockhütte für eine Woche: 800–1\u00a0700 €, für 4–6 Personen im Januar.',
+          'Hotel in Rovaniemi: 240–400 €/Nacht, für zwei im Januar.',
+          'Glasiglu: 765–1\u00a0850 €/Nacht, für zwei im Winter.',
+          'Wildnishotel: 480–1\u00a0450 €/Nacht, für zwei im Januar.',
+          'In den finnischen Skiferien Anfang März kostet eine vergleichbare Hütte 1\u00a0600–3\u00a0300 €. Bei Glasiglu und Wildnishotel ist das Frühstück inbegriffen.',
+          'Ausflüge bezahlen Sie extra. Eine Nordlichttour kostet 119–159 € pro Erwachsenem, eine Huskysafari rund 170 € und eine ganztägige Schneemobilsafari 259 €.',
+          'Wir haben die Preise am 24. Dezember 2026 auf den Websites von Lomarengas, Sembo, Ranua Resort und der Veranstalter gelesen. Sie ändern sich täglich. Prüfen Sie deshalb vor der Buchung Ihren eigenen Termin.',
         ],
       },
       {
         title: 'Stornobedingungen',
         body: [
           'Die meisten Häuser in Lappland sind in Hochsaisonwochen zu nicht erstattbaren Raten übergegangen. Lesen Sie das Kleingedruckte vor dem Klick auf „Buchen“.',
-          'Eine Reiseversicherung mit „Stornierung aus beliebigem Grund“ ist bei Reisen über 2 000 € wirklich sinnvoll. Nordlichtjäger stornieren laufend wegen des Wetters.',
+          'Für eine teure Reise lohnt sich eine Reiseversicherung mit Rücktrittsschutz. Lesen Sie in den Bedingungen nach, welche Gründe sie abdeckt.',
           'Unsere Buchungspartner halten die bei der Buchung angezeigten Stornobedingungen ein, buchen Sie über die Weiterleitung dieser Seite, um den Preis sichtbar und konsistent zu halten.',
         ],
       },

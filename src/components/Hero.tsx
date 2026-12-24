@@ -39,7 +39,7 @@ export default function Hero() {
       alt={hero.alt}
       sijainti="50% 42%"
       otsikko={<>{t.h1Line1}{" "}<small>{t.h1Line2}</small></>}
-      johdanto={`${t.lead} ${t.leadPriceRange}.`}
+      johdanto={t.lead}
     >
       <Link to={localePath('/long-stays')} className="ev-nappi ev-nappi--teko">{t.browseLongStays}<Nuoli /></Link>
       <SiteLink path="/hotels" className="ev-nappi st-nappi-reuna">{t.seeHotels}<Nuoli suunta="ulos" /></SiteLink>

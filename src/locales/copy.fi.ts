@@ -18,8 +18,7 @@ export const copyFI: SectionCopy = {
     h1Line1: 'Lappi on enemmän',
     h1Line2: 'kuin viikon loma.',
     lead:
-      'Mökkejä viikoittaisilla hinnoilla, design-hotelleja Rovaniemellä, lasi-iglut haavelistan öihin ja erämaalodget viimeisen tien jälkeen. Varmistetut hinnat alkaen',
-    leadPriceRange: '140 € – 1 500 €',
+      'Mökkejä viikoittaisilla hinnoilla, design-hotelleja Rovaniemellä, lasi-iglut haavelistan öihin ja erämaalodget viimeisen tien jälkeen.',
     liveLabel: 'Reaaliaikainen saatavuus · Sembo-haku',
     browseLongStays: 'Katso pitkät jaksot',
     seeHotels: 'Katso hotellit',
@@ -448,11 +447,13 @@ export const copyFI: SectionCopy = {
       {
         title: 'Mitä matka maksaa',
         body: [
-          'Mökki viikoksi: 140–280 €/yö, nukkuu 4–6.',
-          'Boutique-hotelli: 140–420 €/yö, aamupala yleensä sisältyy.',
-          'Lasi-iglu, huippukausi: 400–1\u00a0500 €/yö kahdelle.',
-          'Sviitti erämaassa: 220–950 €/yö kohteen mukaan.',
-          'Retket maksetaan yleensä erikseen. Huskysafari, kelkkaretki tai revontuliretki maksaa tavallisesti 120–200 € hengeltä.',
+          'Mökki viikoksi: 800–1\u00a0700 €, 4–6 hengelle tammikuussa.',
+          'Hotelli Rovaniemellä: 240–400 €/yö, kahdelle tammikuussa.',
+          'Lasi-iglu: 765–1\u00a0850 €/yö, kahdelle talvella.',
+          'Erämaahotelli: 480–1\u00a0450 €/yö, kahdelle tammikuussa.',
+          'Hiihtolomaviikolla vastaava mökki maksaa 1\u00a0600–3\u00a0300 €. Lasi-iglun ja erämaahotellin hintaan sisältyy aamiainen.',
+          'Retket maksetaan erikseen. Revontuliretki maksaa aikuiselta 119–159 €, huskysafari noin 170 € ja koko päivän kelkkasafari 259 €.',
+          'Luimme hinnat 24.12.2026 Lomarenkaan, Sembon, Ranua Resortin ja retkien järjestäjien sivuilta. Ne vaihtelevat päivittäin, joten tarkista oma ajankohtasi ennen varausta.',
         ],
       },
       {

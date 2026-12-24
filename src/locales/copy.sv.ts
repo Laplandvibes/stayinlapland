@@ -131,9 +131,9 @@ export const copySV: SectionCopy = {
   },
   home: {
     ...copyEN.home,
-    metaTitle: 'Var du bor i Lappland 2026, 16 adresser',
+    metaTitle: 'Boende i Lappland, stugor, hotell och glasigloor',
     metaDescription:
-      'Planera din vistelse i Lappland 2026, 16 verifierade boenden: stugor från 140 €/natt, designhotell i Rovaniemi, glasigloor 280 €+ och vildmarkslodger.',
+      'Planera din vistelse i finska Lappland. Stugor per vecka, designhotell i Rovaniemi, glasigloor och vildmarkslodger bortom sista vägen.',
     schemaName: 'StayInLapland, långtidsvistelser och boutiquehotell i finska Lappland',
     breadcrumbHome: 'Hem',
     stats: { stays: 'Utvalda boenden', bases: 'Baser i Lappland', categories: 'Sätt att bo', months: 'Betygsatta månader' },

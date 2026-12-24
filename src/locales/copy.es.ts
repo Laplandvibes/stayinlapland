@@ -150,9 +150,9 @@ export const copyES: SectionCopy = {
   },
   home: {
     ...copyEN.home,
-    metaTitle: 'Dónde alojarse en Laponia 2026, 16 alojamientos verificados',
+    metaTitle: 'Alojamiento en Laponia, dónde dormir en la Laponia finlandesa',
     metaDescription:
-      'Planifique su viaje a Laponia 2026: 16 alojamientos verificados, cabañas desde 140 €/noche, hoteles de diseño en Rovaniemi e iglús de cristal desde 280 €.',
+      'Planifique su estancia en la Laponia finlandesa. Cabañas por semanas, hoteles de diseño en Rovaniemi, iglús de cristal y refugios más allá de la última carretera.',
     schemaName: 'StayInLapland, Larga estancia y hoteles boutique en la Laponia finlandesa',
     breadcrumbHome: 'Inicio',
     stats: { stays: 'Alojamientos escogidos', bases: 'Bases en Laponia', categories: 'Formas de alojarse', months: 'Meses evaluados' },

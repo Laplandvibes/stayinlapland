@@ -117,9 +117,9 @@ export const copyIT: SectionCopy = {
   },
   home: {
     ...copyEN.home,
-    metaTitle: 'Dove alloggiare in Lapponia 2026, 16 strutture verificate',
+    metaTitle: 'Dove alloggiare in Lapponia, hotel, baite e igloo di vetro',
     metaDescription:
-      'Pianifichi il soggiorno 2026 in Lapponia: 16 strutture verificate, baite da 140 €/notte, design hotel a Rovaniemi, igloo di vetro da 280 €, lodge nella natura.',
+      'Pianifichi il soggiorno nella Lapponia finlandese. Baite a settimana, design hotel a Rovaniemi, igloo di vetro e lodge oltre l’ultima strada.',
     schemaName: 'StayInLapland, Soggiorni lunghi e hotel boutique nella Lapponia finlandese',
     breadcrumbHome: 'Home',
     stats: { stays: 'Strutture scelte', bases: 'Basi in Lapponia', categories: 'Modi di soggiornare', months: 'Mesi valutati' },

@@ -792,7 +792,7 @@ const KIRJE_STYLES = `
   .lvk.lvk .lvk-nappi { width: 100%; height: 50px; }
   .lvk.lvk .lvk-lomake .lvk-nappi { grid-column: 1; grid-row: auto; }
   .lvk.lvk .lvk-kiinni { right: 12px; top: 19px; }
-  .lvk.lvk .lvk-virhe { margin: 0 0 12px; }
+  .lvk.lvk .lvk-virhe { margin: 14px 0 2px; }
   }
 @media (max-width: 700px) and (orientation: portrait) and (max-height: 700px) {
   .lvk.lvk .lvk-aiheet img { height: 40px; }

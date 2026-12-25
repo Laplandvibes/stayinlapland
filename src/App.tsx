@@ -9,7 +9,6 @@ import NewsletterPopup from './shared/NewsletterPopup';
 import Vieritys from './components/Vieritys';
 import { POPUP_THEME, POPUP_COPY } from './components/newsletterPopupSite';
 
-const Home = lazy(() => import('./pages/Home'))
 const HomeHousing = lazy(() => import('./pages/HomeHousing'))
 const LongStays = lazy(() => import('./pages/HousingPages').then((m) => ({ default: m.LongStays })))
 const BookingGuide = lazy(() => import('./pages/BookingGuide'))
@@ -30,7 +29,7 @@ import { useHtmlLang, useLang, type Lang } from './i18n/useLang';
 import { getCopy, isCopyLoaded, loadCopy } from './locales/copy';
 import LocaleHead from './components/LocaleHead';
 import { AppPromoNudge } from './components/AppPromo';
-import { HOUSING_NAV, HOUSING_ROUTES, isHomeLang, routeHasLang } from './housing/labels';
+import { HOUSING_NAV, HOUSING_ROUTES, routeHasLang } from './housing/labels';
 import { MovedToStays, staysHome } from './lib/movedToStays';
 
 /**
@@ -77,17 +76,6 @@ function LocaleSync() {
   return null;
 }
 
-/**
- * Etusivu: asumisen rooli (§23) suomeksi ja englanniksi, vanha lomamajoituksen
- * etusivu muilla kielillä, kunnes niiden asumissisältö on kirjoitettu ja
- * kysyntä mitattu (§25, mittaus 18.9.2026: fr 170/kk "vivre en laponie",
- * nl 110/kk "wonen in lapland" seuraavat ehdokkaat).
- */
-function HomeSwitch() {
-  const lang = useLang();
-  return isHomeLang(lang) ? <HomeHousing /> : <Home />;
-}
-
 // Footer pillar links — labels are sourced from the site's localized nav copy
 // (copy.<lang>.ts → nav.*) so the shared Footer renders in the active locale
 // instead of hardcoded English on /fi /de /ja … routes. Asumissivut (18.9.)
@@ -128,7 +116,7 @@ export default function App() {
         <Suspense fallback={<div className="min-h-screen" />}>
           <Routes>
           {LOCALE_PREFIXES.map((prefix) => (
-            <Route key={`${prefix}-root`} path={prefix || '/'} element={<HomeSwitch />} />
+            <Route key={`${prefix}-root`} path={prefix || '/'} element={<HomeHousing />} />
           ))}
           {LOCALE_PREFIXES.flatMap((prefix) => [
             // 🔴 Asumisreitit kirjaimellisina (= HOUSING_ROUTES): scripts/audit_catchall_safety.mjs

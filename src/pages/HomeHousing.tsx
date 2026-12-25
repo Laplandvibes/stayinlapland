@@ -1,3 +1,4 @@
+import { use } from 'react';
 import { Link } from 'react-router-dom';
 import Newsletter from '../components/Newsletter';
 import SourcesDisclosure from '../components/SourcesDisclosure';
@@ -12,15 +13,14 @@ import { creditFor, SOVELLUSKUVAT } from '../data/photoCredits';
 import HousingWorkPromo from '../components/housing/HousingWorkPromo';
 import { KuvaLinkki, Kysymykset, Nuoli, OsionOtsikko, Pari, Ylaosa } from '../components/osat/osat';
 import { korttikuva, sido, taustat } from '../components/osat/apu';
-import { HOME, HOUSING_ROUTES, HOUSING_UI, homeLang, type HousingRouteKey } from '../housing';
+import { HOME, HOUSING_ROUTES, HOUSING_UI, isHomeLang, l10nCommon, l10nHome, type HousingRouteKey } from '../housing';
 import { HOME_HERO } from '../housing/home';
 import { KORTTI_ALT } from '../data/korttiAlt';
 
 const STAYS = { target: '_blank', rel: 'noopener', 'data-umami-event': 'housing_out', 'data-umami-event-page': 'home', 'data-umami-event-target': 'laplandstays' } as const;
 
 /**
- * Etusivu asumisen roolissa (lv_permanent_rules §23, Vesa 16.9.2026): suomi, englanti, ranska ja hollanti. Muut kielet näkevät
- * vanhan etusivun, kunnes niiden asumissisältö on kirjoitettu ja kysyntä mitattu (§25).
+ * Etusivu asumisen roolissa (lv_permanent_rules §23, Vesa 16.9.2026) kaikilla 12 kielellä (SEO-asiantuntijan päätös 25.12.2026).
  *
  * Uusi ilme 23.12.2026: yläosassa on vain iso kuva, otsikko ja kaksi nappia (Vesa: valintoja täynnä ollut yläosa oli sottainen).
  * Paikkakunta valitaan heti alla kuvakorteista, joissa ovat myös asukasluku ja vuokra. Sitten polut ja arki, vasta niiden jälkeen
@@ -28,9 +28,9 @@ const STAYS = { target: '_blank', rel: 'noopener', 'data-umami-event': 'housing_
  */
 export default function HomeHousing() {
   const lang = useLang();
-  const hl = homeLang(lang);
-  const h = HOME[hl];
-  const ui = HOUSING_UI[hl];
+  // Suomi, englanti, ranska ja hollanti ovat valmiina, muut kielet ladataan omasta palastaan (use() odottaa reitin Suspense-rajalla).
+  const h = isHomeLang(lang) ? HOME[lang] : (use(l10nHome(lang)) ?? HOME.en);
+  const ui = isHomeLang(lang) ? HOUSING_UI[lang] : (use(l10nCommon(lang))?.ui ?? HOUSING_UI.en);
   const t = getCopy(lang);
   const localePath = useLocalePath();
   const localUrl = useLocalPageUrl();
@@ -58,7 +58,7 @@ export default function HomeHousing() {
                 url: localUrl('/'),
                 name: h.schemaName,
                 isPartOf: { '@id': `${pageUrl('/')}#website` },
-                inLanguage: hl,
+                inLanguage: lang,
                 about: { '@type': 'Place', name: 'Finnish Lapland' },
               },
               {

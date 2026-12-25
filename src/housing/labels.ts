@@ -13,7 +13,7 @@ export function isHousingLang(lang: Lang): lang is HousingLang {
   return (HOUSING_LANGS as readonly string[]).includes(lang);
 }
 
-/** Kielet, joilla asumisen ETUSIVU on kirjoitettu (alasivuja enemmän, ks. HomeLang). */
+/** Kielet, joiden etusivu on tiedostossa `home.ts`. Muiden kahdeksan etusivu on tiedostossa `l10n/<kieli>/home.ts`. */
 export const HOME_LANGS: readonly HomeLang[] = ['en', 'fi', 'fr', 'nl'];
 
 export function isHomeLang(lang: Lang): lang is HomeLang {

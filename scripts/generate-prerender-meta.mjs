@@ -180,7 +180,7 @@ function set(path, lang, title, description) {
 
 // route path → top-level section key in copy.{lang}.ts (metaTitle/metaDescription).
 const SECTION_ROUTES = {
-  '/': 'home',
+  // '/' poistettu 25.12.2026: etusivu on asumissivu kaikilla kielillä (home.ts ja l10n/<kieli>/home.ts).
   // '/long-stays' poistettu 23.9.2026: sivu on nyt asumissivu (HOUSING_META_FILES, fi/en), eikä
   // muiden kielten vanha lomasivun otsikko saa jäädä englanninkielisen sisällön päälle.
   // '/hotels', '/glass-igloos' ja '/wilderness' poistettu 6.10.2026: sivut siirtyivät
@@ -273,6 +273,7 @@ for (const [path, rel] of Object.entries(HOUSING_META_FILES)) {
 }
 
 const HOUSING_L10N_FILES = {
+  '/': 'home',
   '/rentals': 'rentals',
   '/rentals/rovaniemi': 'town-rovaniemi',
   '/rentals/kemi-tornio': 'town-kemi-tornio',
@@ -290,6 +291,8 @@ const L10N_LANGS = ['sv', 'de', 'fr', 'es', 'it', 'nl', 'pt-BR', 'ja', 'ko', 'zh
 const l10nMissing = [];
 for (const [path, key] of Object.entries(HOUSING_L10N_FILES)) {
   for (const lang of L10N_LANGS) {
+    // Ranskan ja hollannin etusivu on tiedostossa home.ts.
+    if (path === '/' && (lang === 'fr' || lang === 'nl')) continue;
     const fp = resolve(ROOT, `src/housing/l10n/${lang}/${key}.ts`);
     if (!existsSync(fp)) { l10nMissing.push(`${lang}/${key}.ts`); continue; }
     const src = readFileSync(fp, 'utf-8');

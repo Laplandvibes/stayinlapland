@@ -1,4 +1,5 @@
 import type { HousingPageCopy } from '../types';
+import type { HousingHomeCopy } from '../home';
 import type { WhenToGoCopy } from '../whentogo';
 import type { HousingCommonCopy, HousingPageKey, L10nLang } from './types';
 
@@ -41,6 +42,11 @@ function load<T>(lang: L10nLang, file: string): Promise<T | null> {
  */
 export function l10nPage(lang: L10nLang, key: HousingPageKey): Promise<HousingPageCopy | null> {
   return load<HousingPageCopy>(lang, key);
+}
+
+/** Etusivu. Ranska ja hollanti ovat valmiina tiedostossa `home.ts`, muut kahdeksan kieltä omissa tiedostoissaan. */
+export function l10nHome(lang: L10nLang): Promise<HousingHomeCopy | null> {
+  return load<HousingHomeCopy>(lang, 'home');
 }
 
 export function l10nWhenToGo(lang: L10nLang): Promise<WhenToGoCopy | null> {

@@ -1,22 +1,12 @@
 [
   {
     "path": "/",
-    "copyKey": "home",
     "fallbackTitle": "Where to Stay in Finnish Lapland",
     "fallbackDescription": "Where to stay in Finnish Lapland: glass igloos under the aurora, design hotels, wilderness lodges and long-stay apartments in Rovaniemi, Levi and Inari.",
     "harvestFiles": [
-      "src/housing/home.ts"
-    ],
-    "ogImageByLang": {
-      "sv": "/og/majoitus-sv.jpg",
-      "de": "/og/majoitus-de.jpg",
-      "it": "/og/majoitus-it.jpg",
-      "es": "/og/majoitus-es.jpg",
-      "pt-BR": "/og/majoitus-pt-br.jpg",
-      "ja": "/og/majoitus-ja.jpg",
-      "ko": "/og/majoitus-ko.jpg",
-      "zh-CN": "/og/majoitus-zh-cn.jpg"
-    }
+      "src/housing/home.ts",
+      "src/housing/l10n/{lang}/home.ts"
+    ]
   },
   {
     "path": "/rentals",

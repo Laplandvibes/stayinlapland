@@ -625,7 +625,7 @@ body { background: #F4F8FD; color: #0F172A; }
 /* Korean sana ei katkea keskeltä. Japanissa rivi ei ala pitkän vokaalin merkillä, ja lyhyet tekstit katkeavat fraasien välistä. */
 html:lang(ko) { word-break: keep-all; }
 html:lang(ja) { line-break: strict; }
-html:lang(ja) :is(summary, b, .ev-nappi, .ev-linkki, .st-kausi, .ev-perustaja) { word-break: auto-phrase; }
+html:lang(ja) :is(summary, b, h2 > small, .ev-nappi, .ev-linkki, .st-kausi, .ev-perustaja) { word-break: auto-phrase; }
 /* Työosion otsikossa on väli, joten rivi vaihtuu siitä eikä keskeltä sanaa ラップランド. */
 html:is(:lang(ja), :lang(zh)) .st-tyo-teksti .ev-h2 { word-break: keep-all; }
 @media (max-width: 639.98px) { html:lang(ja) .st-tyo-alat li { padding-inline: 11px; } html:lang(ja) .st-tyo-alat b { font-size: 14.5px; } }

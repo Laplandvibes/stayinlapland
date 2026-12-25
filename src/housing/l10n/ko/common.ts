@@ -20,8 +20,8 @@ const common: HousingCommonCopy = {
     "affiliateNote": "제휴 링크입니다. 예약하시면 저희에게 수수료가 지급되며, 고객님이 내시는 가격은 같습니다.",
     "onThisPage": "이 페이지의 내용",
     "photo": "사진",
-    "photosHeading": "사진",
-    "photosLead": "Wikimedia Commons의 개방 라이선스 사진입니다. 그 밖의 모든 사진: LaplandVibes."
+    "photosHeading": "사진 출처",
+    "photosLead": "촬영자와 라이선스입니다. 그 밖의 사진은 저희 사진이거나 Unsplash와 Pexels의 사진입니다."
   },
   "work": {
     "kicker": "자매 사이트 · LaplandWork.com",

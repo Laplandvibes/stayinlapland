@@ -20,8 +20,8 @@ const common: HousingCommonCopy = {
     "affiliateNote": "合作伙伴链接：通过它预订，我们会获得佣金，您支付的价格不变。",
     "onThisPage": "本页内容",
     "photo": "照片",
-    "photosHeading": "照片",
-    "photosLead": "来自维基共享资源的开放授权照片。其余照片均为 LaplandVibes 所摄。"
+    "photosHeading": "图片来源",
+    "photosLead": "摄影者与许可。其余照片为我们自己的照片，或来自 Unsplash 和 Pexels。"
   },
   "work": {
     "kicker": "姐妹站点 · LaplandWork.com",

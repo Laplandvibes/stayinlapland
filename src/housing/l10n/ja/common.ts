@@ -20,8 +20,8 @@ const common: HousingCommonCopy = {
     "affiliateNote": "パートナーリンクです。ご予約があると当サイトに手数料が入りますが、お客様のお支払い額は変わりません。",
     "onThisPage": "このページの内容",
     "photo": "写真",
-    "photosHeading": "写真",
-    "photosLead": "Wikimedia Commonsのオープンライセンスの写真です。その他の写真はすべてLaplandVibesによるものです。"
+    "photosHeading": "写真クレジット",
+    "photosLead": "撮影者とライセンスです。その他の写真は当サイトの写真、またはUnsplashとPexelsの写真です。"
   },
   "work": {
     "kicker": "姉妹サイト · LaplandWork.com",

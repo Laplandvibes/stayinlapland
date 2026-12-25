@@ -20,8 +20,8 @@ const common: HousingCommonCopy = {
     "affiliateNote": "Enlace de socio: una reserva nos genera una comisión, el precio para usted es el mismo.",
     "onThisPage": "En esta página",
     "photo": "Foto",
-    "photosHeading": "Fotos",
-    "photosLead": "Fotos con licencia abierta de Wikimedia Commons. Todas las demás fotos: LaplandVibes."
+    "photosHeading": "Créditos de las fotos",
+    "photosLead": "Autores y licencias. Las demás fotos son nuestras o proceden de Unsplash y Pexels."
   },
   "work": {
     "kicker": "Sitio hermano · LaplandWork.com",

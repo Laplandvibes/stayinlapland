@@ -139,8 +139,8 @@ export const HOUSING_UI: Record<HomeLang, HousingUiCopy> = {
     affiliateNote: 'Tämä on kumppanilinkki. Varauksesta saamme komission, ja sinulle hinta on sama.',
     onThisPage: 'Tällä sivulla',
     photo: 'Kuva',
-    photosHeading: 'Kuvat',
-    photosLead: 'Avoimella lisenssillä käytetyt kuvat Wikimedia Commonsista. Muut kuvat: LaplandVibes.',
+    photosHeading: 'Kuvien tekijät',
+    photosLead: 'Kuvaajat ja lisenssit. Muut kuvat ovat omiamme tai Unsplashin ja Pexelsin kuvia.',
   },
   en: {
     sources: 'Sources',
@@ -156,8 +156,8 @@ export const HOUSING_UI: Record<HomeLang, HousingUiCopy> = {
     affiliateNote: 'Partner link: a booking earns us a commission, the price to you is the same.',
     onThisPage: 'On this page',
     photo: 'Photo',
-    photosHeading: 'Photos',
-    photosLead: 'Openly licensed photos from Wikimedia Commons. All other photos: LaplandVibes.',
+    photosHeading: 'Photo credits',
+    photosLead: 'Photographers and licences. The other photos are our own or from Unsplash and Pexels.',
   },
   fr: {
     sources: 'Sources',
@@ -173,8 +173,8 @@ export const HOUSING_UI: Record<HomeLang, HousingUiCopy> = {
     affiliateNote: 'Lien partenaire : une réservation nous rapporte une commission, le prix reste le même pour vous.',
     onThisPage: 'Sur cette page',
     photo: 'Photo',
-    photosHeading: 'Photos',
-    photosLead: 'Photos sous licence libre issues de Wikimedia Commons. Toutes les autres photos : LaplandVibes.',
+    photosHeading: 'Crédits photo',
+    photosLead: 'Photographes et licences. Les autres photos sont les nôtres ou viennent d’Unsplash et de Pexels.',
   },
   nl: {
     sources: 'Bronnen',
@@ -190,8 +190,8 @@ export const HOUSING_UI: Record<HomeLang, HousingUiCopy> = {
     affiliateNote: 'Partnerlink: een boeking levert ons commissie op, u betaalt dezelfde prijs.',
     onThisPage: 'Op deze pagina',
     photo: 'Foto',
-    photosHeading: 'Foto’s',
-    photosLead: 'Foto’s met een vrije licentie van Wikimedia Commons. Alle andere foto’s: LaplandVibes.',
+    photosHeading: 'Fotocredits',
+    photosLead: 'Fotografen en licenties. De andere foto’s zijn van onszelf of komen van Unsplash en Pexels.',
   },
 };
 

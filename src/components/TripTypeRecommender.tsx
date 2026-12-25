@@ -5,6 +5,7 @@ import { erotinOsat } from '../shared/Erotin';
 import { Nuoli } from './osat/osat';
 import { sido } from './osat/apu';
 import { TRIP_IMAGES } from '../data/tripImages';
+import { KORTTI_ALT } from '../data/korttiAlt';
 
 export default function TripTypeRecommender() {
   const lang = useLang();
@@ -16,7 +17,7 @@ export default function TripTypeRecommender() {
       {items.map((tt) => (
         <div key={tt.recommendation}>
           <SiteLink path={tt.to} className="ev-kortti">
-            <div className="ev-kortti-kuva"><img src={tt.imageSrc} alt={tt.imageAlt} loading="lazy" decoding="async" /></div>
+            <div className="ev-kortti-kuva"><img src={tt.imageSrc} alt={KORTTI_ALT[lang][tt.alt]} loading="lazy" decoding="async" /></div>
             <div className="ev-kortti-teksti">
               <h3>{sido(tt.recommendation)}</h3>
               <p className="st-kausi">{erotinOsat(tt.forWho).join(', ')}</p>

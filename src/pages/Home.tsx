@@ -24,6 +24,7 @@ import { AppPromoHero } from '../components/AppPromo';
 import { uniqueCredits } from '../components/PhotoCredit';
 import { creditFor, PHOTO_LIST_TEXT, SOVELLUSKUVAT } from '../data/photoCredits';
 import { TRIP_IMAGES } from '../data/tripImages';
+import { KORTTI_ALT } from '../data/korttiAlt';
 
 // Per-question links to the pages that back each FAQ answer (Vesa 2026-07-07:
 // FAQ answers must point to our own supporting content). Labels reuse the
@@ -65,7 +66,7 @@ function Towns() {
   );
 }
 
-/** Tarkistusmerkintä ja kuvien tekijät sivun lopussa yhtenä rivinä. Paikkakuntien kuvista osa vaatii tekijän nimen. */
+/** Tarkistusmerkintä ja kuvien tekijät sivun lopussa yhtenä rivinä. */
 function Sources() {
   const lang = useLang();
   const t = getCopy(lang);
@@ -74,7 +75,7 @@ function Sources() {
     <SourcesDisclosure
       summary={t.authorByline.reviewed}
       note={t.home.authorNote}
-      photoCredits={uniqueCredits([...(towns?.cards ?? []).map((k) => k.image?.src), ...TRIP_IMAGES.map((x) => x.imageSrc), ...SOVELLUSKUVAT], creditFor)}
+      photoCredits={uniqueCredits([...allCategoriesSummary.map((x) => x.imageSrc), ...(towns?.cards ?? []).map((k) => k.image?.src), ...TRIP_IMAGES.map((x) => x.imageSrc), ...SOVELLUSKUVAT], creditFor)}
       photosHeading={PHOTO_LIST_TEXT[lang].heading}
       photosLead={PHOTO_LIST_TEXT[lang].lead}
       page="home"
@@ -154,12 +155,7 @@ export default function Home() {
             5 tukikohtaa · 4 tapaa · 8 kuukautta"): luvut ovat korteissa, joissa
             lukija niitä käyttää (majoitusmäärä tapakortissa). Johdantokappaleet, joissa opas kertoi itsestään, eivät
             ole etusivulla. */}
-        {/* Real, bookable cabins BEFORE the category grid. These are the only
-            photographs on the site of actual, bookable properties; the
-            category cards below are generated imagery. Showing the generated set
-            first and the real one 700 px later had it backwards (Vesa 2026-08-17:
-            "aitoja mökkejä, aidot kuvat -osio pitää olla ylempänä kuin fake
-            kuvat"). Same partner, same disclosure, better creative. */}
+        {/* Varattavat mökit kuvineen ennen majoitustapoja (Vesa 17.8.2026). */}
         <CabinBand areas={['yllas', 'levi', 'saariselka']} />
       </div>
 
@@ -170,7 +166,7 @@ export default function Home() {
           <div className="ev-ruudukko ev-rivit st-kortit st-kortit--isot st-rivit">
             {localizedCategories.map((cat) => (
               <SiteLink key={cat.slug} path={`/${cat.slug}`} className="ev-kortti">
-                <div className="ev-kortti-kuva"><img {...korttikuva(cat.imageSrc)} alt={cat.imageAlt} loading="lazy" decoding="async" /></div>
+                <div className="ev-kortti-kuva"><img {...korttikuva(cat.imageSrc)} alt={KORTTI_ALT[lang][cat.slug]} loading="lazy" decoding="async" /></div>
                 <div className="ev-kortti-teksti">
                   <h3>{sido(cat.name)}</h3>
                   <p className="st-kausi">{cat.count} {cat.count === 1 ? h.propertyWord : h.propertiesWord}</p>

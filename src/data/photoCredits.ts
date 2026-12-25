@@ -39,7 +39,7 @@ export type PlaceNames = { en: string } & Partial<Record<Lang, string>>;
 export type PhotoCredit = {
   /** Tekijä siinä muodossa kuin hän on sen Commonsiin merkinnyt (lyhennettynä). */
   author: string;
-  license: 'CC BY 2.0' | 'CC BY 3.0' | 'CC BY-SA 2.0' | 'CC BY-SA 3.0' | 'CC BY-SA 4.0' | 'CC0 1.0';
+  license: 'CC BY 2.0' | 'CC BY 3.0' | 'CC BY-SA 2.0' | 'CC BY-SA 3.0' | 'CC BY-SA 4.0' | 'CC0 1.0' | 'Unsplash License' | 'Pexels License';
   licenseUrl: string;
   /** Commonsin tiedostosivu: kuvaus, tekijä ja lisenssi alkuperäisessä muodossa. */
   sourceUrl: string;
@@ -101,6 +101,40 @@ export const PHOTO_CREDITS: Record<string, PhotoCredit> = {
     fetched: '2026-12-23',
     cost: '0 €',
     place: { en: 'Kakslauttanen' },
+  },
+  // Etusivun majoitustavat (Home.tsx). Kuvapankin lisenssi ei vaadi tekijän nimeä, mutta se kerrotaan samassa luettelossa. Kuitit: STOCK_RECEIPTS.
+  '/images/loma-hotelli.webp': {
+    author: 'Mark Blackwell',
+    license: 'Unsplash License',
+    licenseUrl: 'https://unsplash.com/license',
+    sourceUrl: 'https://unsplash.com/photos/p_Bhl4Xf1uk',
+    title: 'Rovaniemi',
+    taken: '2020-04-06 (julkaistu)',
+    changes: 'Rajaus 3:2, 1200 px.',
+    fetched: '2026-12-23',
+    cost: '0 €',
+  },
+  '/images/pillar-long-stays-card.webp': {
+    author: 'LePei Visual',
+    license: 'Pexels License',
+    licenseUrl: 'https://www.pexels.com/license/',
+    sourceUrl: 'https://www.pexels.com/photo/6672145/',
+    title: 'Pexels 6672145',
+    taken: '2021-02-01 (julkaistu)',
+    changes: 'Rajaus 16:10, 960 px.',
+    fetched: '2026-10-09',
+    cost: '0 €',
+  },
+  '/images/pillar-wilderness-card.webp': {
+    author: 'Cristian Manieri',
+    license: 'Pexels License',
+    licenseUrl: 'https://www.pexels.com/license/',
+    sourceUrl: 'https://www.pexels.com/photo/5841636/',
+    title: 'Snow Covered Lapland in Finland',
+    taken: '2020-11-09 (julkaistu)',
+    changes: 'Rajaus 16:10, 960 px.',
+    fetched: '2026-10-09',
+    cost: '0 €',
   },
   '/images/housing-ivalo-joki.webp': {
     author: 'Nemo bis',
@@ -585,16 +619,16 @@ export function placeFor(src: string | undefined, lang: Lang): string | undefine
 
 /** Kuvaluettelon otsikko ja johdanto (Home.tsx:n korttikuvat, 12 kieltä). */
 export const PHOTO_LIST_TEXT: Record<Lang, { heading: string; lead: string }> = {
-  en: { heading: 'Photos', lead: 'Openly licensed photos from Wikimedia Commons.' },
-  fi: { heading: 'Kuvat', lead: 'Avoimella lisenssillä käytetyt kuvat Wikimedia Commonsista.' },
-  de: { heading: 'Fotos', lead: 'Frei lizenzierte Fotos von Wikimedia Commons.' },
-  ja: { heading: '写真', lead: 'Wikimedia Commonsのオープンライセンス写真。' },
-  es: { heading: 'Fotos', lead: 'Fotos con licencia abierta de Wikimedia Commons.' },
-  'pt-BR': { heading: 'Fotos', lead: 'Fotos com licença aberta do Wikimedia Commons.' },
-  'zh-CN': { heading: '照片', lead: '来自维基共享资源（Wikimedia Commons）的开放许可照片。' },
-  ko: { heading: '사진', lead: '위키미디어 커먼즈의 오픈 라이선스 사진.' },
-  fr: { heading: 'Photos', lead: 'Photos sous licence libre issues de Wikimedia Commons.' },
-  it: { heading: 'Foto', lead: 'Foto con licenza aperta da Wikimedia Commons.' },
-  nl: { heading: 'Foto’s', lead: 'Foto’s met een open licentie van Wikimedia Commons.' },
-  sv: { heading: 'Foton', lead: 'Öppet licensierade foton från Wikimedia Commons.' },
+  en: { heading: 'Photo credits', lead: 'Photographers and licences. The other photos are our own or from Unsplash and Pexels.' },
+  fi: { heading: 'Kuvien tekijät', lead: 'Kuvaajat ja lisenssit. Muut kuvat ovat omiamme tai Unsplashin ja Pexelsin kuvia.' },
+  de: { heading: 'Bildnachweise', lead: 'Urheber und Lizenzen. Die übrigen Fotos sind unsere eigenen oder stammen von Unsplash und Pexels.' },
+  ja: { heading: '写真クレジット', lead: '撮影者とライセンスです。その他の写真は当サイトの写真、またはUnsplashとPexelsの写真です。' },
+  es: { heading: 'Créditos de las fotos', lead: 'Autores y licencias. Las demás fotos son nuestras o proceden de Unsplash y Pexels.' },
+  'pt-BR': { heading: 'Créditos das fotos', lead: 'Autores e licenças. As demais fotos são nossas ou vêm do Unsplash e do Pexels.' },
+  'zh-CN': { heading: '图片来源', lead: '摄影者与许可。其余照片为我们自己的照片，或来自 Unsplash 和 Pexels。' },
+  ko: { heading: '사진 출처', lead: '촬영자와 라이선스입니다. 그 밖의 사진은 저희 사진이거나 Unsplash와 Pexels의 사진입니다.' },
+  fr: { heading: 'Crédits photo', lead: 'Photographes et licences. Les autres photos sont les nôtres ou viennent d’Unsplash et de Pexels.' },
+  it: { heading: 'Crediti fotografici', lead: 'Autori e licenze. Le altre foto sono nostre o provengono da Unsplash e Pexels.' },
+  nl: { heading: 'Fotocredits', lead: 'Fotografen en licenties. De andere foto’s zijn van onszelf of komen van Unsplash en Pexels.' },
+  sv: { heading: 'Fotografer', lead: 'Fotografer och licenser. Övriga bilder är våra egna eller från Unsplash och Pexels.' },
 };

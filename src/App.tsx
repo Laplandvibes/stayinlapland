@@ -6,6 +6,7 @@ import { EVASTEET } from './evasteasetukset';
 import Footer from './components/Footer';
 import { ALAOSA_TEKSTIT } from './components/alaosaTekstit';
 import NewsletterPopup from './shared/NewsletterPopup';
+import OsioonVieritys from './shared/OsioonVieritys';
 import { POPUP_THEME, POPUP_COPY } from './components/newsletterPopupSite';
 
 const Home = lazy(() => import('./pages/Home'))
@@ -123,6 +124,7 @@ export default function App() {
   return (
     <BrowserRouter>
       <ScrollToTop />
+      <OsioonVieritys />
       <LocaleAutoRedirect />
       <LocaleSync />
       <LocaleHead />

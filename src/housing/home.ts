@@ -99,7 +99,7 @@ export const HOME: Record<HomeLang, HousingHomeCopy> = {
     metaTitle: 'Asuminen Lapissa. Vuokra-asunnot, kausityö ja muutto',
     metaDescription:
       'Asuminen Lapissa. Vuokra-asunnot Rovaniemeltä Ivaloon, kausityöntekijän asunto, muutto ja elinkustannukset. Yksiö Rovaniemellä noin 560 €/kk (Tilastokeskus).',
-    schemaName: 'StayInLapland: asuminen Suomen Lapissa',
+    schemaName: 'StayInLapland, asuminen Suomen Lapissa',
     hero: {
       h1a: 'Asuminen Lapissa.',
       h1b: 'Kaamoksesta yöttömään yöhön.',
@@ -200,7 +200,7 @@ export const HOME: Record<HomeLang, HousingHomeCopy> = {
       ],
     },
     work: {
-      kicker: 'Sisarsivusto · LaplandWork.com',
+      kicker: 'Sisarsivusto LaplandWork.com',
       h2a: 'Työpaikka ensin,',
       h2b: 'asunto sen\u00a0mukaan.',
       body: 'LaplandWork.com kokoaa Lapin avoimet työpaikat hiihtokeskuksista, hotelleista, ohjelmapalveluista ja terveydenhuollosta. Kausitöissä asunto tulee usein työn mukana, joten katso paikat ennen kuin etsit vuokra-asuntoa.',
@@ -298,7 +298,7 @@ export const HOME: Record<HomeLang, HousingHomeCopy> = {
     metaTitle: 'Living in Lapland. Rentals, Seasonal Work and Moving',
     metaDescription:
       'Living in Finnish Lapland. Rentals from Rovaniemi to Ivalo, seasonal worker housing, moving and the cost of living. A studio in Rovaniemi is about €560 a month.',
-    schemaName: 'StayInLapland: living in Finnish Lapland',
+    schemaName: 'StayInLapland, living in Finnish Lapland',
     hero: {
       h1a: 'Living in Lapland.',
       h1b: 'From polar night to midnight sun.',
@@ -399,7 +399,7 @@ export const HOME: Record<HomeLang, HousingHomeCopy> = {
       ],
     },
     work: {
-      kicker: 'Sister site · LaplandWork.com',
+      kicker: 'Sister site LaplandWork.com',
       h2a: 'The job first,',
       h2b: 'the home\u00a0follows.',
       body: 'LaplandWork.com lists open jobs in Lapland’s ski resorts, hotels, activity companies and healthcare. Seasonal jobs often come with housing, so look at the vacancies before you hunt for a flat.',
@@ -508,7 +508,7 @@ export const HOME: Record<HomeLang, HousingHomeCopy> = {
     metaTitle: 'Vivre en Laponie. Logement, travail saisonnier et budget',
     metaDescription:
       'Vivre en Laponie finlandaise. Trouver un logement de Rovaniemi à Ivalo, le logement des saisonniers, le coût de la vie et l’année au quotidien.',
-    schemaName: 'StayInLapland : vivre en Laponie finlandaise',
+    schemaName: 'StayInLapland, vivre en Laponie finlandaise',
     hero: {
       h1a: 'Vivre en Laponie.',
       h1b: 'De la nuit polaire au soleil de minuit.',
@@ -609,7 +609,7 @@ export const HOME: Record<HomeLang, HousingHomeCopy> = {
       ],
     },
     work: {
-      kicker: 'Site jumeau · LaplandWork.com',
+      kicker: 'Site jumeau LaplandWork.com',
       h2a: 'D’abord le travail,',
       h2b: 'le logement\u00a0suit.',
       body: 'LaplandWork.com rassemble les offres d’emploi en Laponie dans les stations de ski, les hôtels, chez les prestataires d’activités et dans la santé. En saison, le logement vient souvent avec le poste, alors regardez les offres avant de chercher un appartement.',
@@ -717,7 +717,7 @@ export const HOME: Record<HomeLang, HousingHomeCopy> = {
     metaTitle: 'Wonen in Lapland. Huren, seizoenswerk en wat het kost',
     metaDescription:
       'Wonen in Fins Lapland. Huurwoningen van Rovaniemi tot Ivalo, huisvesting voor seizoenswerkers, de kosten van het dagelijks leven en het leven per seizoen.',
-    schemaName: 'StayInLapland: wonen in Fins Lapland',
+    schemaName: 'StayInLapland, wonen in Fins Lapland',
     hero: {
       h1a: 'Wonen in Lapland.',
       h1b: 'Van poolnacht tot middernachtzon.',
@@ -818,7 +818,7 @@ export const HOME: Record<HomeLang, HousingHomeCopy> = {
       ],
     },
     work: {
-      kicker: 'Zustersite · LaplandWork.com',
+      kicker: 'Zustersite LaplandWork.com',
       h2a: 'Eerst het werk,',
       h2b: 'dan de\u00a0woning.',
       body: 'LaplandWork.com verzamelt de vacatures in Lapland, van skigebieden en hotels tot activiteitenbedrijven en de zorg. Bij seizoenswerk hoort vaak een woning, kijk dus eerst naar de vacatures en pas daarna naar huurwoningen.',

@@ -40,7 +40,7 @@ const copy: WhenToGoCopy = {
       ['November', '5 h 45 min', '−4,4 / −5,8 °C', '9 cm', 'Polarnatt längst i norr'],
       ['December', '2 h 27 min', '−7,7 / −9,6 °C', '28 cm', 'Årets kortaste dag 2 h 14 min'],
     ],
-    foot: 'Temperaturer och snö: Meteorologiska institutet, referensperioden 1991–2020; snödjupet är medianen. Dagens längd: timeanddate.com för 2027 (sekundär källa; åren skiljer sig med omkring en dag). I juni går solen inte ned i Rovaniemi från 7 juni till 6 juli.',
+    foot: 'Temperaturer och snö: Meteorologiska institutet, referensperioden 1991–2020; snödjupet är medianen. Dagens längd: timeanddate.com för 2027 (sekundär källa; åren skiljer sig med omkring en dag). I juni går solen inte ned i Rovaniemi från 6 juni till 7 juli.',
   },
   months: [
     {
@@ -81,7 +81,7 @@ const copy: WhenToGoCopy = {
     {
       name: 'Juni',
       pitch: 'Midnattssolen',
-      body: 'Solen går inte ned i Rovaniemi från 7 juni till 6 juli, i Sodankylä från 31 maj till 13 juli och i Utsjoki från 18 maj till 27 juli. Medeltemperaturen i Rovaniemi är 12,5 °C. Vandringssäsongen börjar när snön lämnar fjällen; i Kilpisjärvi kan det fortfarande finnas snö i juni.',
+      body: 'Solen går inte ned i Rovaniemi från 6 juni till 7 juli, i Sodankylä från 31 maj till 13 juli och i Utsjoki från 18 maj till 27 juli. Medeltemperaturen i Rovaniemi är 12,5 °C. Vandringssäsongen börjar när snön lämnar fjällen; i Kilpisjärvi kan det fortfarande finnas snö i juni.',
       good: ['Midnattssolens filmfestival i Sodankylä, 16–20 juni 2027', 'Midsommar, 25–26 juni 2027'],
       note: ['Myggsäsongen, räkkä, börjar oftast omkring midsommar', 'Mörkläggningsgardiner i sovrummet, en ljus natt är vacker men svår att sova i'],
     },

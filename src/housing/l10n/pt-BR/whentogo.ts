@@ -40,7 +40,7 @@ const copy: WhenToGoCopy = {
       ['Novembro', '5 h 45 min', '−4,4 / −5,8 °C', '9 cm', 'Noite polar no extremo norte'],
       ['Dezembro', '2 h 27 min', '−7,7 / −9,6 °C', '28 cm', 'Dia mais curto: 2 h 14 min'],
     ],
-    foot: 'Temperaturas e neve: Instituto Meteorológico da Finlândia, período de referência 1991–2020; a profundidade da neve é a mediana. Duração do dia: timeanddate.com para 2027 (fonte secundária; os anos diferem em cerca de um dia). Em junho, o sol não se põe em Rovaniemi de 7 de junho a 6 de julho.',
+    foot: 'Temperaturas e neve: Instituto Meteorológico da Finlândia, período de referência 1991–2020; a profundidade da neve é a mediana. Duração do dia: timeanddate.com para 2027 (fonte secundária; os anos diferem em cerca de um dia). Em junho, o sol não se põe em Rovaniemi de 6 de junho a 7 de julho.',
   },
   months: [
     {
@@ -81,7 +81,7 @@ const copy: WhenToGoCopy = {
     {
       name: 'Junho',
       pitch: 'O sol da meia-noite',
-      body: 'O sol não se põe em Rovaniemi de 7 de junho a 6 de julho, em Sodankylä de 31 de maio a 13 de julho e em Utsjoki de 18 de maio a 27 de julho. A temperatura média em Rovaniemi é de 12,5 °C. A temporada de trilhas começa quando a neve deixa os montes; em Kilpisjärvi ainda pode haver neve em junho.',
+      body: 'O sol não se põe em Rovaniemi de 6 de junho a 7 de julho, em Sodankylä de 31 de maio a 13 de julho e em Utsjoki de 18 de maio a 27 de julho. A temperatura média em Rovaniemi é de 12,5 °C. A temporada de trilhas começa quando a neve deixa os montes; em Kilpisjärvi ainda pode haver neve em junho.',
       good: ['Midnight Sun Film Festival em Sodankylä, 16–20 de junho de 2027', 'Juhannus, a festa do solstício de verão, 25–26 de junho de 2027'],
       note: ['A temporada de mosquitos, a räkkä, costuma começar por volta do Juhannus', 'Cortinas blackout para o quarto, porque uma noite clara é bonita, mas não para dormir'],
     },

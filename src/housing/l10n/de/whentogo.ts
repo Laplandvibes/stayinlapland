@@ -40,7 +40,7 @@ const copy: WhenToGoCopy = {
       ['November', '5 Std. 45 Min.', '−4,4 / −5,8 °C', '9 cm', 'Polarnacht im hohen Norden'],
       ['Dezember', '2 Std. 27 Min.', '−7,7 / −9,6 °C', '28 cm', 'Kürzester Tag 2 Std. 14 Min.'],
     ],
-    foot: 'Temperaturen und Schnee: Finnisches Meteorologisches Institut, Referenzzeitraum 1991–2020. Die Schneehöhe ist der Median. Tageslänge: timeanddate.com für 2027 (Sekundärquelle, die Jahre unterscheiden sich um etwa einen Tag). Im Juni geht die Sonne in Rovaniemi vom 7. Juni bis zum 6. Juli nicht unter.',
+    foot: 'Temperaturen und Schnee: Finnisches Meteorologisches Institut, Referenzzeitraum 1991–2020. Die Schneehöhe ist der Median. Tageslänge: timeanddate.com für 2027 (Sekundärquelle, die Jahre unterscheiden sich um etwa einen Tag). Im Juni geht die Sonne in Rovaniemi vom 6. Juni bis zum 7. Juli nicht unter.',
   },
   months: [
     {
@@ -81,7 +81,7 @@ const copy: WhenToGoCopy = {
     {
       name: 'Juni',
       pitch: 'Die Mitternachtssonne',
-      body: 'Die Sonne geht in Rovaniemi vom 7. Juni bis zum 6. Juli nicht unter, in Sodankylä vom 31. Mai bis zum 13. Juli und in Utsjoki vom 18. Mai bis zum 27. Juli. Die Mitteltemperatur in Rovaniemi beträgt 12,5 °C. Die Wandersaison beginnt, wenn der Schnee auf den Fjälls geschmolzen ist. In Kilpisjärvi kann im Juni noch Schnee liegen.',
+      body: 'Die Sonne geht in Rovaniemi vom 6. Juni bis zum 7. Juli nicht unter, in Sodankylä vom 31. Mai bis zum 13. Juli und in Utsjoki vom 18. Mai bis zum 27. Juli. Die Mitteltemperatur in Rovaniemi beträgt 12,5 °C. Die Wandersaison beginnt, wenn der Schnee auf den Fjälls geschmolzen ist. In Kilpisjärvi kann im Juni noch Schnee liegen.',
       good: ['Midnight Sun Film Festival in Sodankylä, 16.–20. Juni 2027', 'Mittsommer, 25.–26. Juni 2027'],
       note: ['Die Mückensaison, Räkkä, beginnt meist um Mittsommer', 'Verdunkelungsvorhänge fürs Schlafzimmer, denn eine helle Nacht ist schön, aber nicht zum Schlafen'],
     },

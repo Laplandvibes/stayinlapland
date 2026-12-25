@@ -40,7 +40,7 @@ const copy: WhenToGoCopy = {
       ['Novembre', '5 h 45 min', '−4,4 / −5,8 °C', '9 cm', 'Notte polare nell’estremo nord'],
       ['Dicembre', '2 h 27 min', '−7,7 / −9,6 °C', '28 cm', 'Giorno più corto: 2 h 14 min'],
     ],
-    foot: 'Temperature e neve: Istituto meteorologico finlandese, periodo di riferimento 1991–2020; l’altezza della neve è la mediana. Durata del giorno: timeanddate.com per il 2027 (fonte secondaria; gli anni differiscono di circa un giorno). A giugno il sole non tramonta a Rovaniemi dal 7 giugno al 6 luglio.',
+    foot: 'Temperature e neve: Istituto meteorologico finlandese, periodo di riferimento 1991–2020; l’altezza della neve è la mediana. Durata del giorno: timeanddate.com per il 2027 (fonte secondaria; gli anni differiscono di circa un giorno). A giugno il sole non tramonta a Rovaniemi dal 6 giugno al 7 luglio.',
   },
   months: [
     {
@@ -81,7 +81,7 @@ const copy: WhenToGoCopy = {
     {
       name: 'Giugno',
       pitch: 'Il sole di mezzanotte',
-      body: 'Il sole non tramonta a Rovaniemi dal 7 giugno al 6 luglio, a Sodankylä dal 31 maggio al 13 luglio e a Utsjoki dal 18 maggio al 27 luglio. La temperatura media a Rovaniemi è di 12,5 °C. La stagione escursionistica inizia quando la neve lascia i fjäll; a Kilpisjärvi a giugno può esserci ancora neve.',
+      body: 'Il sole non tramonta a Rovaniemi dal 6 giugno al 7 luglio, a Sodankylä dal 31 maggio al 13 luglio e a Utsjoki dal 18 maggio al 27 luglio. La temperatura media a Rovaniemi è di 12,5 °C. La stagione escursionistica inizia quando la neve lascia i fjäll; a Kilpisjärvi a giugno può esserci ancora neve.',
       good: ['Midnight Sun Film Festival a Sodankylä, 16–20 giugno 2027', 'La festa di mezza estate (juhannus), 25–26 giugno 2027'],
       note: ['La stagione delle zanzare, räkkä, di solito inizia intorno alla festa di mezza estate', 'Tende oscuranti per la camera da letto, perché una notte luminosa è bella ma non aiuta a dormire'],
     },

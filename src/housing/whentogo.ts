@@ -158,7 +158,7 @@ export const WHEN_TO_GO: Record<HousingLang, WhenToGoCopy> = {
         ['Marraskuu', '5 h 45 min', '−4,4 / −5,8 °C', '9 cm', 'Kaamos pohjoisessa'],
         ['Joulukuu', '2 h 27 min', '−7,7 / −9,6 °C', '28 cm', 'Lyhin päivä 2 h 14 min'],
       ],
-      foot: 'Lämpötilat ja lumi ovat Ilmatieteen laitokselta vertailukaudelta 1991–2020, ja lumensyvyys on mediaani. Päivän pituus on timeanddate.comista vuodelle 2027 (toissijainen lähde, vuosien välillä noin päivän ero). Kesäkuussa aurinko ei laske Rovaniemellä 7.6.–6.7.',
+      foot: 'Lämpötilat ja lumi ovat Ilmatieteen laitokselta vertailukaudelta 1991–2020, ja lumensyvyys on mediaani. Päivän pituus on timeanddate.comista vuodelle 2027 (toissijainen lähde, vuosien välillä noin päivän ero). Kesäkuussa aurinko ei laske Rovaniemellä 6.6.–7.7.',
     },
     months: [
       {
@@ -199,7 +199,7 @@ export const WHEN_TO_GO: Record<HousingLang, WhenToGoCopy> = {
       {
         name: 'Kesäkuu',
         pitch: 'Yötön yö',
-        body: 'Aurinko ei laske Rovaniemellä 7.6.–6.7., Sodankylässä 31.5.–13.7. ja Utsjoella 18.5.–27.7. Keskilämpötila on Rovaniemellä 12,5 astetta. Vaelluskausi alkaa, kun lumet lähtevät tuntureilta. Kilpisjärvellä lunta voi olla vielä kesäkuussa.',
+        body: 'Aurinko ei laske Rovaniemellä 6.6.–7.7., Sodankylässä 31.5.–13.7. ja Utsjoella 18.5.–27.7. Keskilämpötila on Rovaniemellä 12,5 astetta. Vaelluskausi alkaa, kun lumet lähtevät tuntureilta. Kilpisjärvellä lunta voi olla vielä kesäkuussa.',
         good: ['Midnight Sun Film Festival Sodankylässä 16.–20.6.2027', 'Juhannus 25.–26.6.2027'],
         note: ['Räkkä eli hyttysaika alkaa yleensä juhannuksen korvilla', 'Makuuhuoneeseen tarvitaan pimennysverhot, koska yö on valoisa'],
       },
@@ -323,7 +323,7 @@ export const WHEN_TO_GO: Record<HousingLang, WhenToGoCopy> = {
         ['November', '5 h 45 min', '−4.4 / −5.8 °C', '9 cm', 'Polar night in the far north'],
         ['December', '2 h 27 min', '−7.7 / −9.6 °C', '28 cm', 'Shortest day 2 h 14 min'],
       ],
-      foot: 'Temperatures and snow: Finnish Meteorological Institute, reference period 1991–2020; snow depth is the median. Day length: timeanddate.com for 2027 (secondary source; years differ by about a day). In Rovaniemi the sun does not set from 7 June to 6 July.',
+      foot: 'Temperatures and snow: Finnish Meteorological Institute, reference period 1991–2020; snow depth is the median. Day length: timeanddate.com for 2027 (secondary source; years differ by about a day). In Rovaniemi the sun does not set from 6 June to 7 July.',
     },
     months: [
       {
@@ -364,7 +364,7 @@ export const WHEN_TO_GO: Record<HousingLang, WhenToGoCopy> = {
       {
         name: 'June',
         pitch: 'The midnight sun',
-        body: 'The sun does not set in Rovaniemi from 7 June to 6 July, in Sodankylä from 31 May to 13 July and in Utsjoki from 18 May to 27 July. The mean temperature in Rovaniemi is 12.5 °C. The hiking season starts as the snow leaves the fells; at Kilpisjärvi there can still be snow in June.',
+        body: 'The sun does not set in Rovaniemi from 6 June to 7 July, in Sodankylä from 31 May to 13 July and in Utsjoki from 18 May to 27 July. The mean temperature in Rovaniemi is 12.5 °C. The hiking season starts as the snow leaves the fells; at Kilpisjärvi there can still be snow in June.',
         good: ['Midnight Sun Film Festival in Sodankylä, 16–20 June 2027', 'Midsummer, 25–26 June 2027'],
         note: ['The mosquito season, räkkä, usually starts around Midsummer', 'Get blackout curtains for the bedroom, because a bright night is beautiful but not for sleeping'],
       },

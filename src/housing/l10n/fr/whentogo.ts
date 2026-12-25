@@ -40,7 +40,7 @@ const copy: WhenToGoCopy = {
       ['Novembre', '5 h 45 min', '−4,4 / −5,8 °C', '9 cm', 'Nuit polaire dans l’extrême nord'],
       ['Décembre', '2 h 27 min', '−7,7 / −9,6 °C', '28 cm', 'Le jour le plus court : 2 h 14 min'],
     ],
-    foot: 'Températures et neige : Institut météorologique finlandais, période de référence 1991–2020 ; l’épaisseur de neige est la médiane. Durée du jour : timeanddate.com pour 2027 (source secondaire ; les années diffèrent d’environ un jour). En juin, le soleil ne se couche pas à Rovaniemi du 7 juin au 6 juillet.',
+    foot: 'Températures et neige : Institut météorologique finlandais, période de référence 1991–2020 ; l’épaisseur de neige est la médiane. Durée du jour : timeanddate.com pour 2027 (source secondaire ; les années diffèrent d’environ un jour). En juin, le soleil ne se couche pas à Rovaniemi du 6 juin au 7 juillet.',
   },
   months: [
     {
@@ -81,7 +81,7 @@ const copy: WhenToGoCopy = {
     {
       name: 'Juin',
       pitch: 'Le soleil de minuit',
-      body: 'Le soleil ne se couche pas à Rovaniemi du 7 juin au 6 juillet, à Sodankylä du 31 mai au 13 juillet et à Utsjoki du 18 mai au 27 juillet. La température moyenne à Rovaniemi est de 12,5 °C. La saison de randonnée commence quand la neige quitte les fjelds ; à Kilpisjärvi, il peut encore y avoir de la neige en juin.',
+      body: 'Le soleil ne se couche pas à Rovaniemi du 6 juin au 7 juillet, à Sodankylä du 31 mai au 13 juillet et à Utsjoki du 18 mai au 27 juillet. La température moyenne à Rovaniemi est de 12,5 °C. La saison de randonnée commence quand la neige quitte les fjelds ; à Kilpisjärvi, il peut encore y avoir de la neige en juin.',
       good: ['Festival du film du soleil de minuit à Sodankylä, 16–20 juin 2027', 'La Saint-Jean (juhannus), 25–26 juin 2027'],
       note: ['La saison des moustiques, la räkkä, commence en général autour de la Saint-Jean', 'Des rideaux occultants pour la chambre, car une nuit claire est belle, mais pas pour dormir'],
     },

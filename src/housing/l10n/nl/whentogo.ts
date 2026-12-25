@@ -40,7 +40,7 @@ const copy: WhenToGoCopy = {
       ['November', '5 u 45 min', '−4,4 / −5,8 °C', '9 cm', 'Poolnacht in het uiterste noorden'],
       ['December', '2 u 27 min', '−7,7 / −9,6 °C', '28 cm', 'Kortste dag 2 u 14 min'],
     ],
-    foot: 'Temperaturen en sneeuw: Fins Meteorologisch Instituut, referentieperiode 1991–2020; de sneeuwdikte is de mediaan. Daglengte: timeanddate.com voor 2027 (secundaire bron; de jaren verschillen ongeveer een dag). In juni gaat de zon in Rovaniemi van 7 juni tot 6 juli niet onder.',
+    foot: 'Temperaturen en sneeuw: Fins Meteorologisch Instituut, referentieperiode 1991–2020; de sneeuwdikte is de mediaan. Daglengte: timeanddate.com voor 2027 (secundaire bron; de jaren verschillen ongeveer een dag). In juni gaat de zon in Rovaniemi van 6 juni tot 7 juli niet onder.',
   },
   months: [
     {
@@ -81,7 +81,7 @@ const copy: WhenToGoCopy = {
     {
       name: 'Juni',
       pitch: 'De middernachtzon',
-      body: 'De zon gaat in Rovaniemi van 7 juni tot 6 juli niet onder, in Sodankylä van 31 mei tot 13 juli en in Utsjoki van 18 mei tot 27 juli. De gemiddelde temperatuur in Rovaniemi is 12,5 °C. Het wandelseizoen begint zodra de sneeuw van de fjelden verdwijnt; bij Kilpisjärvi kan er in juni nog sneeuw liggen.',
+      body: 'De zon gaat in Rovaniemi van 6 juni tot 7 juli niet onder, in Sodankylä van 31 mei tot 13 juli en in Utsjoki van 18 mei tot 27 juli. De gemiddelde temperatuur in Rovaniemi is 12,5 °C. Het wandelseizoen begint zodra de sneeuw van de fjelden verdwijnt; bij Kilpisjärvi kan er in juni nog sneeuw liggen.',
       good: ['Midnight Sun Film Festival in Sodankylä, 16–20 juni 2027', 'Midzomer, 25–26 juni 2027'],
       note: ['Het muggenseizoen, räkkä, begint meestal rond Midzomer', 'Verduisterende gordijnen voor de slaapkamer, want een lichte nacht is mooi, maar niet om in te slapen'],
     },

@@ -6,7 +6,17 @@
     "fallbackDescription": "Where to stay in Finnish Lapland: glass igloos under the aurora, design hotels, wilderness lodges and long-stay apartments in Rovaniemi, Levi and Inari.",
     "harvestFiles": [
       "src/housing/home.ts"
-    ]
+    ],
+    "ogImageByLang": {
+      "sv": "/og/majoitus-sv.jpg",
+      "de": "/og/majoitus-de.jpg",
+      "it": "/og/majoitus-it.jpg",
+      "es": "/og/majoitus-es.jpg",
+      "pt-BR": "/og/majoitus-pt-br.jpg",
+      "ja": "/og/majoitus-ja.jpg",
+      "ko": "/og/majoitus-ko.jpg",
+      "zh-CN": "/og/majoitus-zh-cn.jpg"
+    }
   },
   {
     "path": "/rentals",
@@ -15,7 +25,26 @@
       "src/housing/l10n/{lang}/rentals.ts"
     ],
     "fallbackTitle": "Rent an Apartment in Lapland: Rovaniemi, Levi, Kemi–Tornio, Inari",
-    "fallbackDescription": "Long-term rentals in Finnish Lapland: where the flats are, what they cost per m² (Statistics Finland), deposits and Kela housing allowance."
+    "fallbackDescription": "Long-term rentals in Finnish Lapland: where the flats are, what they cost per m² (Statistics Finland), deposits and Kela housing allowance.",
+    "ogImage": "/og/rentals.jpg",
+    "ogCard": {
+      "hero": "/images/housing-rentals-hero-punainen-auto.webp",
+      "line": "Renting a home in Lapland",
+      "lineFi": "Vuokra-asunnot Lapissa",
+      "lines": {
+        "sv": "Hyra bostad i finska Lappland",
+        "de": "Eine Wohnung in Lappland mieten",
+        "fr": "Louer un logement en Laponie",
+        "it": "Affittare casa in Lapponia",
+        "nl": "Een woning huren in Lapland",
+        "es": "Alquilar una vivienda en Laponia",
+        "pt-BR": "Morar de aluguel na Lapônia",
+        "ja": "ラップランドで家を借りる",
+        "ko": "라플란드에서 집 구하기",
+        "zh-CN": "在拉普兰租一个家"
+      },
+      "focus": "50% 86%"
+    }
   },
   {
     "path": "/rentals/rovaniemi",
@@ -25,7 +54,26 @@
       "src/housing/arki/rovaniemi.ts"
     ],
     "fallbackTitle": "Rentals in Rovaniemi: Rents, Landlords and How to Apply",
-    "fallbackDescription": "Renting a flat in Rovaniemi: rent per m² from Statistics Finland 2026, the landlords listed by the city, DAS for students and when to apply."
+    "fallbackDescription": "Renting a flat in Rovaniemi: rent per m² from Statistics Finland 2026, the landlords listed by the city, DAS for students and when to apply.",
+    "ogImage": "/og/rentals-rovaniemi.jpg",
+    "ogCard": {
+      "hero": "/images/housing-rovaniemi-hero-koskikatu.webp",
+      "line": "Rentals in Rovaniemi",
+      "lineFi": "Vuokra-asunnot Rovaniemellä",
+      "lines": {
+        "sv": "Hyra bostad i Rovaniemi",
+        "de": "Mietwohnungen in Rovaniemi",
+        "fr": "Louer à Rovaniemi",
+        "it": "Affitti a Rovaniemi",
+        "nl": "Huren in Rovaniemi",
+        "es": "Alquiler en Rovaniemi",
+        "pt-BR": "Aluguel em Rovaniemi",
+        "ja": "ロヴァニエミの賃貸",
+        "ko": "로바니에미 임대",
+        "zh-CN": "罗瓦涅米租房"
+      },
+      "focus": "50% 62%"
+    }
   },
   {
     "path": "/rentals/kemi-tornio",
@@ -35,7 +83,26 @@
       "src/housing/arki/kemi-tornio.ts"
     ],
     "fallbackTitle": "Rentals in Kemi and Tornio: Municipal Flats and Portals",
-    "fallbackDescription": "Renting in Kemi, Tornio and Keminmaa: the municipal housing companies, private agencies, Lapland rents per m² and Kela support."
+    "fallbackDescription": "Renting in Kemi, Tornio and Keminmaa: the municipal housing companies, private agencies, Lapland rents per m² and Kela support.",
+    "ogImage": "/og/rentals-kemi-tornio.jpg",
+    "ogCard": {
+      "hero": "/images/housing-kemi-hero-kaupungintalo-talvi.webp",
+      "line": "Rentals in Kemi and Tornio",
+      "lineFi": "Vuokra-asunnot Kemissä ja Torniossa",
+      "lines": {
+        "sv": "Hyra bostad i Kemi, Torneå och Keminmaa",
+        "de": "Mietwohnungen in Kemi, Tornio und Keminmaa",
+        "fr": "Louer à Kemi, Tornio et Keminmaa",
+        "it": "Affitti a Kemi, Tornio e Keminmaa",
+        "nl": "Huren in Kemi, Tornio en Keminmaa",
+        "es": "Alquiler en Kemi, Tornio y Keminmaa",
+        "pt-BR": "Aluguel em Kemi, Tornio e Keminmaa",
+        "ja": "ケミ、トルニオ、ケミンマーの賃貸",
+        "ko": "케미, 토르니오, 케민마 임대",
+        "zh-CN": "凯米、托尔尼奥与凯米恩玛租房"
+      },
+      "focus": "50% 22%"
+    }
   },
   {
     "path": "/rentals/kemijarvi",
@@ -45,7 +112,27 @@
       "src/housing/arki/kemijarvi.ts"
     ],
     "fallbackTitle": "Rentals in Kemijärvi: the City’s 560 Flats and How to Apply",
-    "fallbackDescription": "Renting in Kemijärvi: the city’s 560 rental flats, the online application, the 2026 rent increases and Kela housing allowance."
+    "fallbackDescription": "Renting in Kemijärvi: the city’s 560 rental flats, the online application, the 2026 rent increases and Kela housing allowance.",
+    "ogImage": "/og/rentals-kemijarvi.jpg",
+    "ogCard": {
+      "heroTalvi": "/images/housing-kemijarvi-hero-mokit.webp",
+      "heroKesa": "/images/housing-kemijarvi-hero-kerrostalo.webp",
+      "line": "Rentals in Kemijärvi",
+      "lineFi": "Vuokra-asunnot Kemijärvellä",
+      "lines": {
+        "sv": "Hyra bostad i Kemijärvi",
+        "de": "Mietwohnungen in Kemijärvi",
+        "fr": "Louer à Kemijärvi",
+        "it": "Affitti a Kemijärvi",
+        "nl": "Huren in Kemijärvi",
+        "es": "Alquiler en Kemijärvi",
+        "pt-BR": "Aluguel em Kemijärvi",
+        "ja": "ケミヤルヴィの賃貸",
+        "ko": "케미야르비 임대",
+        "zh-CN": "凯米耶尔维租房"
+      },
+      "focus": "50% 45%"
+    }
   },
   {
     "path": "/rentals/sodankyla",
@@ -55,7 +142,27 @@
       "src/housing/arki/sodankyla.ts"
     ],
     "fallbackTitle": "Rentals in Sodankylä: 720 Municipal Flats and What They Cost",
-    "fallbackDescription": "Renting in Sodankylä: the municipal company’s roughly 720 flats, rents per m², free flats and Kela support."
+    "fallbackDescription": "Renting in Sodankylä: the municipal company’s roughly 720 flats, rents per m², free flats and Kela support.",
+    "ogImage": "/og/rentals-sodankyla.jpg",
+    "ogCard": {
+      "heroTalvi": "/images/housing-sodankyla-hero-kiilopaa.webp",
+      "heroKesa": "/images/housing-sodankyla-jaamerentie.webp",
+      "line": "Rentals in Sodankylä",
+      "lineFi": "Vuokra-asunnot Sodankylässä",
+      "lines": {
+        "sv": "Hyra bostad i Sodankylä",
+        "de": "Mietwohnungen in Sodankylä",
+        "fr": "Louer à Sodankylä",
+        "it": "Affitti a Sodankylä",
+        "nl": "Huren in Sodankylä",
+        "es": "Alquiler en Sodankylä",
+        "pt-BR": "Aluguel em Sodankylä",
+        "ja": "ソダンキュラの賃貸",
+        "ko": "소단퀼래 임대",
+        "zh-CN": "索丹屈莱租房"
+      },
+      "focus": "50% 78%"
+    }
   },
   {
     "path": "/rentals/kittila-levi",
@@ -65,7 +172,27 @@
       "src/housing/arki/kittila-levi.ts"
     ],
     "fallbackTitle": "Rentals in Kittilä and Levi: Municipal Flats and Seasonal Leases",
-    "fallbackDescription": "Renting in Kittilä and Levi: the municipal company, seasonal rents on holiday apartments, staff housing and Kela support."
+    "fallbackDescription": "Renting in Kittilä and Levi: the municipal company, seasonal rents on holiday apartments, staff housing and Kela support.",
+    "ogImage": "/og/rentals-kittila-levi.jpg",
+    "ogCard": {
+      "heroTalvi": "/images/housing-kittila-levi-hero-talvi.webp",
+      "heroKesa": "/images/housing-levi-uudet-talot.webp",
+      "line": "Rentals in Kittilä and Levi",
+      "lineFi": "Vuokra-asunnot Kittilässä ja Levillä",
+      "lines": {
+        "sv": "Hyra bostad i Kittilä och Levi",
+        "de": "Mietwohnungen in Kittilä und Levi",
+        "fr": "Louer à Kittilä et Levi",
+        "it": "Affitti a Kittilä e Levi",
+        "nl": "Huren in Kittilä en Levi",
+        "es": "Alquiler en Kittilä y Levi",
+        "pt-BR": "Aluguel em Kittilä e Levi",
+        "ja": "キッティラとレヴィの賃貸",
+        "ko": "키틸래와 레비 임대",
+        "zh-CN": "基蒂莱与莱维租房"
+      },
+      "focus": "50% 92%"
+    }
   },
   {
     "path": "/rentals/ivalo-inari",
@@ -75,7 +202,26 @@
       "src/housing/arki/ivalo-inari.ts"
     ],
     "fallbackTitle": "Rentals in Ivalo and Inari: Municipal Company and Private Landlords",
-    "fallbackDescription": "Renting in Ivalo, Inari and Saariselkä: the municipal company with over 500 flats, private landlords and Kela support."
+    "fallbackDescription": "Renting in Ivalo, Inari and Saariselkä: the municipal company with over 500 flats, private landlords and Kela support.",
+    "ogImage": "/og/rentals-ivalo-inari.jpg",
+    "ogCard": {
+      "hero": "/images/housing-inari-hero-hirsitalot.webp",
+      "line": "Rentals in Ivalo and Inari",
+      "lineFi": "Vuokra-asunnot Ivalossa ja Inarissa",
+      "lines": {
+        "sv": "Hyra bostad i Ivalo och Inari",
+        "de": "Mietwohnungen in Ivalo und Inari",
+        "fr": "Louer à Ivalo et Inari",
+        "it": "Affitti a Ivalo e Inari",
+        "nl": "Huren in Ivalo en Inari",
+        "es": "Alquiler en Ivalo e Inari",
+        "pt-BR": "Aluguel em Ivalo e Inari",
+        "ja": "イヴァロとイナリの賃貸",
+        "ko": "이발로와 이나리 임대",
+        "zh-CN": "伊瓦洛与伊纳里租房"
+      },
+      "focus": "50% 60%"
+    }
   },
   {
     "path": "/rentals/kolari-yllas",
@@ -87,7 +233,14 @@
       "src/housing/towns-fi-en/kolari-yllas.ts"
     ],
     "fallbackTitle": "Rentals in Kolari, Äkäslompolo and Ylläs",
-    "fallbackDescription": "Where to find a rental flat in Kolari, Äkäslompolo or Ylläsjärvi: municipal flats, rents, how to apply, schools, health and the night train."
+    "fallbackDescription": "Where to find a rental flat in Kolari, Äkäslompolo or Ylläsjärvi: municipal flats, rents, how to apply, schools, health and the night train.",
+    "ogImage": "/og/rentals-kolari-yllas.jpg",
+    "ogCard": {
+      "hero": "/images/housing-kolari-hero-yllastunturi.webp",
+      "line": "Rentals in Kolari and the Ylläs villages",
+      "lineFi": "Vuokra-asunnot Kolarissa ja Ylläksen kylissä",
+      "focus": "50% 72%"
+    }
   },
   {
     "path": "/rentals/keminmaa",
@@ -99,7 +252,14 @@
       "src/housing/towns-fi-en/keminmaa.ts"
     ],
     "fallbackTitle": "Rentals in Keminmaa: Rents and How to Apply",
-    "fallbackDescription": "Keminmaa’s municipal company has 300 rental flats next to Kemi. See what a studio, a two-room and a three-room flat cost and how to apply for one."
+    "fallbackDescription": "Keminmaa’s municipal company has 300 rental flats next to Kemi. See what a studio, a two-room and a three-room flat cost and how to apply for one.",
+    "ogImage": "/og/rentals-keminmaa.jpg",
+    "ogCard": {
+      "hero": "/images/housing-keminmaa-hero-aamu.webp",
+      "line": "Rentals in Keminmaa",
+      "lineFi": "Vuokra-asunnot Keminmaassa",
+      "focus": "50% 55%"
+    }
   },
   {
     "path": "/rentals/muonio",
@@ -111,7 +271,14 @@
       "src/housing/towns-fi-en/muonio.ts"
     ],
     "fallbackTitle": "Rentals in Muonio: Rents and How to Find a Flat",
-    "fallbackDescription": "Muonio has over a hundred municipal rental flats and many times more applicants. See rents, furnished rooms, free housing advice, schools and health."
+    "fallbackDescription": "Muonio has over a hundred municipal rental flats and many times more applicants. See rents, furnished rooms, free housing advice, schools and health.",
+    "ogImage": "/og/rentals-muonio.jpg",
+    "ogCard": {
+      "hero": "/images/housing-muonio-hero-jarvi.webp",
+      "line": "Rentals in Muonio",
+      "lineFi": "Vuokra-asunnot Muoniossa",
+      "focus": "50% 45%"
+    }
   },
   {
     "path": "/rentals/ranua",
@@ -123,7 +290,14 @@
       "src/housing/towns-fi-en/ranua.ts"
     ],
     "fallbackTitle": "Rentals in Ranua: Free Flats and What They Cost",
-    "fallbackDescription": "Ranua has municipal rental flats you can move into at once. See example rents for two and three rooms, how to apply, and schools, health and transport."
+    "fallbackDescription": "Ranua has municipal rental flats you can move into at once. See example rents for two and three rooms, how to apply, and schools, health and transport.",
+    "ogImage": "/og/rentals-ranua.jpg",
+    "ogCard": {
+      "hero": "/images/housing-ranua-hero-kuuset.webp",
+      "line": "Rentals in Ranua",
+      "lineFi": "Vuokra-asunnot Ranualla",
+      "focus": "50% 40%"
+    }
   },
   {
     "path": "/rentals/posio",
@@ -135,7 +309,14 @@
       "src/housing/towns-fi-en/posio.ts"
     ],
     "fallbackTitle": "Rentals in Posio: Free Flats and What They Cost",
-    "fallbackDescription": "In Posio a studio costs a little over €300 and a three-room flat about €630. See the free flats, how to apply, benefits for newcomers and services."
+    "fallbackDescription": "In Posio a studio costs a little over €300 and a three-room flat about €630. See the free flats, how to apply, benefits for newcomers and services.",
+    "ogImage": "/og/rentals-posio.jpg",
+    "ogCard": {
+      "hero": "/images/housing-posio-hero-riisitunturi.webp",
+      "line": "Rentals in Posio",
+      "lineFi": "Vuokra-asunnot Posiolla",
+      "focus": "50% 50%"
+    }
   },
   {
     "path": "/rentals/ylitornio",
@@ -147,7 +328,14 @@
       "src/housing/towns-fi-en/ylitornio.ts"
     ],
     "fallbackTitle": "Rentals in Ylitornio: Rents and How to Apply",
-    "fallbackDescription": "Ylitornio has some of Lapland’s lowest subsidised rents, 207 municipal flats and building plots for one euro. See how to apply, schools and trains."
+    "fallbackDescription": "Ylitornio has some of Lapland’s lowest subsidised rents, 207 municipal flats and building plots for one euro. See how to apply, schools and trains.",
+    "ogImage": "/og/rentals-ylitornio.jpg",
+    "ogCard": {
+      "hero": "/images/housing-ylitornio-hero-jokilaakso.webp",
+      "line": "Rentals in Ylitornio",
+      "lineFi": "Vuokra-asunnot Ylitorniolla",
+      "focus": "50% 70%"
+    }
   },
   {
     "path": "/rentals/pello",
@@ -159,7 +347,14 @@
       "src/housing/towns-fi-en/pello.ts"
     ],
     "fallbackTitle": "Rentals in Pello: Free Flats and What They Cost",
-    "fallbackDescription": "Pello has municipal rental flats you can move into at once, and the night train from Helsinki stops in the centre. See rents, how to apply and services."
+    "fallbackDescription": "Pello has municipal rental flats you can move into at once, and the night train from Helsinki stops in the centre. See rents, how to apply and services.",
+    "ogImage": "/og/rentals-pello.jpg",
+    "ogCard": {
+      "hero": "/images/housing-pello-hero-talviaamu.webp",
+      "line": "Rentals in Pello",
+      "lineFi": "Vuokra-asunnot Pellossa",
+      "focus": "50% 50%"
+    }
   },
   {
     "path": "/rentals/salla",
@@ -171,7 +366,14 @@
       "src/housing/towns-fi-en/salla.ts"
     ],
     "fallbackTitle": "Rentals in Salla: Rents and How to Apply",
-    "fallbackDescription": "Salla’s municipal company has 243 rental flats, and some are usually free at once. See how to apply, rent levels, local benefits, schools and health."
+    "fallbackDescription": "Salla’s municipal company has 243 rental flats, and some are usually free at once. See how to apply, rent levels, local benefits, schools and health.",
+    "ogImage": "/og/rentals-salla.jpg",
+    "ogCard": {
+      "hero": "/images/housing-salla-hero-tie.webp",
+      "line": "Rentals in Salla",
+      "lineFi": "Vuokra-asunnot Sallassa",
+      "focus": "50% 50%"
+    }
   },
   {
     "path": "/rentals/enontekio",
@@ -183,7 +385,14 @@
       "src/housing/towns-fi-en/enontekio.ts"
     ],
     "fallbackTitle": "Rentals in Enontekiö, Hetta and Kilpisjärvi",
-    "fallbackDescription": "The municipal company has over a hundred rental flats in Enontekiö. See how to apply, rent levels, schools in Finnish and Sámi, health and transport."
+    "fallbackDescription": "The municipal company has over a hundred rental flats in Enontekiö. See how to apply, rent levels, schools in Finnish and Sámi, health and transport.",
+    "ogImage": "/og/rentals-enontekio.jpg",
+    "ogCard": {
+      "hero": "/images/housing-enontekio-hero-saana.webp",
+      "line": "Rentals in Enontekiö",
+      "lineFi": "Vuokra-asunnot Enontekiöllä",
+      "focus": "50% 55%"
+    }
   },
   {
     "path": "/rentals/utsjoki",
@@ -195,7 +404,14 @@
       "src/housing/towns-fi-en/utsjoki.ts"
     ],
     "fallbackTitle": "Rentals in Utsjoki, Karigasniemi and Nuorgam",
-    "fallbackDescription": "In Utsjoki you apply to the municipality for a flat in one of three villages. See how, plus rents, student loan compensation, Sámi schools and buses."
+    "fallbackDescription": "In Utsjoki you apply to the municipality for a flat in one of three villages. See how, plus rents, student loan compensation, Sámi schools and buses.",
+    "ogImage": "/og/rentals-utsjoki.jpg",
+    "ogCard": {
+      "hero": "/images/housing-utsjoki-hero-tunturi.webp",
+      "line": "Rentals in Utsjoki",
+      "lineFi": "Vuokra-asunnot Utsjoella",
+      "focus": "50% 45%"
+    }
   },
   {
     "path": "/rentals/tervola",
@@ -207,7 +423,14 @@
       "src/housing/towns-fi-en/tervola.ts"
     ],
     "fallbackTitle": "Rentals in Tervola: Free Flats and What They Cost",
-    "fallbackDescription": "Tervola has 224 municipal rental flats, its own railway station and a €6,000 baby bonus. See free flats, rents, how to apply and local services."
+    "fallbackDescription": "Tervola has 224 municipal rental flats, its own railway station and a €6,000 baby bonus. See free flats, rents, how to apply and local services.",
+    "ogImage": "/og/rentals-tervola.jpg",
+    "ogCard": {
+      "hero": "/images/housing-tervola-hero-metsa.webp",
+      "line": "Rentals in Tervola",
+      "lineFi": "Vuokra-asunnot Tervolassa",
+      "focus": "50% 60%"
+    }
   },
   {
     "path": "/rentals/simo",
@@ -219,7 +442,14 @@
       "src/housing/towns-fi-en/simo.ts"
     ],
     "fallbackTitle": "Rentals in Simo: Free Flats and What They Cost",
-    "fallbackDescription": "Simo has 20 free municipal rental flats, and two rooms start at €401 a month. See rents, how to apply, seaside plots, the baby bonus and local services."
+    "fallbackDescription": "Simo has 20 free municipal rental flats, and two rooms start at €401 a month. See rents, how to apply, seaside plots, the baby bonus and local services.",
+    "ogImage": "/og/rentals-simo.jpg",
+    "ogCard": {
+      "hero": "/images/housing-simo-hero-joki.webp",
+      "line": "Rentals in Simo",
+      "lineFi": "Vuokra-asunnot Simossa",
+      "focus": "50% 60%"
+    }
   },
   {
     "path": "/rentals/pelkosenniemi-pyha",
@@ -231,7 +461,14 @@
       "src/housing/towns-fi-en/pelkosenniemi-pyha.ts"
     ],
     "fallbackTitle": "Rentals in Pelkosenniemi and Pyhä: Rents and How to Apply",
-    "fallbackDescription": "In Pelkosenniemi a studio costs €378 a month, while the municipal flats in Pyhä are nearly always full. See rents, how to apply and local services."
+    "fallbackDescription": "In Pelkosenniemi a studio costs €378 a month, while the municipal flats in Pyhä are nearly always full. See rents, how to apply and local services.",
+    "ogImage": "/og/rentals-pelkosenniemi-pyha.jpg",
+    "ogCard": {
+      "hero": "/images/housing-pelkosenniemi-hero-jarvi.webp",
+      "line": "Rentals in Pelkosenniemi and Pyhä",
+      "lineFi": "Vuokra-asunnot Pelkosenniemellä ja Pyhällä",
+      "focus": "50% 60%"
+    }
   },
   {
     "path": "/rentals/savukoski",
@@ -243,7 +480,14 @@
       "src/housing/towns-fi-en/savukoski.ts"
     ],
     "fallbackTitle": "Rentals in Savukoski: Municipal Flats and What They Cost",
-    "fallbackDescription": "The Municipality of Savukoski has 42 rental flats, and a 42 m² studio costs €260 a month. See free flats, how to apply, plots and local services."
+    "fallbackDescription": "The Municipality of Savukoski has 42 rental flats, and a 42 m² studio costs €260 a month. See free flats, how to apply, plots and local services.",
+    "ogImage": "/og/rentals-savukoski.jpg",
+    "ogCard": {
+      "hero": "/images/housing-savukoski-hero-latu.webp",
+      "line": "Rentals in Savukoski",
+      "lineFi": "Vuokra-asunnot Savukoskella",
+      "focus": "50% 70%"
+    }
   },
   {
     "path": "/seasonal-worker-housing",
@@ -252,7 +496,26 @@
       "src/housing/l10n/{lang}/seasonal.ts"
     ],
     "fallbackTitle": "Seasonal Worker Housing in Lapland: Levi, Ylläs, Saariselkä",
-    "fallbackDescription": "Where seasonal workers live at Levi, Ylläs, Saariselkä and Rovaniemi: staff housing, seasonal leases or a municipal flat, and what to ask before you sign."
+    "fallbackDescription": "Where seasonal workers live at Levi, Ylläs, Saariselkä and Rovaniemi: staff housing, seasonal leases or a municipal flat, and what to ask before you sign.",
+    "ogImage": "/og/seasonal-worker-housing.jpg",
+    "ogCard": {
+      "hero": "/images/housing-seasonal-hero-yllasjarvi.webp",
+      "line": "Where do seasonal workers live?",
+      "lineFi": "Missä kausityöntekijä asuu?",
+      "lines": {
+        "sv": "Var bor säsongsarbetarna?",
+        "de": "Wo wohnen Saisonkräfte?",
+        "fr": "Où logent les saisonniers ?",
+        "it": "Dove vivono i lavoratori stagionali?",
+        "nl": "Waar wonen seizoenswerkers?",
+        "es": "¿Dónde viven los trabajadores de temporada?",
+        "pt-BR": "Onde moram os trabalhadores sazonais?",
+        "ja": "季節労働者はどこに住んでいるのか",
+        "ko": "시즌 근로자는 어디서 살까요?",
+        "zh-CN": "季节工住在哪里？"
+      },
+      "focus": "50% 70%"
+    }
   },
   {
     "path": "/moving-to-lapland",
@@ -261,7 +524,26 @@
       "src/housing/l10n/{lang}/moving.ts"
     ],
     "fallbackTitle": "Moving to Lapland: A Practical Guide to the First Month",
-    "fallbackDescription": "Address notification, winter tyres, daycare fees, electricity and the polar night: what to sort out in your first month in Finnish Lapland."
+    "fallbackDescription": "Address notification, winter tyres, daycare fees, electricity and the polar night: what to sort out in your first month in Finnish Lapland.",
+    "ogImage": "/og/moving-to-lapland.jpg",
+    "ogCard": {
+      "hero": "/images/housing-moving-hero-talvitie.webp",
+      "line": "Moving to Lapland",
+      "lineFi": "Muutto Lappiin",
+      "lines": {
+        "sv": "Flytta till finska Lappland",
+        "de": "Umzug nach Lappland",
+        "fr": "S’installer en Laponie",
+        "it": "Trasferirsi in Lapponia",
+        "nl": "Verhuizen naar Lapland",
+        "es": "Mudarse a Laponia",
+        "pt-BR": "Mudar para a Lapônia",
+        "ja": "ラップランドへ移住する",
+        "ko": "라플란드로 이사하기",
+        "zh-CN": "搬到拉普兰"
+      },
+      "focus": "50% 80%"
+    }
   },
   {
     "path": "/insurance",
@@ -273,7 +555,14 @@
       "src/housing/insurance.ts"
     ],
     "fallbackTitle": "Home, Car and Health Insurance in Finland for New Residents",
-    "fallbackDescription": "Motor liability insurance is mandatory for cars and snowmobiles in Finland. Home insurance is not required by law, but most landlords ask for it."
+    "fallbackDescription": "Motor liability insurance is mandatory for cars and snowmobiles in Finland. Home insurance is not required by law, but most landlords ask for it.",
+    "ogImage": "/og/insurance.jpg",
+    "ogCard": {
+      "hero": "/images/insurance-porot-tiella.webp",
+      "line": "Insurance when you move to Lapland",
+      "lineFi": "Vakuutukset Lappiin muuttavalle",
+      "focus": "50% 62%"
+    }
   },
   {
     "path": "/cost-of-living",
@@ -282,7 +571,26 @@
       "src/housing/l10n/{lang}/cost.ts"
     ],
     "fallbackTitle": "Cost of Living in Lapland 2026: Rent, Electricity, Fuel, Benefits",
-    "fallbackDescription": "What it costs to live in Finnish Lapland: rent per m², electricity and fuel, Kela housing allowance ceilings and daycare fees, with worked examples."
+    "fallbackDescription": "What it costs to live in Finnish Lapland: rent per m², electricity and fuel, Kela housing allowance ceilings and daycare fees, with worked examples.",
+    "ogImage": "/og/cost-of-living.jpg",
+    "ogCard": {
+      "hero": "/images/housing-cost-hero-polttopuut.webp",
+      "line": "What does living in Lapland cost?",
+      "lineFi": "Mitä eläminen Lapissa maksaa?",
+      "lines": {
+        "sv": "Vad kostar det att bo i finska Lappland?",
+        "de": "Was kostet das Leben in Lappland?",
+        "fr": "Que coûte la vie en Laponie ?",
+        "it": "Quanto costa vivere in Lapponia?",
+        "nl": "Wat kost wonen in Lapland?",
+        "es": "¿Cuánto cuesta vivir en Laponia?",
+        "pt-BR": "Quanto custa morar na Lapônia?",
+        "ja": "ラップランドで暮らすと、いくらかかるのか",
+        "ko": "라플란드에서 살려면 얼마가 들까요?",
+        "zh-CN": "在拉普兰生活要花多少钱？"
+      },
+      "focus": "50% 55%"
+    }
   },
   {
     "path": "/long-stays",
@@ -291,7 +599,26 @@
       "src/housing/l10n/{lang}/longstays.ts"
     ],
     "fallbackTitle": "A Month or a Winter in Lapland: Flat, Cabin or Staff Housing",
-    "fallbackDescription": "Staying a month or a winter in Finnish Lapland: a furnished rental flat, a cabin by the week or staff housing. What the tenancy law covers and when to notify your address."
+    "fallbackDescription": "Staying a month or a winter in Finnish Lapland: a furnished rental flat, a cabin by the week or staff housing. What the tenancy law covers and when to notify your address.",
+    "ogImage": "/og/long-stays.jpg",
+    "ogCard": {
+      "hero": "/images/pillar-long-stays-hero-mokki.webp",
+      "line": "A month in Lapland",
+      "lineFi": "Kuukaudeksi Lappiin",
+      "lines": {
+        "sv": "En månad i finska Lappland",
+        "de": "Ein Monat in Lappland",
+        "fr": "Un mois en Laponie",
+        "it": "Un mese in Lapponia",
+        "nl": "Een maand in Lapland",
+        "es": "Un mes en Laponia",
+        "pt-BR": "Um mês na Lapônia",
+        "ja": "ラップランドで一か月を過ごす",
+        "ko": "라플란드에서 한 달 살기",
+        "zh-CN": "在拉普兰住一个月"
+      },
+      "focus": "50% 78%"
+    }
   },
   {
     "path": "/when-to-go",
@@ -300,13 +627,51 @@
       "src/housing/l10n/{lang}/whentogo.ts"
     ],
     "fallbackTitle": "Best Time to Visit Lapland: Month-by-Month Guide",
-    "fallbackDescription": "When to visit Finnish Lapland, month by month: temperatures, daylight, snow, auroras, midnight sun, autumn colours and mosquitoes, with official figures."
+    "fallbackDescription": "When to visit Finnish Lapland, month by month: temperatures, daylight, snow, auroras, midnight sun, autumn colours and mosquitoes, with official figures.",
+    "ogImage": "/og/when-to-go.jpg",
+    "ogCard": {
+      "hero": "/images/whentogo-hero-tykky.webp",
+      "line": "Lapland, month by month",
+      "lineFi": "Lapin vuosi kuukausittain",
+      "lines": {
+        "sv": "Finska Lappland, månad för månad",
+        "de": "Lappland, Monat für Monat",
+        "fr": "La Laponie, mois par mois",
+        "it": "La Lapponia, mese per mese",
+        "nl": "Lapland, maand voor maand",
+        "es": "Laponia, mes a mes",
+        "pt-BR": "A Lapônia, mês a mês",
+        "ja": "ラップランド、月ごとのガイド",
+        "ko": "라플란드의 열두 달",
+        "zh-CN": "拉普兰，逐月说明"
+      },
+      "focus": "50% 62%"
+    }
   },
   {
     "path": "/booking-guide",
     "copyKey": "bookingGuide",
     "fallbackTitle": "Lapland Accommodation Booking Guide",
-    "fallbackDescription": "How to book accommodation in Finnish Lapland: when to reserve, how far ahead aurora cabins sell out, cancellation terms and what each stay type costs."
+    "fallbackDescription": "How to book accommodation in Finnish Lapland: when to reserve, how far ahead aurora cabins sell out, cancellation terms and what each stay type costs.",
+    "ogImage": "/og/booking-guide.jpg",
+    "ogCard": {
+      "hero": "/images/dest-inari-band.webp",
+      "line": "The Lapland Booking Guide",
+      "lineFi": "Lapin varausopas",
+      "lines": {
+        "sv": "Lapplands bokningsguide",
+        "de": "Der Lappland-Buchungsleitfaden",
+        "fr": "Le guide de réservation Laponie",
+        "it": "La guida alle prenotazioni in Lapponia",
+        "nl": "De Lapland-boekingsgids",
+        "es": "Guía de reservas de Laponia",
+        "pt-BR": "O guia de reservas da Lapônia",
+        "ja": "ラップランド予約ガイド",
+        "ko": "라플란드 예약 가이드",
+        "zh-CN": "拉普兰预订指南"
+      },
+      "focus": "50% 66%"
+    }
   },
   {
     "path": "/privacy",
@@ -314,7 +679,26 @@
     "fallbackDescription": "How StayInLapland collects, uses and protects your data, including cookies, analytics and affiliate links across the site.",
     "harvestFiles": [
       "src/shared/Legal/PrivacyContent.tsx"
-    ]
+    ],
+    "ogImage": "/og/privacy.jpg",
+    "ogCard": {
+      "hero": "/images/housing-sodankyla-hero-talvi.webp",
+      "line": "Privacy Policy",
+      "lineFi": "Tietosuojaseloste",
+      "lines": {
+        "sv": "Integritetspolicy",
+        "de": "Datenschutzerklärung",
+        "fr": "Politique de confidentialité",
+        "it": "Informativa sulla privacy",
+        "nl": "Privacybeleid",
+        "es": "Política de privacidad",
+        "pt-BR": "Política de privacidade",
+        "ja": "プライバシーポリシー",
+        "ko": "개인정보 처리방침",
+        "zh-CN": "隐私政策"
+      },
+      "focus": "50% 72%"
+    }
   },
   {
     "path": "/terms",
@@ -323,7 +707,26 @@
     "harvestFiles": [
       "src/shared/Legal/TermsContent.tsx",
       "src/pages/Terms.tsx"
-    ]
+    ],
+    "ogImage": "/og/terms.jpg",
+    "ogCard": {
+      "hero": "/images/housing-rentals-hero-talvikatu.webp",
+      "line": "Terms of Use",
+      "lineFi": "Käyttöehdot",
+      "lines": {
+        "sv": "Användarvillkor",
+        "de": "Nutzungsbedingungen",
+        "fr": "Conditions d'utilisation",
+        "it": "Termini di utilizzo",
+        "nl": "Gebruiksvoorwaarden",
+        "es": "Términos de uso",
+        "pt-BR": "Termos de uso",
+        "ja": "利用規約",
+        "ko": "이용약관",
+        "zh-CN": "使用条款"
+      },
+      "focus": "50% 60%"
+    }
   },
   {
     "path": "/cookie-policy",
@@ -332,6 +735,25 @@
     "harvestFiles": [
       "src/shared/Legal/CookieContent.tsx",
       "src/pages/CookiePolicy.tsx"
-    ]
+    ],
+    "ogImage": "/og/cookie-policy.jpg",
+    "ogCard": {
+      "hero": "/images/housing-talvitie-kaarre.webp",
+      "line": "Cookie Policy",
+      "lineFi": "Evästekäytäntö",
+      "lines": {
+        "sv": "Cookiepolicy",
+        "de": "Cookie-Richtlinie",
+        "fr": "Politique de cookies",
+        "it": "Informativa sui cookie",
+        "nl": "Cookiebeleid",
+        "es": "Política de cookies y consentimiento",
+        "pt-BR": "Política de cookies",
+        "ja": "クッキーポリシー",
+        "ko": "쿠키 정책",
+        "zh-CN": "Cookie 政策"
+      },
+      "focus": "50% 80%"
+    }
   }
 ]

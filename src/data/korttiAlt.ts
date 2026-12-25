@@ -1,7 +1,7 @@
 import type { Lang } from '../i18n/useLang';
 
-/** Vanhan etusivun (Home.tsx) seitsemän korttikuvan kuvaukset. Kuvaus kertoo vain sen, mikä kuvassa näkyy, ja paikan vain, kun se on varmistettu. */
-export type Korttikuva = 'long-stays' | 'hotels' | 'glass-igloos' | 'wilderness' | 'treehouse' | 'saariselka' | 'punainen';
+/** Etusivujen yläkuvien ja vanhan etusivun (Home.tsx) korttikuvien kuvaukset. Kuvaus kertoo vain sen, mikä kuvassa näkyy, ja paikan vain, kun se on varmistettu. */
+export type Korttikuva = 'long-stays' | 'hotels' | 'glass-igloos' | 'wilderness' | 'treehouse' | 'saariselka' | 'punainen' | 'talo' | 'revontulet' | 'jarvi';
 
 export const KORTTI_ALT: Record<Lang, Record<Korttikuva, string>> = {
   en: {
@@ -12,6 +12,9 @@ export const KORTTI_ALT: Record<Lang, Record<Korttikuva, string>> = {
     treehouse: 'Rooms of the Arctic TreeHouse Hotel among pines in Rovaniemi',
     saariselka: 'Log buildings in the snow in Saariselkä',
     punainen: 'A red cabin between frost-covered trees',
+    talo: 'A red wooden house in a snowy yard with birches on a winter day',
+    revontulet: 'Green northern lights arching over a pine forest at night',
+    jarvi: 'A red cottage and boathouse on a calm lake, trees mirrored in the water',
   },
   fi: {
     'long-stays': 'Hirsitalo ja piharakennus paksun lumen alla, tummansininen taivas',
@@ -21,6 +24,9 @@ export const KORTTI_ALT: Record<Lang, Record<Korttikuva, string>> = {
     treehouse: 'Arctic TreeHouse Hotelin huoneita mäntyjen keskellä Rovaniemellä',
     saariselka: 'Hirsirakennuksia lumessa Saariselällä',
     punainen: 'Punainen mökki huurteisten puiden välissä',
+    talo: 'Punainen puutalo lumisella pihalla ja koivut talvipäivänä',
+    revontulet: 'Vihreät revontulet kaartuvat yöllä mäntymetsän yllä',
+    jarvi: 'Punainen mökki ja venevaja tyynen järven rannalla, puut heijastuvat veteen',
   },
   sv: {
     'long-stays': 'Ett timmerhus och ett uthus under tjock snö och en djupblå himmel',
@@ -30,6 +36,9 @@ export const KORTTI_ALT: Record<Lang, Record<Korttikuva, string>> = {
     treehouse: 'Rum på Arctic TreeHouse Hotel bland tallar i Rovaniemi',
     saariselka: 'Timmerhus i snön i Saariselkä',
     punainen: 'En röd stuga mellan frostiga träd',
+    talo: 'Ett rött trähus på en snöig gård med björkar en vinterdag',
+    revontulet: 'Grönt norrsken i en båge över en tallskog på natten',
+    jarvi: 'En röd stuga och ett båthus vid en stilla sjö, träden speglas i vattnet',
   },
   de: {
     'long-stays': 'Ein Blockhaus und ein Nebengebäude unter dickem Schnee und tiefblauem Himmel',
@@ -39,6 +48,9 @@ export const KORTTI_ALT: Record<Lang, Record<Korttikuva, string>> = {
     treehouse: 'Zimmer des Arctic TreeHouse Hotel zwischen Kiefern in Rovaniemi',
     saariselka: 'Blockhäuser im Schnee in Saariselkä',
     punainen: 'Eine rote Hütte zwischen bereiften Bäumen',
+    talo: 'Ein rotes Holzhaus in einem verschneiten Garten mit Birken an einem Wintertag',
+    revontulet: 'Grüne Polarlichter in einem Bogen über einem Kiefernwald bei Nacht',
+    jarvi: 'Eine rote Hütte und ein Bootshaus an einem stillen See, Bäume spiegeln sich im Wasser',
   },
   fr: {
     'long-stays': 'Une maison en rondins et sa dépendance sous une neige épaisse, ciel bleu profond',
@@ -48,6 +60,9 @@ export const KORTTI_ALT: Record<Lang, Record<Korttikuva, string>> = {
     treehouse: 'Chambres de l’Arctic TreeHouse Hotel parmi les pins à Rovaniemi',
     saariselka: 'Bâtiments en rondins dans la neige à Saariselkä',
     punainen: 'Un chalet rouge entre des arbres givrés',
+    talo: 'Une maison en bois rouge dans une cour enneigée avec des bouleaux, un jour d'hiver',
+    revontulet: 'Une aurore boréale verte en arc au-dessus d’une forêt de pins, la nuit',
+    jarvi: 'Un chalet rouge et un hangar à bateaux au bord d’un lac calme, les arbres se reflètent dans l’eau',
   },
   es: {
     'long-stays': 'Una casa de troncos y su anexo bajo una gruesa capa de nieve y un cielo azul intenso',
@@ -57,6 +72,9 @@ export const KORTTI_ALT: Record<Lang, Record<Korttikuva, string>> = {
     treehouse: 'Habitaciones del Arctic TreeHouse Hotel entre pinos en Rovaniemi',
     saariselka: 'Edificios de troncos en la nieve en Saariselkä',
     punainen: 'Una cabaña roja entre árboles cubiertos de escarcha',
+    talo: 'Una casa de madera roja en un patio nevado con abedules en un día de invierno',
+    revontulet: 'Una aurora boreal verde en arco sobre un pinar, de noche',
+    jarvi: 'Una cabaña roja y un cobertizo para barcas junto a un lago en calma, los árboles se reflejan en el agua',
   },
   it: {
     'long-stays': 'Una casa di tronchi e un annesso sotto la neve alta e un cielo blu intenso',
@@ -66,6 +84,9 @@ export const KORTTI_ALT: Record<Lang, Record<Korttikuva, string>> = {
     treehouse: 'Camere dell’Arctic TreeHouse Hotel tra i pini a Rovaniemi',
     saariselka: 'Edifici di tronchi nella neve a Saariselkä',
     punainen: 'Una baita rossa tra alberi coperti di brina',
+    talo: 'Una casa di legno rossa in un cortile innevato con betulle, in una giornata d'inverno',
+    revontulet: 'Un’aurora boreale verde ad arco sopra una pineta, di notte',
+    jarvi: 'Una casetta rossa e una rimessa per barche su un lago calmo, gli alberi si riflettono nell’acqua',
   },
   nl: {
     'long-stays': 'Een blokhuis en een bijgebouw onder een dik pak sneeuw en een diepblauwe lucht',
@@ -75,6 +96,9 @@ export const KORTTI_ALT: Record<Lang, Record<Korttikuva, string>> = {
     treehouse: 'Kamers van het Arctic TreeHouse Hotel tussen de dennen in Rovaniemi',
     saariselka: 'Blokhuizen in de sneeuw in Saariselkä',
     punainen: 'Een rode hut tussen berijpte bomen',
+    talo: 'Een rood houten huis op een besneeuwd erf met berken op een winterdag',
+    revontulet: 'Groen noorderlicht in een boog boven een dennenbos in de nacht',
+    jarvi: 'Een rood huisje en een botenhuis aan een kalm meer, bomen weerspiegelen in het water',
   },
   'pt-BR': {
     'long-stays': 'Uma casa de toras e um anexo sob neve espessa e céu azul intenso',
@@ -84,6 +108,9 @@ export const KORTTI_ALT: Record<Lang, Record<Korttikuva, string>> = {
     treehouse: 'Quartos do Arctic TreeHouse Hotel entre pinheiros em Rovaniemi',
     saariselka: 'Construções de toras na neve em Saariselkä',
     punainen: 'Uma cabana vermelha entre árvores cobertas de geada',
+    talo: 'Uma casa de madeira vermelha em um quintal nevado com bétulas num dia de inverno',
+    revontulet: 'Aurora boreal verde em arco sobre uma floresta de pinheiros à noite',
+    jarvi: 'Uma cabana vermelha e um abrigo de barcos à beira de um lago calmo, as árvores refletidas na água',
   },
   ja: {
     'long-stays': '深い青空の下、厚い雪をかぶったログハウスと離れ',
@@ -93,6 +120,9 @@ export const KORTTI_ALT: Record<Lang, Record<Korttikuva, string>> = {
     treehouse: 'ロヴァニエミの松林に建つArctic TreeHouse Hotelの客室',
     saariselka: '雪に包まれたサーリセルカのログ造りの建物',
     punainen: '霜で白くなった木々の間に建つ赤いコテージ',
+    talo: '冬の日、白樺の立つ雪の庭に建つ赤い木造の家',
+    revontulet: '夜の松林の上に弧を描く緑のオーロラ',
+    jarvi: '静かな湖畔の赤いコテージとボート小屋、水面に映る木々',
   },
   ko: {
     'long-stays': '짙푸른 하늘 아래 두꺼운 눈에 덮인 통나무집과 별채',
@@ -102,6 +132,9 @@ export const KORTTI_ALT: Record<Lang, Record<Korttikuva, string>> = {
     treehouse: '로바니에미 소나무 숲 속 Arctic TreeHouse Hotel의 객실',
     saariselka: '눈 덮인 사리셀카의 통나무 건물들',
     punainen: '서리 내린 나무들 사이의 빨간 오두막',
+    talo: '겨울날 자작나무가 선 눈 덮인 마당의 빨간 목조 주택',
+    revontulet: '밤의 소나무 숲 위로 활처럼 펼쳐진 초록빛 오로라',
+    jarvi: '잔잔한 호숫가의 빨간 오두막과 보트 창고, 물에 비친 나무들',
   },
   'zh-CN': {
     'long-stays': '深蓝天空下，被厚雪覆盖的原木屋和附属小屋',
@@ -111,5 +144,8 @@ export const KORTTI_ALT: Record<Lang, Record<Korttikuva, string>> = {
     treehouse: '罗瓦涅米松林间的 Arctic TreeHouse Hotel 客房',
     saariselka: '萨利色尔卡雪中的原木建筑',
     punainen: '挂满白霜的树木之间的一座红色小屋',
+    talo: '冬日里，白桦环绕的雪院中一座红色木屋',
+    revontulet: '夜晚松林上空的弧形绿色极光',
+    jarvi: '平静湖边的红色小屋和船屋，树木倒映在水中',
   },
 };

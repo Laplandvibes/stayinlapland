@@ -14,6 +14,7 @@ import { KuvaLinkki, Kysymykset, Nuoli, OsionOtsikko, Pari, Ylaosa } from '../co
 import { korttikuva, sido, taustat } from '../components/osat/apu';
 import { HOME, HOUSING_ROUTES, HOUSING_UI, homeLang, type HousingRouteKey } from '../housing';
 import { HOME_HERO } from '../housing/home';
+import { KORTTI_ALT } from '../data/korttiAlt';
 
 const STAYS = { target: '_blank', rel: 'noopener', 'data-umami-event': 'housing_out', 'data-umami-event-page': 'home', 'data-umami-event-target': 'laplandstays' } as const;
 
@@ -83,7 +84,7 @@ export default function HomeHousing() {
           puhelin={HOME_HERO.puhelin}
           leve={HOME_HERO.leve}
           leveSuuri={HOME_HERO.leveSuuri}
-          alt={hl === 'fi' ? 'Punainen puutalo lumisella pihalla ja koivut talvipäivänä' : 'A red wooden house in a snowy yard with birches on a winter day'}
+          alt={KORTTI_ALT[lang].talo}
           otsikko={<>{h.hero.h1a}{" "}<small>{h.hero.h1b}</small></>}
           johdanto={h.hero.lead}
         >

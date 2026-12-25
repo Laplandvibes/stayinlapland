@@ -573,7 +573,7 @@
     "fallbackDescription": "What it costs to live in Finnish Lapland: rent per m², electricity and fuel, Kela housing allowance ceilings and daycare fees, with worked examples.",
     "ogImage": "/og/cost-of-living.jpg",
     "ogCard": {
-      "hero": "/images/housing-cost-hero-polttopuut.webp",
+      "hero": "/images/housing-rentals-hero-talvikatu.webp",
       "line": "What does living in Lapland cost?",
       "lineFi": "Mitä eläminen Lapissa maksaa?",
       "lines": {
@@ -588,7 +588,7 @@
         "ko": "라플란드에서 살려면 얼마가 들까요?",
         "zh-CN": "在拉普兰生活要花多少钱？"
       },
-      "focus": "50% 55%"
+      "focus": "50% 62%"
     }
   },
   {
@@ -709,7 +709,7 @@
     ],
     "ogImage": "/og/terms.jpg",
     "ogCard": {
-      "hero": "/images/housing-rentals-hero-talvikatu.webp",
+      "hero": "/images/dest-levi-band.webp",
       "line": "Terms of Use",
       "lineFi": "Käyttöehdot",
       "lines": {
@@ -724,7 +724,7 @@
         "ko": "이용약관",
         "zh-CN": "使用条款"
       },
-      "focus": "50% 60%"
+      "focus": "50% 66%"
     }
   },
   {

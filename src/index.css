@@ -24,10 +24,6 @@
 }
 
 @layer base {
-  html {
-    scroll-behavior: smooth;
-  }
-
   /* 🔴 Kohdistusrengas (Vesa 23.9.2026 kuvakaappauksista: klikattu navilinkki sai
      mustan laatikon ympärilleen). Selaimen oletusrengas oli ainoa tyyli. Nyt:
      näppäimistöllä pinkki rengas (saavutettavuus säilyy), hiiren klikkauksesta ei

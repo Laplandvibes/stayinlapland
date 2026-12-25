@@ -4,6 +4,7 @@ import type { HousingLang } from '../../housing/types';
 import { isL10nLang, l10nCommon, type CabinGroupKey, type CabinTextCopy } from '../../housing/l10n';
 import { useLang, type Lang } from '../../i18n/useLang';
 import { sido, taustat } from '../osat/apu';
+import { kirjaaPaikka, luePaikka } from '../../lib/paikka';
 
 /**
  * Lomarenkaan mökit kuvineen pitkät jaksot -sivulle.
@@ -53,6 +54,8 @@ const TABS: GroupKey[] = ['levi', 'yllas', 'saariselka', 'lapland'];
 /** Napin teksti suomeksi: "Kaikki 216 mökkiä Levillä". */
 const ALUEELLA: Record<GroupKey, string> = { levi: 'Levillä', yllas: 'Ylläksellä', saariselka: 'Saariselällä', lapland: 'muualla Lapissa' };
 const CARDS_SHOWN = 6;
+/** Takaisin-napilla palaava lukija näkee saman alueen, jonka valitsi. */
+const alkuAlue = (): GroupKey => TABS.find((k) => k === luePaikka().alue) ?? 'levi';
 
 /** Lomarenkaan aluehaku; ei koskaan etusivu (verkoston sääntö: syvin tunnettu parametri). */
 const AREA_URL: Record<GroupKey, { fi: string; intl: string }> = {
@@ -129,7 +132,7 @@ export default function CabinCarousel({ sidPrefix, id }: { sidPrefix: string; id
   const numLocale = NUM_LOCALE[lang];
   const [data, setData] = useState<ApiData | null>(cache);
   const [failed, setFailed] = useState(false);
-  const [tab, setTab] = useState<GroupKey>('levi');
+  const [tab, setTab] = useState<GroupKey>(alkuAlue);
 
   useEffect(() => {
     let alive = true;
@@ -181,7 +184,7 @@ export default function CabinCarousel({ sidPrefix, id }: { sidPrefix: string; id
               type="button"
               role="tab"
               aria-selected={tab === key}
-              onClick={() => setTab(key)}
+              onClick={() => { setTab(key); kirjaaPaikka({ alue: key }); }}
             >
               {t.tabs[key]}
             </button>

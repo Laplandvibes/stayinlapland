@@ -100,7 +100,7 @@ export default function Nav() {
   const townsActive = TOWNS.some(({ to }) => osuu(to));
   const nyt = (to: string) => osuu(to) && !(townsActive && to === HOUSING_ROUTES.rentals);
   const linkki = (active: boolean) => `st-navlinkki text-sm${active ? ' lv-nav-nyt' : ''}`;
-  // Klikkaus logoon etusivulla vie sivun alkuun (ScrollToTop kuuntelee vain osoitteen vaihtumista).
+  // Klikkaus logoon etusivulla vie sivun alkuun (Vieritys kuuntelee vain osoitteen vaihtumista).
   const alkuun = () => { if (samePath(pathname, localePath('/'))) window.scrollTo({ top: 0, behavior: 'smooth' }); };
   const ulos = { target: '_blank', rel: 'noopener', 'data-umami-event': 'housing_out', 'data-umami-event-page': 'nav', 'data-umami-event-target': 'laplandstays' } as const;
 

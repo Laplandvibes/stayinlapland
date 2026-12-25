@@ -6,7 +6,7 @@ import { EVASTEET } from './evasteasetukset';
 import Footer from './components/Footer';
 import { ALAOSA_TEKSTIT } from './components/alaosaTekstit';
 import NewsletterPopup from './shared/NewsletterPopup';
-import OsioonVieritys from './shared/OsioonVieritys';
+import Vieritys from './components/Vieritys';
 import { POPUP_THEME, POPUP_COPY } from './components/newsletterPopupSite';
 
 const Home = lazy(() => import('./pages/Home'))
@@ -69,12 +69,6 @@ function CopyGate({ children }: { children: ReactNode }) {
   return <>{children}</>;
 }
 
-function ScrollToTop() {
-  const { pathname } = useLocation();
-  useEffect(() => { window.scrollTo(0, 0); }, [pathname]);
-  return null;
-}
-
 function LocaleSync() {
   const lang = useHtmlLang();
   useEffect(() => {
@@ -123,8 +117,7 @@ const LOCALE_PREFIXES = ['', '/fi', '/de', '/ja', '/es', '/br', '/cn', '/kr', '/
 export default function App() {
   return (
     <BrowserRouter>
-      <ScrollToTop />
-      <OsioonVieritys />
+      <Vieritys />
       <LocaleAutoRedirect />
       <LocaleSync />
       <LocaleHead />

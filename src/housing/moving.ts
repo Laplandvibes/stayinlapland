@@ -22,7 +22,7 @@ export const MOVING: HousingCopyMap = {
       'Määräajat DVV:ltä, Traficomilta ja Kuntaliitolta, kaamoksen kesto Ilmatieteen laitokselta, välimatkat LaplandVibesin ajoreiteiltä. Tarkistettu 15.11.2026.',
     intro: [
       'Paperityöt ovat Lapissa samat kuin muualla Suomessa, mutta arki on erilaista. Talvi kestää puoli vuotta, matkat ovat satoja kilometrejä, ja pienissä kunnissa palvelut ovat yhdessä paikassa. Tällä sivulla asiat ovat siinä järjestyksessä, jossa ne kannattaa hoitaa.',
-      'Jos muutat Suomeen ulkomailta, aloita oleskeluluvasta, henkilötunnuksesta, verokortista ja pankkitilistä. Ne käydään läpi sisarsivustollamme <a href="https://laplandwork.com/moving-to-finland" target="_blank" rel="noopener">laplandwork.com</a>. Tämä sivu alkaa siitä, kun avaimet ovat kädessä.',
+      'Jos muutat Suomeen ulkomailta, aloita oleskeluluvasta, henkilötunnuksesta, verokortista ja pankkitilistä. Ne käydään läpi sisarsivustollamme <a href="https://laplandwork.com/fi/moving-to-finland/" target="_blank" rel="noopener">laplandwork.com</a>. Tämä sivu alkaa siitä, kun avaimet ovat kädessä.',
     ],
     sections: [
       {
@@ -123,7 +123,7 @@ export const MOVING: HousingCopyMap = {
       'Deadlines from DVV, Traficom and the Association of Finnish Municipalities, polar-night lengths from the Finnish Meteorological Institute, distances from LaplandVibes driving routes. Checked 15 November 2026.',
     intro: [
       'The paperwork of moving to Lapland is the same as anywhere in Finland, but three things weigh more here than in the south. Winter lasts half the year, distances are measured in hundreds of kilometres, and in small municipalities the services sit in one place. This page is a checklist in the order things need doing.',
-      'If you are moving to Finland from abroad, residence permits, the personal identity code, the tax card and a bank account are covered on our sister site <a href="https://laplandwork.com/moving-to-finland" target="_blank" rel="noopener">laplandwork.com</a>. This page starts when the keys are in your hand.',
+      'If you are moving to Finland from abroad, residence permits, the personal identity code, the tax card and a bank account are covered on our sister site <a href="https://laplandwork.com/moving-to-finland/" target="_blank" rel="noopener">laplandwork.com</a>. This page starts when the keys are in your hand.',
     ],
     sections: [
       {

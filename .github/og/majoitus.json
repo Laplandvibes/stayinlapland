@@ -1,0 +1,20 @@
+{
+ "summer": {
+  "hero": "/images/hero-summer-1920.webp",
+  "focus": "50% 50%"
+ },
+ "winter": {
+  "hero": "/images/hero-winter-1920.webp",
+  "focus": "50% 60%"
+ },
+ "rivit": {
+  "sv": "Boende i Lappland, stugor, hotell och glasigloor",
+  "de": "Unterkünfte in Finnisch-Lappland",
+  "it": "Dove alloggiare in Lapponia, hotel, baite e igloo di vetro",
+  "es": "Dónde dormir en la Laponia finlandesa",
+  "pt-BR": "Onde ficar na Lapônia finlandesa",
+  "ja": "ラップランドの長期滞在とホテル",
+  "ko": "라플란드의 장기 숙박과 부티크 호텔",
+  "zh-CN": "芬兰拉普兰的长期入住与精品酒店"
+ }
+}

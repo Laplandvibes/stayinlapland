@@ -1,0 +1,30 @@
+name: Otsikoiden luku (ei julkaise)
+on:
+  push:
+    branches: [otsikot-esikatselu]
+concurrency:
+  group: otsikot
+  cancel-in-progress: true
+jobs:
+  otsikot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 14
+    permissions:
+      contents: read
+    strategy:
+      fail-fast: false
+      matrix:
+        nimi: ["stays"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - run: mkdir ../k && cp .github/otsikot/* ../k/ && cd ../k && npm init -y > /dev/null && npm i --no-audit --no-fund playwright-core@1.56
+      - run: cd ../k && node lue.mjs ${{ matrix.nimi }}.json "$GITHUB_WORKSPACE/tulos-${{ matrix.nimi }}.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: otsikot-${{ matrix.nimi }}
+          path: tulos-${{ matrix.nimi }}.json
+          retention-days: 3

@@ -553,7 +553,9 @@ body { background: #F4F8FD; color: #0F172A; }
 
 /* ── Ehdot, tietosuoja, evästeet (shared/Legal on kirjoitettu tummalle pohjalle) ja 404: sama valkoinen paneeli kuin muualla ── */
 .st-ehdot { padding-block: 28px clamp(56px, 8vw, 100px); background: linear-gradient(180deg, var(--ev-jaa) 0, var(--ev-lumi) 320px); font-family: var(--font-body); }
-.st-ehdot > :is(main, div) { width: min(100% - 2 * var(--ev-reuna), var(--ev-max)); min-height: 0; margin-inline: auto; padding: 24px 0 28px; border: 1px solid var(--ev-reunaviiva); border-radius: 24px; background: #fff; box-shadow: var(--ev-varjo-iso); }
+/* Käyttöehdoissa <main> on kortin ulkopuolella, muilla kahdella sivulla kortti on suoraan tässä kehyksessä. */
+.st-ehdot > main { min-height: 0; padding: 0; background: none; }
+.st-ehdot > div, .st-ehdot > main > div { width: min(100% - 2 * var(--ev-reuna), var(--ev-max)); min-height: 0; margin-inline: auto; padding-block: 24px 28px; border: 1px solid var(--ev-reunaviiva); border-radius: 24px; background: #fff; box-shadow: var(--ev-varjo-iso); }
 .st-ehdot > * > div { max-width: none; padding-inline: 18px; }
 .st-ehdot :is(h1, h2, h3, h4, p, li, td, th, strong, b, span, div) { color: #0F172A; }
 .st-ehdot :is(p, li, td, th) { font-size: 16.5px; line-height: 1.6; }
@@ -566,7 +568,7 @@ body { background: #F4F8FD; color: #0F172A; }
 .st-ehdot button[class*="rounded"]:not(main, .st-ehdot > div):hover { background: #E4EDF8; }
 .st-ehdot span[class*="rounded-full"] { font-size: 14px; letter-spacing: 0; text-transform: none; color: #002F6C; }
 .st-ehdot p[class*="uppercase"] { font-size: 15px; letter-spacing: 0; text-transform: none; color: #002F6C; }
-@media (min-width: 640px) { .st-ehdot > * > div { padding-inline: 32px; } .st-ehdot > :is(main, div) { padding-block: 36px 40px; } }
+@media (min-width: 640px) { .st-ehdot > * > div { padding-inline: 32px; } .st-ehdot > div, .st-ehdot > main > div { padding-block: 36px 40px; } }
 @media (min-width: 1024px) { .st-ehdot > * > div { padding-inline: 56px; } .st-ehdot :is(p, li) { max-width: 110ch; } }
 /* ── POP Vakuutuksen mainos vakuutussivulla: kumppanin vihreä sävy, logo omissa väreissään valkoisella ── */
 .st-pop { padding: 20px 18px; border: 1px solid #4A8F6B; border-radius: 22px; background: #E3F6EA; box-shadow: var(--ev-varjo-iso); font-family: var(--font-body); }

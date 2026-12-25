@@ -396,7 +396,7 @@ export const copyNL: SectionCopy = {
   bookingGuide: {
     metaTitle: 'Lapland-boekingsgids, wanneer, hoe, wat in te pakken',
     metaDescription:
-      'Praktische Lapland-boekingsgids, wanneer komen voor het beste noorderlicht, hoe er te komen, wat in te pakken, wat het werkelijk kost en insidertips.',
+      'Wanneer u komt voor het noorderlicht, hoe u in Lapland komt, wat u inpakt, wat de reis kost en waar u op let bij de annuleringsvoorwaarden.',
     breadcrumb: 'Boekingsgids',
     pageHero: {
       eyebrow: 'Plan uw reis',

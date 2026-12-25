@@ -10,9 +10,9 @@ import common from './common';
 const SOURCES = ['tkVuokrat', 'tkVaesto', 'kela', 'inari', 'ahvl', 'rakli'] as const;
 
 const copy: HousingPageCopy = {
-  metaTitle: 'Alquiler en Ivalo e Inari: arrendadores municipales y privados',
+  metaTitle: 'Alquiler en Ivalo e Inari. Arrendadores municipales y privados',
   metaDescription:
-    'Alquilar en Ivalo, Inari y Saariselkä: más de 500 viviendas municipales (Inarin Vuokra-asunnot Oy), arrendadores privados del municipio y ayudas de Kela.',
+    'Alquilar en Ivalo, Inari y Saariselkä. Más de 500 viviendas municipales (Inarin Vuokra-asunnot Oy), arrendadores privados del municipio y ayudas de Kela.',
   breadcrumb: 'Ivalo e Inari',
   hero: {
     eyebrow: 'Municipio de Inari, 7244 habitantes',

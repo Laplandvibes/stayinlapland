@@ -101,7 +101,7 @@ const sivu: HousingCopyMap = {
     sources: [...pickSources('fi', SOURCES), ...omat(OMAT, 'fi')],
   },
   en: {
-    metaTitle: 'Rentals in Ranua: Free Flats and What They Cost',
+    metaTitle: 'Rentals in Ranua. Free Flats and What They Cost',
     metaDescription: 'Ranua has municipal rental flats you can move into at once. See example rents for two and three rooms, how to apply, and schools, health and transport.',
     breadcrumb: 'Ranua',
     hero: { eyebrow: 'Ranua, 3,530 residents', title: 'Rentals in Ranua.', subtitle: 'You do not have to queue for a flat here. In December the municipal company listed over 30 flats, and most were available at once.' },

@@ -10,7 +10,7 @@ import common from './common';
 const SOURCES = ['tkVuokrat', 'tkVaesto', 'kela', 'rovaniemi', 'das', 'yle2025das', 'yle2026rovaniemi', 'ahvl', 'rakli'] as const;
 
 const copy: HousingPageCopy = {
-  metaTitle: '로바니에미 임대: 월세 시세, 집주인, 신청 방법',
+  metaTitle: '로바니에미 임대 | 월세 시세, 집주인, 신청 방법',
   metaDescription:
     '로바니에미에서 집 구하기. ㎡당 월세(핀란드 통계청), 시가 안내하는 집주인, 학생용 DAS, Kela 주거수당과 신청 시기를 정리했습니다.',
   breadcrumb: '로바니에미',

@@ -102,7 +102,7 @@ const sivu: HousingCopyMap = {
     sources: [...pickSources('fi', SOURCES), ...omat(OMAT, 'fi')],
   },
   en: {
-    metaTitle: 'Rentals in Posio: Free Flats and What They Cost',
+    metaTitle: 'Rentals in Posio. Free Flats and What They Cost',
     metaDescription: 'In Posio a studio costs a little over €300 and a three-room flat about €630. See the free flats, how to apply, benefits for newcomers and services.',
     breadcrumb: 'Posio',
     hero: { eyebrow: 'Posio, 2,826 residents', title: 'Rentals in Posio.', subtitle: 'The municipal Taika-Asunnot has room, and every new resident can claim a welcome package. Daycare is free for families.' },

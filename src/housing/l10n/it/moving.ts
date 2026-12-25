@@ -13,9 +13,9 @@ const SOURCES = [
 ] as const;
 
 const copy: HousingPageCopy = {
-  metaTitle: 'Trasferirsi in Lapponia: guida pratica al primo mese',
+  metaTitle: 'Trasferirsi in Lapponia. Guida pratica al primo mese',
   metaDescription:
-    'Cambio di indirizzo, pneumatici invernali, rette dell’asilo, elettricità e notte polare: che cosa sistemare nel primo mese nella Lapponia finlandese.',
+    'Cambio di indirizzo, pneumatici invernali, rette dell’asilo, elettricità e notte polare. Che cosa sistemare nel primo mese nella Lapponia finlandese.',
   breadcrumb: 'Trasferirsi in Lapponia',
   hero: {
     eyebrow: 'I primi 30 giorni in Lapponia',

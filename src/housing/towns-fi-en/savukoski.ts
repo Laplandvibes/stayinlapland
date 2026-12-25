@@ -106,7 +106,7 @@ const sivu: HousingCopyMap = {
     sources: [...pickSources('fi', SOURCES), ...omat(OMAT, 'fi')],
   },
   en: {
-    metaTitle: 'Rentals in Savukoski: Municipal Flats and What They Cost',
+    metaTitle: 'Rentals in Savukoski. Municipal Flats and What They Cost',
     metaDescription: 'The Municipality of Savukoski has 42 rental flats, and a 42 m² studio costs €260 a month. See free flats, how to apply, plots and local services.',
     breadcrumb: 'Savukoski',
     hero: { eyebrow: 'Savukoski, 974 residents', title: 'Rentals in Savukoski.', subtitle: 'The home of Korvatunturi fell has some of the lowest rents in Lapland. The municipality lets its flats itself, and you apply online.' },

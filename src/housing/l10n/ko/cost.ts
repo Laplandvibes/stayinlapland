@@ -12,7 +12,7 @@ const SOURCES = [
 ] as const;
 
 const copy: HousingPageCopy = {
-  metaTitle: '핀란드 라플란드 물가와 생활비: 월세, 전기, 연료',
+  metaTitle: '핀란드 라플란드 물가와 생활비 | 월세, 전기, 연료',
   metaDescription:
     '핀란드 라플란드의 물가와 생활비. ㎡당 월세(핀란드 통계청), 전기·연료 요금, Kela 주거수당, 어린이집 비용을 계산 예시와 함께 정리했습니다.',
   breadcrumb: '생활비',

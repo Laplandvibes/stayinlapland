@@ -102,7 +102,7 @@ const sivu: HousingCopyMap = {
     sources: [...pickSources('fi', SOURCES), ...omat(OMAT, 'fi')],
   },
   en: {
-    metaTitle: 'Rentals in Keminmaa: Rents and How to Apply',
+    metaTitle: 'Rentals in Keminmaa. Rents and How to Apply',
     metaDescription: 'Keminmaa’s municipal company has 300 rental flats next to Kemi. See what a studio, a two-room and a three-room flat cost and how to apply for one.',
     breadcrumb: 'Keminmaa',
     hero: { eyebrow: 'Keminmaa, 7,576 residents', title: 'Rentals in Keminmaa.', subtitle: 'Kemi is seven kilometres and Tornio 19 kilometres away, and the municipal company has 300 rental flats.' },

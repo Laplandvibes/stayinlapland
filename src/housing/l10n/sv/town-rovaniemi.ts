@@ -10,9 +10,9 @@ import common from './common';
 const SOURCES = ['tkVuokrat', 'tkVaesto', 'kela', 'rovaniemi', 'das', 'yle2025das', 'yle2026rovaniemi', 'ahvl', 'rakli'] as const;
 
 const copy: HousingPageCopy = {
-  metaTitle: 'Hyra bostad i Rovaniemi: hyror, hyresvärdar och ansökan',
+  metaTitle: 'Hyra bostad i Rovaniemi. Hyror, hyresvärdar och ansökan',
   metaDescription:
-    'Hyra lägenhet i Rovaniemi: hyra per m² (Statistikcentralen), stadens hyresvärdar, DAS för studerande, bostadsbidrag från Kela och när du ska söka.',
+    'Hyra lägenhet i Rovaniemi. Hyra per m² (Statistikcentralen), stadens hyresvärdar, DAS för studerande, bostadsbidrag från Kela och när du ska söka.',
   breadcrumb: 'Rovaniemi',
   hero: {
     eyebrow: 'Rovaniemi, 66 191 invånare',

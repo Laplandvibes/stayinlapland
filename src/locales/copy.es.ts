@@ -150,9 +150,9 @@ export const copyES: SectionCopy = {
   },
   home: {
     ...copyEN.home,
-    metaTitle: 'Alojamiento en Laponia, dónde dormir en la Laponia finlandesa',
+    metaTitle: 'Vivir en Laponia, Finlandia. Vivienda, trabajo y día a día',
     metaDescription:
-      'Planifique su estancia en la Laponia finlandesa. Cabañas por semanas, hoteles de diseño en Rovaniemi, iglús de cristal y refugios en plena naturaleza.',
+      'Vivir en la Laponia finlandesa. Alquileres de Rovaniemi a Ivalo, vivienda para trabajadores de temporada, mudanza, coste de vida y el día a día.',
     schemaName: 'StayInLapland, Larga estancia y hoteles boutique en la Laponia finlandesa',
     breadcrumbHome: 'Inicio',
     stats: { stays: 'Alojamientos escogidos', bases: 'Bases en Laponia', categories: 'Formas de alojarse', months: 'Meses evaluados' },
@@ -267,7 +267,7 @@ export const copyES: SectionCopy = {
   bookingGuide: {
     metaTitle: 'Guía de reservas de Laponia, cuándo, cómo, qué llevar',
     metaDescription:
-      'Guía práctica de reservas de Laponia, cuándo venir con las mejores auroras, cómo llegar, qué llevar, qué cuesta de verdad y consejos de los locales.',
+      'Cuándo venir a ver auroras boreales, cómo llegar a Laponia, qué llevar, cuánto cuesta el viaje y qué revisar en la política de cancelación antes de reservar.',
     breadcrumb: 'Guía de reservas',
     pageHero: {
       eyebrow: 'Planifique el viaje adecuado',
@@ -301,7 +301,7 @@ export const copyES: SectionCopy = {
         ],
       },
       {
-        title: 'El presupuesto, sin rodeos',
+        title: 'Cuánto cuesta el viaje',
         body: [
           'Cabaña por semana: 800–1700 €, para 4–6 personas en enero.',
           'Hotel en Rovaniemi: 240–400 €, por noche para dos en enero.',

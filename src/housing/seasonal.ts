@@ -162,9 +162,9 @@ export const SEASONAL: HousingCopyMap = {
     sources: pickSources('fi', SOURCES),
   },
   en: {
-    metaTitle: 'Seasonal Worker Housing in Lapland: Levi, Ylläs, Saariselkä',
+    metaTitle: 'Seasonal Worker Housing in Lapland. Levi, Ylläs, Saariselkä',
     metaDescription:
-      'Where seasonal workers live at Levi, Ylläs, Saariselkä and Rovaniemi: staff housing, a seasonal lease or a municipal flat, and what to ask before you sign.',
+      'Where seasonal workers live at Levi, Ylläs, Saariselkä and Rovaniemi. Staff housing, a seasonal lease or a municipal flat, and what to ask before you sign.',
     breadcrumb: 'Seasonal workers',
     hero: {
       eyebrow: 'Seasonal work, winter and summer',

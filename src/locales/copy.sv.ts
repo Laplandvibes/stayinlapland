@@ -131,9 +131,9 @@ export const copySV: SectionCopy = {
   },
   home: {
     ...copyEN.home,
-    metaTitle: 'Boende i Lappland, stugor, hotell och glasigloor',
+    metaTitle: 'Bo i finska Lappland. Bostad, säsongsarbete och vardag',
     metaDescription:
-      'Planera din vistelse i finska Lappland. Stugor per vecka, designhotell i Rovaniemi, glasigloor och vildmarkslodger bortom sista vägen.',
+      'Att bo i finska Lappland. Hyresbostäder från Rovaniemi till Ivalo, boende för säsongsarbetare, flytten, levnadskostnaderna och livet under fyra årstider.',
     schemaName: 'StayInLapland, långtidsvistelser och boutiquehotell i finska Lappland',
     breadcrumbHome: 'Hem',
     stats: { stays: 'Utvalda boenden', bases: 'Baser i Lappland', categories: 'Sätt att bo', months: 'Betygsatta månader' },
@@ -398,7 +398,7 @@ export const copySV: SectionCopy = {
   bookingGuide: {
     metaTitle: 'Lapplands bokningsguide, när, hur, vad du packar',
     metaDescription:
-      'Praktisk bokningsguide för Lappland, när du åker för bäst norrsken, hur du tar dig dit, vad du packar, vad det verkligen kostar och insidertips.',
+      'När du ska åka för att se norrsken, hur du tar dig till Lappland, vad du packar, vad resan kostar och vad du bör veta om avbokningsvillkoren.',
     breadcrumb: 'Bokningsguide',
     pageHero: {
       eyebrow: 'Planera din resa',

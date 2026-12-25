@@ -13,7 +13,7 @@ const SOURCES = [
 ] as const;
 
 const copy: HousingPageCopy = {
-  metaTitle: '케미야르비 임대: 시 소유 주택 560채와 신청 방법',
+  metaTitle: '케미야르비 임대, 시 소유 주택과 신청 방법',
   metaDescription:
     '케미야르비의 임대 안내. 시 소유 임대 주택 560채, 온라인 신청, 임대료 인상, 퓌해 인근 Vuostimo 연립주택, Kela 주거수당을 정리했습니다.',
   breadcrumb: '케미야르비',

@@ -109,9 +109,9 @@ export const MOVING: HousingCopyMap = {
     sources: pickSources('fi', SOURCES),
   },
   en: {
-    metaTitle: 'Moving to Lapland: A Practical Guide to the First Month',
+    metaTitle: 'Moving to Lapland. A Practical Guide to the First Month',
     metaDescription:
-      'Address notification, winter tyres, daycare fees, electricity and the polar night: what to sort out in your first month in Finnish Lapland.',
+      'Address notification, winter tyres, daycare fees, electricity and the polar night. What to sort out in your first month in Finnish Lapland.',
     breadcrumb: 'Moving to Lapland',
     hero: {
       eyebrow: 'The first 30 days in Lapland',

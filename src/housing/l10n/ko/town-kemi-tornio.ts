@@ -10,7 +10,7 @@ import common from './common';
 const SOURCES = ['tkVuokrat', 'tkVaesto', 'kela', 'kemi', 'itatuuli', 'keminmaa', 'keminmaaVuokra', 'tornio', 'ahvl', 'rakli'] as const;
 
 const copy: HousingPageCopy = {
-  metaTitle: '케미, 토르니오, 케민마 임대: 지자체 주택 안내',
+  metaTitle: '케미, 토르니오, 케민마 임대 | 지자체 주택 안내',
   metaDescription:
     '라플란드 해안 케미, 토르니오, 케민마의 임대 안내. Itätuuli와 Tornion Krunni 같은 지자체 주택회사, 민간 중개업체, Kela 지원을 정리했습니다.',
   breadcrumb: '케미와 토르니오',

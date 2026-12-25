@@ -12,7 +12,7 @@ const SOURCES = ['ahvl531', 'kuluttajaliittoVuokra', 'rakli', 'dvvTilapainen', '
 const copy: HousingPageCopy = {
   metaTitle: 'Bo en månad eller en vinter i finska Lappland',
   metaDescription:
-    'Bo en månad eller en vinter i finska Lappland: en möblerad hyreslägenhet, en stuga per vecka eller personalbostad.',
+    'Bo en månad eller en vinter i finska Lappland. En möblerad hyreslägenhet, en stuga per vecka eller personalbostad.',
   breadcrumb: 'Långa vistelser',
   hero: {
     eyebrow: 'Från en månad till en vinter',

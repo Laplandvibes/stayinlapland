@@ -13,7 +13,7 @@ const SOURCES = [
 ] as const;
 
 const copy: HousingPageCopy = {
-  metaTitle: 'ラップランドへ移住する：最初の一か月の実践ガイド',
+  metaTitle: 'ラップランドへ移住する｜最初の一か月の実践ガイド',
   metaDescription:
     '住所変更の届出、冬タイヤ、保育料、電気、そして極夜。フィンランド・ラップランドでの最初の一か月に済ませておきたい手続きをまとめました。',
   breadcrumb: 'ラップランドへの移住',

@@ -144,9 +144,9 @@ export const copyDE: SectionCopy = {
     ],
   },
   home: {
-    metaTitle: 'Unterkünfte in Finnisch-Lappland',
+    metaTitle: 'Leben in Lappland, Finnland. Wohnen, Saisonarbeit und Alltag',
     metaDescription:
-      'Lassen Sie sich in Finnisch-Lappland nieder, Blockhütten zur Wochenmiete, Designhotels in Rovaniemi, ikonische Glasiglus und Wildnishütten im Norden.',
+      'Leben in Finnisch-Lappland. Mietwohnungen von Rovaniemi bis Ivalo, Unterkunft für Saisonkräfte, Umzug, Lebenshaltungskosten und der Alltag im Jahreslauf.',
     schemaName: 'StayInLapland, Langzeitaufenthalte und Boutique-Hotels in Finnisch-Lappland',
     breadcrumbHome: 'Startseite',
     stats: { stays: 'Kuratierte Unterkünfte', bases: 'Standorte in Lappland', categories: 'Arten zu wohnen', months: 'Bewertete Monate' },
@@ -411,7 +411,7 @@ export const copyDE: SectionCopy = {
   bookingGuide: {
     metaTitle: 'Lappland-Buchungsleitfaden',
     metaDescription:
-      'Praktischer Lappland-Buchungsleitfaden: wann anreisen für die besten Polarlichter, Anreise, Packliste, echte Kosten, Stornobedingungen, Insider-Tipps.',
+      'Wann Sie für Polarlichter nach Lappland reisen, wie Sie hinkommen, was Sie einpacken, was die Reise kostet und worauf Sie bei der Stornierung achten.',
     breadcrumb: 'Buchungsleitfaden',
     pageHero: {
       eyebrow: 'Ihre Reise planen',

@@ -14,7 +14,7 @@ const SOURCES = [
  */
 export const TOWN_KEMIJARVI: HousingCopyMap = {
   fi: {
-    metaTitle: 'Vuokra-asunnot Kemijärvi, kaupungin 560 asuntoa',
+    metaTitle: 'Vuokra-asunnot Kemijärvi, kaupungin asunnot ja hakemus',
     metaDescription:
       'Kemijärven kaupungilla on 560 vuokra-asuntoa, ja osa niistä on tyhjillään. Katso hakemus, vuokrankorotukset, Vuostimon rivitalot ja Kelan asumistuki.',
     breadcrumb: 'Kemijärvi',
@@ -135,7 +135,7 @@ export const TOWN_KEMIJARVI: HousingCopyMap = {
     sources: pickSources('fi', SOURCES),
   },
   en: {
-    metaTitle: 'Rentals in Kemijärvi: the City’s 560 Flats and How to Apply',
+    metaTitle: 'Rentals in Kemijärvi. City Flats and How to Apply',
     metaDescription:
       'The City of Kemijärvi has 560 rental flats, and some stand empty. See the online application, rent increases, row houses near Pyhä and Kela’s allowance.',
     breadcrumb: 'Kemijärvi',

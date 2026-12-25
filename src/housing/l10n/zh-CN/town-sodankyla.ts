@@ -15,9 +15,9 @@ const SOURCES = [
 ] as const;
 
 const copy: HousingPageCopy = {
-  metaTitle: '索丹屈莱租房：720套市政住房及其租金',
+  metaTitle: '索丹屈莱租房，市政住房及其租金',
   metaDescription:
-    '在索丹屈莱租房：Asentopuulaaki Oy 约720套市政住房、每平方米约7.40–18欧元的租金、在线申请、学生贷款补偿试点以及 Kela 的补贴。',
+    '在索丹屈莱租房。Asentopuulaaki Oy 约720套市政住房、每平方米约7.40–18欧元的租金、在线申请、学生贷款补偿试点以及 Kela 的补贴。',
   breadcrumb: '索丹屈莱',
   hero: {
     eyebrow: '索丹屈莱，8,095位居民',

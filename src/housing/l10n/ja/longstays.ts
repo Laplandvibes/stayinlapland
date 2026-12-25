@@ -10,7 +10,7 @@ import common from './common';
 const SOURCES = ['ahvl531', 'kuluttajaliittoVuokra', 'rakli', 'dvvTilapainen', 'dvv'] as const;
 
 const copy: HousingPageCopy = {
-  metaTitle: 'ラップランドで一か月か一冬を過ごす：アパート、コテージ、従業員用住宅',
+  metaTitle: 'ラップランドで一か月か一冬を過ごす｜住まいの選び方',
   metaDescription:
     'フィンランド・ラップランドで一か月または一冬を過ごす方へ。家具付きの賃貸アパート、週単位のコテージ、従業員用住宅を比べます。',
   breadcrumb: '長期滞在',

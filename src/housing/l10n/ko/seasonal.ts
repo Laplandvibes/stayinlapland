@@ -13,7 +13,7 @@ const SOURCES = [
 ] as const;
 
 const copy: HousingPageCopy = {
-  metaTitle: '라플란드 시즌 근로자 숙소: 레비, 윌래스, 사리셀카',
+  metaTitle: '라플란드 시즌 근로자 숙소 | 레비, 윌래스, 사리셀카',
   metaDescription:
     '레비, 윌래스, 사리셀카, 로바니에미의 시즌 근로자는 어디서 살까요? 직원 숙소, 시즌 임대, 지자체 임대 주택과 계약 전 확인 사항을 안내합니다.',
   breadcrumb: '시즌 근로자',

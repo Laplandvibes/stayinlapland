@@ -10,9 +10,9 @@ import common from './common';
 const SOURCES = ['ahvl531', 'kuluttajaliittoVuokra', 'rakli', 'dvvTilapainen', 'dvv'] as const;
 
 const copy: HousingPageCopy = {
-  metaTitle: '在拉普兰住一个月或一整个冬天：公寓、木屋或员工住房',
+  metaTitle: '在拉普兰住一个月或一整个冬天，公寓、木屋或员工住房',
   metaDescription:
-    '在芬兰拉普兰住一个月或一整个冬天：带家具的出租公寓、按周出租的木屋，或雇主提供的员工住房，以及各种合同的押金、期限和迁居登记要求。',
+    '在芬兰拉普兰住一个月或一整个冬天。带家具的出租公寓、按周出租的木屋，或雇主提供的员工住房，以及各种合同的押金、期限和迁居登记要求。',
   breadcrumb: '长期居住',
   hero: {
     eyebrow: '从一个月到一整个冬天',

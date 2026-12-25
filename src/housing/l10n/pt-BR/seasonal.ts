@@ -13,9 +13,9 @@ const SOURCES = [
 ] as const;
 
 const copy: HousingPageCopy = {
-  metaTitle: 'Moradia para trabalhador sazonal na Lapônia: Levi, Ylläs',
+  metaTitle: 'Moradia para trabalhador sazonal na Lapônia. Levi, Ylläs',
   metaDescription:
-    'Onde moram os trabalhadores sazonais em Levi, Ylläs, Saariselkä e Rovaniemi: alojamento da empresa, aluguel de temporada ou apartamento municipal.',
+    'Onde moram os trabalhadores sazonais em Levi, Ylläs, Saariselkä e Rovaniemi. Alojamento da empresa, aluguel de temporada ou apartamento municipal.',
   breadcrumb: 'Trabalhadores sazonais',
   hero: {
     eyebrow: 'Trabalho sazonal, inverno e verão',

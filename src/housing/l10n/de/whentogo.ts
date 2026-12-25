@@ -7,9 +7,9 @@ import { whenToGoSources, type WhenToGoCopy } from '../../whentogo';
 import common from './common';
 
 const copy: WhenToGoCopy = {
-  metaTitle: 'Beste Reisezeit für Lappland: Monat für Monat',
+  metaTitle: 'Beste Reisezeit für Lappland. Monat für Monat',
   metaDescription:
-    'Beste Reisezeit für Lappland, Monat für Monat: Lappland im Winter und im Sommer, Temperaturen, Licht, Schnee, Polarlichter, Mitternachtssonne, Ruska.',
+    'Beste Reisezeit für Lappland, Monat für Monat. Lappland im Winter und im Sommer, Temperaturen, Licht, Schnee, Polarlichter, Mitternachtssonne, Ruska.',
   breadcrumb: 'Reisezeit',
   hero: {
     eyebrow: 'Von Januar bis Dezember',

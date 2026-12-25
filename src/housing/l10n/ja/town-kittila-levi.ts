@@ -10,7 +10,7 @@ import common from './common';
 const SOURCES = ['tkVuokrat', 'tkVaesto', 'kela', 'kittila', 'yle2023', 'yle2017', 'ahvl', 'rakli'] as const;
 
 const copy: HousingPageCopy = {
-  metaTitle: 'キッティラとレヴィの賃貸：自治体の住宅と季節契約',
+  metaTitle: 'キッティラとレヴィの賃貸｜自治体の住宅と季節契約',
   metaDescription:
     'キッティラとレヴィで部屋を借りる方へ。自治体のKittilän Vuokratalot Oy、休暇用アパートメントの季節家賃、季節労働者の従業員用住宅、Kelaの支援をご案内します。',
   breadcrumb: 'キッティラとレヴィ',

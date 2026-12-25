@@ -14,9 +14,9 @@ const SOURCES = [
 ] as const;
 
 const copy: HousingPageCopy = {
-  metaTitle: 'Alquiler en Laponia finlandesa: Rovaniemi, Levi, Kemi–Tornio',
+  metaTitle: 'Alquiler en Laponia finlandesa. Rovaniemi, Levi, Kemi–Tornio',
   metaDescription:
-    'Alquiler de larga duración en la Laponia finlandesa, de Rovaniemi a Levi e Inari: precio por m² (Statistics Finland), fianza y ayuda a la vivienda de Kela.',
+    'Alquiler de larga duración en la Laponia finlandesa, de Rovaniemi a Levi e Inari. Precio por m² (Statistics Finland), fianza y ayuda a la vivienda de Kela.',
   breadcrumb: 'Alquileres',
   hero: {
     eyebrow: 'Alquilar en Laponia',

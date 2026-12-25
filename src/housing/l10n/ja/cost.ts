@@ -12,7 +12,7 @@ const SOURCES = [
 ] as const;
 
 const copy: HousingPageCopy = {
-  metaTitle: 'ラップランドの物価と生活費：家賃、電気、燃料',
+  metaTitle: 'ラップランドの物価と生活費｜家賃、電気、燃料',
   metaDescription:
     'フィンランド・ラップランドで暮らすと、いくらかかるのか。m²あたりの家賃（フィンランド統計局）、電気、燃料、Kelaの住宅手当、保育料を、計算例つきで解説します。',
   breadcrumb: '生活費',

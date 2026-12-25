@@ -103,7 +103,7 @@ const sivu: HousingCopyMap = {
     sources: [...pickSources('fi', SOURCES), ...omat(OMAT, 'fi')],
   },
   en: {
-    metaTitle: 'Rentals in Tervola: Free Flats and What They Cost',
+    metaTitle: 'Rentals in Tervola. Free Flats and What They Cost',
     metaDescription: 'Tervola has 224 municipal rental flats, its own railway station and a €6,000 baby bonus. See free flats, rents, how to apply and local services.',
     breadcrumb: 'Tervola',
     hero: { eyebrow: 'Tervola, 2,837 residents', title: 'Rentals in Tervola.', subtitle: 'On the river Kemijoki between Rovaniemi and Kemi. The municipal company has 224 rental flats, and trains stop in the village.' },

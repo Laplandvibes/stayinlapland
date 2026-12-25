@@ -13,9 +13,9 @@ const SOURCES = [
 ] as const;
 
 const copy: HousingPageCopy = {
-  metaTitle: '搬到拉普兰：头一个月的实用指南',
+  metaTitle: '搬到拉普兰，头一个月的实用指南',
   metaDescription:
-    '迁居登记、冬季轮胎、日托费用、电费和极夜：搬到芬兰拉普兰后的第一个月，需要办妥哪些事、按什么顺序办，附 DVV 和 Traficom 的期限。',
+    '迁居登记、冬季轮胎、日托费用、电费和极夜。搬到芬兰拉普兰后的第一个月，需要办妥哪些事、按什么顺序办，附 DVV 和 Traficom 的期限。',
   breadcrumb: '搬到拉普兰',
   hero: {
     eyebrow: '搬到拉普兰的最初30天',

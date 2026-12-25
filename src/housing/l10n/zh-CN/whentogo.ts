@@ -7,9 +7,9 @@ import { whenToGoSources, type WhenToGoCopy } from '../../whentogo';
 import common from './common';
 
 const copy: WhenToGoCopy = {
-  metaTitle: '芬兰拉普兰最佳旅行时间：逐月指南（极光、午夜太阳）',
+  metaTitle: '芬兰拉普兰最佳旅行时间，逐月指南（极光、午夜太阳）',
   metaDescription:
-    '芬兰拉普兰何时去最好，逐月说明：罗瓦涅米等地的天气与气温、日照、积雪、极光、午夜太阳（极昼）、秋色和蚊子，附芬兰气象研究所和芬兰统计局的官方数据。',
+    '芬兰拉普兰何时去最好，逐月说明。罗瓦涅米等地的天气与气温、日照、积雪、极光、午夜太阳（极昼）、秋色和蚊子，附芬兰气象研究所和芬兰统计局的官方数据。',
   breadcrumb: '何时前往',
   hero: {
     eyebrow: '从1月到12月',

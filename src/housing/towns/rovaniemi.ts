@@ -153,9 +153,9 @@ export const TOWN_ROVANIEMI: HousingCopyMap = {
     sources: pickSources('fi', SOURCES),
   },
   en: {
-    metaTitle: 'Rentals in Rovaniemi: Rents, Landlords and How to Apply',
+    metaTitle: 'Rentals in Rovaniemi. Rents, Landlords and How to Apply',
     metaDescription:
-      'Renting a flat in Rovaniemi: rent per m² (Statistics Finland), landlords listed by the city, DAS for students, Kela housing allowance and when to apply.',
+      'Renting a flat in Rovaniemi. Rent per m² (Statistics Finland), landlords listed by the city, DAS for students, Kela housing allowance and when to apply.',
     breadcrumb: 'Rovaniemi',
     hero: {
       eyebrow: 'Rovaniemi, 66,191 residents',

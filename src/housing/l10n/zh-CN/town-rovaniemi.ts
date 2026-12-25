@@ -10,9 +10,9 @@ import common from './common';
 const SOURCES = ['tkVuokrat', 'tkVaesto', 'kela', 'rovaniemi', 'das', 'yle2025das', 'yle2026rovaniemi', 'ahvl', 'rakli'] as const;
 
 const copy: HousingPageCopy = {
-  metaTitle: '罗瓦涅米租房：租金、房东与申请方式',
+  metaTitle: '罗瓦涅米租房，租金、房东与申请方式',
   metaDescription:
-    '在罗瓦涅米租公寓：每平方米租金（芬兰统计局）、市政府列出的房东、面向学生的 DAS、Kela 住房补贴，以及什么时候申请。',
+    '在罗瓦涅米租公寓。每平方米租金（芬兰统计局）、市政府列出的房东、面向学生的 DAS、Kela 住房补贴，以及什么时候申请。',
   breadcrumb: '罗瓦涅米',
   hero: {
     eyebrow: '罗瓦涅米，人口66,191',

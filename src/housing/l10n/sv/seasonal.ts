@@ -13,9 +13,9 @@ const SOURCES = [
 ] as const;
 
 const copy: HousingPageCopy = {
-  metaTitle: 'Boende för säsongsarbetare i finska Lappland: Levi, Ylläs',
+  metaTitle: 'Boende för säsongsarbetare i finska Lappland. Levi, Ylläs',
   metaDescription:
-    'Var säsongsarbetare bor i Levi, Ylläs, Saariselkä och Rovaniemi: personalbostad, säsongshyra eller kommunal bostad, och vad du bör fråga innan du skriver under.',
+    'Var säsongsarbetare bor i Levi, Ylläs, Saariselkä och Rovaniemi. Personalbostad, säsongshyra eller kommunal bostad, och vad du bör fråga innan du skriver under.',
   breadcrumb: 'Säsongsarbetare',
   hero: {
     eyebrow: 'Säsongsarbete, vinter och sommar',

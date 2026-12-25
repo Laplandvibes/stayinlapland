@@ -144,9 +144,9 @@ export const copyFI: SectionCopy = {
     ],
   },
   home: {
-    metaTitle: 'Asuminen Lapissa: vuokra-asunnot, kausityö ja muutto',
+    metaTitle: 'Asuminen Lapissa. Vuokra-asunnot, kausityö ja muutto',
     metaDescription:
-      'Asuminen Lapissa: vuokra-asunnot Rovaniemeltä Ivaloon, kausityöntekijän asunto, muutto ja elinkustannukset. Yksiö Rovaniemellä noin 560 €/kk (Tilastokeskus).',
+      'Asuminen Lapissa. Vuokra-asunnot Rovaniemeltä Ivaloon, kausityöntekijän asunto, muutto ja elinkustannukset. Yksiö Rovaniemellä noin 560 €/kk (Tilastokeskus).',
     schemaName: 'StayInLapland, Pitkät jaksot ja boutique-hotellit Suomen Lapissa',
     breadcrumbHome: 'Etusivu',
     stats: { stays: 'Valittua kohdetta', bases: 'Lapin tukikohtaa', categories: 'Tapaa majoittua', months: 'Arvioitua kuukautta' },
@@ -409,7 +409,7 @@ export const copyFI: SectionCopy = {
     browseAll: 'Selaa Sembon tarjontaa',
   },
   bookingGuide: {
-    metaTitle: 'Lapin varausopas: milloin, miten, mitä pakata',
+    metaTitle: 'Lapin varausopas. Milloin, miten, mitä pakata',
     metaDescription:
       'Lapin varausopas kertoo, milloin revontulia näkee parhaiten, miten pääset perille, mitä pakkaat, mitä matka maksaa ja mitä peruutusehdoista pitää tietää.',
     breadcrumb: 'Varausopas',

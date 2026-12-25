@@ -10,9 +10,9 @@ import common from './common';
 const SOURCES = ['tkVuokrat', 'tkVaesto', 'kela', 'rovaniemi', 'das', 'yle2025das', 'yle2026rovaniemi', 'ahvl', 'rakli'] as const;
 
 const copy: HousingPageCopy = {
-  metaTitle: 'Affitti a Rovaniemi: prezzi, locatori e come fare domanda',
+  metaTitle: 'Affitti a Rovaniemi. Prezzi, locatori e come fare domanda',
   metaDescription:
-    'Appartamento in affitto a Rovaniemi: affitto al m² (Statistics Finland), locatori della città, DAS per gli studenti, sussidio Kela e quando fare domanda.',
+    'Appartamento in affitto a Rovaniemi. Affitto al m² (Statistics Finland), locatori della città, DAS per gli studenti, sussidio Kela e quando fare domanda.',
   breadcrumb: 'Rovaniemi',
   hero: {
     eyebrow: 'Rovaniemi, 66.191 abitanti',

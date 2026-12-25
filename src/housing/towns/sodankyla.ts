@@ -17,7 +17,7 @@ const SOURCES = [
  */
 export const TOWN_SODANKYLA: HousingCopyMap = {
   fi: {
-    metaTitle: 'Vuokra-asunnot Sodankylä, kunnan 720 asuntoa ja vuokrat',
+    metaTitle: 'Vuokra-asunnot Sodankylä, kunnan asunnot ja vuokrat',
     metaDescription:
       'Sodankylän kunnalla on noin 720 vuokra-asuntoa, ja neliö maksaa 7,40–18 euroa. Katso hakemus, vapaat asunnot, opintolainan hyvitys ja asumistuki.',
     breadcrumb: 'Sodankylä',
@@ -159,9 +159,9 @@ export const TOWN_SODANKYLA: HousingCopyMap = {
     sources: pickSources('fi', SOURCES),
   },
   en: {
-    metaTitle: 'Rentals in Sodankylä: 720 Municipal Flats and What They Cost',
+    metaTitle: 'Rentals in Sodankylä. Municipal Flats and What They Cost',
     metaDescription:
-      'Sodankylä rentals: Asentopuulaaki Oy’s roughly 720 municipal flats, rents of about €7.40–18 per m², the online application, the student loan pilot and Kela.',
+      'Sodankylä rentals. Asentopuulaaki Oy’s roughly 720 municipal flats, rents of about €7.40–18 per m², the online application, the student loan pilot and Kela.',
     breadcrumb: 'Sodankylä',
     hero: {
       eyebrow: 'Sodankylä, 8,095 residents',

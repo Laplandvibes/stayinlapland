@@ -12,9 +12,9 @@ const SOURCES = [
 ] as const;
 
 const copy: HousingPageCopy = {
-  metaTitle: 'Levnadskostnader i finska Lappland: hyra, el, bränsle',
+  metaTitle: 'Levnadskostnader i finska Lappland. Hyra, el, bränsle',
   metaDescription:
-    'Vad det kostar att bo i finska Lappland: hyra per m² (Statistikcentralen), el, bränsle, bostadsbidrag från Kela och barnomsorgsavgifter, med räkneexempel.',
+    'Vad det kostar att bo i finska Lappland. Hyra per m² (Statistikcentralen), el, bränsle, bostadsbidrag från Kela och barnomsorgsavgifter, med räkneexempel.',
   breadcrumb: 'Levnadskostnader',
   hero: {
     eyebrow: 'Levnadskostnader i Lappland',

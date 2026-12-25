@@ -10,9 +10,9 @@ import common from './common';
 const SOURCES = ['ahvl531', 'kuluttajaliittoVuokra', 'rakli', 'dvvTilapainen', 'dvv'] as const;
 
 const copy: HousingPageCopy = {
-  metaTitle: 'Een maand of een winter in Lapland: woning of huisje',
+  metaTitle: 'Een maand of een winter in Lapland. Woning of huisje',
   metaDescription:
-    'Een maand of een winter in Fins Lapland verblijven: een gemeubileerde huurwoning, een huisje per week of personeelshuisvesting.',
+    'Een maand of een winter in Fins Lapland verblijven. Een gemeubileerde huurwoning, een huisje per week of personeelshuisvesting.',
   breadcrumb: 'Lange verblijven',
   hero: {
     eyebrow: 'Van een maand tot een winter',

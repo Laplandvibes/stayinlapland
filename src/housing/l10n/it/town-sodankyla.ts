@@ -15,9 +15,9 @@ const SOURCES = [
 ] as const;
 
 const copy: HousingPageCopy = {
-  metaTitle: 'Affitti a Sodankylä: 720 appartamenti comunali e costi',
+  metaTitle: 'Affitti a Sodankylä. Appartamenti comunali e costi',
   metaDescription:
-    'Affittare a Sodankylä: i circa 720 appartamenti comunali di Asentopuulaaki Oy, affitti da 7,40 a 18 € al m², domanda online e sussidio Kela.',
+    'Affittare a Sodankylä. I circa 720 appartamenti comunali di Asentopuulaaki Oy, affitti da 7,40 a 18 € al m², domanda online e sussidio Kela.',
   breadcrumb: 'Sodankylä',
   hero: {
     eyebrow: 'Sodankylä, 8.095 abitanti',

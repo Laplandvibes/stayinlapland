@@ -116,9 +116,9 @@ export const TOWN_IVALO_INARI: HousingCopyMap = {
     sources: pickSources('fi', SOURCES),
   },
   en: {
-    metaTitle: 'Rentals in Ivalo and Inari: Municipal and Private Landlords',
+    metaTitle: 'Rentals in Ivalo and Inari. Municipal and Private Landlords',
     metaDescription:
-      'Renting in Ivalo, Inari and Saariselkä: over 500 municipal flats (Inarin Vuokra-asunnot Oy), private landlords listed by the municipality and Kela support.',
+      'Renting in Ivalo, Inari and Saariselkä. Over 500 municipal flats (Inarin Vuokra-asunnot Oy), private landlords listed by the municipality and Kela support.',
     breadcrumb: 'Ivalo and Inari',
     hero: {
       eyebrow: 'Municipality of Inari, 7,244 residents',

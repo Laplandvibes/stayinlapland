@@ -119,9 +119,9 @@ export const TOWN_KEMI_TORNIO: HousingCopyMap = {
     sources: pickSources('fi', SOURCES),
   },
   en: {
-    metaTitle: 'Rentals in Kemi and Tornio: Rents and Municipal Flats',
+    metaTitle: 'Rentals in Kemi and Tornio. Rents and Municipal Flats',
     metaDescription:
-      'Renting in Kemi and Tornio on Lapland’s coast: the municipal companies Itätuuli and Tornion Krunni, rents per m², agencies, Kela support and daily life.',
+      'Renting in Kemi and Tornio on Lapland’s coast. The municipal companies Itätuuli and Tornion Krunni, rents per m², agencies, Kela support and daily life.',
     breadcrumb: 'Kemi and Tornio',
     hero: {
       eyebrow: 'The coast of Sea Lapland',

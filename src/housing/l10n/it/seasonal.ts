@@ -13,9 +13,9 @@ const SOURCES = [
 ] as const;
 
 const copy: HousingPageCopy = {
-  metaTitle: 'Alloggio per lavoratori stagionali in Lapponia: Levi, Ylläs',
+  metaTitle: 'Alloggio per lavoratori stagionali in Lapponia. Levi, Ylläs',
   metaDescription:
-    'Dove vivono i lavoratori stagionali a Levi, Ylläs, Saariselkä e Rovaniemi: alloggio aziendale, affitto stagionale o appartamento comunale, e che cosa chiedere.',
+    'Dove vivono i lavoratori stagionali a Levi, Ylläs, Saariselkä e Rovaniemi. Alloggio aziendale, affitto stagionale o appartamento comunale, e che cosa chiedere.',
   breadcrumb: 'Lavoratori stagionali',
   hero: {
     eyebrow: 'Lavoro stagionale, in inverno e in estate',

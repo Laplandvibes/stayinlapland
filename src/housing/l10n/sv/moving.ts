@@ -13,9 +13,9 @@ const SOURCES = [
 ] as const;
 
 const copy: HousingPageCopy = {
-  metaTitle: 'Flytta till finska Lappland: guide för den första månaden',
+  metaTitle: 'Flytta till finska Lappland. Guide för den första månaden',
   metaDescription:
-    'Flyttanmälan, vinterdäck, barnomsorgsavgifter, el och polarnatten: vad du bör ordna under din första månad i finska Lappland.',
+    'Flyttanmälan, vinterdäck, barnomsorgsavgifter, el och polarnatten. Vad du bör ordna under din första månad i finska Lappland.',
   breadcrumb: 'Flytta till Lappland',
   hero: {
     eyebrow: 'De första 30 dagarna i finska Lappland',

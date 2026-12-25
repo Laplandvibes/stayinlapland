@@ -14,9 +14,9 @@ const SOURCES = [
 ] as const;
 
 const copy: HousingPageCopy = {
-  metaTitle: '芬兰拉普兰租房：罗瓦涅米、莱维、凯米与托尔尼奥',
+  metaTitle: '芬兰拉普兰租房，罗瓦涅米、莱维、凯米与托尔尼奥',
   metaDescription:
-    '芬兰拉普兰长期租房指南，涵盖罗瓦涅米、凯米与托尔尼奥、莱维和伊纳里：每平方米租金（芬兰统计局）、押金与 Kela 住房补贴。',
+    '芬兰拉普兰长期租房指南，涵盖罗瓦涅米、凯米与托尔尼奥、莱维和伊纳里。每平方米租金（芬兰统计局）、押金与 Kela 住房补贴。',
   breadcrumb: '租房',
   hero: {
     eyebrow: '在拉普兰租房',

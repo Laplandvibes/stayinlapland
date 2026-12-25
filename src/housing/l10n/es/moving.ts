@@ -13,9 +13,9 @@ const SOURCES = [
 ] as const;
 
 const copy: HousingPageCopy = {
-  metaTitle: 'Mudarse a Laponia: guía práctica del primer mes',
+  metaTitle: 'Mudarse a Laponia. Guía práctica del primer mes',
   metaDescription:
-    'Cambio de domicilio, neumáticos de invierno, guardería, electricidad y noche polar: qué resolver en su primer mes en la Laponia finlandesa.',
+    'Cambio de domicilio, neumáticos de invierno, guardería, electricidad y noche polar. Qué resolver en su primer mes en la Laponia finlandesa.',
   breadcrumb: 'Mudarse a Laponia',
   hero: {
     eyebrow: 'Los primeros 30 días en Laponia',

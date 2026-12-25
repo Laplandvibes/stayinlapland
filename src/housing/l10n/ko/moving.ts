@@ -13,7 +13,7 @@ const SOURCES = [
 ] as const;
 
 const copy: HousingPageCopy = {
-  metaTitle: '라플란드로 이사하기: 첫 한 달 실용 가이드',
+  metaTitle: '라플란드로 이사하기, 첫 한 달 실용 가이드',
   metaDescription:
     '주소 변경 신고, 겨울 타이어, 어린이집 비용, 전기 요금, 극야까지. 핀란드 라플란드에서 첫 한 달 안에 처리할 일을 정리했습니다.',
   breadcrumb: '라플란드로 이사하기',

@@ -13,9 +13,9 @@ const SOURCES = [
 ] as const;
 
 const copy: HousingPageCopy = {
-  metaTitle: '拉普兰季节工住房：莱维、于拉斯、萨利色尔卡',
+  metaTitle: '拉普兰季节工住房，莱维、于拉斯、萨利色尔卡',
   metaDescription:
-    '季节工在莱维、于拉斯、萨利色尔卡和罗瓦涅米住在哪里：员工住房、季节性租约或市政公寓，以及签约前该问什么。',
+    '季节工在莱维、于拉斯、萨利色尔卡和罗瓦涅米住在哪里。员工住房、季节性租约或市政公寓，以及签约前该问什么。',
   breadcrumb: '季节工',
   hero: {
     eyebrow: '季节性工作，冬季与夏季',

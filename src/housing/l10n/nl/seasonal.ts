@@ -13,9 +13,9 @@ const SOURCES = [
 ] as const;
 
 const copy: HousingPageCopy = {
-  metaTitle: 'Huisvesting voor seizoenswerkers in Lapland: Levi, Ylläs',
+  metaTitle: 'Huisvesting voor seizoenswerkers in Lapland. Levi, Ylläs',
   metaDescription:
-    'Waar seizoenswerkers wonen in Levi, Ylläs, Saariselkä en Rovaniemi: personeelshuisvesting, seizoenshuur of gemeentewoning, en wat u vraagt voordat u tekent.',
+    'Waar seizoenswerkers wonen in Levi, Ylläs, Saariselkä en Rovaniemi. Personeelshuisvesting, seizoenshuur of gemeentewoning, en wat u vraagt voordat u tekent.',
   breadcrumb: 'Seizoenswerkers',
   hero: {
     eyebrow: 'Seizoenswerk, winter en zomer',

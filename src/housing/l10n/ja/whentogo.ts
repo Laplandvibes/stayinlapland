@@ -7,7 +7,7 @@ import { whenToGoSources, type WhenToGoCopy } from '../../whentogo';
 import common from './common';
 
 const copy: WhenToGoCopy = {
-  metaTitle: 'ラップランドのベストシーズン：月ごとの天気・オーロラ・白夜ガイド',
+  metaTitle: 'ラップランドのベストシーズン｜月ごとの天気とオーロラ',
   metaDescription:
     'フィンランド・ラップランドを訪れる時期を月ごとに解説。ロヴァニエミなどの気温、日照時間、積雪、オーロラが見られる時期、白夜、紅葉、蚊の季節を公的な数字で確認できます。',
   breadcrumb: '訪れる時期',

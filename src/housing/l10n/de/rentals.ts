@@ -14,9 +14,9 @@ const SOURCES = [
 ] as const;
 
 const copy: HousingPageCopy = {
-  metaTitle: 'Wohnung mieten in Lappland: Rovaniemi, Levi, Kemi–Tornio',
+  metaTitle: 'Wohnung mieten in Lappland. Rovaniemi, Levi, Kemi–Tornio',
   metaDescription:
-    'Langzeitmiete in Finnisch-Lappland, von Rovaniemi und Kemi–Tornio bis Levi und Inari: Miete pro m² (Statistik Finnland), Kaution und Wohngeld von Kela.',
+    'Langzeitmiete in Finnisch-Lappland, von Rovaniemi und Kemi–Tornio bis Levi und Inari. Miete pro m² (Statistik Finnland), Kaution und Wohngeld von Kela.',
   breadcrumb: 'Mietwohnungen',
   hero: {
     eyebrow: 'Mieten in Lappland',

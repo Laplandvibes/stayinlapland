@@ -10,7 +10,7 @@ import common from './common';
 const SOURCES = ['ahvl531', 'kuluttajaliittoVuokra', 'rakli', 'dvvTilapainen', 'dvv'] as const;
 
 const copy: HousingPageCopy = {
-  metaTitle: '라플란드 한 달 살기와 겨울 체류: 아파트, 캐빈, 직원 숙소',
+  metaTitle: '라플란드 한 달 살기와 겨울 체류 | 아파트, 캐빈, 직원 숙소',
   metaDescription:
     '핀란드 라플란드에서 한 달 또는 한 겨울을 머무는 방법. 가구가 갖춰진 임대 아파트, 주 단위 캐빈, 직원 숙소를 비교합니다.',
   breadcrumb: '장기 체류',

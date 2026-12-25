@@ -140,9 +140,9 @@ export const COST: HousingCopyMap = {
     sources: pickSources('fi', SOURCES),
   },
   en: {
-    metaTitle: 'Cost of Living in Lapland: Rent, Electricity, Fuel',
+    metaTitle: 'Cost of Living in Lapland. Rent, Electricity, Fuel',
     metaDescription:
-      'What living in Finnish Lapland costs: rent per m² (Statistics Finland), electricity, fuel, Kela housing allowance and daycare fees, with worked examples.',
+      'What living in Finnish Lapland costs. Rent per m² (Statistics Finland), electricity, fuel, Kela housing allowance and daycare fees, with worked examples.',
     breadcrumb: 'Cost of living',
     hero: {
       eyebrow: 'Cost of living in Lapland',

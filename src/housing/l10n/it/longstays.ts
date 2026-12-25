@@ -10,9 +10,9 @@ import common from './common';
 const SOURCES = ['ahvl531', 'kuluttajaliittoVuokra', 'rakli', 'dvvTilapainen', 'dvv'] as const;
 
 const copy: HousingPageCopy = {
-  metaTitle: 'Un mese o un inverno in Lapponia: casa, baita o alloggio',
+  metaTitle: 'Un mese o un inverno in Lapponia. Casa, baita o alloggio',
   metaDescription:
-    'Restare un mese o un inverno nella Lapponia finlandese: un appartamento arredato in affitto, una baita a settimana o l’alloggio del datore di lavoro.',
+    'Restare un mese o un inverno nella Lapponia finlandese. Un appartamento arredato in affitto, una baita a settimana o l’alloggio del datore di lavoro.',
   breadcrumb: 'Soggiorni lunghi',
   hero: {
     eyebrow: 'Da un mese a un inverno',

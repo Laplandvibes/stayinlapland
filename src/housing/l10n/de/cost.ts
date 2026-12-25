@@ -12,9 +12,9 @@ const SOURCES = [
 ] as const;
 
 const copy: HousingPageCopy = {
-  metaTitle: 'Lebenshaltungskosten Lappland: Miete, Strom, Kraftstoff',
+  metaTitle: 'Lebenshaltungskosten Lappland. Miete, Strom, Kraftstoff',
   metaDescription:
-    'Was das Leben in Finnisch-Lappland kostet: Miete pro m² (Statistik Finnland), Strom, Kraftstoff, Wohngeld von Kela und Kita-Gebühren, mit Rechenbeispielen.',
+    'Was das Leben in Finnisch-Lappland kostet. Miete pro m² (Statistik Finnland), Strom, Kraftstoff, Wohngeld von Kela und Kita-Gebühren, mit Rechenbeispielen.',
   breadcrumb: 'Lebenshaltungskosten',
   hero: {
     eyebrow: 'Lebenshaltungskosten in Lappland',

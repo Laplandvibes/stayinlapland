@@ -105,7 +105,7 @@ const sivu: HousingCopyMap = {
     sources: [...pickSources('fi', SOURCES), ...omat(OMAT, 'fi')],
   },
   en: {
-    metaTitle: 'Rentals in Simo: Free Flats and What They Cost',
+    metaTitle: 'Rentals in Simo. Free Flats and What They Cost',
     metaDescription: 'Simo has 20 free municipal rental flats, and two rooms start at €401 a month. See rents, how to apply, seaside plots, the baby bonus and local services.',
     breadcrumb: 'Simo',
     hero: { eyebrow: 'Simo, 2,701 residents', title: 'Rentals in Simo.', subtitle: 'On the Bothnian Bay, next to Kemi. The municipality lists 20 available flats, and two rooms cost about €400 a month.' },

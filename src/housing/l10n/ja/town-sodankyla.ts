@@ -15,7 +15,7 @@ const SOURCES = [
 ] as const;
 
 const copy: HousingPageCopy = {
-  metaTitle: 'ソダンキュラの賃貸：町営約720戸と家賃の目安',
+  metaTitle: 'ソダンキュラの賃貸｜自治体の住宅と家賃の目安',
   metaDescription:
     'ソダンキュラで部屋を借りる方へ。Asentopuulaaki Oyが貸す約720戸の自治体住宅、m²あたり約€7.40〜18の家賃、オンライン申込み、学生ローンの試行事業、Kelaの支援をご案内します。',
   breadcrumb: 'ソダンキュラ',

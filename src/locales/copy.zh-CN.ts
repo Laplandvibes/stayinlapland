@@ -148,9 +148,9 @@ export const copyZHCN: SectionCopy = {
   },
   home: {
     ...copyEN.home,
-    metaTitle: '芬兰拉普兰的长期入住与精品酒店',
+    metaTitle: '在芬兰拉普兰生活，住房、工作与四季日常',
     metaDescription:
-      '在芬兰拉普兰住下来，按周入住的木屋、罗瓦涅米与萨利色尔卡的设计酒店、标志性的玻璃冰屋，以及最后一条公路尽头的荒野别墅。',
+      '在芬兰拉普兰生活。从罗瓦涅米到伊瓦洛的租房信息、季节工住房、搬家手续、生活成本，以及一年四季的日常生活，都在这里。',
     schemaName: 'StayInLapland，芬兰拉普兰的长期入住与精品酒店',
     breadcrumbHome: '首页',
     stats: { stays: '精选住宿', bases: '拉普兰据点', categories: '住宿类别', months: '逐月评估' },
@@ -410,9 +410,9 @@ export const copyZHCN: SectionCopy = {
     browseAll: '浏览 Trip.com 房源',
   },
   bookingGuide: {
-    metaTitle: 'StayInLapland，拉普兰预订指南：何时、如何、带什么',
+    metaTitle: '拉普兰预订指南，何时去、怎么去、带什么',
     metaDescription:
-      '实用的拉普兰预订指南，何时来看极光最好、怎么抵达、带什么、实际花多少、取消政策与内行贴士。极光季从八月底持续到四月初。',
+      '什么时候去看极光、怎么到拉普兰、带什么行李、旅行要花多少钱，以及预订前应该确认哪些取消条款，这份预订指南逐一说明。',
     breadcrumb: '预订指南',
     pageHero: {
       eyebrow: '认真计划一次出行',

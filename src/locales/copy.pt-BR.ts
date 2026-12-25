@@ -150,9 +150,9 @@ export const copyPTBR: SectionCopy = {
   },
   home: {
     ...copyEN.home,
-    metaTitle: 'Onde ficar na Lapônia finlandesa',
+    metaTitle: 'Morar na Lapônia, Finlândia. Moradia, trabalho e dia a dia',
     metaDescription:
-      'Acomode-se na Lapônia finlandesa, cabanas por semana, hotéis de design em Rovaniemi, iglus de vidro icônicos e lodges silvestres depois da última estrada.',
+      'Morar na Lapônia finlandesa. Aluguel de Rovaniemi a Ivalo, moradia para trabalhadores sazonais, mudança, custo de vida e o dia a dia nas quatro estações.',
     schemaName: 'StayInLapland, Estadias longas e hotéis boutique na Lapônia finlandesa',
     breadcrumbHome: 'Início',
     stats: { stays: 'Hospedagens escolhidas', bases: 'Bases na Lapônia', categories: 'Formas de se hospedar', months: 'Meses avaliados' },
@@ -416,7 +416,7 @@ export const copyPTBR: SectionCopy = {
   bookingGuide: {
     metaTitle: 'Guia de reservas da Lapônia, quando, como, o que levar',
     metaDescription:
-      'Guia prático de reservas da Lapônia, quando vir para a melhor aurora, como chegar, o que levar, quanto custa de verdade e dicas de quem é de lá.',
+      'Quando vir para ver a aurora boreal, como chegar à Lapônia, o que levar, quanto custa a viagem e o que conferir nas regras de cancelamento.',
     breadcrumb: 'Guia de reservas',
     pageHero: {
       eyebrow: 'Planeje a sua viagem',

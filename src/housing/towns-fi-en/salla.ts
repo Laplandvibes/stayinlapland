@@ -103,7 +103,7 @@ const sivu: HousingCopyMap = {
     sources: [...pickSources('fi', SOURCES), ...omat(OMAT, 'fi')],
   },
   en: {
-    metaTitle: 'Rentals in Salla: Rents and How to Apply',
+    metaTitle: 'Rentals in Salla. Rents and How to Apply',
     metaDescription: 'Salla’s municipal company has 243 rental flats, and some are usually free at once. See how to apply, rent levels, local benefits, schools and health.',
     breadcrumb: 'Salla',
     hero: { eyebrow: 'Salla, 3,231 residents', title: 'Rentals in Salla.', subtitle: 'The municipal company has 243 flats and the municipality some of its own. In spring over twenty stood empty, with one applicant.' },

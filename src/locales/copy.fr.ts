@@ -412,7 +412,7 @@ export const copyFR: SectionCopy = {
   bookingGuide: {
     metaTitle: 'Guide de réservation Laponie, quand, comment, quoi emporter',
     metaDescription:
-      'Guide pratique de réservation pour la Laponie, quand venir pour la meilleure aurore, comment s’y rendre, quoi emporter, le coût réel et les conseils d’initiés.',
+      'Quand venir pour les aurores boréales, comment rejoindre la Laponie, quoi emporter, ce que coûte le voyage et que vérifier dans les conditions d’annulation.',
     breadcrumb: 'Guide de réservation',
     pageHero: {
       eyebrow: 'Préparer votre voyage',

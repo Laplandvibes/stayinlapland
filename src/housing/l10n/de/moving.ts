@@ -13,9 +13,9 @@ const SOURCES = [
 ] as const;
 
 const copy: HousingPageCopy = {
-  metaTitle: 'Umzug nach Lappland: Leitfaden für den ersten Monat',
+  metaTitle: 'Auswandern nach Lappland. Umzug und der erste Monat',
   metaDescription:
-    'Adressänderung, Winterreifen, Kita-Gebühren, Strom und Polarnacht: Was Sie in Ihrem ersten Monat in Finnisch-Lappland erledigen sollten.',
+    'Adressänderung, Winterreifen, Kita-Gebühren, Strom und Polarnacht. Was Sie in Ihrem ersten Monat in Finnisch-Lappland erledigen sollten.',
   breadcrumb: 'Umzug nach Lappland',
   hero: {
     eyebrow: 'Umzug nach Lappland · die ersten 30 Tage',

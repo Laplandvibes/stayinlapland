@@ -10,9 +10,9 @@ import common from './common';
 const SOURCES = ['tkVuokrat', 'tkVaesto', 'kela', 'inari', 'ahvl', 'rakli'] as const;
 
 const copy: HousingPageCopy = {
-  metaTitle: '伊瓦洛与伊纳里租房：市政与私人房东',
+  metaTitle: '伊瓦洛与伊纳里租房，市政与私人房东',
   metaDescription:
-    '在伊瓦洛、伊纳里和萨利色尔卡租房：500多套市政住房（Inarin Vuokra-asunnot Oy）、市镇列出的私人房东，以及 Kela 的补贴。',
+    '在伊瓦洛、伊纳里和萨利色尔卡租房。500多套市政住房（Inarin Vuokra-asunnot Oy）、市镇列出的私人房东，以及 Kela 的补贴。',
   breadcrumb: '伊瓦洛与伊纳里',
   hero: {
     eyebrow: '伊纳里市镇，7,244位居民',

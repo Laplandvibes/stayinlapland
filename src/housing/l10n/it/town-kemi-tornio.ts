@@ -10,9 +10,9 @@ import common from './common';
 const SOURCES = ['tkVuokrat', 'tkVaesto', 'kela', 'kemi', 'itatuuli', 'keminmaa', 'keminmaaVuokra', 'tornio', 'ahvl', 'rakli'] as const;
 
 const copy: HousingPageCopy = {
-  metaTitle: 'Affitti a Kemi, Tornio e Keminmaa: appartamenti comunali',
+  metaTitle: 'Affitti a Kemi, Tornio e Keminmaa. Appartamenti comunali',
   metaDescription:
-    'Affittare a Kemi, Tornio e Keminmaa sulla costa della Lapponia: società comunali di alloggi come Itätuuli e Tornion Krunni, agenzie private e sostegno di Kela.',
+    'Affittare a Kemi, Tornio e Keminmaa sulla costa della Lapponia. Società comunali di alloggi come Itätuuli e Tornion Krunni, agenzie private e sostegno di Kela.',
   breadcrumb: 'Kemi e Tornio',
   hero: {
     eyebrow: 'La costa della Lapponia marittima',

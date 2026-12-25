@@ -14,7 +14,7 @@ const SOURCES = [
 ] as const;
 
 const copy: HousingPageCopy = {
-  metaTitle: '라플란드 월세 구하기: 로바니에미, 레비, 케미–토르니오',
+  metaTitle: '라플란드 월세 구하기 | 로바니에미, 레비, 케미–토르니오',
   metaDescription:
     '핀란드 라플란드의 장기 임대 안내. 로바니에미, 케미–토르니오, 레비, 이나리의 ㎡당 월세(핀란드 통계청), 보증금, Kela 주거수당을 정리했습니다.',
   breadcrumb: '임대',

@@ -10,9 +10,9 @@ import common from './common';
 const SOURCES = ['tkVuokrat', 'tkVaesto', 'kela', 'kittila', 'yle2023', 'yle2017', 'ahvl', 'rakli'] as const;
 
 const copy: HousingPageCopy = {
-  metaTitle: '基蒂莱与莱维租房：市政公寓、季节性租约',
+  metaTitle: '基蒂莱与莱维租房，市政公寓、季节性租约',
   metaDescription:
-    '在基蒂莱和莱维租房：市政的 Kittilän Vuokratalot Oy、度假公寓的季节性租金、季节工的员工住房，以及 Kela 的补贴。',
+    '在基蒂莱和莱维租房。市政的 Kittilän Vuokratalot Oy、度假公寓的季节性租金、季节工的员工住房，以及 Kela 的补贴。',
   breadcrumb: '基蒂莱与莱维',
   hero: {
     eyebrow: '基蒂莱，6,973位居民',

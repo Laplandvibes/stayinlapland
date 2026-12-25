@@ -13,9 +13,9 @@ const SOURCES = [
 ] as const;
 
 const copy: HousingPageCopy = {
-  metaTitle: 'Verhuizen naar Lapland: praktische gids voor de eerste maand',
+  metaTitle: 'Verhuizen naar Lapland. Praktische gids voor de eerste maand',
   metaDescription:
-    'Adreswijziging, winterbanden, kinderopvang, elektriciteit en de poolnacht: wat u in de eerste maand in Fins Lapland moet regelen.',
+    'Adreswijziging, winterbanden, kinderopvang, elektriciteit en de poolnacht. Wat u in de eerste maand in Fins Lapland moet regelen.',
   breadcrumb: 'Verhuizen naar Lapland',
   hero: {
     eyebrow: 'Verhuizen naar Lapland, de eerste 30 dagen',

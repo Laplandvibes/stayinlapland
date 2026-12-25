@@ -7,7 +7,7 @@ import { whenToGoSources, type WhenToGoCopy } from '../../whentogo';
 import common from './common';
 
 const copy: WhenToGoCopy = {
-  metaTitle: '핀란드 라플란드 여행 시기: 월별 날씨, 오로라, 백야, 극야',
+  metaTitle: '핀란드 라플란드 여행 시기 | 월별 날씨, 오로라, 백야, 극야',
   metaDescription:
     '핀란드 라플란드 여행 시기를 월별로 정리했습니다. 기온, 낮 길이, 적설, 오로라 시기, 백야와 극야, 단풍과 모기까지 공식 수치로 안내합니다.',
   breadcrumb: '여행 시기',

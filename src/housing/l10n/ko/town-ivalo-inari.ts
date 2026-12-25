@@ -10,7 +10,7 @@ import common from './common';
 const SOURCES = ['tkVuokrat', 'tkVaesto', 'kela', 'inari', 'ahvl', 'rakli'] as const;
 
 const copy: HousingPageCopy = {
-  metaTitle: '이발로와 이나리 임대: 지자체와 민간 집주인',
+  metaTitle: '이발로와 이나리 임대, 지자체와 민간 집주인',
   metaDescription:
     '이발로, 이나리, 사리셀카의 임대 안내. 지자체 주택 500채 이상(Inarin Vuokra-asunnot Oy), 지자체가 안내하는 민간 집주인, Kela 지원을 정리했습니다.',
   breadcrumb: '이발로와 이나리',

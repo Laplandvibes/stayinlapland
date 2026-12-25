@@ -10,7 +10,7 @@ import common from './common';
 const SOURCES = ['tkVuokrat', 'tkVaesto', 'kela', 'rovaniemi', 'das', 'yle2025das', 'yle2026rovaniemi', 'ahvl', 'rakli'] as const;
 
 const copy: HousingPageCopy = {
-  metaTitle: 'ロヴァニエミの賃貸：家賃、貸主、申込み方法',
+  metaTitle: 'ロヴァニエミの賃貸｜家賃、貸主、申込み方法',
   metaDescription:
     'ロヴァニエミで部屋を借りる方へ。m²あたりの家賃（フィンランド統計局）、市が掲載する貸主、学生向けのDAS、Kelaの住宅手当、申込みの時期をまとめました。',
   breadcrumb: 'ロヴァニエミ',

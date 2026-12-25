@@ -14,9 +14,9 @@ const SOURCES = [
 ] as const;
 
 const copy: HousingPageCopy = {
-  metaTitle: 'Affittare casa in Lapponia: Rovaniemi, Levi, Kemi–Tornio',
+  metaTitle: 'Affittare casa in Lapponia. Rovaniemi, Levi, Kemi–Tornio',
   metaDescription:
-    'Affitti a lungo termine nella Lapponia finlandese, da Rovaniemi e Kemi–Tornio a Levi e Inari: affitto al m² (Statistics Finland), deposito e sussidio Kela.',
+    'Affitti a lungo termine nella Lapponia finlandese, da Rovaniemi e Kemi–Tornio a Levi e Inari. Affitto al m² (Statistics Finland), deposito e sussidio Kela.',
   breadcrumb: 'Affitti',
   hero: {
     eyebrow: 'Affittare in Lapponia',

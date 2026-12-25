@@ -14,9 +14,9 @@ const SOURCES = [
 ] as const;
 
 const copy: HousingPageCopy = {
-  metaTitle: 'Huurwoning in Lapland: Rovaniemi, Levi, Kemi–Tornio',
+  metaTitle: 'Huurwoning in Lapland. Rovaniemi, Levi, Kemi–Tornio',
   metaDescription:
-    'Langdurig huren in Fins Lapland, van Rovaniemi en Kemi–Tornio tot Levi en Inari: huur per m² (Statistics Finland), waarborgsom en de huurtoeslag van Kela.',
+    'Langdurig huren in Fins Lapland, van Rovaniemi en Kemi–Tornio tot Levi en Inari. Huur per m² (Statistics Finland), waarborgsom en de huurtoeslag van Kela.',
   breadcrumb: 'Huurwoningen',
   hero: {
     eyebrow: 'Huren in Lapland',

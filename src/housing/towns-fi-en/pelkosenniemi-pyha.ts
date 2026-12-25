@@ -108,7 +108,7 @@ const sivu: HousingCopyMap = {
     sources: [...pickSources('fi', SOURCES), ...omat(OMAT, 'fi')],
   },
   en: {
-    metaTitle: 'Rentals in Pelkosenniemi and Pyhä: Rents and How to Apply',
+    metaTitle: 'Rentals in Pelkosenniemi and Pyhä. Rents and How to Apply',
     metaDescription: 'In Pelkosenniemi a studio costs €378 a month, while the municipal flats in Pyhä are nearly always full. See rents, how to apply and local services.',
     breadcrumb: 'Pelkosenniemi',
     hero: { eyebrow: 'Pelkosenniemi, 932 residents', title: 'Rentals in Pelkosenniemi and Pyhä.', subtitle: 'There are flats available in the village, but at the Pyhä ski resort people queue for them. Here is how to apply for both and what rent costs.' },

@@ -12,9 +12,9 @@ const SOURCES = [
 ] as const;
 
 const copy: HousingPageCopy = {
-  metaTitle: '拉普兰生活成本：房租、电费、燃油',
+  metaTitle: '拉普兰生活成本，房租、电费、燃油',
   metaDescription:
-    '在芬兰拉普兰生活要花多少钱：每平方米租金（芬兰统计局）、电费、燃油、Kela 住房补贴和日托费用，附算例。',
+    '在芬兰拉普兰生活要花多少钱。每平方米租金（芬兰统计局）、电费、燃油、Kela 住房补贴和日托费用，附算例。',
   breadcrumb: '生活成本',
   hero: {
     eyebrow: '拉普兰的生活成本',

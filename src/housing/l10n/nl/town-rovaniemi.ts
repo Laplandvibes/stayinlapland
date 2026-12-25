@@ -10,9 +10,9 @@ import common from './common';
 const SOURCES = ['tkVuokrat', 'tkVaesto', 'kela', 'rovaniemi', 'das', 'yle2025das', 'yle2026rovaniemi', 'ahvl', 'rakli'] as const;
 
 const copy: HousingPageCopy = {
-  metaTitle: 'Huren in Rovaniemi: huurprijzen, verhuurders en aanmelden',
+  metaTitle: 'Huren in Rovaniemi. Huurprijzen, verhuurders en aanmelden',
   metaDescription:
-    'Een woning huren in Rovaniemi: huur per m² (Statistics Finland), verhuurders, DAS voor studenten, huurtoeslag van Kela en wanneer u zich aanmeldt.',
+    'Een woning huren in Rovaniemi. Huur per m² (Statistics Finland), verhuurders, DAS voor studenten, huurtoeslag van Kela en wanneer u zich aanmeldt.',
   breadcrumb: 'Rovaniemi',
   hero: {
     eyebrow: 'Rovaniemi, 66.191 inwoners',

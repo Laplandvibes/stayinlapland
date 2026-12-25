@@ -7,9 +7,9 @@ import { whenToGoSources, type WhenToGoCopy } from '../../whentogo';
 import common from './common';
 
 const copy: WhenToGoCopy = {
-  metaTitle: 'Finska Lappland månad för månad: bästa tiden att åka',
+  metaTitle: 'Finska Lappland månad för månad. Bästa tiden att åka',
   metaDescription:
-    'När du ska åka till finska Lappland, månad för månad: temperatur, dagsljus, snö, norrsken, midnattssol, höstfärger och myggor, med officiella siffror.',
+    'När du ska åka till finska Lappland, månad för månad. Temperatur, dagsljus, snö, norrsken, midnattssol, höstfärger och myggor, med officiella siffror.',
   breadcrumb: 'När du ska åka',
   hero: {
     eyebrow: 'Januari till december',

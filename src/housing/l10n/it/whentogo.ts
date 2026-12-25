@@ -7,9 +7,9 @@ import { whenToGoSources, type WhenToGoCopy } from '../../whentogo';
 import common from './common';
 
 const copy: WhenToGoCopy = {
-  metaTitle: 'Quando andare in Lapponia: guida mese per mese',
+  metaTitle: 'Quando andare in Lapponia. Guida mese per mese',
   metaDescription:
-    'Quando visitare la Lapponia finlandese, mese per mese: temperature, luce, neve, aurora boreale, sole di mezzanotte, colori d’autunno e zanzare. Dati ufficiali.',
+    'Quando visitare la Lapponia finlandese, mese per mese. Temperature, luce, neve, aurora boreale, sole di mezzanotte, colori d’autunno e zanzare. Dati ufficiali.',
   breadcrumb: 'Quando andare',
   hero: {
     eyebrow: 'Da gennaio a dicembre',

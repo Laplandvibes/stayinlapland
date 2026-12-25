@@ -10,7 +10,7 @@ import common from './common';
 const SOURCES = ['tkVuokrat', 'tkVaesto', 'kela', 'kittila', 'yle2023', 'yle2017', 'ahvl', 'rakli'] as const;
 
 const copy: HousingPageCopy = {
-  metaTitle: '키틸래와 레비 임대: 지자체 주택과 시즌 임대',
+  metaTitle: '키틸래와 레비 임대, 지자체 주택과 시즌 임대',
   metaDescription:
     '키틸래와 레비의 임대 안내. 지자체 소유 Kittilän Vuokratalot Oy, 휴가용 아파트의 시즌 월세, 시즌 근로자 직원 숙소와 Kela 지원을 정리했습니다.',
   breadcrumb: '키틸래와 레비',

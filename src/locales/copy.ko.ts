@@ -47,9 +47,9 @@ export const copyKO: SectionCopy = {
   },
   home: {
     ...copyEN.home,
-    metaTitle: '라플란드의 장기 숙박과 부티크 호텔',
+    metaTitle: '핀란드 라플란드에서 살기, 집과 일자리, 사계절 일상',
     metaDescription:
-      '라플란드에서 머무를 곳을 찾으십니까? 장기 숙박, 부티크 호텔, 유리 이글루, 야생 로지를 엄선해 안내합니다. 실시간 가격과 솔직한 평가, 정확한 위치 정보를 제공합니다.',
+      '핀란드 라플란드에서 살기. 로바니에미부터 이발로까지의 월세, 시즌 근로자 숙소, 이사, 생활비와 사계절의 일상을 정리했습니다.',
     schemaName: 'StayInLapland, 핀란드 라플란드의 장기 숙박과 부티크 호텔',
     breadcrumbHome: '홈',
     stats: { stays: '엄선한 숙소', bases: '라플란드 거점', categories: '숙박 유형', months: '평가한 달' },
@@ -415,9 +415,9 @@ export const copyKO: SectionCopy = {
     browseAll: 'Trip.com 객실 둘러보기',
   },
   bookingGuide: {
-    metaTitle: '라플란드 예약 가이드: 시기·방법·준비물',
+    metaTitle: '라플란드 예약 가이드, 시기·방법·준비물',
     metaDescription:
-      '실용적인 라플란드 예약 가이드, 최고의 오로라를 위한 시기, 가는 방법, 준비물, 실제 비용, 취소 정책, 그리고 현지 팁.',
+      '오로라를 보기 좋은 시기, 라플란드로 가는 방법, 준비물, 여행 비용, 예약 전에 확인할 취소 조건을 정리한 예약 가이드입니다.',
     breadcrumb: '예약 가이드',
     pageHero: {
       eyebrow: '여행 계획 세우기',

@@ -9,7 +9,7 @@ const SOURCES = [
 
 export const RENTALS: HousingCopyMap = {
   fi: {
-    metaTitle: 'Vuokra-asunnot Lapissa, kaikki 21 kuntaa vertailussa',
+    metaTitle: 'Vuokra-asunnot Lapissa. Vuokrat ja haku kunnittain',
     metaDescription:
       'Katso, mistä Lapin kunnasta vuokra-asunnon saa heti ja missä jonotetaan. Vuokranantajat, hakemukset, neliövuokrat ja Kelan asumistuki kunnittain.',
     breadcrumb: 'Vuokra-asunnot',
@@ -206,9 +206,9 @@ export const RENTALS: HousingCopyMap = {
     sources: pickSources('fi', SOURCES),
   },
   en: {
-    metaTitle: 'Rent an Apartment in Lapland: Rovaniemi, Levi, Kemi–Tornio',
+    metaTitle: 'Rent an Apartment in Lapland. Rovaniemi, Levi, Kemi–Tornio',
     metaDescription:
-      'Long-term rentals in Finnish Lapland, from Rovaniemi and Kemi–Tornio to Levi and Inari: rent per m² (Statistics Finland), deposits and Kela housing allowance.',
+      'Long-term rentals in Finnish Lapland, from Rovaniemi and Kemi–Tornio to Levi and Inari. Rent per m² (Statistics Finland), deposits and Kela housing allowance.',
     breadcrumb: 'Rentals',
     hero: {
       eyebrow: 'Renting in Lapland',

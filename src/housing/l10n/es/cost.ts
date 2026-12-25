@@ -12,9 +12,9 @@ const SOURCES = [
 ] as const;
 
 const copy: HousingPageCopy = {
-  metaTitle: 'Costo de vida en Laponia: alquiler, luz y combustible',
+  metaTitle: 'Costo de vida en Laponia. Alquiler, luz y combustible',
   metaDescription:
-    'Cuánto cuesta vivir en la Laponia finlandesa: alquiler por m² (Statistics Finland), electricidad, combustible, ayuda de Kela y guardería, con ejemplos.',
+    'Cuánto cuesta vivir en la Laponia finlandesa. Alquiler por m² (Statistics Finland), electricidad, combustible, ayuda de Kela y guardería, con ejemplos.',
   breadcrumb: 'Coste de vida',
   hero: {
     eyebrow: 'Coste de vida en Laponia',

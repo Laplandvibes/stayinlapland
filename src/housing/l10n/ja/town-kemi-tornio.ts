@@ -10,7 +10,7 @@ import common from './common';
 const SOURCES = ['tkVuokrat', 'tkVaesto', 'kela', 'kemi', 'itatuuli', 'keminmaa', 'keminmaaVuokra', 'tornio', 'ahvl', 'rakli'] as const;
 
 const copy: HousingPageCopy = {
-  metaTitle: 'ケミ、トルニオ、ケミンマーの賃貸：自治体の住宅',
+  metaTitle: 'ケミ、トルニオ、ケミンマーの賃貸｜自治体の住宅',
   metaDescription:
     'ラップランドの海沿い、ケミ、トルニオ、ケミンマーで部屋を借りる方へ。ItätuuliやTornion Krunniなどの自治体住宅会社、民間の仲介会社、Kelaの支援をご案内します。',
   breadcrumb: 'ケミとトルニオ',

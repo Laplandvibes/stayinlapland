@@ -10,7 +10,7 @@ import common from './common';
 const SOURCES = ['tkVuokrat', 'tkVaesto', 'kela', 'inari', 'ahvl', 'rakli'] as const;
 
 const copy: HousingPageCopy = {
-  metaTitle: 'イヴァロとイナリの賃貸：自治体と民間の貸主',
+  metaTitle: 'イヴァロとイナリの賃貸｜自治体と民間の貸主',
   metaDescription:
     'イヴァロ、イナリ、サーリセルカで部屋を借りる方へ。500戸超の自治体住宅（Inarin Vuokra-asunnot Oy）、町が紹介する民間の貸主、Kelaの支援をご案内します。',
   breadcrumb: 'イヴァロとイナリ',

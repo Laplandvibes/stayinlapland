@@ -96,9 +96,9 @@ export const HOME_HERO = {
 
 export const HOME: Record<HomeLang, HousingHomeCopy> = {
   fi: {
-    metaTitle: 'Asuminen Lapissa: vuokra-asunnot, kausityö ja muutto',
+    metaTitle: 'Asuminen Lapissa. Vuokra-asunnot, kausityö ja muutto',
     metaDescription:
-      'Asuminen Lapissa: vuokra-asunnot Rovaniemeltä Ivaloon, kausityöntekijän asunto, muutto ja elinkustannukset. Yksiö Rovaniemellä noin 560 €/kk (Tilastokeskus).',
+      'Asuminen Lapissa. Vuokra-asunnot Rovaniemeltä Ivaloon, kausityöntekijän asunto, muutto ja elinkustannukset. Yksiö Rovaniemellä noin 560 €/kk (Tilastokeskus).',
     schemaName: 'StayInLapland: asuminen Suomen Lapissa',
     hero: {
       h1a: 'Asuminen Lapissa.',
@@ -295,9 +295,9 @@ export const HOME: Record<HomeLang, HousingHomeCopy> = {
     sources: pickSources('fi', SOURCES),
   },
   en: {
-    metaTitle: 'Living in Lapland: Rentals, Seasonal Work and Moving',
+    metaTitle: 'Living in Lapland. Rentals, Seasonal Work and Moving',
     metaDescription:
-      'Living in Finnish Lapland: rentals from Rovaniemi to Ivalo, seasonal worker housing, moving and the cost of living. A studio in Rovaniemi is about €560 a month.',
+      'Living in Finnish Lapland. Rentals from Rovaniemi to Ivalo, seasonal worker housing, moving and the cost of living. A studio in Rovaniemi is about €560 a month.',
     schemaName: 'StayInLapland: living in Finnish Lapland',
     hero: {
       h1a: 'Living in Lapland.',
@@ -505,9 +505,9 @@ export const HOME: Record<HomeLang, HousingHomeCopy> = {
    * ja niiden sanasto seuraa tätä lohkoa.
    */
   fr: {
-    metaTitle: 'Vivre en Laponie : logement, travail saisonnier et budget',
+    metaTitle: 'Vivre en Laponie. Logement, travail saisonnier et budget',
     metaDescription:
-      'Vivre en Laponie finlandaise : trouver un logement de Rovaniemi à Ivalo, le logement des saisonniers, le coût de la vie et l’année au quotidien.',
+      'Vivre en Laponie finlandaise. Trouver un logement de Rovaniemi à Ivalo, le logement des saisonniers, le coût de la vie et l’année au quotidien.',
     schemaName: 'StayInLapland : vivre en Laponie finlandaise',
     hero: {
       h1a: 'Vivre en Laponie.',
@@ -714,9 +714,9 @@ export const HOME: Record<HomeLang, HousingHomeCopy> = {
    * ovat hollannin omat.
    */
   nl: {
-    metaTitle: 'Wonen in Lapland: huren, seizoenswerk en wat het kost',
+    metaTitle: 'Wonen in Lapland. Huren, seizoenswerk en wat het kost',
     metaDescription:
-      'Wonen in Fins Lapland: een huurwoning van Rovaniemi tot Ivalo, huisvesting voor seizoenswerkers, de kosten van het dagelijks leven en het jaar hierboven.',
+      'Wonen in Fins Lapland. Huurwoningen van Rovaniemi tot Ivalo, huisvesting voor seizoenswerkers, de kosten van het dagelijks leven en het leven per seizoen.',
     schemaName: 'StayInLapland: wonen in Fins Lapland',
     hero: {
       h1a: 'Wonen in Lapland.',

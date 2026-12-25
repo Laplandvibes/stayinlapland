@@ -10,9 +10,9 @@ import common from './common';
 const SOURCES = ['tkVuokrat', 'tkVaesto', 'kela', 'inari', 'ahvl', 'rakli'] as const;
 
 const copy: HousingPageCopy = {
-  metaTitle: 'Huren in Ivalo en Inari: gemeente en particulieren',
+  metaTitle: 'Huren in Ivalo en Inari. Gemeente en particulieren',
   metaDescription:
-    'Huren in Ivalo, Inari en Saariselkä: ruim 500 gemeentewoningen (Inarin Vuokra-asunnot Oy), particuliere verhuurders van de gemeente en steun van Kela.',
+    'Huren in Ivalo, Inari en Saariselkä. Ruim 500 gemeentewoningen (Inarin Vuokra-asunnot Oy), particuliere verhuurders van de gemeente en steun van Kela.',
   breadcrumb: 'Ivalo en Inari',
   hero: {
     eyebrow: 'Gemeente Inari, 7.244 inwoners',

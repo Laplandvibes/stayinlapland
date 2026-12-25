@@ -13,7 +13,7 @@ const SOURCES = [
 ] as const;
 
 const copy: HousingPageCopy = {
-  metaTitle: 'ケミヤルヴィの賃貸：市営560戸と申込み方法',
+  metaTitle: 'ケミヤルヴィの賃貸｜市の住宅と申込み方法',
   metaDescription:
     'ケミヤルヴィの賃貸住宅。市が持つ560戸、オンライン申込み、家賃の引き上げ、ピュハ近くのVuostimoの長屋、Kelaの住宅手当をまとめました。',
   breadcrumb: 'ケミヤルヴィ',

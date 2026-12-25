@@ -13,7 +13,7 @@ const SOURCES = [
 ] as const;
 
 const copy: HousingPageCopy = {
-  metaTitle: 'ラップランドの季節労働者の住まい：レヴィ、ユッラス、サーリセルカ',
+  metaTitle: 'ラップランドの季節労働者の住まい｜レヴィ、ユッラスほか',
   metaDescription:
     'レヴィ、ユッラス、サーリセルカ、ロヴァニエミで季節労働者はどこに住むのか。従業員用住宅、季節契約、自治体の賃貸住宅と、契約前に確認すべきことを解説します。',
   breadcrumb: '季節労働者',

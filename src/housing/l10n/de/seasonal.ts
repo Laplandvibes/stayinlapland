@@ -13,9 +13,9 @@ const SOURCES = [
 ] as const;
 
 const copy: HousingPageCopy = {
-  metaTitle: 'Saisonarbeit in Lappland: Wohnen in Levi, Ylläs, Saariselkä',
+  metaTitle: 'Wohnen für Saisonkräfte in Lappland. Levi, Ylläs, Saariselkä',
   metaDescription:
-    'Wo Saisonkräfte in Levi, Ylläs, Saariselkä und Rovaniemi wohnen: Personalunterkunft, Saisonmiete oder kommunale Wohnung, und was Sie vorab klären sollten.',
+    'Wo Saisonkräfte in Levi, Ylläs, Saariselkä und Rovaniemi wohnen. Personalunterkunft, Saisonmiete oder kommunale Wohnung, und was Sie vorab klären sollten.',
   breadcrumb: 'Saisonkräfte',
   hero: {
     eyebrow: 'Saisonarbeit, Winter und Sommer',

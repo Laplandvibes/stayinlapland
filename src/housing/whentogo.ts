@@ -125,7 +125,7 @@ export const WHEN_SOURCE_LABELS_EN = Object.fromEntries(
 
 export const WHEN_TO_GO: Record<HousingLang, WhenToGoCopy> = {
   fi: {
-    metaTitle: 'Lapin vuosi kuukausittain: kaamos, yötön yö ja ruska',
+    metaTitle: 'Lapin vuosi kuukausittain. Kaamos, yötön yö ja ruska',
     metaDescription:
       'Lapin vuosi kuukausi kerrallaan. Lämpötilat, päivän pituus, lumi, revontulet, yötön yö, ruska ja räkkä Ilmatieteen laitoksen ja Tilastokeskuksen luvuilla.',
     breadcrumb: 'Lapin vuosi',
@@ -290,9 +290,9 @@ export const WHEN_TO_GO: Record<HousingLang, WhenToGoCopy> = {
     sources: sources('fi'),
   },
   en: {
-    metaTitle: 'Best Time to Visit Lapland: Month-by-Month Guide',
+    metaTitle: 'Best Time to Visit Lapland. Month-by-Month Guide',
     metaDescription:
-      'When to visit Finnish Lapland, month by month: temperatures, daylight, snow, auroras, midnight sun, autumn colours and mosquitoes, with official figures.',
+      'When to visit Finnish Lapland, month by month. Temperatures, daylight, snow, auroras, midnight sun, autumn colours and mosquitoes, with official figures.',
     breadcrumb: 'When to Go',
     hero: {
       eyebrow: 'January to December',

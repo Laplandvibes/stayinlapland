@@ -14,7 +14,7 @@ const SOURCES = [
 ] as const;
 
 const copy: HousingPageCopy = {
-  metaTitle: 'ラップランドで部屋を借りる：ロヴァニエミ、レヴィ、ケミ・トルニオ',
+  metaTitle: 'ラップランドで部屋を借りる｜ロヴァニエミ、レヴィ、ケミ',
   metaDescription:
     'ロヴァニエミ、ケミ・トルニオ、レヴィ、イナリなど、フィンランド・ラップランドで長期の賃貸を探す方へ。m²あたりの家賃（フィンランド統計局）、敷金、Kelaの住宅手当を解説します。',
   breadcrumb: '賃貸',

@@ -104,7 +104,7 @@ const sivu: HousingCopyMap = {
     sources: [...pickSources('fi', SOURCES), ...omat(OMAT, 'fi')],
   },
   en: {
-    metaTitle: 'Rentals in Muonio: Rents and How to Find a Flat',
+    metaTitle: 'Rentals in Muonio. Rents and How to Find a Flat',
     metaDescription: 'Muonio has over a hundred municipal rental flats and many times more applicants. See rents, furnished rooms, free housing advice, schools and health.',
     breadcrumb: 'Muonio',
     hero: { eyebrow: 'Muonio, 2,323 residents', title: 'Rentals in Muonio.', subtitle: 'Municipal flats are affordable and almost always full. Start with the municipal application and ask the housing adviser for help.' },

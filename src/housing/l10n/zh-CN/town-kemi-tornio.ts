@@ -10,9 +10,9 @@ import common from './common';
 const SOURCES = ['tkVuokrat', 'tkVaesto', 'kela', 'kemi', 'itatuuli', 'keminmaa', 'keminmaaVuokra', 'tornio', 'ahvl', 'rakli'] as const;
 
 const copy: HousingPageCopy = {
-  metaTitle: '凯米、托尔尼奥与凯米恩玛租房：市政公寓',
+  metaTitle: '凯米、托尔尼奥与凯米恩玛租房，市政公寓',
   metaDescription:
-    '在拉普兰海岸的凯米、托尔尼奥和凯米恩玛租房：Itätuuli、Tornion Krunni 等市政住房公司、私人中介，以及 Kela 的补贴。',
+    '在拉普兰海岸的凯米、托尔尼奥和凯米恩玛租房。Itätuuli、Tornion Krunni 等市政住房公司、私人中介，以及 Kela 的补贴。',
   breadcrumb: '凯米与托尔尼奥',
   hero: {
     eyebrow: '海滨拉普兰沿岸',

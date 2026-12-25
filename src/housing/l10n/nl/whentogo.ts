@@ -7,9 +7,9 @@ import { whenToGoSources, type WhenToGoCopy } from '../../whentogo';
 import common from './common';
 
 const copy: WhenToGoCopy = {
-  metaTitle: 'Beste reistijd voor Lapland: maand voor maand',
+  metaTitle: 'Beste reistijd voor Lapland. Maand voor maand',
   metaDescription:
-    'Wanneer naar Fins Lapland? Maand voor maand: weer, temperatuur, daglicht, sneeuw, noorderlicht, middernachtzon, herfstkleuren en muggen, met officiële cijfers.',
+    'Wanneer naar Fins Lapland? Maand voor maand. Weer, temperatuur, daglicht, sneeuw, noorderlicht, middernachtzon, herfstkleuren en muggen, met officiële cijfers.',
   breadcrumb: 'Beste reistijd',
   hero: {
     eyebrow: 'Van januari tot december',

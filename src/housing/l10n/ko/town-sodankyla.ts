@@ -15,7 +15,7 @@ const SOURCES = [
 ] as const;
 
 const copy: HousingPageCopy = {
-  metaTitle: '소단퀼래 임대: 지자체 주택 720채와 월세 수준',
+  metaTitle: '소단퀼래 임대, 지자체 주택과 월세 수준',
   metaDescription:
     '소단퀼래의 임대 안내. Asentopuulaaki Oy의 지자체 주택 약 720채, ㎡당 약 €7.40–18의 월세, 온라인 신청, 학자금 대출 시범 사업과 Kela 지원을 정리했습니다.',
   breadcrumb: '소단퀼래',

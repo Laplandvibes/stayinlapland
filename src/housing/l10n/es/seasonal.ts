@@ -15,7 +15,7 @@ const SOURCES = [
 const copy: HousingPageCopy = {
   metaTitle: 'Vivienda para trabajadores de temporada en Laponia',
   metaDescription:
-    'Dónde viven los trabajadores de temporada en Levi, Ylläs, Saariselkä y Rovaniemi: alojamiento del empleador, alquiler de temporada o apartamento municipal.',
+    'Dónde viven los trabajadores de temporada en Levi, Ylläs, Saariselkä y Rovaniemi. Alojamiento del empleador, alquiler de temporada o apartamento municipal.',
   breadcrumb: 'Trabajadores de temporada',
   hero: {
     eyebrow: 'Trabajo de temporada, en invierno y en verano',

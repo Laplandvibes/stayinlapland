@@ -15,9 +15,9 @@ const SOURCES = [
 ] as const;
 
 const copy: HousingPageCopy = {
-  metaTitle: 'Huren in Sodankylä: 720 gemeentewoningen en wat ze kosten',
+  metaTitle: 'Huren in Sodankylä. Gemeentewoningen en wat ze kosten',
   metaDescription:
-    'Huren in Sodankylä: ongeveer 720 gemeentewoningen van Asentopuulaaki Oy, huren van € 7,40–18 per m², onlineaanvraag, compensatie voor studielening en Kela.',
+    'Huren in Sodankylä. Ongeveer 720 gemeentewoningen van Asentopuulaaki Oy, huren van € 7,40–18 per m², onlineaanvraag, compensatie voor studielening en Kela.',
   breadcrumb: 'Sodankylä',
   hero: {
     eyebrow: 'Sodankylä, 8.095 inwoners',

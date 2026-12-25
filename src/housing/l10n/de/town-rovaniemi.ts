@@ -10,9 +10,9 @@ import common from './common';
 const SOURCES = ['tkVuokrat', 'tkVaesto', 'kela', 'rovaniemi', 'das', 'yle2025das', 'yle2026rovaniemi', 'ahvl', 'rakli'] as const;
 
 const copy: HousingPageCopy = {
-  metaTitle: 'Wohnung mieten in Rovaniemi: Mieten, Vermieter, Bewerbung',
+  metaTitle: 'Wohnung mieten in Rovaniemi. Mieten, Vermieter, Bewerbung',
   metaDescription:
-    'Wohnung in Rovaniemi mieten: Miete pro m² (Statistik Finnland), Vermieter laut Stadt, DAS für Studierende, Wohngeld von Kela und wann Sie sich bewerben.',
+    'Wohnung in Rovaniemi mieten. Miete pro m² (Statistik Finnland), Vermieter laut Stadt, DAS für Studierende, Wohngeld von Kela und wann Sie sich bewerben.',
   breadcrumb: 'Rovaniemi',
   hero: {
     eyebrow: 'Rovaniemi, 66.191 Einwohner',

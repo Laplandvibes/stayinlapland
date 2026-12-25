@@ -15,9 +15,9 @@ const SOURCES = [
 ] as const;
 
 const copy: HousingPageCopy = {
-  metaTitle: 'Mieten in Sodankylä: 720 kommunale Wohnungen und ihre Kosten',
+  metaTitle: 'Mieten in Sodankylä. Kommunale Wohnungen und ihre Kosten',
   metaDescription:
-    'Mieten in Sodankylä: rund 720 kommunale Wohnungen von Asentopuulaaki Oy, Mieten von etwa 7,40–18 € pro m², Online-Bewerbung, Studienkredit-Pilot und Wohngeld.',
+    'Mieten in Sodankylä. Rund 720 kommunale Wohnungen von Asentopuulaaki Oy, Mieten von etwa 7,40–18 € pro m², Online-Bewerbung, Studienkredit-Pilot und Wohngeld.',
   breadcrumb: 'Sodankylä',
   hero: {
     eyebrow: 'Sodankylä, 8.095 Einwohner',

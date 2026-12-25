@@ -10,9 +10,9 @@ import common from './common';
 const SOURCES = ['ahvl531', 'kuluttajaliittoVuokra', 'rakli', 'dvvTilapainen', 'dvv'] as const;
 
 const copy: HousingPageCopy = {
-  metaTitle: 'Monat oder Winter in Lappland: Wohnung, Hütte, Personalwohnung',
+  metaTitle: 'Monat oder Winter in Lappland. Wohnung, Hütte, Personalwohnung',
   metaDescription:
-    'Einen Monat oder einen Winter in Finnisch-Lappland bleiben: möblierte Mietwohnung, Hütte zur Wochenmiete oder Personalunterkunft.',
+    'Einen Monat oder einen Winter in Finnisch-Lappland bleiben. Möblierte Mietwohnung, Hütte zur Wochenmiete oder Personalunterkunft.',
   breadcrumb: 'Langzeitaufenthalte',
   hero: {
     eyebrow: 'Von einem Monat bis zu einem Winter',

@@ -14,9 +14,9 @@ const SOURCES = [
 ] as const;
 
 const copy: HousingPageCopy = {
-  metaTitle: 'Hyra lägenhet i finska Lappland: Rovaniemi, Levi, Kemi–Torneå',
+  metaTitle: 'Hyra lägenhet i finska Lappland. Rovaniemi, Levi, Kemi–Torneå',
   metaDescription:
-    'Långtidshyra i finska Lappland, från Rovaniemi och Kemi–Torneå till Levi och Inari: hyra per m² (Statistikcentralen), deposition och bostadsbidrag från Kela.',
+    'Långtidshyra i finska Lappland, från Rovaniemi och Kemi–Torneå till Levi och Inari. Hyra per m² (Statistikcentralen), deposition och bostadsbidrag från Kela.',
   breadcrumb: 'Hyresbostäder',
   hero: {
     eyebrow: 'Hyra bostad i Lappland',

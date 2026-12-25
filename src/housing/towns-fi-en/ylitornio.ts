@@ -104,7 +104,7 @@ const sivu: HousingCopyMap = {
     sources: [...pickSources('fi', SOURCES), ...omat(OMAT, 'fi')],
   },
   en: {
-    metaTitle: 'Rentals in Ylitornio: Rents and How to Apply',
+    metaTitle: 'Rentals in Ylitornio. Rents and How to Apply',
     metaDescription: 'Ylitornio has some of Lapland’s lowest subsidised rents, 207 municipal flats and building plots for one euro. See how to apply, schools and trains.',
     breadcrumb: 'Ylitornio',
     hero: { eyebrow: 'Ylitornio, 3,673 residents', title: 'Rentals in Ylitornio.', subtitle: 'The municipal company has 207 flats in the centre and the villages, at Lapland’s lowest rent per m². A building plot in Raanujärvi costs one euro.' },

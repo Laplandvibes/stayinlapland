@@ -117,9 +117,9 @@ export const copyIT: SectionCopy = {
   },
   home: {
     ...copyEN.home,
-    metaTitle: 'Dove alloggiare in Lapponia, hotel, baite e igloo di vetro',
+    metaTitle: 'Vivere in Lapponia, Finlandia. Casa, lavoro e vita quotidiana',
     metaDescription:
-      'Pianifichi il soggiorno nella Lapponia finlandese. Baite a settimana, design hotel a Rovaniemi, igloo di vetro e lodge oltre l’ultima strada.',
+      'Vivere nella Lapponia finlandese. Affitti da Rovaniemi a Ivalo, alloggi per lavoratori stagionali, trasloco, costo della vita e vita quotidiana.',
     schemaName: 'StayInLapland, Soggiorni lunghi e hotel boutique nella Lapponia finlandese',
     breadcrumbHome: 'Home',
     stats: { stays: 'Strutture scelte', bases: 'Basi in Lapponia', categories: 'Modi di soggiornare', months: 'Mesi valutati' },
@@ -392,7 +392,7 @@ export const copyIT: SectionCopy = {
     breadcrumb: 'Guida alla prenotazione',
     metaTitle: 'Guida alle prenotazioni in Lapponia, quando e come',
     metaDescription:
-      'Guida pratica alle prenotazioni in Lapponia, quando venire per la migliore aurora, come arrivare, cosa portare, quanto costa e i suggerimenti dei locali.',
+      'Quando venire per l’aurora boreale, come arrivare in Lapponia, cosa portare, quanto costa il viaggio e cosa controllare nelle condizioni di cancellazione.',
     pageHero: {
       ...copyEN.bookingGuide.pageHero,
       eyebrow: 'Pianifichi il Suo viaggio',

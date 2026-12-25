@@ -10,9 +10,9 @@ import common from './common';
 const SOURCES = ['tkVuokrat', 'tkVaesto', 'kela', 'inari', 'ahvl', 'rakli'] as const;
 
 const copy: HousingPageCopy = {
-  metaTitle: 'Affitti a Ivalo e Inari: società comunale e locatori privati',
+  metaTitle: 'Affitti a Ivalo e Inari. Società comunale e locatori privati',
   metaDescription:
-    'Affittare a Ivalo, Inari e Saariselkä: oltre 500 appartamenti comunali (Inarin Vuokra-asunnot Oy), locatori privati elencati dal comune e sostegno di Kela.',
+    'Affittare a Ivalo, Inari e Saariselkä. Oltre 500 appartamenti comunali (Inarin Vuokra-asunnot Oy), locatori privati elencati dal comune e sostegno di Kela.',
   breadcrumb: 'Ivalo e Inari',
   hero: {
     eyebrow: 'Comune di Inari, 7.244 abitanti',

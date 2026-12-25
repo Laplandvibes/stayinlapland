@@ -10,9 +10,9 @@ import common from './common';
 const SOURCES = ['tkVuokrat', 'tkVaesto', 'kela', 'inari', 'ahvl', 'rakli'] as const;
 
 const copy: HousingPageCopy = {
-  metaTitle: 'Hyra bostad i Ivalo och Inari: kommunalt och privat',
+  metaTitle: 'Hyra bostad i Ivalo och Inari. Kommunalt och privat',
   metaDescription:
-    'Hyra bostad i Ivalo, Inari och Saariselkä: över 500 kommunala bostäder (Inarin Vuokra-asunnot Oy), privata hyresvärdar som kommunen listar och stöd från Kela.',
+    'Hyra bostad i Ivalo, Inari och Saariselkä. Över 500 kommunala bostäder (Inarin Vuokra-asunnot Oy), privata hyresvärdar som kommunen listar och stöd från Kela.',
   breadcrumb: 'Ivalo och Inari',
   hero: {
     eyebrow: 'Enare kommun, 7 244 invånare',

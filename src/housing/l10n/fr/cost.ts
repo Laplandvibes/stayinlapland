@@ -12,9 +12,9 @@ const SOURCES = [
 ] as const;
 
 const copy: HousingPageCopy = {
-  metaTitle: 'Coût de la vie en Laponie : loyer, électricité, carburant',
+  metaTitle: 'Coût de la vie en Laponie. Loyer, électricité, carburant',
   metaDescription:
-    'Ce que coûte la vie en Laponie finlandaise : loyer au m² (Statistics Finland), électricité, carburant, allocation de Kela et crèche, avec des exemples.',
+    'Ce que coûte la vie en Laponie finlandaise. Loyer au m² (Statistics Finland), électricité, carburant, allocation de Kela et crèche, avec des exemples.',
   breadcrumb: 'Coût de la vie',
   hero: {
     eyebrow: 'Le coût de la vie en Laponie',

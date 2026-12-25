@@ -114,9 +114,9 @@ export const TOWN_KITTILA_LEVI: HousingCopyMap = {
     sources: pickSources('fi', SOURCES),
   },
   en: {
-    metaTitle: 'Rentals in Kittilä and Levi: Municipal Flats, Seasonal Leases',
+    metaTitle: 'Rentals in Kittilä and Levi. Municipal Flats, Seasonal Leases',
     metaDescription:
-      'Renting in Kittilä and Levi: the municipal Kittilän Vuokratalot Oy, seasonal rents on holiday apartments, staff housing for seasonal workers and Kela support.',
+      'Renting in Kittilä and Levi. The municipal Kittilän Vuokratalot Oy, seasonal rents on holiday apartments, staff housing for seasonal workers and Kela support.',
     breadcrumb: 'Kittilä and Levi',
     hero: {
       eyebrow: 'Kittilä, 6,973 residents',

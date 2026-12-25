@@ -102,7 +102,7 @@ const sivu: HousingCopyMap = {
     sources: [...pickSources('fi', SOURCES), ...omat(OMAT, 'fi')],
   },
   en: {
-    metaTitle: 'Rentals in Pello: Free Flats and What They Cost',
+    metaTitle: 'Rentals in Pello. Free Flats and What They Cost',
     metaDescription: 'Pello has municipal rental flats you can move into at once, and the night train from Helsinki stops in the centre. See rents, how to apply and services.',
     breadcrumb: 'Pello',
     hero: { eyebrow: 'Pello, 3,146 residents', title: 'Rentals in Pello.', subtitle: 'On the river Tornionjoki at the Swedish border. In December the municipal company listed 20 flats, and most were available at once.' },

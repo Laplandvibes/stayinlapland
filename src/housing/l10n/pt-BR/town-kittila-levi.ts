@@ -10,9 +10,9 @@ import common from './common';
 const SOURCES = ['tkVuokrat', 'tkVaesto', 'kela', 'kittila', 'yle2023', 'yle2017', 'ahvl', 'rakli'] as const;
 
 const copy: HousingPageCopy = {
-  metaTitle: 'Aluguel em Kittilä e Levi: apartamentos municipais e sazonais',
+  metaTitle: 'Aluguel em Kittilä e Levi. Apartamentos municipais e sazonais',
   metaDescription:
-    'Alugar em Kittilä e Levi: a empresa municipal Kittilän Vuokratalot Oy, aluguel de temporada, moradia para trabalhadores sazonais e apoio da Kela.',
+    'Alugar em Kittilä e Levi. A empresa municipal Kittilän Vuokratalot Oy, aluguel de temporada, moradia para trabalhadores sazonais e apoio da Kela.',
   breadcrumb: 'Kittilä e Levi',
   hero: {
     eyebrow: 'Kittilä, 6.973 habitantes',

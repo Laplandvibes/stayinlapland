@@ -43,7 +43,7 @@
       "src/housing/l10n/{lang}/town-rovaniemi.ts",
       "src/housing/arki/rovaniemi.ts"
     ],
-    "fallbackTitle": "Rentals in Rovaniemi: Rents, Landlords and How to Apply",
+    "fallbackTitle": "Rentals in Rovaniemi. Rents, Landlords and How to Apply",
     "fallbackDescription": "Renting a flat in Rovaniemi: rent per m² from Statistics Finland 2026, the landlords listed by the city, DAS for students and when to apply.",
     "ogImage": "/og/rentals-rovaniemi.jpg",
     "ogCard": {
@@ -101,7 +101,7 @@
       "src/housing/l10n/{lang}/town-kemijarvi.ts",
       "src/housing/arki/kemijarvi.ts"
     ],
-    "fallbackTitle": "Rentals in Kemijärvi: the City’s 560 Flats and How to Apply",
+    "fallbackTitle": "Rentals in Kemijärvi. City Flats and How to Apply",
     "fallbackDescription": "Renting in Kemijärvi: the city’s 560 rental flats, the online application, the 2026 rent increases and Kela housing allowance.",
     "ogImage": "/og/rentals-kemijarvi.jpg",
     "ogCard": {
@@ -131,7 +131,7 @@
       "src/housing/l10n/{lang}/town-sodankyla.ts",
       "src/housing/arki/sodankyla.ts"
     ],
-    "fallbackTitle": "Rentals in Sodankylä: 720 Municipal Flats and What They Cost",
+    "fallbackTitle": "Rentals in Sodankylä. Municipal Flats and What They Cost",
     "fallbackDescription": "Renting in Sodankylä: the municipal company’s roughly 720 flats, rents per m², free flats and Kela support.",
     "ogImage": "/og/rentals-sodankyla.jpg",
     "ogCard": {
@@ -240,7 +240,7 @@
     "harvestFiles": [
       "src/housing/towns-fi-en/keminmaa.ts"
     ],
-    "fallbackTitle": "Rentals in Keminmaa: Rents and How to Apply",
+    "fallbackTitle": "Rentals in Keminmaa. Rents and How to Apply",
     "fallbackDescription": "Keminmaa’s municipal company has 300 rental flats next to Kemi. See what a studio, a two-room and a three-room flat cost and how to apply for one.",
     "ogImage": "/og/rentals-keminmaa.jpg",
     "ogCard": {
@@ -259,7 +259,7 @@
     "harvestFiles": [
       "src/housing/towns-fi-en/muonio.ts"
     ],
-    "fallbackTitle": "Rentals in Muonio: Rents and How to Find a Flat",
+    "fallbackTitle": "Rentals in Muonio. Rents and How to Find a Flat",
     "fallbackDescription": "Muonio has over a hundred municipal rental flats and many times more applicants. See rents, furnished rooms, free housing advice, schools and health.",
     "ogImage": "/og/rentals-muonio.jpg",
     "ogCard": {
@@ -278,7 +278,7 @@
     "harvestFiles": [
       "src/housing/towns-fi-en/ranua.ts"
     ],
-    "fallbackTitle": "Rentals in Ranua: Free Flats and What They Cost",
+    "fallbackTitle": "Rentals in Ranua. Free Flats and What They Cost",
     "fallbackDescription": "Ranua has municipal rental flats you can move into at once. See example rents for two and three rooms, how to apply, and schools, health and transport.",
     "ogImage": "/og/rentals-ranua.jpg",
     "ogCard": {
@@ -297,7 +297,7 @@
     "harvestFiles": [
       "src/housing/towns-fi-en/posio.ts"
     ],
-    "fallbackTitle": "Rentals in Posio: Free Flats and What They Cost",
+    "fallbackTitle": "Rentals in Posio. Free Flats and What They Cost",
     "fallbackDescription": "In Posio a studio costs a little over €300 and a three-room flat about €630. See the free flats, how to apply, benefits for newcomers and services.",
     "ogImage": "/og/rentals-posio.jpg",
     "ogCard": {
@@ -316,7 +316,7 @@
     "harvestFiles": [
       "src/housing/towns-fi-en/ylitornio.ts"
     ],
-    "fallbackTitle": "Rentals in Ylitornio: Rents and How to Apply",
+    "fallbackTitle": "Rentals in Ylitornio. Rents and How to Apply",
     "fallbackDescription": "Ylitornio has some of Lapland’s lowest subsidised rents, 207 municipal flats and building plots for one euro. See how to apply, schools and trains.",
     "ogImage": "/og/rentals-ylitornio.jpg",
     "ogCard": {
@@ -335,7 +335,7 @@
     "harvestFiles": [
       "src/housing/towns-fi-en/pello.ts"
     ],
-    "fallbackTitle": "Rentals in Pello: Free Flats and What They Cost",
+    "fallbackTitle": "Rentals in Pello. Free Flats and What They Cost",
     "fallbackDescription": "Pello has municipal rental flats you can move into at once, and the night train from Helsinki stops in the centre. See rents, how to apply and services.",
     "ogImage": "/og/rentals-pello.jpg",
     "ogCard": {
@@ -354,7 +354,7 @@
     "harvestFiles": [
       "src/housing/towns-fi-en/salla.ts"
     ],
-    "fallbackTitle": "Rentals in Salla: Rents and How to Apply",
+    "fallbackTitle": "Rentals in Salla. Rents and How to Apply",
     "fallbackDescription": "Salla’s municipal company has 243 rental flats, and some are usually free at once. See how to apply, rent levels, local benefits, schools and health.",
     "ogImage": "/og/rentals-salla.jpg",
     "ogCard": {
@@ -411,7 +411,7 @@
     "harvestFiles": [
       "src/housing/towns-fi-en/tervola.ts"
     ],
-    "fallbackTitle": "Rentals in Tervola: Free Flats and What They Cost",
+    "fallbackTitle": "Rentals in Tervola. Free Flats and What They Cost",
     "fallbackDescription": "Tervola has 224 municipal rental flats, its own railway station and a €6,000 baby bonus. See free flats, rents, how to apply and local services.",
     "ogImage": "/og/rentals-tervola.jpg",
     "ogCard": {
@@ -430,7 +430,7 @@
     "harvestFiles": [
       "src/housing/towns-fi-en/simo.ts"
     ],
-    "fallbackTitle": "Rentals in Simo: Free Flats and What They Cost",
+    "fallbackTitle": "Rentals in Simo. Free Flats and What They Cost",
     "fallbackDescription": "Simo has 20 free municipal rental flats, and two rooms start at €401 a month. See rents, how to apply, seaside plots, the baby bonus and local services.",
     "ogImage": "/og/rentals-simo.jpg",
     "ogCard": {
@@ -449,7 +449,7 @@
     "harvestFiles": [
       "src/housing/towns-fi-en/pelkosenniemi-pyha.ts"
     ],
-    "fallbackTitle": "Rentals in Pelkosenniemi and Pyhä: Rents and How to Apply",
+    "fallbackTitle": "Rentals in Pelkosenniemi and Pyhä. Rents and How to Apply",
     "fallbackDescription": "In Pelkosenniemi a studio costs €378 a month, while the municipal flats in Pyhä are nearly always full. See rents, how to apply and local services.",
     "ogImage": "/og/rentals-pelkosenniemi-pyha.jpg",
     "ogCard": {
@@ -468,7 +468,7 @@
     "harvestFiles": [
       "src/housing/towns-fi-en/savukoski.ts"
     ],
-    "fallbackTitle": "Rentals in Savukoski: Municipal Flats and What They Cost",
+    "fallbackTitle": "Rentals in Savukoski. Municipal Flats and What They Cost",
     "fallbackDescription": "The Municipality of Savukoski has 42 rental flats, and a 42 m² studio costs €260 a month. See free flats, how to apply, plots and local services.",
     "ogImage": "/og/rentals-savukoski.jpg",
     "ogCard": {
@@ -484,7 +484,7 @@
       "src/housing/seasonal.ts",
       "src/housing/l10n/{lang}/seasonal.ts"
     ],
-    "fallbackTitle": "Seasonal Worker Housing in Lapland: Levi, Ylläs, Saariselkä",
+    "fallbackTitle": "Seasonal Worker Housing in Lapland. Levi, Ylläs, Saariselkä",
     "fallbackDescription": "Where seasonal workers live at Levi, Ylläs, Saariselkä and Rovaniemi: staff housing, seasonal leases or a municipal flat, and what to ask before you sign.",
     "ogImage": "/og/seasonal-worker-housing.jpg",
     "ogCard": {
@@ -512,8 +512,8 @@
       "src/housing/moving.ts",
       "src/housing/l10n/{lang}/moving.ts"
     ],
-    "fallbackTitle": "Moving to Lapland: A Practical Guide to the First Month",
-    "fallbackDescription": "Address notification, winter tyres, daycare fees, electricity and the polar night: what to sort out in your first month in Finnish Lapland.",
+    "fallbackTitle": "Moving to Lapland. A Practical Guide to the First Month",
+    "fallbackDescription": "Address notification, winter tyres, daycare fees, electricity and the polar night. What to sort out in your first month in Finnish Lapland.",
     "ogImage": "/og/moving-to-lapland.jpg",
     "ogCard": {
       "hero": "/images/housing-moving-hero-talvitie.webp",
@@ -587,7 +587,7 @@
       "src/housing/longstays.ts",
       "src/housing/l10n/{lang}/longstays.ts"
     ],
-    "fallbackTitle": "A Month or a Winter in Lapland: Flat, Cabin or Staff Housing",
+    "fallbackTitle": "A Month or a Winter in Lapland. Flat, Cabin or Staff Housing",
     "fallbackDescription": "Staying a month or a winter in Finnish Lapland: a furnished rental flat, a cabin by the week or staff housing. What the tenancy law covers and when to notify your address.",
     "ogImage": "/og/long-stays.jpg",
     "ogCard": {
@@ -615,8 +615,8 @@
       "src/housing/whentogo.ts",
       "src/housing/l10n/{lang}/whentogo.ts"
     ],
-    "fallbackTitle": "Best Time to Visit Lapland: Month-by-Month Guide",
-    "fallbackDescription": "When to visit Finnish Lapland, month by month: temperatures, daylight, snow, auroras, midnight sun, autumn colours and mosquitoes, with official figures.",
+    "fallbackTitle": "Best Time to Visit Lapland. Month-by-Month Guide",
+    "fallbackDescription": "When to visit Finnish Lapland, month by month. Temperatures, daylight, snow, auroras, midnight sun, autumn colours and mosquitoes, with official figures.",
     "ogImage": "/og/when-to-go.jpg",
     "ogCard": {
       "hero": "/images/whentogo-hero-tykky.webp",

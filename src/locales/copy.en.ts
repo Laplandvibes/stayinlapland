@@ -140,9 +140,9 @@ export const copyEN: SectionCopy = {
     ],
   },
   home: {
-    metaTitle: 'Living in Lapland: Rentals, Seasonal Work and Moving',
+    metaTitle: 'Living in Lapland. Rentals, Seasonal Work and Moving',
     metaDescription:
-      'Living in Finnish Lapland: rentals from Rovaniemi to Ivalo, seasonal worker housing, moving and the cost of living. A studio in Rovaniemi is about €560 a month.',
+      'Living in Finnish Lapland. Rentals from Rovaniemi to Ivalo, seasonal worker housing, moving and the cost of living. A studio in Rovaniemi is about €560 a month.',
     schemaName: 'StayInLapland, Long Stays & Boutique Hotels in Finnish Lapland',
     breadcrumbHome: 'Home',
     stats: { stays: 'Hand-picked stays', bases: 'Lapland bases', categories: 'Ways to stay', months: 'Months rated' },
@@ -402,7 +402,7 @@ export const copyEN: SectionCopy = {
   bookingGuide: {
     metaTitle: 'Lapland Booking Guide',
     metaDescription:
-      'Practical Lapland booking guide, when to come for the best aurora, how to get there, what to pack, what it costs, and cancellation tips.',
+      'When to come for the northern lights, how to get to Lapland, what to pack, what the trip costs and what to check in the cancellation terms before you book.',
     breadcrumb: 'Booking Guide',
     pageHero: {
       eyebrow: 'Plan your trip',
@@ -436,7 +436,7 @@ export const copyEN: SectionCopy = {
         ],
       },
       {
-        title: 'Budget reality check',
+        title: 'What the trip costs',
         body: [
           'Cabin for a week: €800–1,700, for 4–6 people in January.',
           'Hotel in Rovaniemi: €240–400, a night for two in January.',

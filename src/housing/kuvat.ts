@@ -11,7 +11,7 @@ export const TALVI: Record<string, { kuva: string; pos?: string }> = {
   muonio: { kuva: '/images/housing-muonio-hero-jarvi.webp', pos: '50% 50%' },
   ranua: { kuva: '/images/housing-ranua-hero-kuuset.webp', pos: '50% 40%' },
   posio: { kuva: '/images/housing-posio-hero-riisitunturi.webp', pos: '50% 45%' },
-  ylitornio: { kuva: '/images/housing-ylitornio-hero-jokilaakso.webp', pos: '50% 70%' },
+  ylitornio: { kuva: '/images/housing-ylitornio-hero-aavasaksa.webp', pos: '50% 48%' },
   pello: { kuva: '/images/housing-pello-hero-talviaamu.webp', pos: '50% 50%' },
   salla: { kuva: '/images/housing-salla-hero-tie.webp', pos: '50% 50%' },
   enontekio: { kuva: '/images/housing-enontekio-hero-saana.webp', pos: '50% 60%' },

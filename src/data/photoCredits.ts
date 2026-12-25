@@ -56,6 +56,19 @@ export type PhotoCredit = {
 };
 
 export const PHOTO_CREDITS: Record<string, PhotoCredit> = {
+  // Ylitornion vuokrasivun yläkuva: Aavasaksa lännestä huhtikuun hangella. Paikka on kuvaajan kuvauksesta ja Commonsin luokasta Aavasaksa.
+  '/images/housing-ylitornio-hero-aavasaksa.webp': {
+    author: 'Swevixen',
+    license: 'CC BY-SA 4.0',
+    licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/',
+    sourceUrl: 'https://commons.wikimedia.org/wiki/File:Aavasaksa_5.jpg',
+    title: 'Aavasaksa 5.jpg',
+    taken: '2012-04-09',
+    changes: 'Rajaus 16:9 ja puhelimen rajaus, vaalennettu.',
+    fetched: '2026-12-25',
+    cost: '0 €',
+    place: { en: 'Aavasaksa, Ylitornio', fi: 'Aavasaksa, Ylitornio' },
+  },
   // Sovelluksen puhelinkuvissa (sovelluskortti ja verkostovalikko) näkyvät avoimen lisenssin kuvat, ks. SOVELLUSKUVAT.
   '/images/app-promo/near-fi.webp': {
     author: 'themadpenguin',
@@ -537,7 +550,7 @@ export const STOCK_RECEIPTS = [
   { file: 'housing-inari-hero-hirsitalot.webp', source: 'Unsplash', id: '_Uw06032stA', url: 'https://unsplash.com/photos/_Uw06032stA', author: 'Mark Blackwell', published: '2020-04-06', changes: 'Pienennys, ei rajausta; kuvaajan merkintä Ivalo, Inari' },
   { file: 'housing-sodankyla-hero-kiilopaa.webp', source: 'Unsplash', id: 'BARjx4dEaCE', url: 'https://unsplash.com/photos/BARjx4dEaCE', author: 'Harri P', published: '2023-01-23', changes: 'Pienennys, ei rajausta; kuvaajan merkintä Kiilopää, Sodankylä' },
   { file: 'housing-kittila-levi-hero-talvi.webp', source: 'Unsplash', id: 'HShd0DeMRIc', url: 'https://unsplash.com/photos/HShd0DeMRIc', author: 'Joakim Honkasalo', published: '2018-12-30', changes: 'Rajaus 16:9; kuvaajan merkintä Lapland Wilderness, Levi' },
-  { file: 'housing-kolari-hero-yllastunturi.webp', source: 'Pexels', id: '19896878', url: 'https://www.pexels.com/photo/19896878/', author: 'Fanny Hagan-Södervall', published: '2024-01-17', changes: 'Rajaus 16:9; kuvaajan merkintä Ylläs (sama kuva kuin varausoppaassa, bookingguide-hero-tunturi.webp)' },
+  { file: 'housing-kolari-hero-yllastunturi.webp', source: 'Pexels', id: '19896878', url: 'https://www.pexels.com/photo/19896878/', author: 'Fanny Hagan-Södervall', published: '2024-01-17', changes: 'Rajaus 16:9; kuvaajan merkintä Ylläs' },
   { file: 'housing-kemijarvi-hero-mokit.webp', source: 'Unsplash', id: 'MYJVaCl6M4M', url: 'https://unsplash.com/photos/MYJVaCl6M4M', author: 'Datingscout', published: '2021-01-05', changes: 'Rajaus 16:9; kuvaajan merkintä Lapland, Finland, alt ei nimeä paikkaa' },
   { file: 'housing-pelkosenniemi-hero-jarvi.webp', source: 'Pexels', id: '30654164', url: 'https://www.pexels.com/photo/30654164/', author: 'Michelle Chadwick', published: '2025-02-10', changes: 'Rajaus 16:9; kuvaajan merkintä Pelkosenniemi' },
   { file: 'housing-simo-hero-joki.webp', source: 'Unsplash', id: 'JvV4bT_vLt8', url: 'https://unsplash.com/photos/JvV4bT_vLt8', author: 'Matthias Speicher', published: '2020-03-22', changes: 'Rajaus 16:9; kuvaajan merkintä Finland, alt ei nimeä paikkaa' },
@@ -551,7 +564,7 @@ export const STOCK_RECEIPTS = [
   { file: 'housing-posio-hero-riisitunturi.webp', source: 'Unsplash', id: 'NeqHpttQA6U', url: 'https://unsplash.com/photos/NeqHpttQA6U', author: 'Himmel S', published: '2026-01-16', changes: 'Rajaus 16:9; kuvaajan merkintä Riisitunturin kansallispuisto' },
   { file: 'housing-utsjoki-hero-tunturi.webp', source: 'Unsplash', id: 'JGIg4PwTqKU', url: 'https://unsplash.com/photos/JGIg4PwTqKU', author: 'Jaakko Kemppainen', published: '2023-05-02', changes: 'Rajaus 16:9; kuvaajan merkintä Kaunispää, alt ei nimeä paikkaa' },
   { file: 'housing-pello-hero-talviaamu.webp', source: 'Pexels', id: '35728989', url: 'https://www.pexels.com/photo/35728989/', author: 'Ivan Dražić', published: '2026-01-18', changes: 'Rajaus 16:9, värikylläisyys 70 %; kuvaajan merkintä Lapland, alt ei nimeä paikkaa' },
-  { file: 'housing-ylitornio-hero-jokilaakso.webp', source: 'Pexels', id: '20039608', url: 'https://www.pexels.com/photo/20039608/', author: 'Horia Surdu', published: '2024-01-28', changes: 'Rajaus 16:9; ei paikkamerkintää, alt ei nimeä paikkaa' },
+  { file: 'housing-ylitornio-hero-jokilaakso.webp', source: 'Pexels', id: '20039608', url: 'https://www.pexels.com/photo/20039608/', author: 'Horia Surdu', published: '2024-01-28', changes: 'Rajaus 16:9; ei paikkamerkintää. Ei käytössä 25.12.2026 alkaen, tilalla housing-ylitornio-hero-aavasaksa.webp' },
   { file: 'housing-ranua-hero-kuuset.webp', source: 'Pexels', id: '30433167', url: 'https://www.pexels.com/photo/30433167/', author: 'Mari Anteroinen', published: '2025-01-27', changes: 'Rajaus 16:9; kuvaajan merkintä Lapland, alt ei nimeä paikkaa' },
   { file: 'housing-tervola-hero-metsa.webp', source: 'Pexels', id: '36099395', url: 'https://www.pexels.com/photo/36099395/', author: 'Daniel Shipilov', published: '2026-02-10', changes: 'Pienennys, ei rajausta; kuvaajan merkintä Finland, alt ei nimeä paikkaa' },
   { file: 'housing-kemi-hero-kaupungintalo-talvi.webp', source: 'Wikimedia Commons', id: 'File:Kemin kaupungintalo Kemi 2026-01-06 01.jpg', url: 'https://commons.wikimedia.org/wiki/File:Kemin_kaupungintalo_Kemi_2026-01-06_01.jpg', author: 'Leonhard Lenz', published: '2026-01-06', changes: 'CC0: rajaus 16:9' },
@@ -563,7 +576,8 @@ export const STOCK_RECEIPTS = [
   { file: 'insurance-porot-tiella.webp', source: 'Pexels', id: '10493062', url: 'https://www.pexels.com/photo/10493062/', author: 'Ayves', published: '2021-12-09', changes: 'Rajaus 4:3 (2400x1600 → 1400x1050 WebP q80); paikkaa ei väitetä (kuvaajan tunnisteissa Ruotsi, alt ei nimeä paikkaa). Vakuutussivun yläosa, haettu 22.12.2026, 0 €' },
   { file: 'pillar-long-stays-hero-mokki.webp + housing-longstay-card-mokki.webp', source: 'Pexels', id: '803270', url: 'https://www.pexels.com/photo/803270/', author: 'Baptiste Valthier', published: '2018-01-15', changes: 'Rajaus 4:3 kortille' },
   { file: 'whentogo-hero-tykky.webp', source: 'Pexels', id: '28359749', url: 'https://www.pexels.com/photo/28359749/', author: 'Sergey Guk', published: '2024-09-11', changes: 'Rajaus 16:9; paikkaa ei väitetä (kuvaajan paikkatiedot epäluotettavia)' },
-  { file: 'bookingguide-hero-tunturi.webp', source: 'Pexels', id: '19896878', url: 'https://www.pexels.com/photo/19896878/', author: 'Fanny Hagan-Södervall', published: '2024-01-17', changes: 'Rajaus 16:9' },
+  { file: 'bookingguide-hero-puutalo.webp, -768.webp ja -puhelin.webp', source: 'Pexels', id: '26926867', url: 'https://www.pexels.com/photo/small-house-in-finland-in-winter-26926867/', author: 'Katja Rutsch', published: '2024-07-03', changes: 'Rajaus 4:3 ja puhelimen rajaus, vaalennettu; kuvattu 1.4.2024, kuvaajan merkintä Rovaniemi, Lapland, alt ei nimeä paikkaa' },
+  { file: 'bookingguide-hero-tunturi.webp', source: 'Pexels', id: '19896878', url: 'https://www.pexels.com/photo/19896878/', author: 'Fanny Hagan-Södervall', published: '2024-01-17', changes: 'Rajaus 16:9. Ei käytössä 25.12.2026 alkaen, sama kuva on Kolarin sivulla' },
   { file: 'housing-card-kemin-kirkko.webp', source: 'Pexels', id: '37254048', url: 'https://www.pexels.com/photo/37254048/', author: 'Markku Soini', published: '2026-04-25', changes: 'Rajaus 4:3' },
   { file: 'housing-arki-revontulet.webp', source: 'Pexels', id: '11747543', url: 'https://www.pexels.com/photo/11747543/', author: 'Jamo Images', published: '2022-04-08', changes: 'Rajaus 4:3' },
   { file: 'housing-arki-pilkki.webp', source: 'Pexels', id: '3224109', url: 'https://www.pexels.com/photo/3224109/', author: 'Hert Niks', published: '2019-11-14', changes: 'Rajaus 4:3; paikkaa ei väitetä' },

@@ -56,7 +56,7 @@ export default function BookingGuide() {
       />
 
       <div className="st-sivu">
-        <Ylaosa kuva="/images/bookingguide-hero-tunturi.webp" murut={<PageBreadcrumb />} ylarivi={b.pageHero.eyebrow} otsikko={sido(b.pageHero.title)} johdanto={b.pageHero.subtitle}>
+        <Ylaosa kuva="/images/bookingguide-hero-puutalo.webp" puhelin="/images/bookingguide-hero-puutalo-puhelin.webp" sijainti="32% 60%" murut={<PageBreadcrumb />} ylarivi={b.pageHero.eyebrow} otsikko={sido(b.pageHero.title)} johdanto={b.pageHero.subtitle}>
           <nav className={valinnat(b.sections.map((s) => s.title))} aria-label={b.breadcrumb}>
             {b.sections.map((s, i) => <a key={s.title} href={`#osa-${i + 1}`}>{s.title}<Nuoli suunta="alas" /></a>)}
           </nav>

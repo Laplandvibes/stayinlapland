@@ -70,7 +70,7 @@ const copy: HousingPageCopy = {
         head: ['', 'Lappland (Region)', 'Ganz Finnland'],
         rows: [
           ['Studios', '17,25', '20,49'],
-          ['Zweizimmerwohnungen', '12,87', '15,07'],
+          ['Zweizimmer\u00adwohnungen', '12,87', '15,07'],
           ['Drei Zimmer und mehr', '11,08', '13,98'],
           ['Alle Wohnungen', '13,14', '15,99'],
         ],

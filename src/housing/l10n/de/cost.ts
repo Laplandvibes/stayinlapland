@@ -38,7 +38,7 @@ const copy: HousingPageCopy = {
         head: ['', 'Rovaniemi', 'Lappland (Region)', 'Ganz Finnland'],
         rows: [
           ['Studios', '18,63', '17,25', '20,49'],
-          ['Zweizimmerwohnungen', '14,40', '12,87', '15,07'],
+          ['Zweizimmer\u00adwohnungen', '14,40', '12,87', '15,07'],
           ['Drei Zimmer und mehr', '12,29', '11,08', '13,98'],
           ['Alle Wohnungen', '14,63', '13,14', '15,99'],
         ],

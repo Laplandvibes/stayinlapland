@@ -2,6 +2,7 @@ import { ChevronDown } from 'lucide-react';
 import { PhotoCreditList } from './PhotoCredit';
 import type { PhotoCredit as Credit } from '../data/photoCredits';
 import { taustat } from './osat/apu';
+import { useLocalePath } from '../i18n/useLang';
 
 /**
  * Lähteet, tarkistusmerkintä ja kuvien tekijätiedot YHDEN suljetun rivin takana
@@ -53,6 +54,9 @@ export default function SourcesDisclosure({
   /** Umami-sivutunniste ulos vieville linkeille. */
   page: string;
 }) {
+  const localePath = useLocalePath();
+  // Verkoston oma lähdesivu avautuu lukijan kielellä, muut lähteet sellaisenaan.
+  const osoite = (url: string) => url.replace(/^(https:\/\/laplandvibes\.com|https:\/\/laplandwork\.com)(\/.*)$/, (_, oma: string, polku: string) => oma + localePath(polku));
   return (
     <section className="ev-osio" style={taustat('lumi', 'jaa')}>
       <div className="ev-sisus">
@@ -71,7 +75,7 @@ export default function SourcesDisclosure({
                   {sources.map((s) => (
                     <li key={s.id}>
                       <a
-                        href={s.url}
+                        href={osoite(s.url)}
                         lang={s.lang}
                         target="_blank"
                         rel="noopener"

@@ -334,7 +334,7 @@ const DEFS = {
   laplandwork: {
     fi: 'LaplandWork: Muutto Suomeen: luvat, henkilötunnus, verokortti, pankkitili',
     en: 'LaplandWork: Moving to Finland: permits, personal identity code, tax card, bank account',
-    url: 'https://laplandwork.com/moving-to-finland',
+    url: 'https://laplandwork.com/moving-to-finland/',
   },
   lapha: {
     fi: 'Lapin hyvinvointialue (Lapha): sosiaali- ja terveyspalvelut',

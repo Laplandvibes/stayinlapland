@@ -38,7 +38,7 @@ const copy: HousingPageCopy = {
         head: ['', 'Alle Mieten', 'Neue Mieten', 'Ganz Finnland'],
         rows: [
           ['Studios', '18,63', '20,14', '20,49'],
-          ['Zweizimmerwohnungen', '14,40', '16,40', '15,07'],
+          ['Zweizimmer\u00adwohnungen', '14,40', '16,40', '15,07'],
           ['Drei Zimmer und mehr', '12,29', '13,66', '13,98'],
           ['Alle Wohnungen', '14,63', '15,93', '15,99'],
         ],

@@ -20,7 +20,7 @@ const common: HousingCommonCopy = {
     "affiliateNote": "Partnerlänk: en bokning ger oss provision; priset för dig är detsamma.",
     "onThisPage": "På den här sidan",
     "photo": "Foto",
-    "photosHeading": "Fotografer",
+    "photosHeading": "Bildkällor",
     "photosLead": "Fotografer och licenser. Övriga bilder är våra egna eller från Unsplash och Pexels."
   },
   "work": {

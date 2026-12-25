@@ -21,7 +21,7 @@ const common: HousingCommonCopy = {
     "onThisPage": "このページの内容",
     "photo": "写真",
     "photosHeading": "写真クレジット",
-    "photosLead": "撮影者とライセンスです。その他の写真は当サイトの写真、またはUnsplashとPexelsの写真です。"
+    "photosLead": "撮影者とライセンスです。その他の写真は、当サイトのもの、またはUnsplashとPexelsのものです。"
   },
   "work": {
     "kicker": "姉妹サイト · LaplandWork.com",

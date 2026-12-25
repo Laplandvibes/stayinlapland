@@ -175,8 +175,7 @@
     "fallbackDescription": "Renting in Kittilä and Levi: the municipal company, seasonal rents on holiday apartments, staff housing and Kela support.",
     "ogImage": "/og/rentals-kittila-levi.jpg",
     "ogCard": {
-      "heroTalvi": "/images/housing-kittila-levi-hero-talvi.webp",
-      "heroKesa": "/images/housing-levi-uudet-talot.webp",
+      "hero": "/images/housing-kittila-levi-hero-talvi.webp",
       "line": "Rentals in Kittilä and Levi",
       "lineFi": "Vuokra-asunnot Kittilässä ja Levillä",
       "lines": {

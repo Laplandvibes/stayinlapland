@@ -68,7 +68,7 @@ export const KORTTI_ALT: Record<Lang, Record<Korttikuva, string>> = {
     punainen: 'Una baita rossa tra alberi coperti di brina',
   },
   nl: {
-    'long-stays': 'Een houten blokhuis en een bijgebouw onder een dik pak sneeuw en een diepblauwe lucht',
+    'long-stays': 'Een blokhuis en een bijgebouw onder een dik pak sneeuw en een diepblauwe lucht',
     hotels: 'Hotelkamers als losse huisjes in een besneeuwd bos, vanuit de lucht',
     'glass-igloos': 'Verlichte glazen iglo’s in een besneeuwd bos bij Kakslauttanen',
     wilderness: 'Kleine blokhutten tussen besneeuwde sparren in de lage winterzon, vanuit de lucht',

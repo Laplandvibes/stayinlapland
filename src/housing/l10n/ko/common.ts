@@ -21,7 +21,7 @@ const common: HousingCommonCopy = {
     "onThisPage": "이 페이지의 내용",
     "photo": "사진",
     "photosHeading": "사진 출처",
-    "photosLead": "촬영자와 라이선스입니다. 그 밖의 사진은 저희 사진이거나 Unsplash와 Pexels의 사진입니다."
+    "photosLead": "촬영자와 라이선스입니다. 그 밖의 사진은 저희가 찍은 것이거나 Unsplash와 Pexels에서 가져온 것입니다."
   },
   "work": {
     "kicker": "자매 사이트 · LaplandWork.com",

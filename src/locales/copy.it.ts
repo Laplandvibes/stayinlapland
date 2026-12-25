@@ -14,7 +14,7 @@ export const copyIT: SectionCopy = {
       'Baite a settimana, design hotel a Rovaniemi, igloo di vetro per le notti da non perdere e lodge nella natura selvaggia, lontano da tutto.',
     liveLabel: 'Disponibilità in tempo reale · Ricerca Trip.com',
     browseLongStays: 'Sfogli i soggiorni lunghi',
-    seeHotels: 'Veda gli hotel',
+    seeHotels: 'Vedi gli hotel',
   },
   newsletter: {
     ...copyEN.newsletter,
@@ -23,7 +23,7 @@ export const copyIT: SectionCopy = {
     lead:
       'La maggior parte delle strutture per soggiorni lunghi di questo sito libera l\'inventario invernale a fine agosto, e va a ruba. Raccontiamo quando si aprono le finestre di prenotazione, e le settimane di bassa stagione (novembre, fine aprile) quando i prezzi scendono mentre le aurore restano visibili.',
     placeholder: 'Il Suo indirizzo email',
-    subscribe: 'Si iscriva',
+    subscribe: 'Iscriviti',
     subscribing: 'Iscrizione in corso…',
     success:
       'Ci siamo quasi. Confermi l\'iscrizione dall\'e-mail che Le abbiamo appena inviato.',
@@ -51,7 +51,7 @@ export const copyIT: SectionCopy = {
       'Molti dei soggiorni lunghi su questo sito vengono prenotati da chi è arrivato per una stagione sciistica, un contratto di ingegneria artica o un mese di lavoro da remoto, e si è innamorato del posto. Se è questo il Suo caso, c’è un sito dedicato al lavoro.',
     fullP2B:
       ' raccoglie in un solo posto le offerte di lavoro della Lapponia finlandese, dai lavori stagionali in hotel e ristoranti ai posti nelle stazioni sciistiche, negli allevamenti di husky, negli ospedali e nell’ingegneria a Rovaniemi, Levi, Saariselkä e Inari. Gratuito per chi cerca lavoro, tre fasce di prezzo per i datori di lavoro.',
-    fullCta: 'Veda le offerte di lavoro in Lapponia',
+    fullCta: 'Vedi le offerte di lavoro in Lapponia',
     blocks: [
       { label: 'Stagione in hotel e ristoranti', tag: 'Levi · Ylläs · Saariselkä' },
       { label: 'Allevamenti di husky', tag: 'Stagionale nov–apr' },
@@ -97,21 +97,21 @@ export const copyIT: SectionCopy = {
         recommendation: 'Hotel boutique a Rovaniemi',
         rationale:
           'Un design hotel come Arctic Light o Arctic TreeHouse è comodo per l’aeroporto, i ristoranti e il Villaggio di Babbo Natale, senza costringere la famiglia in una baita isolata dove ogni sera bisogna pensare al riscaldamento.',
-        ctaLabel: 'Veda gli hotel',
+        ctaLabel: 'Vedi gli hotel',
       },
       {
         forWho: 'Visitatore di ritorno · 7–14 notti · base in un solo posto',
         recommendation: 'Baita per un soggiorno lungo a Levi o Saariselkä',
         rationale:
           'Si fermi per una settimana. Un appartamento con due camere a Levi Spirit o una baita in collina vicino a Saariselkä offre tariffe settimanali, sauna privata e tempo sufficiente per ambientarsi in Lapponia, invece di correre da un’esperienza all’altra.',
-        ctaLabel: 'Veda i soggiorni lunghi',
+        ctaLabel: 'Vedi i soggiorni lunghi',
       },
       {
         forWho: 'Anniversario · pensionamento · gruppo in esclusiva',
         recommendation: 'Un lodge nella natura',
         rationale:
           'Un lodge nella natura è il modo più esclusivo di celebrare l’occasione. Una Iso-Syöte Eagle View Suite offre isolamento sopra la linea degli alberi, e una villa al Wilderness Hotel Nangu aggiunge attività guidate dai Sami sul Lago Inari, entrambe abbastanza private da far sembrare l’intero paesaggio Suo, senza il prezzo di un’esclusiva totale.',
-        ctaLabel: 'Veda i lodge nella natura',
+        ctaLabel: 'Vedi i lodge nella natura',
       },
     ],
   },
@@ -138,7 +138,7 @@ export const copyIT: SectionCopy = {
     },
     propertyWord: 'struttura',
     propertiesWord: 'strutture',
-    explore: 'Esplori',
+    explore: 'Esplora',
     pullQuote: {
       text:
         'La Lapponia è più grande di quanto la gente si aspetti, e la strada tra Rovaniemi e Saariselkä richiede mezza giornata in ciascuna direzione. Il più grande errore al primo viaggio è prenotare tre basi diverse in cinque notti.',
@@ -168,7 +168,7 @@ export const copyIT: SectionCopy = {
         a: 'Rovaniemi. È la città più grande della Lapponia finlandese, con oltre 66.000 abitanti. Negozi e ristoranti sono aperti tutto l’anno e ogni giorno ci sono voli per Helsinki. Prima di prenotare conviene chiedere all’host com’è la connessione internet.',
       },
     ],
-    fullGuideCta: 'Legga la guida completa alle prenotazioni',
+    fullGuideCta: 'Leggi la guida completa alle prenotazioni',
     categoryDescriptions: {
       longStays: 'Affitti settimanali e mensili, ville, baite di design, appartamenti per sciatori.',
       hotels: 'Hotel boutique, design e classici della Lapponia per soggiorni brevi.',
@@ -228,8 +228,8 @@ export const copyIT: SectionCopy = {
       'Per 5+ notti con lo stesso ritmo di viaggio, sci, cucina, sauna e si ricomincia, una baita o un appartamento a soggiorno lungo batte qualsiasi di questi hotel per costo a notte e qualità della vita. Gli hotel hanno senso quando le giornate sono diverse l’una dall’altra.',
     counterP2:
       'Per una singola notte da bucket list sotto l’aurora, vincono gli igloo di vetro. Nessuno degli hotel qui sopra ha un tetto di vetro.',
-    seeLong: 'Veda i soggiorni lunghi',
-    seeIgloos: 'Veda gli igloo di vetro',
+    seeLong: 'Vedi i soggiorni lunghi',
+    seeIgloos: 'Vedi gli igloo di vetro',
     browseAll: 'Sfogli l’inventario di Trip.com',
   },
   glassIgloos: {
@@ -281,7 +281,7 @@ export const copyIT: SectionCopy = {
       'Per soggiorni di quattro o più notti, due notti in igloo di vetro più un blocco in baita per soggiorno lungo è un viaggio migliore di quattro notti in igloo di vetro. La novità svanisce dopo la seconda notte; una hirsimökki con sauna privata regala la parte di Lapponia che una cupola di vetro non può.',
     counterP2:
       'Per Natale (22 dic → 2 gen) i prezzi triplicano e il 90% dell’inventario va ai pacchetti turistici britannici entro primavera. Sposti le date alla seconda metà di gennaio se possibile, più freddo, più buio, metà prezzo, aurora migliore.',
-    seeLong: 'Veda i soggiorni lunghi',
+    seeLong: 'Vedi i soggiorni lunghi',
     bookingGuideBtn: 'Guida alla prenotazione',
     browseAll: 'Sfogli l’inventario di Trip.com',
   },
@@ -332,7 +332,7 @@ export const copyIT: SectionCopy = {
       'Entrambi i lodge sono a 1–3 ore di transfer dall’aeroporto più vicino. Per viaggi sotto le tre notti il tempo speso in trasferimenti è sproporzionato.',
     counterP2:
       'Per chi viene la prima volta nell’Artico: faccia prima un viaggio a Rovaniemi o Saariselkä. Un lodge nella natura da prenotare in esclusiva totale è sprecato su chi sta ancora capendo cosa sono i -25°C.',
-    seeLong: 'Veda i soggiorni lunghi',
+    seeLong: 'Vedi i soggiorni lunghi',
     browseAll: 'Sfogli l’inventario di Trip.com',
   },
   longStays: {
@@ -383,8 +383,8 @@ export const copyIT: SectionCopy = {
       'Per una singola notte aurora da bucket list, gli igloo di vetro sono la risposta migliore. Il tetto di vetro è l’esperienza per cui si viene; una baita per soggiorno lungo offre solo una finestra.',
     counterP3:
       'Per gruppi con mobilità mista, chiami la struttura direttamente prima di prenotare, la maggior parte delle baite a soggiorno lungo non è priva di gradini e in particolare le saune si trovano in seminterrato su pavimento di legno.',
-    seeHotels: 'Veda gli hotel',
-    seeIgloos: 'Veda gli igloo di vetro',
+    seeHotels: 'Vedi gli hotel',
+    seeIgloos: 'Vedi gli igloo di vetro',
     browseAll: 'Sfogli l’inventario di Trip.com',
   },
   bookingGuide: {
@@ -456,7 +456,7 @@ export const copyIT: SectionCopy = {
     readyTitle: 'Tutto pronto per prenotare?',
     readyLead:
       'Sfogli strutture selezionate per categoria, oppure salti dritto alla disponibilità in tempo reale su Trip.com.',
-    browseAll: 'Esplori tutti gli alloggi in Lapponia',
+    browseAll: 'Esplora tutti gli alloggi in Lapponia',
     landscapeAlt: 'Paesaggio invernale',
   },
   whenToGo: {
@@ -492,8 +492,8 @@ export const copyIT: SectionCopy = {
     marginLabel: 'Tempistica di prenotazione',
     marginBody:
       'Per il picco di febbraio: prenoti con 6 mesi di anticipo. Per fine gennaio: 3 mesi. Per la spalla (novembre, fine aprile): 6–8 settimane bastano. Natale / Capodanno: minimo 9 mesi, e tenga date di riserva perché l’inventario di picco sparisce in primavera.',
-    readGuide: 'Legga la guida alla prenotazione',
-    seeLong: 'Veda i soggiorni lunghi',
+    readGuide: 'Leggi la guida alla prenotazione',
+    seeLong: 'Vedi i soggiorni lunghi',
     months: [
       {
         name: 'Settembre',
@@ -570,8 +570,8 @@ export const copyIT: SectionCopy = {
     bookingGuide: 'Guida alla prenotazione',
     browseStays: 'Sfogli gli alloggi',
     homeAria: 'StayInLapland, pagina iniziale',
-    openMenu: 'Apra il menu',
-    closeMenu: 'Chiuda il menu',
+    openMenu: 'Apri il menu',
+    closeMenu: 'Chiudi il menu',
   },
   langSwitchAria: { en: 'English', fi: 'Suomeksi', de: 'Auf Deutsch', ja: '日本語で', es: 'En español', 'pt-BR': 'Em português', 'zh-CN': '简体中文', ko: '한국어', fr: 'En français', it: 'In italiano', nl: 'In het Nederlands', sv: 'På svenska' },
   marginNoteDefault: 'A margine',
@@ -584,7 +584,7 @@ export const copyIT: SectionCopy = {
     kicker: 'Scelta della redazione',
     perNight: '/ notte',
     note: 'Nota',
-    cta: 'Verifichi le tariffe e prenoti',
+    cta: 'Verifica le tariffe e prenota',
   },
   propertyCard: {
     short: '1–3 notti',
@@ -593,7 +593,7 @@ export const copyIT: SectionCopy = {
     nights: (n) => `${n} ${n === 1 ? 'notte' : 'notti'}`,
     minPrefix: 'Min',
     perNight: '/ notte',
-    cta: 'Verifichi le tariffe e prenoti',
+    cta: 'Verifica le tariffe e prenota',
   },
   hotelsData: [
     {

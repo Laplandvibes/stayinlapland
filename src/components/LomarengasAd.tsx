@@ -226,7 +226,7 @@ export default function LomarengasAd({
     'zh-CN': '在 Lomarengas 找小屋',
     ko: 'Lomarengas에서 코티지 찾기',
     fr: 'Trouver un chalet sur Lomarengas',
-    it: 'Trovi una baita su Lomarengas',
+    it: 'Trova una baita su Lomarengas',
     nl: 'Zoek een huisje op Lomarengas',
     sv: 'Hitta en stuga på Lomarengas',
   });

@@ -250,7 +250,7 @@ export default function HotelPartnerAd({
     'zh-CN': '在 Trip.com 查看价格',
     ko: 'Trip.com에서 가격 확인',
     fr: 'Voir les prix sur Trip.com',
-    it: 'Veda i prezzi su Trip.com',
+    it: 'Vedi i prezzi su Trip.com',
     nl: 'Bekijk prijzen op Trip.com',
     sv: 'Se priser på Sembo',
   });

@@ -384,7 +384,7 @@ function FortumAd({ sid = "stay_moving_electricity", lang: langProp, layout }: {
         "查看 Fortum 方案",
         "Fortum 요금제 보기",
         "Voir les offres Fortum",
-        "Veda i piani Fortum",
+        "Vedi i piani Fortum",
         "Bekijk Fortum-contracten",
         "Se Fortums avtal",
       )}
@@ -553,7 +553,7 @@ function TeliaAd({ sid = "stay_moving_telecom", lang: langProp, layout }: { sid?
         "查看 Telia 方案",
         "Telia 요금제 보기",
         "Voir les offres Telia",
-        "Veda i piani Telia",
+        "Vedi i piani Telia",
         "Bekijk Telia-abonnementen",
         "Se Telias abonnemang",
       )}
@@ -758,7 +758,7 @@ function AiraloAd({ sid = "stay_moving_esim", lang: langProp, layout }: { sid?: 
         "查看 Airalo 套餐",
         "Airalo 요금제 보기",
         "Voir les forfaits Airalo",
-        "Veda i piani Airalo",
+        "Vedi i piani Airalo",
         "Bekijk Airalo-bundels",
         "Se Airalos datapaket",
       )}

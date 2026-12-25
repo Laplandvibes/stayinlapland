@@ -11,7 +11,7 @@ const common: HousingCommonCopy = {
     "sourcesSummary": "Fonti e foto",
     "sourcesLead": "Ogni dato di questa pagina proviene da una di queste fonti. I dati calcolati mostrano la formula.",
     "updated": "Verificato il 15 novembre 2026",
-    "readMore": "Continui a leggere",
+    "readMore": "Continua a leggere",
     "faqKicker": "Le più richieste",
     "faqH2": "Prima di trasferirsi.",
     "siblingsKicker": "Vivere in Lapponia",
@@ -170,7 +170,7 @@ const common: HousingCommonCopy = {
     "guests": "Ospiti",
     "bedrooms": "Camere da letto",
     "size": "Superficie",
-    "view": "Veda la baita",
+    "view": "Vedi la baita",
     "browseAll": "Tutte le {count} baite: {area}",
     "note": "Link di affiliazione. Se prenota tramite Lomarengas riceviamo una piccola commissione. Il prezzo per Lei resta lo stesso. Apra una baita per vedere le settimane libere e il prezzo della Sua settimana. La pagina di prenotazione di Lomarengas si apre in inglese (il sito è disponibile in finlandese e in inglese).",
     "updated": "Dati aggiornati"

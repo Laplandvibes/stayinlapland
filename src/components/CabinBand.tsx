@@ -123,7 +123,7 @@ const COPY: Record<Lang, BandCopy> = {
     guestsLabel: 'persone',
     bedroomsLabel: 'camere',
     sizeLabel: 'superficie',
-    viewCabin: 'Veda la baita',
+    viewCabin: 'Vedi la baita',
     browseAll: 'Sfogli tutte le {count} baite della zona',
     dataNote: 'Foto dai dati di prodotto Lomarengas, aggiornate ogni giorno. Apra una baita per vedere le settimane libere e il prezzo della Sua settimana.',
   },

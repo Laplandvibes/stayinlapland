@@ -915,7 +915,7 @@ export default function SettlingInAds({
         <div className="st-otsake"><OsionOtsikko otsikko={t.title} johdanto={t.lead} /></div>
         {showKaamos && (
           <div className={rest.length > 0 ? "mb-5" : ""}>
-            <KaamosFortumKortti lang={lang} sid={`${sidPrefix}_electricity`} />
+            <KaamosFortumKortti lang={lang} sid={`${sidPrefix}_electricity`} characterImageSrc="/images/ads/kaamos-levea.webp" />
           </div>
         )}
         {rest.length > 0 && (

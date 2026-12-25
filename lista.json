@@ -1,0 +1,527 @@
+{
+ "pohja": "https://laplandvibes.com",
+ "kuvat": [
+  {
+   "nimi": "etusivu-390",
+   "url": "/fi/",
+   "w": 390,
+   "dpr": 1.5
+  },
+  {
+   "nimi": "etusivu-1280",
+   "url": "/fi/",
+   "w": 1280,
+   "dpr": 1
+  },
+  {
+   "nimi": "etusivu-2560",
+   "url": "/fi/",
+   "w": 2560,
+   "dpr": 1
+  },
+  {
+   "nimi": "tietoa-390",
+   "url": "/fi/about/",
+   "w": 390,
+   "dpr": 1.5
+  },
+  {
+   "nimi": "tietoa-1280",
+   "url": "/fi/about/",
+   "w": 1280,
+   "dpr": 1
+  },
+  {
+   "nimi": "tietoa-2560",
+   "url": "/fi/about/",
+   "w": 2560,
+   "dpr": 1
+  },
+  {
+   "nimi": "majoitus-390",
+   "url": "/fi/accommodation/",
+   "w": 390,
+   "dpr": 1.5
+  },
+  {
+   "nimi": "majoitus-1280",
+   "url": "/fi/accommodation/",
+   "w": 1280,
+   "dpr": 1
+  },
+  {
+   "nimi": "majoitus-2560",
+   "url": "/fi/accommodation/",
+   "w": 2560,
+   "dpr": 1
+  },
+  {
+   "nimi": "merkki-390",
+   "url": "/fi/badge/",
+   "w": 390,
+   "dpr": 1.5
+  },
+  {
+   "nimi": "merkki-1280",
+   "url": "/fi/badge/",
+   "w": 1280,
+   "dpr": 1
+  },
+  {
+   "nimi": "merkki-2560",
+   "url": "/fi/badge/",
+   "w": 2560,
+   "dpr": 1
+  },
+  {
+   "nimi": "yhteistyo-390",
+   "url": "/fi/collaborate/",
+   "w": 390,
+   "dpr": 1.5
+  },
+  {
+   "nimi": "yhteistyo-1280",
+   "url": "/fi/collaborate/",
+   "w": 1280,
+   "dpr": 1
+  },
+  {
+   "nimi": "yhteistyo-2560",
+   "url": "/fi/collaborate/",
+   "w": 2560,
+   "dpr": 1
+  },
+  {
+   "nimi": "kohteet-390",
+   "url": "/fi/destinations/",
+   "w": 390,
+   "dpr": 1.5
+  },
+  {
+   "nimi": "kohteet-1280",
+   "url": "/fi/destinations/",
+   "w": 1280,
+   "dpr": 1
+  },
+  {
+   "nimi": "kohteet-2560",
+   "url": "/fi/destinations/",
+   "w": 2560,
+   "dpr": 1
+  },
+  {
+   "nimi": "levi-390",
+   "url": "/fi/destination/levi/",
+   "w": 390,
+   "dpr": 1.5
+  },
+  {
+   "nimi": "levi-1280",
+   "url": "/fi/destination/levi/",
+   "w": 1280,
+   "dpr": 1
+  },
+  {
+   "nimi": "levi-2560",
+   "url": "/fi/destination/levi/",
+   "w": 2560,
+   "dpr": 1
+  },
+  {
+   "nimi": "ruka-390",
+   "url": "/fi/destination/ruka-kuusamo/",
+   "w": 390,
+   "dpr": 1.5
+  },
+  {
+   "nimi": "ruka-1280",
+   "url": "/fi/destination/ruka-kuusamo/",
+   "w": 1280,
+   "dpr": 1
+  },
+  {
+   "nimi": "ruka-2560",
+   "url": "/fi/destination/ruka-kuusamo/",
+   "w": 2560,
+   "dpr": 1
+  },
+  {
+   "nimi": "rovaniemi-390",
+   "url": "/fi/destination/rovaniemi/",
+   "w": 390,
+   "dpr": 1.5
+  },
+  {
+   "nimi": "rovaniemi-1280",
+   "url": "/fi/destination/rovaniemi/",
+   "w": 1280,
+   "dpr": 1
+  },
+  {
+   "nimi": "rovaniemi-2560",
+   "url": "/fi/destination/rovaniemi/",
+   "w": 2560,
+   "dpr": 1
+  },
+  {
+   "nimi": "kilpisjarvi-390",
+   "url": "/fi/destination/kilpisjarvi/",
+   "w": 390,
+   "dpr": 1.5
+  },
+  {
+   "nimi": "kilpisjarvi-1280",
+   "url": "/fi/destination/kilpisjarvi/",
+   "w": 1280,
+   "dpr": 1
+  },
+  {
+   "nimi": "kilpisjarvi-2560",
+   "url": "/fi/destination/kilpisjarvi/",
+   "w": 2560,
+   "dpr": 1
+  },
+  {
+   "nimi": "yllas-390",
+   "url": "/fi/destination/yllas/",
+   "w": 390,
+   "dpr": 1.5
+  },
+  {
+   "nimi": "yllas-1280",
+   "url": "/fi/destination/yllas/",
+   "w": 1280,
+   "dpr": 1
+  },
+  {
+   "nimi": "yllas-2560",
+   "url": "/fi/destination/yllas/",
+   "w": 2560,
+   "dpr": 1
+  },
+  {
+   "nimi": "ranua-390",
+   "url": "/fi/destination/ranua/",
+   "w": 390,
+   "dpr": 1.5
+  },
+  {
+   "nimi": "ranua-1280",
+   "url": "/fi/destination/ranua/",
+   "w": 1280,
+   "dpr": 1
+  },
+  {
+   "nimi": "ranua-2560",
+   "url": "/fi/destination/ranua/",
+   "w": 2560,
+   "dpr": 1
+  },
+  {
+   "nimi": "ajalappiin-390",
+   "url": "/fi/drive-to-lapland/",
+   "w": 390,
+   "dpr": 1.5
+  },
+  {
+   "nimi": "ajalappiin-1280",
+   "url": "/fi/drive-to-lapland/",
+   "w": 1280,
+   "dpr": 1
+  },
+  {
+   "nimi": "ajalappiin-2560",
+   "url": "/fi/drive-to-lapland/",
+   "w": 2560,
+   "dpr": 1
+  },
+  {
+   "nimi": "yrittajille-390",
+   "url": "/fi/for-business/",
+   "w": 390,
+   "dpr": 1.5
+  },
+  {
+   "nimi": "yrittajille-1280",
+   "url": "/fi/for-business/",
+   "w": 1280,
+   "dpr": 1
+  },
+  {
+   "nimi": "yrittajille-2560",
+   "url": "/fi/for-business/",
+   "w": 2560,
+   "dpr": 1
+  },
+  {
+   "nimi": "huskyt-390",
+   "url": "/fi/husky-safaris/",
+   "w": 390,
+   "dpr": 1.5
+  },
+  {
+   "nimi": "huskyt-1280",
+   "url": "/fi/husky-safaris/",
+   "w": 1280,
+   "dpr": 1
+  },
+  {
+   "nimi": "huskyt-2560",
+   "url": "/fi/husky-safaris/",
+   "w": 2560,
+   "dpr": 1
+  },
+  {
+   "nimi": "kartta-390",
+   "url": "/fi/map/",
+   "w": 390,
+   "dpr": 1.5
+  },
+  {
+   "nimi": "kartta-1280",
+   "url": "/fi/map/",
+   "w": 1280,
+   "dpr": 1
+  },
+  {
+   "nimi": "kartta-2560",
+   "url": "/fi/map/",
+   "w": 2560,
+   "dpr": 1
+  },
+  {
+   "nimi": "kuukalenteri-390",
+   "url": "/fi/moon-calendar/",
+   "w": 390,
+   "dpr": 1.5
+  },
+  {
+   "nimi": "kuukalenteri-1280",
+   "url": "/fi/moon-calendar/",
+   "w": 1280,
+   "dpr": 1
+  },
+  {
+   "nimi": "kuukalenteri-2560",
+   "url": "/fi/moon-calendar/",
+   "w": 2560,
+   "dpr": 1
+  },
+  {
+   "nimi": "luonto-390",
+   "url": "/fi/nature/",
+   "w": 390,
+   "dpr": 1.5
+  },
+  {
+   "nimi": "luonto-1280",
+   "url": "/fi/nature/",
+   "w": 1280,
+   "dpr": 1
+  },
+  {
+   "nimi": "luonto-2560",
+   "url": "/fi/nature/",
+   "w": 2560,
+   "dpr": 1
+  },
+  {
+   "nimi": "revontulet-390",
+   "url": "/fi/northern-lights/",
+   "w": 390,
+   "dpr": 1.5
+  },
+  {
+   "nimi": "revontulet-1280",
+   "url": "/fi/northern-lights/",
+   "w": 1280,
+   "dpr": 1
+  },
+  {
+   "nimi": "revontulet-2560",
+   "url": "/fi/northern-lights/",
+   "w": 2560,
+   "dpr": 1
+  },
+  {
+   "nimi": "kumppanit-390",
+   "url": "/fi/partners/",
+   "w": 390,
+   "dpr": 1.5
+  },
+  {
+   "nimi": "kumppanit-1280",
+   "url": "/fi/partners/",
+   "w": 1280,
+   "dpr": 1
+  },
+  {
+   "nimi": "kumppanit-2560",
+   "url": "/fi/partners/",
+   "w": 2560,
+   "dpr": 1
+  },
+  {
+   "nimi": "lehdisto-390",
+   "url": "/fi/press/",
+   "w": 390,
+   "dpr": 1.5
+  },
+  {
+   "nimi": "lehdisto-1280",
+   "url": "/fi/press/",
+   "w": 1280,
+   "dpr": 1
+  },
+  {
+   "nimi": "lehdisto-2560",
+   "url": "/fi/press/",
+   "w": 2560,
+   "dpr": 1
+  },
+  {
+   "nimi": "hiihtokeskukset-390",
+   "url": "/fi/ski-resorts/",
+   "w": 390,
+   "dpr": 1.5
+  },
+  {
+   "nimi": "hiihtokeskukset-1280",
+   "url": "/fi/ski-resorts/",
+   "w": 1280,
+   "dpr": 1
+  },
+  {
+   "nimi": "hiihtokeskukset-2560",
+   "url": "/fi/ski-resorts/",
+   "w": 2560,
+   "dpr": 1
+  },
+  {
+   "nimi": "tekemista-390",
+   "url": "/fi/things-to-do/",
+   "w": 390,
+   "dpr": 1.5
+  },
+  {
+   "nimi": "tekemista-1280",
+   "url": "/fi/things-to-do/",
+   "w": 1280,
+   "dpr": 1
+  },
+  {
+   "nimi": "tekemista-2560",
+   "url": "/fi/things-to-do/",
+   "w": 2560,
+   "dpr": 1
+  },
+  {
+   "nimi": "blogi-390",
+   "url": "/fi/blog/",
+   "w": 390,
+   "dpr": 1.5
+  },
+  {
+   "nimi": "blogi-1280",
+   "url": "/fi/blog/",
+   "w": 1280,
+   "dpr": 1
+  },
+  {
+   "nimi": "blogi-2560",
+   "url": "/fi/blog/",
+   "w": 2560,
+   "dpr": 1
+  },
+  {
+   "nimi": "blogijuttu-390",
+   "url": "/fi/blog/winter-solstice-lapland-sunrise-polar-night/",
+   "w": 390,
+   "dpr": 1.5
+  },
+  {
+   "nimi": "blogijuttu-1280",
+   "url": "/fi/blog/winter-solstice-lapland-sunrise-polar-night/",
+   "w": 1280,
+   "dpr": 1
+  },
+  {
+   "nimi": "blogijuttu-2560",
+   "url": "/fi/blog/winter-solstice-lapland-sunrise-polar-night/",
+   "w": 2560,
+   "dpr": 1
+  },
+  {
+   "nimi": "media-390",
+   "url": "/fi/media/",
+   "w": 390,
+   "dpr": 1.5
+  },
+  {
+   "nimi": "media-1280",
+   "url": "/fi/media/",
+   "w": 1280,
+   "dpr": 1
+  },
+  {
+   "nimi": "media-2560",
+   "url": "/fi/media/",
+   "w": 2560,
+   "dpr": 1
+  },
+  {
+   "nimi": "etusivu-en-390",
+   "url": "/",
+   "w": 390,
+   "dpr": 1.5
+  },
+  {
+   "nimi": "etusivu-en-1280",
+   "url": "/",
+   "w": 1280,
+   "dpr": 1
+  },
+  {
+   "nimi": "etusivu-en-2560",
+   "url": "/",
+   "w": 2560,
+   "dpr": 1
+  },
+  {
+   "nimi": "etusivu-de-390",
+   "url": "/de/",
+   "w": 390,
+   "dpr": 1.5
+  },
+  {
+   "nimi": "etusivu-de-1280",
+   "url": "/de/",
+   "w": 1280,
+   "dpr": 1
+  },
+  {
+   "nimi": "etusivu-de-2560",
+   "url": "/de/",
+   "w": 2560,
+   "dpr": 1
+  },
+  {
+   "nimi": "etusivu-ja-390",
+   "url": "/ja/",
+   "w": 390,
+   "dpr": 1.5
+  },
+  {
+   "nimi": "etusivu-ja-1280",
+   "url": "/ja/",
+   "w": 1280,
+   "dpr": 1
+  },
+  {
+   "nimi": "etusivu-ja-2560",
+   "url": "/ja/",
+   "w": 2560,
+   "dpr": 1
+  }
+ ]
+}

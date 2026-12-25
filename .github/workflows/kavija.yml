@@ -1,0 +1,30 @@
+name: Kävijämittari (ei julkaise)
+on:
+  push:
+    branches: [kavija-mittari-052032]
+permissions:
+  contents: read
+jobs:
+  kavija:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      max-parallel: 10
+      matrix:
+        r: [{"n": 0, "s": "laplandnightlife.com"}]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - run: mkdir ../k && cp kavija/kavija.mjs ../k/ && cd ../k && npm init -y > /dev/null && npm i --no-audit --no-fund playwright-core@1.56
+      - run: cd ../k && node kavija.mjs "${{ matrix.r.s }}" "$GITHUB_WORKSPACE/tulos-${{ matrix.r.n }}.json" --osoite "https://toinen.laplandnightlife.pages.dev"; [ -d kuvat ] && cp -r kuvat "$GITHUB_WORKSPACE/" || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: tulos-${{ matrix.r.n }}
+          path: |
+            tulos-*.json
+            kuvat/*
+          retention-days: 3

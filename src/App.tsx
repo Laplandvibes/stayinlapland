@@ -9,7 +9,10 @@ import NewsletterPopup from './shared/NewsletterPopup';
 import Vieritys from './components/Vieritys';
 import { POPUP_THEME, POPUP_COPY } from './components/newsletterPopupSite';
 
-const HomeHousing = lazy(() => import('./pages/HomeHousing'))
+const lataaEtusivu = () => import('./pages/HomeHousing');
+const HomeHousing = lazy(lataaEtusivu)
+// Etusivun koodi haetaan yhtä aikaa kielen tekstien kanssa (CopyGate odottaa niitä), ei vasta niiden jälkeen.
+if (/^\/(?:[a-z]{2}\/?)?$/.test(window.location.pathname)) lataaEtusivu().catch(() => {});
 const LongStays = lazy(() => import('./pages/HousingPages').then((m) => ({ default: m.LongStays })))
 const BookingGuide = lazy(() => import('./pages/BookingGuide'))
 const WhenToGo = lazy(() => import('./pages/WhenToGo'))

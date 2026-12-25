@@ -5,7 +5,7 @@ import SourcesDisclosure from '../components/SourcesDisclosure';
 import HomeAdSlots, { MainPartnerBanner } from '../shared/HomeAdSlots';
 import { AD_SLOTS } from '../data/adSlots';
 import { pageUrl } from '../lib/meta';
-import { useLang, useLocalePath, useLocalPageUrl } from '../i18n/useLang';
+import { langFromPath, useLang, useLocalePath, useLocalPageUrl, type Lang } from '../i18n/useLang';
 import { getCopy } from '../locales/copy';
 import { AppPromoHero } from '../components/AppPromo';
 import { uniqueCredits } from '../components/PhotoCredit';
@@ -19,6 +19,12 @@ import { KORTTI_ALT } from '../data/korttiAlt';
 
 const STAYS = { target: '_blank', rel: 'noopener', 'data-umami-event': 'housing_out', 'data-umami-event-page': 'home', 'data-umami-event-target': 'laplandstays' } as const;
 
+/** Kielen molemmat tekstit haetaan yhtä aikaa ja heti sivun koodin kanssa. Pelkkä use() hakisi ne piirron aikana peräkkäin. */
+function haeTekstit(lang: Lang) {
+  if (!isHomeLang(lang)) Promise.all([l10nHome(lang), l10nCommon(lang)]).catch(() => {});
+}
+haeTekstit(langFromPath(window.location.pathname));
+
 /**
  * Etusivu asumisen roolissa (lv_permanent_rules §23, Vesa 16.9.2026) kaikilla 12 kielellä (SEO-asiantuntijan päätös 25.12.2026).
  *
@@ -28,6 +34,7 @@ const STAYS = { target: '_blank', rel: 'noopener', 'data-umami-event': 'housing_
  */
 export default function HomeHousing() {
   const lang = useLang();
+  haeTekstit(lang);
   // Suomi, englanti, ranska ja hollanti ovat valmiina, muut kielet ladataan omasta palastaan (use() odottaa reitin Suspense-rajalla).
   const h = isHomeLang(lang) ? HOME[lang] : (use(l10nHome(lang)) ?? HOME.en);
   const ui = isHomeLang(lang) ? HOUSING_UI[lang] : (use(l10nCommon(lang))?.ui ?? HOUSING_UI.en);

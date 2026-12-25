@@ -3,8 +3,8 @@ import { pageUrl } from '../lib/meta';
 
 export type Lang = 'en' | 'fi' | 'de' | 'ja' | 'es' | 'pt-BR' | 'zh-CN' | 'ko' | 'fr' | 'it' | 'nl' | 'sv';
 
-export function useLang(): Lang {
-  const { pathname } = useLocation();
+/** Kieli osoitteesta. Toimii myös ennen piirtoa, kun tekstejä haetaan etukäteen. */
+export function langFromPath(pathname: string): Lang {
   if (pathname === '/fi' || pathname.startsWith('/fi/')) return 'fi';
   if (pathname === '/de' || pathname.startsWith('/de/')) return 'de';
   if (pathname === '/ja' || pathname.startsWith('/ja/')) return 'ja';
@@ -17,6 +17,10 @@ export function useLang(): Lang {
   if (pathname === '/nl' || pathname.startsWith('/nl/')) return 'nl';
   if (pathname === '/sv' || pathname.startsWith('/sv/')) return 'sv';
   return 'en';
+}
+
+export function useLang(): Lang {
+  return langFromPath(useLocation().pathname);
 }
 
 const LANG_TO_PREFIX: Record<Lang, string> = {

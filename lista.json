@@ -1,0 +1,257 @@
+{
+ "pohja": "https://laplandactivities.fi",
+ "kuvat": [
+  {
+   "nimi": "etusivu-390",
+   "url": "/fi/",
+   "w": 390,
+   "dpr": 1.5
+  },
+  {
+   "nimi": "etusivu-1280",
+   "url": "/fi/",
+   "w": 1280,
+   "dpr": 1
+  },
+  {
+   "nimi": "etusivu-2560",
+   "url": "/fi/",
+   "w": 2560,
+   "dpr": 1
+  },
+  {
+   "nimi": "about-390",
+   "url": "/fi/about/",
+   "w": 390,
+   "dpr": 1.5
+  },
+  {
+   "nimi": "about-1280",
+   "url": "/fi/about/",
+   "w": 1280,
+   "dpr": 1
+  },
+  {
+   "nimi": "about-2560",
+   "url": "/fi/about/",
+   "w": 2560,
+   "dpr": 1
+  },
+  {
+   "nimi": "categories-390",
+   "url": "/fi/categories/",
+   "w": 390,
+   "dpr": 1.5
+  },
+  {
+   "nimi": "categories-1280",
+   "url": "/fi/categories/",
+   "w": 1280,
+   "dpr": 1
+  },
+  {
+   "nimi": "categories-2560",
+   "url": "/fi/categories/",
+   "w": 2560,
+   "dpr": 1
+  },
+  {
+   "nimi": "revontulet-390",
+   "url": "/fi/categories/northern-lights/",
+   "w": 390,
+   "dpr": 1.5
+  },
+  {
+   "nimi": "revontulet-1280",
+   "url": "/fi/categories/northern-lights/",
+   "w": 1280,
+   "dpr": 1
+  },
+  {
+   "nimi": "revontulet-2560",
+   "url": "/fi/categories/northern-lights/",
+   "w": 2560,
+   "dpr": 1
+  },
+  {
+   "nimi": "kohteet-390",
+   "url": "/fi/destinations/",
+   "w": 390,
+   "dpr": 1.5
+  },
+  {
+   "nimi": "kohteet-1280",
+   "url": "/fi/destinations/",
+   "w": 1280,
+   "dpr": 1
+  },
+  {
+   "nimi": "kohteet-2560",
+   "url": "/fi/destinations/",
+   "w": 2560,
+   "dpr": 1
+  },
+  {
+   "nimi": "levi-390",
+   "url": "/fi/destinations/levi/",
+   "w": 390,
+   "dpr": 1.5
+  },
+  {
+   "nimi": "levi-1280",
+   "url": "/fi/destinations/levi/",
+   "w": 1280,
+   "dpr": 1
+  },
+  {
+   "nimi": "levi-2560",
+   "url": "/fi/destinations/levi/",
+   "w": 2560,
+   "dpr": 1
+  },
+  {
+   "nimi": "ruka-390",
+   "url": "/fi/destinations/ruka/",
+   "w": 390,
+   "dpr": 1.5
+  },
+  {
+   "nimi": "ruka-1280",
+   "url": "/fi/destinations/ruka/",
+   "w": 1280,
+   "dpr": 1
+  },
+  {
+   "nimi": "ruka-2560",
+   "url": "/fi/destinations/ruka/",
+   "w": 2560,
+   "dpr": 1
+  },
+  {
+   "nimi": "fishing-390",
+   "url": "/fi/fishing/",
+   "w": 390,
+   "dpr": 1.5
+  },
+  {
+   "nimi": "fishing-1280",
+   "url": "/fi/fishing/",
+   "w": 1280,
+   "dpr": 1
+  },
+  {
+   "nimi": "fishing-2560",
+   "url": "/fi/fishing/",
+   "w": 2560,
+   "dpr": 1
+  },
+  {
+   "nimi": "vertailu-390",
+   "url": "/fi/how-we-compare/",
+   "w": 390,
+   "dpr": 1.5
+  },
+  {
+   "nimi": "vertailu-1280",
+   "url": "/fi/how-we-compare/",
+   "w": 1280,
+   "dpr": 1
+  },
+  {
+   "nimi": "vertailu-2560",
+   "url": "/fi/how-we-compare/",
+   "w": 2560,
+   "dpr": 1
+  },
+  {
+   "nimi": "ehdot-390",
+   "url": "/fi/terms/",
+   "w": 390,
+   "dpr": 1.5
+  },
+  {
+   "nimi": "ehdot-1280",
+   "url": "/fi/terms/",
+   "w": 1280,
+   "dpr": 1
+  },
+  {
+   "nimi": "ehdot-2560",
+   "url": "/fi/terms/",
+   "w": 2560,
+   "dpr": 1
+  },
+  {
+   "nimi": "evasteet-390",
+   "url": "/fi/cookie-policy/",
+   "w": 390,
+   "dpr": 1.5
+  },
+  {
+   "nimi": "evasteet-1280",
+   "url": "/fi/cookie-policy/",
+   "w": 1280,
+   "dpr": 1
+  },
+  {
+   "nimi": "evasteet-2560",
+   "url": "/fi/cookie-policy/",
+   "w": 2560,
+   "dpr": 1
+  },
+  {
+   "nimi": "bear-390",
+   "url": "/fi/bear-kuusamo/",
+   "w": 390,
+   "dpr": 1.5
+  },
+  {
+   "nimi": "bear-1280",
+   "url": "/fi/bear-kuusamo/",
+   "w": 1280,
+   "dpr": 1
+  },
+  {
+   "nimi": "bear-2560",
+   "url": "/fi/bear-kuusamo/",
+   "w": 2560,
+   "dpr": 1
+  },
+  {
+   "nimi": "etusivuen-390",
+   "url": "/",
+   "w": 390,
+   "dpr": 1.5
+  },
+  {
+   "nimi": "etusivuen-1280",
+   "url": "/",
+   "w": 1280,
+   "dpr": 1
+  },
+  {
+   "nimi": "etusivude-390",
+   "url": "/de/",
+   "w": 390,
+   "dpr": 1.5
+  },
+  {
+   "nimi": "etusivude-1280",
+   "url": "/de/",
+   "w": 1280,
+   "dpr": 1
+  },
+  {
+   "nimi": "etusivuja-390",
+   "url": "/ja/",
+   "w": 390,
+   "dpr": 1.5
+  },
+  {
+   "nimi": "etusivuja-1280",
+   "url": "/ja/",
+   "w": 1280,
+   "dpr": 1
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+name: Esikatselun kuvat (ei julkaise)
+on:
+  push:
+    branches: [kuvat-husky]
+concurrency:
+  group: kuvat-husky
+  cancel-in-progress: true
+jobs:
+  kuvat:
+    runs-on: ubuntu-latest
+    timeout-minutes: 22
+    permissions:
+      contents: read
+    strategy:
+      fail-fast: false
+      matrix:
+        osa: ["kuvat-1"]
+    env:
+      URL: https://uusi-ilme-20261225.laplandhuskysafaris.pages.dev
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - run: timeout 100 sudo apt-get install -y -qq fonts-noto-cjk > /dev/null || echo "fonttia ei saatu"
+      - run: mkdir ../k && cp .github/kuvat/* ../k/ && cd ../k && npm init -y > /dev/null && npm i --no-audit --no-fund playwright-core@1.56
+      - run: cd ../k && mkdir -p "$GITHUB_WORKSPACE/ulos" && bash aja.sh "${{ matrix.osa }}" "$URL" > "tulos-${{ matrix.osa }}.txt" 2>&1; tail -c 50000 "tulos-${{ matrix.osa }}.txt"
+      - run: cd ../k && for k in kuvat toiminnot navi; do [ -d $k ] && cp -r $k "$GITHUB_WORKSPACE/ulos/"; done; cp tulos-*.txt "$GITHUB_WORKSPACE/ulos/"
+        if: always()
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: osa-${{ matrix.osa }}
+          path: ulos
+          retention-days: 3
+          compression-level: 0

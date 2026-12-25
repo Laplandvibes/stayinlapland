@@ -35,6 +35,7 @@ import {
 } from '../../housing';
 import { kuntaLahteet } from '../../housing/kunnat';
 import { townsFor } from '../../housing/labels';
+import { paikanNimi } from '../../data/paikat';
 import { lataaArki } from '../../housing/lataa';
 import { TALVI, TALVIKORTIT, isSummerSeason } from '../../housing/kuvat';
 
@@ -325,7 +326,7 @@ export default function HousingPage({ route, copy, copyKey, heroImage, heroAlt, 
       <p className="st-teko-otsake">{isHomeLang(lang) ? HOME[lang].towns.h2 : (paikkaosio?.kicker ?? paikkaosio?.h2)}</p>
       <nav className="st-valinnat st-valinnat--kuusi" aria-label={c.breadcrumb}>
         {paikat.map((k) => (
-          <Link key={k.title} to={localePath(k.href!)}>{TOWN_SHORT[k.href!.replace(/\/+$/, '').split('/').pop()!] ?? k.title}<Nuoli /></Link>
+          <Link key={k.title} to={localePath(k.href!)}>{paikanNimi(TOWN_SHORT[k.href!.replace(/\/+$/, '').split('/').pop()!] ?? k.title, lang)}<Nuoli /></Link>
         ))}
       </nav>
     </>

@@ -1,5 +1,6 @@
 import type { Lang } from '../i18n/useLang';
 import type { HomeLang, HousingLang } from './types';
+import { paikanNimi } from '../data/paikat';
 
 /**
  * Asumissivujen perustekstien kielet: englanti ja suomi ovat sivutiedostoissa (`src/housing/*.ts`) ja
@@ -242,4 +243,4 @@ export const RENTAL_TOWN_LANGS: Partial<Record<string, readonly Lang[]>> = {
 };
 /** Valikon ja vuokrasivun paikkakunnat lukijan kielellä. */
 export const townsFor = (lang: Lang): { slug: string; nimi: string }[] =>
-  Object.entries(TOWN_SHORT).filter(([slug]) => RENTAL_TOWN_LANGS[slug]?.includes(lang) ?? true).map(([slug, nimi]) => ({ slug, nimi }));
+  Object.entries(TOWN_SHORT).filter(([slug]) => RENTAL_TOWN_LANGS[slug]?.includes(lang) ?? true).map(([slug, nimi]) => ({ slug, nimi: paikanNimi(nimi, lang) }));

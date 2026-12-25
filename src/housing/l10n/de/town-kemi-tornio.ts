@@ -72,7 +72,7 @@ const copy: HousingPageCopy = {
       band: true,
       cards: [
         {
-          title: 'Kemi: Kiinteistö Oy Itätuuli',
+          title: 'Kiinteistö Oy Itätuuli, Kemi',
           body: 'Die städtischen Mietwohnungen. Itätuuli ist Kemis größter Anbieter von Mietwohnungen, und die Wohnungen liegen im Umkreis von fünf Kilometern um das Zentrum. Die eigene Online-Bewerbung ist vier Monate gültig, und es wird keine Kaution erhoben. Die Unternehmensinfo-Seite von Visit Kemi führt auch die privaten Anbieter auf (Forenom, Habita Kemi, HVC Group, Kiinteistömaailma, KVP Group, OP Koti Kemi, Pihlajaniemi & Co, Solecco und AJK Asunnot).',
           href: 'https://www.kemi.fi/asuminen-ja-ymparisto/asuminen/vuokra-asunnot/',
           linkLabel: 'kemi.fi: Mietwohnungen',
@@ -86,7 +86,7 @@ const copy: HousingPageCopy = {
           event: 'keminmaa',
         },
         {
-          title: 'Tornio: Tornion Krunni Oy',
+          title: 'Tornion Krunni Oy, Tornio',
           body: 'Verwaltet Tornion Vuokra-asunnot Oy, Tornion Oppilasasuntola Oy und Tornion Palveluasunnot Oy. Das Liegenschaftsamt der Stadt betreut außerdem Wohnungen, die der Stadt direkt gehören. Wohnungsanfragen telefonisch, und die Seite der Stadt verweist auch auf private Vermieter und Makler.',
           href: 'https://www.tornio.fi/asuminen-ja-ymparisto/asuminen/vuokra-asunnot/',
           linkLabel: 'tornio.fi: Mietwohnungen',

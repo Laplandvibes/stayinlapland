@@ -72,7 +72,7 @@ const copy: HousingPageCopy = {
       band: true,
       cards: [
         {
-          title: 'Kemi: Kiinteistö Oy Itätuuli',
+          title: 'Kiinteistö Oy Itätuuli, Kemi',
           body: 'Os apartamentos de aluguel da cidade. A Itätuuli é a maior locadora residencial de Kemi, e os seus imóveis ficam a até cinco quilômetros do centro. A candidatura on-line da própria empresa vale por quatro meses e não se cobra caução. A página de informações empresariais do Visit Kemi também lista as imobiliárias particulares Forenom, Habita Kemi, HVC Group, Kiinteistömaailma, KVP Group, OP Koti Kemi, Pihlajaniemi & Co, Solecco e AJK Asunnot.',
           href: 'https://www.kemi.fi/asuminen-ja-ymparisto/asuminen/vuokra-asunnot/',
           linkLabel: 'kemi.fi: habitação de aluguel',
@@ -86,7 +86,7 @@ const copy: HousingPageCopy = {
           event: 'keminmaa',
         },
         {
-          title: 'Tornio: Tornion Krunni Oy',
+          title: 'Tornion Krunni Oy, Tornio',
           body: 'Administra a Tornion Vuokra-asunnot Oy, a Tornion Oppilasasuntola Oy e a Tornion Palveluasunnot Oy; o setor de imóveis da cidade também cuida dos apartamentos que a cidade possui diretamente. Consultas sobre moradia por telefone, e a página da cidade indica também locadores e imobiliárias particulares.',
           href: 'https://www.tornio.fi/asuminen-ja-ymparisto/asuminen/vuokra-asunnot/',
           linkLabel: 'tornio.fi: habitação de aluguel',

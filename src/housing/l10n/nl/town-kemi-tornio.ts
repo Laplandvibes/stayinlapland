@@ -72,7 +72,7 @@ const copy: HousingPageCopy = {
       band: true,
       cards: [
         {
-          title: 'Kemi: Kiinteistö Oy Itätuuli',
+          title: 'Kiinteistö Oy Itätuuli, Kemi',
           body: 'De huurwoningen van de stad. Itätuuli is de grootste verhuurder van huurwoningen in Kemi, en de woningen liggen binnen vijf kilometer van het centrum. De eigen onlineaanvraag is vier maanden geldig, en er wordt geen waarborgsom gevraagd. De zakelijke infopagina van Visit Kemi noemt ook de particuliere makelaars Forenom, Habita Kemi, HVC Group, Kiinteistömaailma, KVP Group, OP Koti Kemi, Pihlajaniemi & Co, Solecco en AJK Asunnot.',
           href: 'https://www.kemi.fi/asuminen-ja-ymparisto/asuminen/vuokra-asunnot/',
           linkLabel: 'kemi.fi: huurwoningen',
@@ -86,7 +86,7 @@ const copy: HousingPageCopy = {
           event: 'keminmaa',
         },
         {
-          title: 'Tornio: Tornion Krunni Oy',
+          title: 'Tornion Krunni Oy, Tornio',
           body: 'Beheert Tornion Vuokra-asunnot Oy, Tornion Oppilasasuntola Oy en Tornion Palveluasunnot Oy; de vastgoedafdeling van de stad beheert ook woningen die de stad rechtstreeks bezit. Vragen over woningen stelt u telefonisch, en de pagina van de stad verwijst ook naar particuliere verhuurders en makelaars.',
           href: 'https://www.tornio.fi/asuminen-ja-ymparisto/asuminen/vuokra-asunnot/',
           linkLabel: 'tornio.fi: huurwoningen',

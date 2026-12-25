@@ -17,6 +17,7 @@ import HomeAdSlots, { MainPartnerBanner } from '../shared/HomeAdSlots';
 import { AD_SLOTS } from '../data/adSlots';
 import { allCategoriesSummary } from '../data/properties';
 import { isL10nLang, l10nPage } from '../housing/l10n';
+import { TALVI, isSummerSeason } from '../housing/kuvat';
 import { pageUrl } from '../lib/meta';
 import { useLang, useLocalePath, useLocalPageUrl } from '../i18n/useLang';
 import { getCopy } from '../locales/copy';
@@ -43,13 +44,25 @@ const FAQ_LINKS: { route: string; navKey?: 'longStays' | 'glassIgloos'; literal?
 function useTowns() {
   const lang = useLang();
   const page = isL10nLang(lang) ? use(l10nPage(lang, 'rentals')) : null;
-  return page?.sections.find((s) => s.cards?.every((k) => k.href?.startsWith('/')));
+  const osio = page?.sections.find((s) => s.cards?.every((k) => k.href?.startsWith('/')));
+  if (!osio?.cards) return undefined;
+  // Vuokrasivun johdannon toinen virke kertoo korttien alla olevasta kuntaluettelosta, jota etusivulla ei ole.
+  const lauseet = osio.lead?.match(/[^.。]+[.。]\s*/g) ?? [];
+  return {
+    ...osio,
+    lead: lauseet.length === 3 ? lauseet[0] + lauseet[2] : osio.lead,
+    // Talvella sama kuva kuin paikkakunnan omalla sivulla ja vuokrasivun korteissa.
+    cards: osio.cards.map((k) => {
+      const talvi = isSummerSeason() ? undefined : TALVI[k.href!.replace(/\/+$/, '').split('/').pop()!]?.kuva;
+      return { ...k, image: talvi ? { src: talvi.replace('.webp', '-768.webp'), alt: '' } : k.image };
+    }),
+  };
 }
 
 function Towns() {
   const localePath = useLocalePath();
   const towns = useTowns();
-  if (!towns?.cards) return null;
+  if (!towns) return null;
   return (
     <section className="ev-osio" style={taustat('lumi', 'jaa')}>
       <div className="ev-sisus">

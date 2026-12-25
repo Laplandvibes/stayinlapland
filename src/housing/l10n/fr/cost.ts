@@ -26,7 +26,7 @@ const copy: HousingPageCopy = {
     'Chaque chiffre vient de Statistics Finland, de Kela ou de l’Association des communes de Finlande ; les exemples sont calculés à partir de ces chiffres et montrent leur formule. Aucune estimation.',
   intro: [
     'Pour les coûts, il y a deux Laponies. Rovaniemi est une ville universitaire où étudiants et touristes se disputent les studios ; dans les stations de ski, le prix suit la saison. Sur la côte et dans les petites communes, les logements sont les plus spacieux et les moins chers, mais la voiture est obligatoire.',
-    'Voici les quatre postes qui composent réellement un budget mensuel : le loyer, l’électricité, les déplacements et les enfants. Il n’existe pas de statistique propre à la Laponie sur le prix de l’alimentation, et nous ne nous hasardons donc pas à l’estimer.',
+    'Un budget mensuel se compose de quatre postes, à savoir le loyer, l’électricité, les déplacements et les enfants. Il n’existe pas de statistique propre à la Laponie sur le prix de l’alimentation, et nous ne nous hasardons donc pas à l’estimer.',
   ],
   sections: [
     {
@@ -46,7 +46,7 @@ const copy: HousingPageCopy = {
       },
       paras: [
         '<strong>Exemples :</strong> un studio de 30 m² à Rovaniemi, environ 560 € par mois (18,63 × 30) ; un deux-pièces de 50 m² à Rovaniemi, environ 720 € (14,40 × 50) ; un trois-pièces de 75 m² au loyer moyen régional de la Laponie, environ 830 € (11,08 × 75).',
-        'L’exception, c’est l’hiver dans les stations de ski : près du centre de Levi, un appartement de 80 m² de style alpin coûtait 750 € par mois de mai à novembre, mais 2 000 € par semaine en haute saison (Yle, 25 mai 2023). Un bail à l’année pour le même appartement était de 1 650 € par mois. Le prix de la station n’est pas le prix de la Laponie.',
+        'L’exception, c’est l’hiver dans les stations de ski. Près du centre de Levi, un appartement de 80 m² de style alpin coûtait 750 € par mois de mai à novembre, mais 2 000 € par semaine en haute saison (Yle, 25 mai 2023). Un bail à l’année pour le même appartement était de 1 650 € par mois. Le prix de la station n’est pas le prix de la Laponie.',
       ],
     },
     {
@@ -114,15 +114,15 @@ const copy: HousingPageCopy = {
       band: true,
       cards: [
         {
-          title: 'Moins cher : le loyer',
+          title: 'Le loyer est moins cher',
           body: 'Le loyer moyen de la Laponie est de 13,14 € par m², contre 15,99 € pour l’ensemble du pays (Statistics Finland 2026T3). Rovaniemi, à 14,63 €, se situe entre les deux.',
         },
         {
-          title: 'Plus cher : les déplacements et le chauffage',
+          title: 'Les déplacements et le chauffage coûtent plus',
           body: 'Des distances de cent kilomètres et une longue saison de chauffage. Le prix d’un kilowattheure et d’un litre est le même que dans le sud ; la quantité, non.',
         },
         {
-          title: 'Pareil : la crèche et l’école',
+          title: 'Pas de différence pour la crèche et l’école',
           body: 'Les tarifs de l’éducation de la petite enfance et la gratuité de l’école sont nationaux. Pour une famille avec enfants, la plus grosse économie en Laponie, c’est le loyer.',
         },
       ],
@@ -131,11 +131,11 @@ const copy: HousingPageCopy = {
   faqs: [
     {
       q: 'Vivre à Rovaniemi coûte-t-il cher ?',
-      a: 'Pas par les loyers : la moyenne de 14,63 € par m² est inférieure à celle du pays, 15,99 € (Statistics Finland 2026T3), et Rovaniemi est moins chère que l’ensemble du pays pour toutes les tailles de logement, studios compris (18,63 contre 20,49). Dans les nouveaux baux, un studio à Rovaniemi coûte 20,14 € par m² : un studio qui se libère maintenant coûte environ 8 % de plus qu’un studio déjà loué, mais reste moins cher qu’un studio en nouveau bail à l’échelle du pays, 21,11 € par m².',
+      a: 'Pas par les loyers. La moyenne de 14,63 € par m² est inférieure à celle du pays, 15,99 € (Statistics Finland 2026T3), et Rovaniemi est moins chère que l’ensemble du pays pour toutes les tailles de logement, studios compris (18,63 contre 20,49). Dans les nouveaux baux, un studio à Rovaniemi coûte 20,14 € par m². Un studio qui se libère maintenant coûte donc environ 8 % de plus qu’un studio déjà loué, mais reste moins cher qu’un studio en nouveau bail à l’échelle du pays, 21,11 € par m².',
     },
     {
       q: 'De combien une personne seule a-t-elle besoin par mois à Rovaniemi ?',
-      a: 'Nous ne calculons que ce qui a une source : un studio de 30 m² environ 560 € par mois (18,63 × 30) et l’électricité à 1 800 kWh par an environ 42 € par mois (1 800 × 0,282 / 12). L’alimentation, internet, l’assurance et les transports s’y ajoutent selon vos habitudes.',
+      a: 'Nous ne calculons que ce qui a une source. Un studio de 30 m² coûte environ 560 € par mois (18,63 × 30) et l’électricité, à 1 800 kWh par an, environ 42 € par mois (1 800 × 0,282 / 12). L’alimentation, internet, l’assurance et les transports s’y ajoutent selon vos habitudes.',
     },
     {
       q: 'Peut-on percevoir l’allocation logement en Laponie ?',

@@ -18,7 +18,7 @@ const copy: HousingPageCopy = {
     eyebrow: 'Municipio de Inari, 7244 habitantes',
     title: 'Alquiler en Ivalo e Inari.',
     subtitle:
-      'El mercado de alquiler más septentrional de Finlandia: una empresa municipal, unos pocos arrendadores privados y la temporada de Saariselkä. Por dónde empezar.',
+      'El mercado de alquiler más septentrional de Finlandia tiene una empresa municipal, unos pocos arrendadores privados y la temporada de Saariselkä. Por dónde empezar.',
   },
   authorNote:
     'Inarin Vuokra-asunnot Oy y los arrendadores privados, según la propia página de vivienda del municipio de Inari; población de Statistics Finland; alquileres por m² de Statistics Finland (región de Laponia, 3.er trimestre de 2026). Comprobado el 24 de diciembre de 2026.',
@@ -31,19 +31,19 @@ const copy: HousingPageCopy = {
   sections: [
     {
       id: 'channels',
-      kicker: 'A quién solicitar',
+      kicker: 'Dónde solicitar',
       h2: 'La empresa municipal y la lista del municipio.',
       band: true,
       cards: [
         {
           title: 'Inarin Vuokra-asunnot Oy',
-          body: 'La empresa municipal de vivienda: más de 500 viviendas en Ivalo, Inari, Saariselkä, Nellim y Sevettijärvi, a poca distancia de los servicios básicos. Viviendas libres y solicitudes en la web de la propia empresa.',
+          body: 'La empresa municipal de vivienda tiene más de 500 viviendas en Ivalo, Inari, Saariselkä, Nellim y Sevettijärvi, a poca distancia de los servicios básicos. Viviendas libres y solicitudes en la web de la propia empresa.',
           href: 'https://inarinvuokra-asunnot.fi/',
           linkLabel: 'inarinvuokra-asunnot.fi',
           event: 'inari_company',
         },
         {
-          title: 'Municipio de Inari: arrendadores privados',
+          title: 'Arrendadores privados en el municipio de Inari',
           body: 'La página de vivienda del municipio recoge a Bilto Oy, Ivalon vuokra-asunnot, IvaloCenter, Rakennusliike Holmberg Oy y Uni Kodit con sus datos de contacto, además del grupo de alquiler Sodankylä–Inari–Utsjoki en Facebook. Más información en inari@inari.fi.',
           href: 'https://www.inari.fi/fi/palvelut/asuminen.html',
           linkLabel: 'inari.fi: vivienda',
@@ -74,8 +74,8 @@ const copy: HousingPageCopy = {
         head: ['', 'Laponia (región)', 'Todo el país'],
         rows: [
           ['Estudios', '17,25', '20,49'],
-          ['Apartamentos de dos habitaciones', '12,87', '15,07'],
-          ['Tres habitaciones o más', '11,08', '13,98'],
+          ['Apartamentos de un dormitorio', '12,87', '15,07'],
+          ['Dos dormitorios o más', '11,08', '13,98'],
           ['Todas las viviendas', '13,14', '15,99'],
         ],
         foot: 'Statistics Finland, alquileres del 3.er trimestre de 2026, tabla 15fa. No se publica una cifra aparte para Inari.',

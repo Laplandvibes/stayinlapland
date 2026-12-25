@@ -25,7 +25,7 @@ const copy: HousingPageCopy = {
   checked: '已于2026年12月24日核对',
   intro: [
     '凯米有19,339位居民，托尔尼奥有20,823位，凯米恩玛有7,576位（芬兰统计局，2025年12月31日）。这三个市镇彼此相邻，所以住的地方和工作的地方可能不在同一个市镇。',
-    '市政住房公司是首选的去处：凯米的市政住房由 Kiinteistö Oy Itätuuli 经营（kemi.fi），它是该市最大的出租住房提供者，房源都在距市中心五公里以内（kiinteistoitatuuli.fi）。Keminmaan Vuokra-asunnot Oy 有18处房产、约300套住房（keminmaa.fi）。两家公司各有自己的在线申请。托尔尼奥的市属住房由 Tornion Krunni Oy 管理，其中包括 Tornion Vuokra-asunnot Oy（tornio.fi）。',
+    '市政住房公司是首选的去处。凯米的市政住房由 Kiinteistö Oy Itätuuli 经营（kemi.fi），它是该市最大的出租住房提供者，房源都在距市中心五公里以内（kiinteistoitatuuli.fi）。Keminmaan Vuokra-asunnot Oy 有18处房产、约300套住房（keminmaa.fi）。两家公司各有自己的在线申请。托尔尼奥的市属住房由 Tornion Krunni Oy 管理，其中包括 Tornion Vuokra-asunnot Oy（tornio.fi）。',
     '芬兰统计局当前的租金表没有单独列出凯米或托尔尼奥，所以下面显示的是拉普兰地区的数字。罗瓦涅米的数字见它自己的页面。',
   ],
   sections: [
@@ -72,21 +72,21 @@ const copy: HousingPageCopy = {
       band: true,
       cards: [
         {
-          title: '凯米：Kiinteistö Oy Itätuuli',
-          body: '市属出租住房。Itätuuli 是凯米最大的出租住房提供者，房源都在距市中心五公里以内。它自己的在线申请有效期为四个月，不收押金。Visit Kemi 的商业信息页面还列出了私人中介：Forenom、Habita Kemi、HVC Group、Kiinteistömaailma、KVP Group、OP Koti Kemi、Pihlajaniemi & Co、Solecco 和 AJK Asunnot。',
+          title: '凯米的 Kiinteistö Oy Itätuuli',
+          body: '市属出租住房。Itätuuli 是凯米最大的出租住房提供者，房源都在距市中心五公里以内。它自己的在线申请有效期为四个月，不收押金。Visit Kemi 的商业信息页面列出的私人中介还有 Forenom、Habita Kemi、HVC Group、Kiinteistömaailma、KVP Group、OP Koti Kemi、Pihlajaniemi & Co、Solecco 和 AJK Asunnot。',
           href: 'https://www.kemi.fi/asuminen-ja-ymparisto/asuminen/vuokra-asunnot/',
           linkLabel: 'kemi.fi：出租住房',
           event: 'kemi_city',
         },
         {
           title: 'Keminmaan Vuokra-asunnot Oy',
-          body: '市镇所有的住房公司：18处房产、约300套住房，房租已含水费和取暖费。它自己的在线申请有效期为三个月，押金为一个月租金。',
+          body: '市镇所有的住房公司，有18处房产、约300套住房，房租已含水费和取暖费。它自己的在线申请有效期为三个月，押金为一个月租金。',
           href: 'https://www.keminmaanvuokra-asunnot.fi/asunnonhaku.html',
           linkLabel: 'Keminmaan Vuokra-asunnot：申请方式',
           event: 'keminmaa',
         },
         {
-          title: '托尔尼奥：Tornion Krunni Oy',
+          title: '托尔尼奥的 Tornion Krunni Oy',
           body: '管理 Tornion Vuokra-asunnot Oy、Tornion Oppilasasuntola Oy 和 Tornion Palveluasunnot Oy；市政府的设施部门也负责市政府直接持有的住房。住房咨询请打电话，市政府的页面也指向私人房东和中介。',
           href: 'https://www.tornio.fi/asuminen-ja-ymparisto/asuminen/vuokra-asunnot/',
           linkLabel: 'tornio.fi：出租住房',
@@ -94,7 +94,7 @@ const copy: HousingPageCopy = {
         },
         {
           title: 'Oikotie 和 Vuokraovi',
-          body: '私人和中介房源。请分别按凯米、托尔尼奥和凯米恩玛三个市镇搜索：在找房网站上，它们是三个独立的市镇选项。',
+          body: '私人和中介房源。请分别按凯米、托尔尼奥和凯米恩玛三个市镇搜索，因为在找房网站上，它们是三个独立的市镇选项。',
           href: 'https://asunnot.oikotie.fi/vuokra-asunnot/kemi',
           linkLabel: 'Oikotie：凯米租房',
           event: 'oikotie',
@@ -118,7 +118,7 @@ const copy: HousingPageCopy = {
     },
     {
       q: '凯米和托尔尼奥的房租是多少？',
-      a: '芬兰统计局当前的表没有单独列出这两个镇。2026年7月至9月，拉普兰地区的平均值为每平方米13.14欧元（单间公寓17.25，两室公寓12.87），而这个数字包含了更贵的罗瓦涅米。',
+      a: '芬兰统计局当前的表没有单独列出这两座城市。2026年7月至9月，拉普兰地区的平均值为每平方米13.14欧元（单间公寓17.25，两室公寓12.87），而这个数字包含了更贵的罗瓦涅米。',
     },
   ],
   cta: {

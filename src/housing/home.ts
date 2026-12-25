@@ -123,7 +123,7 @@ export const HOME: Record<HomeLang, HousingHomeCopy> = {
           body: 'Lapin suurin vuokramarkkina. Yksiöt käyvät vähiin elo–syyskuussa, kun opiskelijat muuttavat kaupunkiin.',
           cta: 'Rovaniemen vuokra-asunnot',
           image: IMG.rovaniemi,
-          alt: 'Rovaniemi Ounasvaaralta: Kemijoki, Suutarinkorvan sillat ja asuinalueet kesäkuussa',
+          alt: 'Rovaniemi Ounasvaaralta kesäkuussa, kuvassa Kemijoki, Suutarinkorvan sillat ja asuinalueet',
         },
         {
           slug: 'kemi-tornio',
@@ -132,7 +132,7 @@ export const HOME: Record<HomeLang, HousingHomeCopy> = {
             { value: '19 339', label: 'asukasta Kemissä' },
             { value: '20 823', label: 'asukasta Torniossa' },
           ],
-          body: 'Aloita kaupunkien omista vuokrayhtiöistä: Kemissä kaupungin vuokra-asunnoista vastaa Itätuuli.',
+          body: 'Aloita kaupunkien omista vuokrayhtiöistä. Kemissä kaupungin vuokra-asunnoista vastaa Itätuuli.',
           cta: 'Kemin ja Tornion vuokra-asunnot',
           image: IMG.kemiTornio,
           alt: 'Kemin kirkko lumisena talvi-iltana',
@@ -192,8 +192,8 @@ export const HOME: Record<HomeLang, HousingHomeCopy> = {
         },
         {
           key: 'longStays',
-          title: 'Pitkät jaksot',
-          body: 'Kuukaudesta talveen: kalustettu vuokra-asunto, mökki viikkovuokralla vai työnantajan asunto, ja mitä vuokralaki kattaa.',
+          title: 'Kuukaudeksi tai talveksi',
+          body: 'Kalustettu vuokra-asunto, mökki viikkovuokralla vai työnantajan asunto, ja mitä vuokralaki kattaa.',
           image: IMG.longStays,
           alt: 'Punainen mökki huurteisten koivujen keskellä',
         },
@@ -203,12 +203,12 @@ export const HOME: Record<HomeLang, HousingHomeCopy> = {
       kicker: 'Sisarsivusto · LaplandWork.com',
       h2a: 'Työpaikka ensin,',
       h2b: 'asunto sen\u00a0mukaan.',
-      body: 'LaplandWork.com kokoaa Lapin avoimet työpaikat: hiihtokeskukset, hotellit, ohjelmapalvelut ja terveydenhuolto. Kausitöissä asunto tulee usein työn mukana, joten katso paikat ennen kuin etsit vuokra-asuntoa.',
-      stripText: 'LaplandWork.com: Lapin avoimet työpaikat hiihtokeskuksissa, hotelleissa ja terveydenhuollossa.',
+      body: 'LaplandWork.com kokoaa Lapin avoimet työpaikat hiihtokeskuksista, hotelleista, ohjelmapalveluista ja terveydenhuollosta. Kausitöissä asunto tulee usein työn mukana, joten katso paikat ennen kuin etsit vuokra-asuntoa.',
+      stripText: 'LaplandWork.com kokoaa Lapin avoimet työpaikat hiihtokeskuksista, hotelleista ja terveydenhuollosta.',
       cta: 'Selaa työpaikkoja',
       image: IMG.work,
       alt: 'Ylläksen hiihtokeskuksen vuokraamo ja hiihtokoulu kesällä, lumitykit varastoituna katoksen alle',
-      caption: 'Ylläs heinäkuussa 2026: lumitykit odottavat kautta.',
+      caption: 'Ylläs heinäkuussa 2026. Lumitykit odottavat kautta.',
     },
     life: {
       kicker: 'Arki Lapissa',
@@ -218,7 +218,7 @@ export const HOME: Record<HomeLang, HousingHomeCopy> = {
         {
           season: 'Marras–tammikuu',
           title: 'Kaamos',
-          body: 'Pohjoisimmassa Lapissa aurinko ei nouse lainkaan: Nuorgamissa kaamos kestää 25.11.–17.1. Hiihto ei silti lopu. Rovaniemen Ounasvaaralla noin 50 kilometriä latuja on valaistu, ja selkeinä iltoina revontulet näkyvät kotipihalta.',
+          body: 'Pohjoisimmassa Lapissa aurinko ei nouse lainkaan. Nuorgamissa kaamos kestää 25.11.–17.1. Hiihto ei silti lopu. Rovaniemen Ounasvaaralla noin 50 kilometriä latuja on valaistu, ja selkeinä iltoina revontulet näkyvät kotipihalta.',
           image: IMG.kaamos,
           alt: 'Revontulet lumisen metsätien yllä talviyönä',
           href: '/moving-to-lapland#valo',
@@ -245,14 +245,14 @@ export const HOME: Record<HomeLang, HousingHomeCopy> = {
         {
           season: 'Syys–lokakuu',
           title: 'Ruska',
-          body: 'Tunturikoivut ja varvut värittyvät, ja pimenevät illat tuovat revontulet takaisin. Syksy on myös muuttojen aikaa: Rovaniemelle tulee uusia opiskelijoita elo–syyskuussa, ja silloin yksiöistä kilpaillaan eniten.',
+          body: 'Tunturikoivut ja varvut värittyvät, ja pimenevät illat tuovat revontulet takaisin. Syksy on myös muuttojen aikaa. Rovaniemelle tulee uusia opiskelijoita elo–syyskuussa, ja silloin yksiöistä kilpaillaan eniten.',
           image: IMG.syksy,
           alt: 'Ruskan värittämä joenranta ja pieni aitta',
           href: '/rentals',
           linkLabel: 'Vuokra-asunnot',
         },
       ],
-      more: { label: 'Kuukausi kerrallaan: milloin Lappiin?', href: '/when-to-go' },
+      more: { label: 'Milloin Lappiin? Katso kuukausi kerrallaan', href: '/when-to-go' },
     },
     faq: {
       kicker: 'Kysytyimmät',
@@ -260,19 +260,19 @@ export const HOME: Record<HomeLang, HousingHomeCopy> = {
       items: [
         {
           q: 'Voiko Lapissa asua ympäri vuoden ilman autoa?',
-          a: 'Rovaniemellä kyllä: keskusta, yliopisto ja kaupat ovat kävely- ja bussimatkan päässä. Tunturikylissä ja pienemmissä kunnissa auto on käytännössä välttämätön, koska välimatkat ovat kymmeniä kilometrejä ja bussivuoroja on vähän.',
+          a: 'Rovaniemellä kyllä. Keskusta, yliopisto ja kaupat ovat kävely- ja bussimatkan päässä. Tunturikylissä ja pienemmissä kunnissa auto on käytännössä välttämätön, koska välimatkat ovat kymmeniä kilometrejä ja bussivuoroja on vähän.',
         },
         {
           q: 'Mitä vuokra-asunto maksaa Rovaniemellä?',
-          a: 'Tilastokeskuksen mukaan vapaarahoitteisen yksiön keskineliövuokra Rovaniemellä oli 18,63 €/m² heinä–syyskuussa 2026 ja kaksion 14,40 €/m². Kerro luku neliöillä: 30 m²:n yksiö on noin 560 €/kk ja 50 m²:n kaksio noin 720 €/kk.',
+          a: 'Tilastokeskuksen mukaan vapaarahoitteisen yksiön keskineliövuokra Rovaniemellä oli 18,63 €/m² heinä–syyskuussa 2026 ja kaksion 14,40 €/m². Kun kerrot luvun neliöillä, 30 m²:n yksiö on noin 560 €/kk ja 50 m²:n kaksio noin 720 €/kk.',
         },
         {
           q: 'Järjestääkö työnantaja kausityöntekijälle asunnon?',
           a: 'Usein, mutta ei aina eikä ilmaiseksi. Hiihtokeskuksissa työnantajat vuokraavat rivitaloja ja vapaa-ajan asuntoja henkilökunnalle, ja vuokra vähennetään yleensä palkasta. Kysy asumisesta kirjallisesti jo työtarjouksen yhteydessä.',
         },
         {
-          q: 'Kuinka pimeää kaamos oikeasti on?',
-          a: 'Ilmatieteen laitoksen mukaan kaamos kestää Nuorgamissa lähes kaksi kuukautta (25.11.–17.1.) ja Sodankylässä vain neljä päivää juuri ennen joulua. Rovaniemellä varsinaista kaamosta ei ole, koska sen raja kulkee hieman napapiirin pohjoispuolella: aurinko käy talvella matalalla, mutta keskipäivällä on valoisaa, ja lumi moninkertaistaa sen vähän valon, joka on.',
+          q: 'Kuinka pimeää kaamoksen aikana on?',
+          a: 'Ilmatieteen laitoksen mukaan kaamos kestää Nuorgamissa lähes kaksi kuukautta (25.11.–17.1.) ja Sodankylässä vain neljä päivää juuri ennen joulua. Rovaniemellä varsinaista kaamosta ei ole, koska sen raja kulkee hieman napapiirin pohjoispuolella. Aurinko käy talvella matalalla, mutta keskipäivällä on valoisaa, ja lumi moninkertaistaa sen vähän valon, joka on.',
         },
         {
           q: 'Mistä saan apua muuttoon ulkomailta?',
@@ -322,7 +322,7 @@ export const HOME: Record<HomeLang, HousingHomeCopy> = {
           body: 'Lapland’s largest rental market. Studios run short in August and September, when students move to town.',
           cta: 'Renting in Rovaniemi',
           image: IMG.rovaniemi,
-          alt: 'Rovaniemi from Ounasvaara: the Kemijoki river, the Suutarinkorva bridges and homes in June',
+          alt: 'The view of Rovaniemi from Ounasvaara, with the Kemijoki river, the Suutarinkorva bridges and homes in June',
         },
         {
           slug: 'kemi-tornio',
@@ -331,7 +331,7 @@ export const HOME: Record<HomeLang, HousingHomeCopy> = {
             { value: '19,339', label: 'residents in Kemi' },
             { value: '20,823', label: 'residents in Tornio' },
           ],
-          body: 'Start with the towns’ own housing companies: in Kemi the city’s rental flats are run by Itätuuli.',
+          body: 'Start with the towns’ own housing companies. In Kemi the city’s rental flats are run by Itätuuli.',
           cta: 'Renting in Kemi and Tornio',
           image: IMG.kemiTornio,
           alt: 'Kemi church in snow on a winter evening',
@@ -392,7 +392,7 @@ export const HOME: Record<HomeLang, HousingHomeCopy> = {
         {
           key: 'longStays',
           title: 'Long stays',
-          body: 'From a month to a winter: a furnished rental flat, a cabin by the week or staff housing, and what the tenancy law covers.',
+          body: 'From a month to a winter in a furnished rental flat, a cabin by the week or staff housing, and what the tenancy law covers.',
           image: IMG.longStays,
           alt: 'A red cabin among frosted birches',
         },
@@ -402,12 +402,12 @@ export const HOME: Record<HomeLang, HousingHomeCopy> = {
       kicker: 'Sister site · LaplandWork.com',
       h2a: 'The job first,',
       h2b: 'the home\u00a0follows.',
-      body: 'LaplandWork.com lists the open jobs in Lapland: ski resorts, hotels, activity companies and healthcare. Seasonal jobs often come with housing, so look at the vacancies before you hunt for a flat.',
-      stripText: 'LaplandWork.com: open jobs in Lapland’s ski resorts, hotels and healthcare.',
+      body: 'LaplandWork.com lists open jobs in Lapland’s ski resorts, hotels, activity companies and healthcare. Seasonal jobs often come with housing, so look at the vacancies before you hunt for a flat.',
+      stripText: 'Open jobs in Lapland’s ski resorts, hotels and healthcare on LaplandWork.com.',
       cta: 'Browse jobs',
       image: IMG.work,
       alt: 'The ski rental and ski school at the Ylläs resort in summer, snow cannons stored under the canopy',
-      caption: 'Ylläs in July 2026: the snow cannons wait for the season.',
+      caption: 'Ylläs in July 2026. The snow cannons wait for the season.',
     },
     life: {
       kicker: 'Everyday life in Lapland',
@@ -417,7 +417,7 @@ export const HOME: Record<HomeLang, HousingHomeCopy> = {
         {
           season: 'November–January',
           title: 'Polar night',
-          body: 'In the far north the sun does not rise at all: in Nuorgam the polar night lasts from 25 November to 17 January. Skiing does not stop. About 50 kilometres of trails on Ounasvaara in Rovaniemi are lit, and on clear evenings the aurora shows from your own yard.',
+          body: 'In the far north the sun does not rise at all. In Nuorgam the polar night lasts from 25 November to 17 January. Skiing does not stop. About 50 kilometres of trails on Ounasvaara in Rovaniemi are lit, and on clear evenings you can see the aurora from your own yard.',
           image: IMG.kaamos,
           alt: 'The aurora over a snowy forest road on a winter night',
           href: '/moving-to-lapland#light',
@@ -444,14 +444,14 @@ export const HOME: Record<HomeLang, HousingHomeCopy> = {
         {
           season: 'September–October',
           title: 'Autumn colours',
-          body: 'Fell birches and dwarf shrubs turn red and gold, and the darkening evenings bring the aurora back. Autumn is also moving season: new students arrive in Rovaniemi in August and September, and that is when competition for studios is at its fiercest.',
+          body: 'Fell birches and dwarf shrubs turn red and gold, and the darkening evenings bring the aurora back. Autumn is also moving season. New students arrive in Rovaniemi in August and September, and that is when competition for studios is at its fiercest.',
           image: IMG.syksy,
           alt: 'A riverbank in autumn colours and a small storehouse',
           href: '/rentals',
           linkLabel: 'Rentals',
         },
       ],
-      more: { label: 'Month by month: when to come to Lapland', href: '/when-to-go' },
+      more: { label: 'When to come to Lapland, month by month', href: '/when-to-go' },
     },
     faq: {
       kicker: 'Most asked',
@@ -459,19 +459,19 @@ export const HOME: Record<HomeLang, HousingHomeCopy> = {
       items: [
         {
           q: 'Can you live in Lapland all year without a car?',
-          a: 'In Rovaniemi, yes: the centre, the university and the shops are within walking or bus distance. In the fell villages and smaller municipalities a car is in practice essential, because distances run to tens of kilometres and buses are few.',
+          a: 'In Rovaniemi, yes. The centre, the university and the shops are within walking or bus distance. In the fell villages and smaller municipalities a car is in practice essential, because distances run to tens of kilometres and buses are few.',
         },
         {
           q: 'How much does a rental flat cost in Rovaniemi?',
-          a: 'According to Statistics Finland the average free-market rent for a studio in Rovaniemi was €18.63 per m² in July–September 2026 and €14.40 for a two-room flat. Multiply by the floor area: a 30 m² studio is about €560 a month and a 50 m² two-room flat about €720.',
+          a: 'According to Statistics Finland the average free-market rent for a studio in Rovaniemi was €18.63 per m² in July–September 2026 and €14.40 for a two-room flat. Multiply by the floor area, and a 30 m² studio comes to about €560 a month and a 50 m² two-room flat about €720.',
         },
         {
           q: 'Does the employer house seasonal workers?',
           a: 'Often, but not always and not for free. In the ski resorts employers rent row houses and holiday apartments for staff, and the rent usually comes off your pay. Ask about housing in writing when you get the job offer.',
         },
         {
-          q: 'How dark is the polar night, really?',
-          a: 'According to the Finnish Meteorological Institute the polar night lasts almost two months in Nuorgam (25 Nov–17 Jan) and only four days just before Christmas in Sodankylä. Rovaniemi has no true polar night, because the line runs slightly north of the Arctic Circle: the winter sun stays low, but midday is light, and snow multiplies what little light there is.',
+          q: 'How dark is the polar night?',
+          a: 'According to the Finnish Meteorological Institute the polar night lasts almost two months in Nuorgam (25 Nov–17 Jan) and only four days just before Christmas in Sodankylä. Rovaniemi has no true polar night, because the line runs slightly north of the Arctic Circle. The winter sun stays low, but midday is light, and snow multiplies what little light there is.',
         },
         {
           q: 'Where do I get help moving from abroad?',
@@ -532,7 +532,7 @@ export const HOME: Record<HomeLang, HousingHomeCopy> = {
           body: 'Le plus grand marché locatif de Laponie. Les studios se font rares en août et en septembre, quand les étudiants arrivent en ville.',
           cta: 'Louer à Rovaniemi',
           image: IMG.rovaniemi,
-          alt: 'Rovaniemi vu d’Ounasvaara : le fleuve Kemijoki, les ponts de Suutarinkorva et les quartiers d’habitation en juin',
+          alt: 'Rovaniemi vu d’Ounasvaara, avec le fleuve Kemijoki, les ponts de Suutarinkorva et les quartiers d’habitation en juin',
         },
         {
           slug: 'kemi-tornio',
@@ -541,7 +541,7 @@ export const HOME: Record<HomeLang, HousingHomeCopy> = {
             { value: '19 339', label: 'habitants à Kemi' },
             { value: '20 823', label: 'habitants à Tornio' },
           ],
-          body: 'Commencez par les sociétés de logement des villes elles-mêmes : à Kemi, c’est Itätuuli qui gère les logements locatifs de la ville.',
+          body: 'Commencez par les sociétés de logement des villes elles-mêmes. À Kemi, c’est Itätuuli qui gère les logements locatifs de la ville.',
           cta: 'Louer à Kemi et Tornio',
           image: IMG.kemiTornio,
           alt: 'L’église de Kemi sous la neige, un soir d’hiver',
@@ -551,7 +551,7 @@ export const HOME: Record<HomeLang, HousingHomeCopy> = {
           name: 'Kittilä et Levi',
           stats: [
             { value: '6 973', label: 'habitants' },
-            { value: '+2,0 %', label: 'croissance en 2025' },
+            { value: '+2,0 %', label: 'croissance démographique en 2025' },
           ],
           body: 'La deuxième commune de Laponie pour la croissance démographique. L’hiver, des milliers de saisonniers cherchent les mêmes appartements.',
           cta: 'Louer à Kittilä et Levi',
@@ -571,7 +571,7 @@ export const HOME: Record<HomeLang, HousingHomeCopy> = {
           alt: 'Maisons au bord du Juutuanjoki en partie gelé, au village d’Inari, en mars',
         },
       ],
-      more: 'Kemijärvi, Sodankylä et les autres communes',
+      more: 'Les 21 communes de Laponie',
     },
     paths: {
       kicker: 'Selon votre situation',
@@ -581,7 +581,7 @@ export const HOME: Record<HomeLang, HousingHomeCopy> = {
         {
           key: 'seasonal',
           title: 'Le logement des saisonniers',
-          body: 'Logement de l’employeur, chalet loué à la saison ou appartement communal. Les questions à poser avant de signer.',
+          body: 'Logement de l’employeur, appartement de vacances loué à la saison ou logement communal. Les questions à poser avant de signer.',
           image: IMG.seasonal,
           alt: 'Ylläs et les forêts enneigées vues du ciel, au coucher du soleil en hiver',
         },
@@ -602,7 +602,7 @@ export const HOME: Record<HomeLang, HousingHomeCopy> = {
         {
           key: 'longStays',
           title: 'Séjours longue durée',
-          body: 'D’un mois à tout un hiver : appartement meublé, chalet à la semaine ou logement de l’employeur, et ce que couvre la loi sur les baux.',
+          body: 'D’un mois à tout un hiver, en appartement meublé, en chalet à la semaine ou dans un logement de l’employeur, et ce que couvre la loi sur les baux.',
           image: IMG.longStays,
           alt: 'Chalet rouge au milieu de bouleaux givrés',
         },
@@ -612,12 +612,12 @@ export const HOME: Record<HomeLang, HousingHomeCopy> = {
       kicker: 'Site jumeau · LaplandWork.com',
       h2a: 'D’abord le travail,',
       h2b: 'le logement\u00a0suit.',
-      body: 'LaplandWork.com rassemble les offres d’emploi en Laponie : stations de ski, hôtels, prestataires d’activités et santé. En saison, le logement vient souvent avec le poste, alors regardez les offres avant de chercher un appartement.',
-      stripText: 'LaplandWork.com : les offres d’emploi en Laponie, dans les stations, les hôtels et la santé.',
+      body: 'LaplandWork.com rassemble les offres d’emploi en Laponie dans les stations de ski, les hôtels, chez les prestataires d’activités et dans la santé. En saison, le logement vient souvent avec le poste, alors regardez les offres avant de chercher un appartement.',
+      stripText: 'LaplandWork.com rassemble les offres d’emploi en Laponie, dans les stations, les hôtels et la santé.',
       cta: 'Voir les offres',
       image: IMG.work,
       alt: 'Le loueur de skis et l’école de ski de la station d’Ylläs en été, les canons à neige rangés sous l’auvent',
-      caption: 'Ylläs en juillet 2026 : les canons à neige attendent la saison.',
+      caption: 'À Ylläs en juillet 2026, les canons à neige attendent la saison.',
     },
     life: {
       kicker: 'Le quotidien en Laponie',
@@ -627,7 +627,7 @@ export const HOME: Record<HomeLang, HousingHomeCopy> = {
         {
           season: 'Novembre–janvier',
           title: 'La nuit polaire',
-          body: 'À l’extrême nord, le soleil ne se lève pas du tout : à Nuorgam, la nuit polaire dure du 25 novembre au 17 janvier. Le ski ne s’arrête pas pour autant. À Rovaniemi, une cinquantaine de kilomètres de pistes sont éclairées sur l’Ounasvaara, et les soirs clairs, l’aurore boréale se voit depuis la cour.',
+          body: 'À l’extrême nord, le soleil ne se lève pas du tout. À Nuorgam, la nuit polaire dure du 25 novembre au 17 janvier. Le ski ne s’arrête pas pour autant. À Rovaniemi, une cinquantaine de kilomètres de pistes de fond sont éclairées sur l’Ounasvaara, et les soirs clairs, l’aurore boréale se voit depuis la cour.',
           image: IMG.kaamos,
           alt: 'Aurore boréale au-dessus d’une route forestière enneigée, la nuit',
           href: '/moving-to-lapland#light',
@@ -654,14 +654,14 @@ export const HOME: Record<HomeLang, HousingHomeCopy> = {
         {
           season: 'Septembre–octobre',
           title: 'Les couleurs d’automne',
-          body: 'Les bouleaux des fjelds et les arbrisseaux virent au rouge et à l’or, et les soirées qui raccourcissent ramènent les aurores. L’automne est aussi la saison des déménagements : les nouveaux étudiants arrivent à Rovaniemi en août et en septembre, et c’est là que la concurrence pour les studios est la plus rude.',
+          body: 'Les bouleaux des fjelds et les arbrisseaux virent au rouge et à l’or, et les soirées qui raccourcissent ramènent les aurores. L’automne est aussi la saison des déménagements. Les nouveaux étudiants arrivent à Rovaniemi en août et en septembre, et c’est là que la concurrence pour les studios est la plus rude.',
           image: IMG.syksy,
           alt: 'Berge aux couleurs d’automne et petit grenier en bois',
           href: '/rentals',
           linkLabel: 'Locations',
         },
       ],
-      more: { label: 'Mois par mois : quand venir en Laponie', href: '/when-to-go' },
+      more: { label: 'Quand venir en Laponie, mois par mois', href: '/when-to-go' },
     },
     faq: {
       kicker: 'Les questions les plus posées',
@@ -669,19 +669,19 @@ export const HOME: Record<HomeLang, HousingHomeCopy> = {
       items: [
         {
           q: 'Peut-on vivre en Laponie toute l’année sans voiture\u00a0?',
-          a: 'À Rovaniemi, oui : le centre, l’université et les commerces sont accessibles à pied ou en bus. Dans les villages de fjeld et les petites communes, la voiture est en pratique indispensable, car les distances se comptent en dizaines de kilomètres et les bus sont rares.',
+          a: 'À Rovaniemi, oui. Le centre, l’université et les commerces sont accessibles à pied ou en bus. Dans les villages de fjeld et les petites communes, la voiture est en pratique indispensable, car les distances se comptent en dizaines de kilomètres et les bus sont rares.',
         },
         {
           q: 'Combien coûte un logement en location à Rovaniemi\u00a0?',
-          a: 'Selon Tilastokeskus, le loyer moyen du parc privé à Rovaniemi était de 18,63 € par m² pour un studio en juillet–septembre 2026 et de 14,40 € par m² pour un deux-pièces. Multipliez par la surface : un studio de 30 m² revient à environ 560 € par mois et un deux-pièces de 50 m² à environ 720 €.',
+          a: 'Selon Tilastokeskus, le loyer moyen du parc privé à Rovaniemi était de 18,63 € par m² pour un studio en juillet–septembre 2026 et de 14,40 € par m² pour un deux-pièces. Multipliez par la surface. Un studio de 30 m² revient à environ 560 € par mois et un deux-pièces de 50 m² à environ 720 €.',
         },
         {
           q: 'L’employeur loge-t-il les saisonniers\u00a0?',
-          a: 'Souvent, mais pas toujours et pas gratuitement. Dans les stations, les employeurs louent des maisons mitoyennes et des chalets pour le personnel, et le loyer est en général retenu sur le salaire. Demandez le détail du logement par écrit dès l’offre d’emploi.',
+          a: 'Souvent, mais pas toujours et pas gratuitement. Dans les stations, les employeurs louent des maisons mitoyennes et des appartements de vacances pour le personnel, et le loyer est en général retenu sur le salaire. Demandez le détail du logement par écrit dès l’offre d’emploi.',
         },
         {
           q: 'La nuit polaire, c’est sombre à quel point\u00a0?',
-          a: 'D’après l’Institut météorologique finlandais, la nuit polaire dure presque deux mois à Nuorgam (du 25 novembre au 17 janvier) et seulement quatre jours à Sodankylä, juste avant Noël. Rovaniemi n’a pas de vraie nuit polaire, car sa limite passe un peu au nord du cercle polaire : le soleil d’hiver reste bas, mais il fait clair à midi, et la neige démultiplie le peu de lumière qu’il y a.',
+          a: 'D’après l’Institut météorologique finlandais, la nuit polaire dure presque deux mois à Nuorgam (du 25 novembre au 17 janvier) et seulement quatre jours à Sodankylä, juste avant Noël. Rovaniemi n’a pas de nuit polaire à proprement parler, car sa limite passe un peu au nord du cercle polaire. Le soleil d’hiver reste bas, mais il fait clair à midi, et la neige démultiplie le peu de lumière qu’il y a.',
         },
         {
           q: 'Qui peut m’aider à venir de l’étranger\u00a0?',
@@ -741,7 +741,7 @@ export const HOME: Record<HomeLang, HousingHomeCopy> = {
           body: 'De grootste huurmarkt van Lapland. Studio’s zijn schaars in augustus en september, als de studenten naar de stad komen.',
           cta: 'Huren in Rovaniemi',
           image: IMG.rovaniemi,
-          alt: 'Rovaniemi gezien vanaf Ounasvaara: de rivier Kemijoki, de Suutarinkorva-bruggen en woonwijken in juni',
+          alt: 'Rovaniemi gezien vanaf Ounasvaara, met de rivier Kemijoki, de Suutarinkorva-bruggen en woonwijken in juni',
         },
         {
           slug: 'kemi-tornio',
@@ -750,7 +750,7 @@ export const HOME: Record<HomeLang, HousingHomeCopy> = {
             { value: '19.339', label: 'inwoners in Kemi' },
             { value: '20.823', label: 'inwoners in Tornio' },
           ],
-          body: 'Begin bij de woningbedrijven van de steden zelf: in Kemi beheert Itätuuli de huurwoningen van de stad.',
+          body: 'Begin bij de woningbedrijven van de steden zelf. In Kemi beheert Itätuuli de huurwoningen van de stad.',
           cta: 'Huren in Kemi en Tornio',
           image: IMG.kemiTornio,
           alt: 'De kerk van Kemi in de sneeuw op een winteravond',
@@ -785,7 +785,7 @@ export const HOME: Record<HomeLang, HousingHomeCopy> = {
     paths: {
       kicker: 'Naar situatie',
       h2: 'Waar begint u?',
-      lead: 'Komt u voor één seizoen werken, verhuist u voorgoed, of zoekt u een dak voor een paar weken?',
+      lead: 'Komt u voor één seizoen werken, verhuist u voorgoed, of zoekt u voor een paar weken onderdak?',
       cards: [
         {
           key: 'seasonal',
@@ -811,7 +811,7 @@ export const HOME: Record<HomeLang, HousingHomeCopy> = {
         {
           key: 'longStays',
           title: 'Lange verblijven',
-          body: 'Van een maand tot een hele winter: een gemeubileerde huurwoning, een huisje per week of een woning van de werkgever, en wat de huurwet dekt.',
+          body: 'Van een maand tot een hele winter in een gemeubileerde huurwoning, een huisje per week of een woning van de werkgever, en wat de huurwet regelt.',
           image: IMG.longStays,
           alt: 'Rood huisje tussen berijpte berken',
         },
@@ -821,12 +821,12 @@ export const HOME: Record<HomeLang, HousingHomeCopy> = {
       kicker: 'Zustersite · LaplandWork.com',
       h2a: 'Eerst het werk,',
       h2b: 'dan de\u00a0woning.',
-      body: 'LaplandWork.com verzamelt de vacatures in Lapland: skigebieden, hotels, activiteitenbedrijven en de zorg. Bij seizoenswerk hoort vaak een woning, kijk dus eerst naar de vacatures en pas daarna naar huurwoningen.',
-      stripText: 'LaplandWork.com: vacatures in Lapland, in de skigebieden, de hotels en de zorg.',
+      body: 'LaplandWork.com verzamelt de vacatures in Lapland, van skigebieden en hotels tot activiteitenbedrijven en de zorg. Bij seizoenswerk hoort vaak een woning, kijk dus eerst naar de vacatures en pas daarna naar huurwoningen.',
+      stripText: 'Vacatures in Lapland op LaplandWork.com, in de skigebieden, de hotels en de zorg.',
       cta: 'Bekijk de vacatures',
       image: IMG.work,
       alt: 'De skiverhuur en skischool van skigebied Ylläs in de zomer, sneeuwkanonnen opgeslagen onder het afdak',
-      caption: 'Ylläs in juli 2026: de sneeuwkanonnen wachten op het seizoen.',
+      caption: 'In juli 2026 wachten de sneeuwkanonnen in Ylläs op het seizoen.',
     },
     life: {
       kicker: 'Het dagelijks leven in Lapland',
@@ -836,7 +836,7 @@ export const HOME: Record<HomeLang, HousingHomeCopy> = {
         {
           season: 'November–januari',
           title: 'De poolnacht',
-          body: 'In het uiterste noorden komt de zon helemaal niet op: in Nuorgam duurt de poolnacht van 25 november tot 17 januari. Toch wordt er gewoon geskied. Op de Ounasvaara bij Rovaniemi is zo’n vijftig kilometer loipe verlicht, en op heldere avonden ziet u het noorderlicht vanaf uw eigen erf.',
+          body: 'In het uiterste noorden komt de zon helemaal niet op. In Nuorgam duurt de poolnacht van 25 november tot 17 januari. Toch wordt er gewoon geskied. Op de Ounasvaara bij Rovaniemi is zo’n vijftig kilometer loipe verlicht, en op heldere avonden ziet u het noorderlicht vanaf uw eigen erf.',
           image: IMG.kaamos,
           alt: 'Noorderlicht boven een besneeuwde bosweg in de winternacht',
           href: '/moving-to-lapland#light',
@@ -863,34 +863,34 @@ export const HOME: Record<HomeLang, HousingHomeCopy> = {
         {
           season: 'September–oktober',
           title: 'De herfstkleuren',
-          body: 'De berken op de fjelden en de dwergstruiken kleuren rood en goud, en de donkerder avonden brengen het noorderlicht terug. De herfst is ook verhuistijd: in augustus en september komen de nieuwe studenten naar Rovaniemi, en dan is de strijd om studio’s het hevigst.',
+          body: 'De berken op de fjelden en de dwergstruiken kleuren rood en goud, en de donkerder avonden brengen het noorderlicht terug. De herfst is ook verhuistijd. In augustus en september komen de nieuwe studenten naar Rovaniemi, en dan is de strijd om studio’s het hevigst.',
           image: IMG.syksy,
           alt: 'Rivieroever in herfstkleuren met een klein voorraadschuurtje',
           href: '/rentals',
           linkLabel: 'Huurwoningen',
         },
       ],
-      more: { label: 'Maand voor maand: wanneer naar Lapland?', href: '/when-to-go' },
+      more: { label: 'Wanneer naar Lapland, maand voor maand', href: '/when-to-go' },
     },
     faq: {
-      kicker: 'Meest gesteld',
+      kicker: 'Veelgestelde vragen',
       h2: 'Voordat u verhuist.',
       items: [
         {
           q: 'Kunt u in Lapland het hele jaar zonder auto wonen?',
-          a: 'In Rovaniemi wel: het centrum, de universiteit en de winkels liggen op loop- of busafstand. In de fjelddorpen en de kleinere gemeenten is een auto in de praktijk onmisbaar, want de afstanden lopen in tientallen kilometers en er rijden weinig bussen.',
+          a: 'In Rovaniemi wel. Het centrum, de universiteit en de winkels liggen op loop- of busafstand. In de fjelddorpen en de kleinere gemeenten is een auto in de praktijk onmisbaar, want de afstanden lopen in de tientallen kilometers en er rijden weinig bussen.',
         },
         {
           q: 'Wat kost een huurwoning in Rovaniemi?',
-          a: 'Volgens Tilastokeskus was de gemiddelde vrijesectorhuur in Rovaniemi in juli–september 2026 € 18,63 per m² voor een studio en € 14,40 per m² voor een tweekamerwoning. Vermenigvuldig met de oppervlakte: een studio van 30 m² komt op ongeveer € 560 per maand en een tweekamerwoning van 50 m² op ongeveer € 720.',
+          a: 'Volgens Tilastokeskus was de gemiddelde vrijesectorhuur in Rovaniemi in juli–september 2026 € 18,63 per m² voor een studio en € 14,40 per m² voor een tweekamerwoning. Vermenigvuldigd met de oppervlakte komt een studio van 30 m² op ongeveer € 560 per maand en een tweekamerwoning van 50 m² op ongeveer € 720.',
         },
         {
           q: 'Regelt de werkgever huisvesting voor seizoenswerkers?',
           a: 'Vaak wel, maar niet altijd en niet gratis. In de skigebieden huren werkgevers rijtjeshuizen en vakantiewoningen voor hun personeel, en de huur wordt meestal op het loon ingehouden. Vraag bij het aanbod schriftelijk hoe de huisvesting geregeld is.',
         },
         {
-          q: 'Hoe donker is de poolnacht echt?',
-          a: 'Volgens het Fins Meteorologisch Instituut duurt de poolnacht in Nuorgam bijna twee maanden (25 november–17 januari) en in Sodankylä maar vier dagen, vlak voor Kerstmis. Rovaniemi heeft geen echte poolnacht, want die grens loopt net ten noorden van de poolcirkel: de winterzon blijft laag, maar rond het middaguur is het licht, en de sneeuw versterkt het beetje licht dat er is.',
+          q: 'Hoe donker is de poolnacht?',
+          a: 'Volgens het Fins Meteorologisch Instituut duurt de poolnacht in Nuorgam bijna twee maanden (25 november–17 januari) en in Sodankylä maar vier dagen, vlak voor Kerstmis. Strikt genomen heeft Rovaniemi geen poolnacht, want die grens loopt net ten noorden van de poolcirkel. De winterzon blijft laag, maar rond het middaguur is het licht, en de sneeuw versterkt het beetje licht dat er is.',
         },
         {
           q: 'Waar krijg ik hulp bij een verhuizing vanuit het buitenland?',

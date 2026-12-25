@@ -26,7 +26,7 @@ const copy: HousingPageCopy = {
   authorNote:
     'Zahlen zum Wohnungsmangel aus den Nachrichten von Yle und Kesko 2017–2026, Suchkanäle von den eigenen Seiten der Gemeinden. Unsere Schwesterseite laplandwork.com kümmert sich um die Stellen selbst.',
   intro: [
-    'Das Tourismusgebiet Levi stellt für die Wintersaison gut 2.000 Saisonkräfte ein, schätzte schon 2017 Kristiina Kukkohovi, Geschäftsführerin von Levin Matkailu Oy, und sie sagte, der Wohnungsmangel werde in jedem Skigebiet Lapplands zu einem großen Problem (Yle, 25. Oktober 2017). Entspannt hat er sich nicht: Im Frühjahr 2023 berichtete Yle über Beschäftigte in Levi und Ylläs, die in Ferienwohnungen leben, in denen sie keine Adresse anmelden können.',
+    'Das Tourismusgebiet Levi stellt für die Wintersaison gut 2.000 Saisonkräfte ein, schätzte schon 2017 Kristiina Kukkohovi, Geschäftsführerin von Levin Matkailu Oy, und sie sagte, der Wohnungsmangel werde in jedem Skigebiet Lapplands zu einem großen Problem (Yle, 25. Oktober 2017). Entspannt hat er sich nicht. Im Frühjahr 2023 berichtete Yle über Beschäftigte in Levi und Ylläs, die in Ferienwohnungen leben, in denen sie keine Adresse anmelden können.',
     'Im Juni 2026 beschlossen die Inhaber des K-Market Jounin Kauppa in Äkäslompolo, drei Reihenhäuser für ihr eigenes Personal zu bauen, weil es zu wenige Wohnungen gibt und die Mieten stark gestiegen sind (Yle, 16. Juni 2026). Der Laden beschäftigt jährlich rund 20 Saisonkräfte, und etwa die Hälfte von ihnen braucht eine Mietwohnung (Kesko, 17. Juni 2026).',
     'In Rovaniemi holte das Personalvermittlungsunternehmen Career.fi rund 250 Arbeitskräfte nach Lappland und brachte sie an etwa zehn verschiedenen Orten unter. Zwei estnische Arbeiter wohnten zwei Winter lang bei der Familie des Wachstumsdirektors, nachdem in ihrer Mietwohnung eine Rohrsanierung begonnen hatte. Die Wohnungssuche sei „jedes Jahr ein ziemliches Theater“ (Yle, 9. März 2026).',
   ],
@@ -39,12 +39,12 @@ const copy: HousingPageCopy = {
         {
           title: '1. Personalunterkunft',
           body:
-            'Die häufigste Antwort in den Skigebieten: Der Arbeitgeber mietet Reihenhäuser, Hütten und Ferienwohnungen für das Personal für die ganze Saison und zieht die Miete vom Lohn ab. In Ruka mietete eine Restaurantgruppe 2017 bereits vier Ferienobjekte von November bis Mai für ihr Personal (Yle, 25. Oktober 2017). Der Vorteil: Bei Ihrer Ankunft haben Sie schon ein Dach über dem Kopf. Das Risiko: Mit dem Job endet auch die Wohnung.',
+            'Das ist die häufigste Lösung in den Skigebieten. Der Arbeitgeber mietet Reihenhäuser, Hütten und Ferienwohnungen für das Personal für die ganze Saison und zieht die Miete vom Lohn ab. In Ruka mietete eine Restaurantgruppe 2017 bereits vier Ferienobjekte von November bis Mai für ihr Personal (Yle, 25. Oktober 2017). Der Vorteil ist, dass Sie bei der Ankunft schon ein Dach über dem Kopf haben. Das Risiko ist, dass Sie mit dem Job auch die Wohnung verlieren.',
         },
         {
           title: '2. Eine Ferienwohnung mit Saisonmietvertrag',
           body:
-            'Eine Wohnung von 80 m² in einem Haus im Alpenstil in Levi: 750 € im Monat von Mai bis November, 2.000 € pro Woche in der Hochsaison, 1.650 € im Monat ganzjährig (Yle, 25. Mai 2023). Im Sommer günstig, im Winter unmöglich. Außerdem erhalten Sie in einer Ferienwohnung keine amtliche Adresse (Yle, 25. Mai 2023).',
+            'Eine Wohnung von 80 m² in einem Haus im Alpenstil in Levi kostete von Mai bis November 750 € im Monat, in der Hochsaison 2.000 € pro Woche und ganzjährig 1.650 € im Monat (Yle, 25. Mai 2023). Im Sommer günstig, im Winter unmöglich. Außerdem erhalten Sie in einer Ferienwohnung keine amtliche Adresse (Yle, 25. Mai 2023).',
         },
         {
           title: '3. Eine kommunale Mietwohnung',
@@ -69,10 +69,10 @@ const copy: HousingPageCopy = {
           event: 'kittila',
         },
         {
-          title: 'Ylläs: Äkäslompolo und Ylläsjärvi',
+          title: 'Äkäslompolo und Ylläsjärvi am Ylläs',
           image: { src: '/images/housing-seasonal-card-yllas-tunturi.webp', alt: 'Der Ylläs, über den See bei Äkäslompolo hinweg gesehen, an einem Septembermorgen' },
           body:
-            'Ladenbesitzer bauen für sich selbst: Die drei Reihenhäuser von Jounin Kauppa sollen nach heutigem Stand im November oder Dezember 2026 fertig sein, mit Studios, Wohnungen mit zwei Schlafzimmern für Wohngemeinschaften und Familienwohnungen mit drei Schlafzimmern, jeweils mit Sauna (Kesko, 17. Juni 2026). Das erste Modulgebäude des Dorfes war im Oktober 2025 fast fertig (Yle, 16. Juni 2026).',
+            'Ladenbesitzer bauen für sich selbst. Die drei Reihenhäuser von Jounin Kauppa sollen nach heutigem Stand im November oder Dezember 2026 fertig sein, mit Studios, Wohnungen mit zwei Schlafzimmern für Wohngemeinschaften und Familienwohnungen mit drei Schlafzimmern, jeweils mit Sauna (Kesko, 17. Juni 2026). Das erste Modulgebäude des Dorfes war im Oktober 2025 fast fertig (Yle, 16. Juni 2026).',
           href: 'https://www.kesko.fi/media/uutiset-ja-tiedotteet/uutiset/2026/lapin-asuntopulaa-ratkomassa-k-market-jounin-kaupan-kauppiaat-rakennuttavat-kolme-rivitaloa-tyontekijoilleen/',
           linkLabel: 'Kesko, 17. Juni 2026',
           event: 'yllas',
@@ -90,7 +90,7 @@ const copy: HousingPageCopy = {
           title: 'Rovaniemi',
           image: { src: '/images/housing-rovaniemi-lappia-card.webp', alt: 'Das Lappia-Haus im Zentrum von Rovaniemi' },
           body:
-            'Studierende, Touristen und Saisonkräfte konkurrieren gleichzeitig um dieselben Studios: Im Sommer 2026 erhielt die Studierendenwohnstiftung DAS rund 550 dringende Bewerbungen, 15 Prozent mehr als ein Jahr zuvor, und fast 90 Prozent der Bewerber wollten ein Studio (Yle, 27. Juli 2026).',
+            'Studierende, Touristen und Saisonkräfte konkurrieren gleichzeitig um dieselben Studios. Im Sommer 2026 erhielt die Studierendenwohnstiftung DAS rund 550 dringende Bewerbungen, 15 Prozent mehr als ein Jahr zuvor, und fast 90 Prozent der Bewerber wollten ein Studio (Yle, 27. Juli 2026).',
           href: 'https://yle.fi/a/74-20213937',
           linkLabel: 'Yle, 9. März 2026: Wohnungsmangel in Rovaniemi',
           event: 'rovaniemi',
@@ -111,8 +111,8 @@ const copy: HousingPageCopy = {
       kicker: 'Die Sommersaison',
       h2: 'Der Sommer ist nicht ruhig.',
       paras: [
-        'Die Sommerarbeit in Lappland ist eine eigene Saison: der ganzjährige Tourismus in Rovaniemi, die Wandergebiete, Baustellen und das Sommergeschäft der Läden. Im Sommer werden Ferienwohnungen monatsweise vermietet (750 € im Monat von Mai bis November im Levi-Beispiel, Yle, 25. Mai 2023).',
-        'In Rovaniemi hofft der Wachstumsdirektor eines Personalvermittlers, im Winter Saisonkräfte unter einem Dach unterzubringen und im Sommer Bauarbeiter und Sportmannschaften (Yle, 9. März 2026). Für alle, die im Sommer kommen, ist das eine gute Nachricht: Für den Winter gebaute Personalunterkünfte stehen im Sommer leer.',
+        'Die Sommerarbeit in Lappland ist eine eigene Saison, mit dem ganzjährigen Tourismus in Rovaniemi, den Wandergebieten, Baustellen und dem Sommergeschäft der Läden. Im Sommer werden Ferienwohnungen monatsweise vermietet (750 € im Monat von Mai bis November im Levi-Beispiel, Yle, 25. Mai 2023).',
+        'In Rovaniemi hofft der Wachstumsdirektor eines Personalvermittlers, im Winter Saisonkräfte unter einem Dach unterzubringen und im Sommer Bauarbeiter und Sportmannschaften (Yle, 9. März 2026). Für alle, die im Sommer kommen, ist das eine gute Nachricht, denn für den Winter gebaute Personalunterkünfte stehen im Sommer leer.',
       ],
       image: {
         src: '/images/housing-jouninkauppa.webp',
@@ -127,13 +127,13 @@ const copy: HousingPageCopy = {
       kicker: 'Vor der Unterschrift',
       h2: 'Das sollten Sie Ihren Arbeitgeber fragen.',
       bullets: [
-        'Gehört die Wohnung zum Anstellungspaket oder ist es ein eigener Mietvertrag? Wie viel wird vom Lohn abgezogen, und steht es auf der Gehaltsabrechnung?',
+        'Gehört die Wohnung zum Arbeitsverhältnis, oder gibt es einen eigenen Mietvertrag? Wie viel wird vom Lohn abgezogen, und steht das auf der Gehaltsabrechnung?',
         'Ein eigenes Zimmer oder ein geteiltes? Wie viele Personen wohnen in der Wohnung, und hat Ihre Tür ein Schloss?',
         'Was geschieht mit dem Mietvertrag, wenn der Job endet, bevor die Saison vorbei ist, oder darüber hinaus weiterläuft?',
-        'Können Sie dort Ihre Adresse anmelden? Die Meldung der Adressänderung an DVV ist binnen einer Woche nach dem Umzug fällig, und eine Ferienwohnung erfüllt die Voraussetzungen oft nicht.',
+        'Können Sie dort Ihre Adresse anmelden? Die Meldung der Adressänderung an die DVV ist binnen einer Woche nach dem Umzug fällig, und eine Ferienwohnung erfüllt die Voraussetzungen oft nicht.',
         'Wer zahlt Strom, Wasser und Internet?',
-        'Wie kommen Sie ohne Auto zur Arbeit: Entfernung, Bus, Skibus?',
-        'Gibt es eine Kaution, und wann wird sie zurückgezahlt? Gesetzlich gilt: ab dem 1. Oktober 2026 binnen 14 Tagen nach Ende des Mietverhältnisses (Rakli).',
+        'Wie kommen Sie ohne Auto zur Arbeit? Fragen Sie nach Entfernung, Bus und Skibus.',
+        'Gibt es eine Kaution, und wann wird sie zurückgezahlt? Nach dem Gesetz muss das ab dem 1. Oktober 2026 binnen 14 Tagen nach Ende des Mietverhältnisses geschehen (Rakli).',
       ],
     },
   ],

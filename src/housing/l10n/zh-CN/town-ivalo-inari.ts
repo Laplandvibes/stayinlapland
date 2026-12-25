@@ -18,7 +18,7 @@ const copy: HousingPageCopy = {
     eyebrow: '伊纳里市镇，7,244位居民',
     title: '伊瓦洛与伊纳里租房。',
     subtitle:
-      '芬兰最北的租房市场：一家市政公司、几位私人房东，外加萨利色尔卡的雪季。从哪里入手。',
+      '芬兰最北的租房市场，有一家市政公司、几位私人房东，外加萨利色尔卡的雪季。本页告诉您从哪里入手。',
   },
   authorNote:
     'Inarin Vuokra-asunnot Oy 和私人房东的信息来自伊纳里市镇自己的住房页面，人口来自芬兰统计局，每平方米租金来自芬兰统计局（拉普兰地区，2026年第3季度）。已于2026年12月24日核对。',
@@ -37,13 +37,13 @@ const copy: HousingPageCopy = {
       cards: [
         {
           title: 'Inarin Vuokra-asunnot Oy',
-          body: '市政住房公司：在伊瓦洛、伊纳里、萨利色尔卡、Nellim 和 Sevettijärvi 有500多套住房，基本服务都在附近。空房和申请请到公司自己的网站上查看。',
+          body: '这家市政住房公司在伊瓦洛、伊纳里、萨利色尔卡、Nellim 和 Sevettijärvi 有500多套住房，基本服务都在附近。空房和申请请到公司自己的网站上查看。',
           href: 'https://inarinvuokra-asunnot.fi/',
           linkLabel: 'inarinvuokra-asunnot.fi',
           event: 'inari_company',
         },
         {
-          title: '伊纳里市镇：私人房东',
+          title: '伊纳里市镇列出的私人房东',
           body: '市镇的住房页面列出了 Bilto Oy、Ivalon vuokra-asunnot、IvaloCenter、Rakennusliike Holmberg Oy 和 Uni Kodit 及其联系方式，还有 Facebook 上的索丹屈莱–伊纳里–乌茨约基租房群。更多信息可联系 inari@inari.fi。',
           href: 'https://www.inari.fi/fi/palvelut/asuminen.html',
           linkLabel: 'inari.fi：住房',

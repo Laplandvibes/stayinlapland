@@ -24,9 +24,9 @@ const copy: HousingPageCopy = {
     'Affitti al m² da Statistics Finland (luglio–settembre 2026), locatori dalla pagina sull’abitare della Città di Rovaniemi, dati sulla carenza da Yle. Verificato il 24 dicembre 2026.',
   checked: 'Verificato il 24 dicembre 2026',
   intro: [
-    'Rovaniemi ha 66.191 abitanti (Statistics Finland, 31 dicembre 2025) e una concorrenza feroce per i monolocali: la fondazione per gli alloggi studenteschi DAS ha ricevuto circa 550 domande urgenti nell’estate 2026, il 15 percento in più di un anno prima, e quasi il 90 percento dei richiedenti voleva un monolocale. Inoltre i monolocali della città vengono affittati a breve termine ai turisti per la stagione invernale (Yle, 27 luglio 2026). Secondo l’amministratore delegato della DAS, ad agosto e settembre la fondazione non può offrire un appartamento a ogni richiedente.',
+    'Rovaniemi ha 66.191 abitanti (Statistics Finland, 31 dicembre 2025) e una concorrenza feroce per i monolocali. La fondazione per gli alloggi studenteschi DAS ha ricevuto circa 550 domande urgenti nell’estate 2026, il 15 percento in più di un anno prima, e quasi il 90 percento dei richiedenti voleva un monolocale. Inoltre i monolocali della città vengono affittati a breve termine ai turisti per la stagione invernale (Yle, 27 luglio 2026). Secondo l’amministratore delegato della DAS, ad agosto e settembre la fondazione non può offrire un appartamento a ogni richiedente.',
     'Una società di reclutamento che ha portato in Lapponia circa 250 lavoratori li ha alloggiati in una decina di posti diversi a Rovaniemi (Yle, 9 marzo 2026). Lavoratori stagionali, studenti e turisti cercano tutti gli stessi piccoli appartamenti.',
-    'La buona notizia è il prezzo: l’affitto medio di Rovaniemi, 14,63 € al m², è inferiore alla media nazionale di 15,99 € (Statistics Finland 2026T3). Qui sotto, i dati per taglio di appartamento e i canali a cui rivolgersi.',
+    'La buona notizia è il prezzo. L’affitto medio di Rovaniemi, 14,63 € al m², è inferiore alla media nazionale di 15,99 € (Statistics Finland 2026T3). Qui sotto, i dati per taglio di appartamento e i canali a cui rivolgersi.',
   ],
   sections: [
     {
@@ -46,7 +46,7 @@ const copy: HousingPageCopy = {
       },
       paras: [
         '<strong>Esempi:</strong> un monolocale di 30 m² circa 560 € al mese (18,63 × 30), in un nuovo contratto circa 600 € (20,14 × 30); un bilocale di 50 m² circa 720 € (14,40 × 50); un trilocale di 75 m² circa 920 € (12,29 × 75). Acqua ed elettricità di solito si aggiungono.',
-        'Il prezzo dei monolocali in nuovo contratto, 20,14 € al m², è superiore di 1,51 € (8%) alla media di tutti i monolocali di Rovaniemi, 18,63 €: un monolocale che si libera adesso costa più di uno già affittato. Rispetto alla media nazionale Rovaniemi costa meno in ogni taglio di appartamento.',
+        'Il prezzo dei monolocali in nuovo contratto, 20,14 € al m², è superiore di 1,51 € (8%) alla media di tutti i monolocali di Rovaniemi, 18,63 €. Un monolocale che si libera adesso costa più di uno già affittato. Rispetto alla media nazionale Rovaniemi costa meno in ogni taglio di appartamento.',
       ],
     },
     {
@@ -76,15 +76,15 @@ const copy: HousingPageCopy = {
       band: true,
       cards: [
         {
-          title: 'Città di Rovaniemi: locatori',
+          title: 'Locatori indicati dalla Città di Rovaniemi',
           body: 'La pagina della città indica i locatori societari KAS asunnot, M2-Kodit, Tarveasunnot, Avara e Lumo, e i servizi di ricerca Oikotie, Vuokraovi e Qasa. Ogni locatore ha la propria domanda online; presenti domanda a più locatori contemporaneamente.',
           href: 'https://www.rovaniemi.fi/Asuminen-ja-ymparisto/Asuminen',
           linkLabel: 'rovaniemi.fi: Abitare',
           event: 'rovaniemi_city',
         },
         {
-          title: 'DAS: per gli studenti',
-          body: 'La Fondazione Domus Arctica ha circa 1.700 appartamenti, 700 dei quali monolocali e 460 bilocali, a un affitto medio di 12,50 € al m² (Yle, 27 luglio 2026). Le domande sono continue, valide tre mesi, e ad agosto e settembre hanno la precedenza i nuovi studenti. Può fare domanda se studia a Rovaniemi in un istituto di livello successivo alla scuola dell’obbligo.',
+          title: 'DAS per gli studenti',
+          body: 'La Fondazione Domus Arctica ha circa 1.700 appartamenti, 700 dei quali monolocali e 460 bilocali, a un affitto medio di 12,50 € al m² (Yle, 27 luglio 2026). Si può fare domanda in qualsiasi momento, la domanda vale tre mesi, e ad agosto e settembre hanno la precedenza i nuovi studenti. Può fare domanda se studia a Rovaniemi in un istituto di livello successivo alla scuola dell’obbligo.',
           href: 'https://www.das.fi/en/apply/applying-info',
           linkLabel: 'das.fi: Informazioni per la domanda',
           event: 'das',
@@ -111,7 +111,7 @@ const copy: HousingPageCopy = {
           event: 'oikotie',
         },
         {
-          title: 'NAL Rovaniemi: under 30',
+          title: 'NAL Rovaniemi per gli under 30',
           body: 'La sezione di Rovaniemi dell’Associazione finlandese per gli alloggi giovanili offre alloggi per giovani under 30 (elenco della città). Un’opzione quando la DAS non è possibile e non si è studenti.',
           href: 'https://www.rovaniemi.fi/Asuminen-ja-ymparisto/Asuminen',
           linkLabel: 'rovaniemi.fi: alloggi per giovani',
@@ -124,7 +124,7 @@ const copy: HousingPageCopy = {
       kicker: 'Quando fare domanda',
       h2: 'Due picchi all’anno.',
       bullets: [
-        '<strong>Agosto–settembre</strong> è il periodo più difficile: la DAS non riesce ad alloggiare tutti i richiedenti e i monolocali a libero mercato scarseggiano (Yle, 27 luglio 2026).',
+        '<strong>Agosto–settembre</strong> è il periodo più difficile. La DAS non riesce ad alloggiare tutti i richiedenti e i monolocali a libero mercato scarseggiano (Yle, 27 luglio 2026).',
         '<strong>Novembre–dicembre:</strong> alcuni monolocali vengono affittati a breve termine ai turisti per la stagione invernale. I contratti a tempo determinato spesso finiscono a fine ottobre (Yle, 27 luglio 2026).',
         '<strong>In primavera</strong> i monolocali affittati per la stagione invernale tornano disponibili.',
         '<strong>Il deposito</strong> è al massimo di tre mensilità (Legge sugli affitti abitativi, art. 8), e dal 1° ottobre 2026 deve essere restituito entro 14 giorni dalla fine del contratto (Rakli).',
@@ -138,7 +138,7 @@ const copy: HousingPageCopy = {
     },
     {
       q: 'È difficile trovare un affitto a Rovaniemi?',
-      a: 'I monolocali sono difficili da ottenere ad agosto–settembre: la DAS non riesce ad alloggiare tutti i richiedenti (Yle, 27 luglio 2026) e i monolocali a libero mercato scarseggiano. Bilocali e trilocali sono più facili.',
+      a: 'I monolocali sono difficili da ottenere ad agosto e settembre. La DAS non riesce ad alloggiare tutti i richiedenti (Yle, 27 luglio 2026) e i monolocali a libero mercato scarseggiano. Bilocali e trilocali sono più facili.',
     },
     {
       q: 'Posso fare domanda senza andare a Rovaniemi?',

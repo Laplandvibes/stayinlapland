@@ -28,8 +28,8 @@ const copy: HousingPageCopy = {
   checked: 'Vérifié le 24 décembre 2026',
   intro: [
     'Kemijärvi comptait 6 919 habitants fin 2025, soit 35 de moins qu’un an plus tôt (Statistics Finland). La ville se présente comme la plus septentrionale de Finlande et indique que les services du centre sont accessibles à pied (kemijarvi.fi).',
-    'Les deux sociétés immobilières de la ville, Kemijärven Vuokratalot et Kemijärven Töveli, possèdent 560 logements locatifs (kemijarvi.fi). Le budget de la ville considère comme réaliste un objectif de 80–85 % de ces logements loués : il y a donc bien des logements vacants.',
-    'Les loyers augmentent : Kemijärven Vuokratalot a relevé ses loyers de 4,5 % le 1er février 2026 et Töveli de 5 % le 1er juillet 2026. Les mêmes hausses sont inscrites dans le plan pour 2027 et 2028 (budget 2026).',
+    'Les deux sociétés immobilières de la ville, Kemijärven Vuokratalot et Kemijärven Töveli, possèdent 560 logements locatifs (kemijarvi.fi). Le budget de la ville considère comme réaliste un objectif de 80–85 % de ces logements loués. Il y a donc bien des logements vacants.',
+    'Les loyers augmentent. Kemijärven Vuokratalot a relevé ses loyers de 4,5 % le 1er février 2026 et Töveli de 5 % le 1er juillet 2026. Les mêmes hausses sont inscrites dans le plan pour 2027 et 2028 (budget 2026).',
   ],
   sections: [
     {
@@ -54,7 +54,7 @@ const copy: HousingPageCopy = {
         },
         {
           title: 'Oikotie et Vuokraovi',
-          body: 'Annonces de particuliers et d’agences pour la commune de Kemijärvi. Les pages logement de la ville ne recensent aucun bailleur privé : leurs logements se trouvent donc sur les portails.',
+          body: 'Annonces de particuliers et d’agences pour la commune de Kemijärvi. Les pages logement de la ville ne recensent aucun bailleur privé. Leurs logements se trouvent donc sur les portails.',
           href: 'https://asunnot.oikotie.fi/vuokra-asunnot/kemij%C3%A4rvi',
           linkLabel: 'Oikotie : locations à Kemijärvi',
           event: 'oikotie',
@@ -77,8 +77,8 @@ const copy: HousingPageCopy = {
         foot: 'Statistics Finland, loyers 2026T3, tableau 15fa. Aucun chiffre distinct n’est publié pour Kemijärvi, et le chiffre régional inclut Rovaniemi, plus chère.',
       },
       paras: [
-        '<strong>Le chiffre propre à Kemijärvi date de 2022.</strong> Dans la zone postale du centre-ville, 98100, les studios du parc privé coûtaient en moyenne 12,15 € par m² et les deux-pièces 9,10 € par m² en janvier–mars 2022. Depuis, chaque trimestre est masqué : Statistics Finland ne publie pas le chiffre d’une zone postale quand les observations sont trop peu nombreuses (tableau 13eb).',
-        'Les loyers des sociétés de la ville ne sont pas en ligne. Demandez le loyer au secrétaire du logement avant d’accepter une proposition, et rappelez-vous que les loyers ont augmenté en 2026 : de 4,5 % chez Vuokratalot et de 5 % chez Töveli.',
+        '<strong>Le chiffre propre à Kemijärvi date de 2022.</strong> Dans la zone postale du centre-ville, 98100, les studios du parc privé coûtaient en moyenne 12,15 € par m² et les deux-pièces 9,10 € par m² en janvier–mars 2022. Depuis, chaque trimestre est masqué, car Statistics Finland ne publie pas le chiffre d’une zone postale quand les observations sont trop peu nombreuses (tableau 13eb).',
+        'Les loyers des sociétés de la ville ne sont pas en ligne. Demandez le loyer au secrétaire du logement avant d’accepter une proposition, et rappelez-vous que les loyers ont augmenté en 2026, de 4,5 % chez Vuokratalot et de 5 % chez Töveli.',
       ],
     },
     {
@@ -130,7 +130,7 @@ const copy: HousingPageCopy = {
     },
     {
       q: 'Que coûte un logement à louer à Kemijärvi ?',
-      a: 'Aucune moyenne actuelle n’est publiée. Le dernier chiffre pour la zone postale du centre-ville date du début de 2022 : studios 12,15 € par m² et deux-pièces 9,10 € par m². La moyenne de la Laponie était de 13,14 € par m² en juillet–septembre 2026, et elle inclut Rovaniemi, plus chère (Statistics Finland).',
+      a: 'Aucune moyenne actuelle n’est publiée. Le dernier chiffre pour la zone postale du centre-ville date du début de 2022, soit 12,15 € par m² pour les studios et 9,10 € par m² pour les deux-pièces. La moyenne de la Laponie était de 13,14 € par m² en juillet–septembre 2026, et elle inclut Rovaniemi, plus chère (Statistics Finland).',
     },
     {
       q: 'Y a-t-il des logements étudiants à Kemijärvi ?',

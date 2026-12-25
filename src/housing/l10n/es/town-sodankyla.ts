@@ -30,7 +30,7 @@ const copy: HousingPageCopy = {
   checked: 'Comprobado el 24 de diciembre de 2026',
   intro: [
     'Sodankylä tenía 8095 habitantes a finales de 2025 (Statistics Finland). El municipio posee unas 720 viviendas de alquiler, que gestiona su filial Asentopuulaaki Oy (sodankyla.fi). Casi todos los apartamentos de la lista de la empresa están en el pueblo principal; el resto, en Aska, Orajärvi, Riipi, Torvinen y Vaalajärvi.',
-    'Según el municipio, la escasez de vivienda que arrastró Sodankylä durante años se ha aliviado: en el verano de 2025 se terminó Käpyriihi, con 36 viviendas nuevas, junto al río Jeesiöjoki (Municipio de Sodankylä, 2 de julio de 2025). El buscador de apartamentos de la empresa muestra los apartamentos libres o que van a quedar libres en cada momento, con su alquiler y la fecha en que quedan libres (Asentopuulaaki).',
+    'Según el municipio, la escasez de vivienda que arrastró Sodankylä durante años se ha aliviado. En el verano de 2025 se terminó Käpyriihi, con 36 viviendas nuevas, junto al río Jeesiöjoki (Municipio de Sodankylä, 2 de julio de 2025). El buscador de apartamentos de la empresa muestra los apartamentos libres o que van a quedar libres en cada momento, con su alquiler y la fecha en que quedan libres (Asentopuulaaki).',
     'La escasez no ha desaparecido del todo. En septiembre de 2025 el director técnico del municipio dijo a Yle que sigue dificultando traer trabajadores a Sodankylä, aunque haya empleos (Yle, 11 de septiembre de 2025).',
   ],
   sections: [
@@ -48,16 +48,16 @@ const copy: HousingPageCopy = {
           ['Edificios de apartamentos del centro, 1968–1970', '10,20'],
           ['Casas adosadas de los pueblos periféricos', '7,40–10,90'],
         ],
-        foot: 'Calculado a partir del alquiler de cada apartamento de la lista de inmuebles de Asentopuulaaki Oy, 15 de noviembre de 2026: 42 edificios, 597 viviendas. La fianza es de un mes de alquiler, el agua se cobra por adelantado y el inquilino paga la electricidad doméstica. En las casas de los pueblos con calefacción eléctrica, el inquilino paga además la calefacción, que la empresa calcula en unos 100 € al mes en verano y 200 € en invierno.',
+        foot: 'Calculado a partir del alquiler de cada apartamento de la lista de inmuebles de Asentopuulaaki Oy (15 de noviembre de 2026, 42 edificios, 597 viviendas). La fianza es de un mes de alquiler, el agua se cobra por adelantado y el inquilino paga la electricidad doméstica. En las casas de los pueblos con calefacción eléctrica, el inquilino paga además la calefacción, que la empresa calcula en unos 100 € al mes en verano y 200 € en invierno.',
       },
       paras: [
         '<strong>Ejemplos:</strong> un apartamento de un dormitorio de 55 m² en un edificio del centro, 632 € al mes; un apartamento de un dormitorio de 42 m² en Käpyriihi, 756 €; una casa adosada de dos dormitorios de 80 m² en Kaanaanmaa, 800 €.',
-        '<strong>Alquileres privados:</strong> los apartamentos de un dormitorio del mercado libre costaron de media 11,73 € por m² en el distrito postal del centro de Sodankylä en octubre–diciembre de 2025 (Statistics Finland, tabla 13eb). No hay una cifra municipal más reciente: Sodankylä no figura en la tabla actual de alquileres de Statistics Finland.',
+        '<strong>Alquileres privados:</strong> los apartamentos de un dormitorio del mercado libre costaron de media 11,73 € por m² en el distrito postal del centro de Sodankylä en octubre–diciembre de 2025 (Statistics Finland, tabla 13eb). No hay una cifra municipal más reciente, porque Sodankylä no figura en la tabla actual de alquileres de Statistics Finland.',
       ],
     },
     {
       id: 'channels',
-      kicker: 'A quién solicitar',
+      kicker: 'Dónde solicitar',
       h2: 'Primero la empresa municipal, después los portales.',
       band: true,
       cards: [
@@ -128,7 +128,7 @@ const copy: HousingPageCopy = {
       bullets: [
         'En Sodankylä la noche polar dura solo cuatro días, justo antes de Navidad (Instituto Meteorológico Finlandés).',
         'El aeropuerto más cercano es el de Kittilä, a 93 km, y el centro de Rovaniemi está a 130 km (OpenStreetMap).',
-        'Para estudiantes: REDU tiene una residencia de estudiantes en Sodankylä, y en marzo de 2026 el municipio anunció una residencia para estudiantes de bachillerato y de educación de adultos en grandes apartamentos de Asentopuulaaki (redu.fi; Municipio de Sodankylä, 5 de marzo de 2026).',
+        'REDU tiene una residencia de estudiantes en Sodankylä, y en marzo de 2026 el municipio anunció una residencia para estudiantes de bachillerato y de educación de adultos en grandes apartamentos de Asentopuulaaki (redu.fi; Municipio de Sodankylä, 5 de marzo de 2026).',
       ],
     },
     {

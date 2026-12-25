@@ -18,12 +18,12 @@ const copy: HousingPageCopy = {
     eyebrow: 'Da un mese a un inverno',
     title: 'Un mese in Lapponia.',
     subtitle:
-      'Un appartamento arredato in affitto, una baita a settimana o l’alloggio del datore di lavoro: tre modi di vivere in Lapponia da un mese a un intero inverno, e che cosa chiede ciascun contratto.',
+      'Un appartamento arredato in affitto, una baita a settimana o l’alloggio del datore di lavoro. Sono tre modi di vivere in Lapponia da un mese a un intero inverno, e qui trova che cosa chiede ciascun contratto.',
   },
   authorNote:
-    'Normativa da Finlex (Legge sugli affitti abitativi 481/1995, modifica 531/2026), comunicazione dell’indirizzo dall’Agenzia per i servizi digitali e i dati sulla popolazione, dettagli delle baite dal feed prodotti di Lomarengas. Verificato il 15 novembre 2026.',
+    'Normativa da Finlex (Legge sugli affitti abitativi 481/1995, modifica 531/2026), comunicazione dell’indirizzo dall’Agenzia per i servizi digitali e i dati sulla popolazione, dettagli delle baite dai dati di Lomarengas. Verificato il 15 novembre 2026.',
   intro: [
-    'Un mese di lavoro da remoto a Levi, un inverno a Rovaniemi o una stagione in una stazione sciistica: un soggiorno più lungo in Lapponia si riduce di solito a una di tre opzioni. Differiscono per prezzo, ma ancora di più per il tipo di contratto che si ottiene e per ciò che la legge tutela in quel caso.',
+    'Che si tratti di un mese di lavoro da remoto a Levi, di un inverno a Rovaniemi o di una stagione in una stazione sciistica, un soggiorno più lungo in Lapponia si riduce di solito a una di tre opzioni. Differiscono per prezzo, ma ancora di più per il tipo di contratto che si ottiene e per ciò che la legge tutela in quel caso.',
     'Se viene in vacanza e non per viverci, gli hotel e le baite si trovano sul nostro sito gemello <a href="https://laplandstays.com/it/" target="_blank" rel="noopener">laplandstays.com</a> e le ville su <a href="https://laplandluxuryvillas.com/it/" target="_blank" rel="noopener">laplandluxuryvillas.com</a>.',
   ],
   sections: [
@@ -34,7 +34,7 @@ const copy: HousingPageCopy = {
       cards: [
         {
           title: 'Appartamento arredato in affitto',
-          body: 'Un <strong>contratto d’affitto abitativo</strong>, per un soggiorno più lungo di solito a tempo determinato. La legge sugli affitti La tutela: il deposito è al massimo di tre mensilità e dal 1° ottobre 2026 deve essere restituito entro 14 giorni.',
+          body: 'Un <strong>contratto d’affitto abitativo</strong>, per un soggiorno più lungo di solito a tempo determinato. La legge sugli affitti La tutela. Il deposito è al massimo di tre mensilità e dal 1° ottobre 2026 deve essere restituito entro 14 giorni.',
           href: '/rentals',
           linkLabel: 'Affitti città per città',
         },
@@ -65,7 +65,7 @@ const copy: HousingPageCopy = {
     {
       id: 'address',
       kicker: 'Comunicazione dell’indirizzo',
-      h2: 'Tre mesi o più: comunichi l’indirizzo.',
+      h2: 'Se resta tre mesi o più, comunichi l’indirizzo.',
       paras: [
         'Secondo l’Agenzia per i servizi digitali e i dati sulla popolazione, un trasferimento va comunicato ogni volta che cambia l’indirizzo di residenza e il soggiorno dura almeno tre mesi. Se ritorna allo stesso indirizzo permanente entro un anno, il trasferimento è temporaneo e il Suo indirizzo permanente resta in vigore.',
         'La comunicazione si fa al più presto un mese prima del giorno del trasloco e al più tardi una settimana dopo il trasloco. Per un trasferimento definitivo, il resto, come gli pneumatici invernali, il contratto di elettricità e il centro sanitario, è nella <a href="/moving-to-lapland/">lista di controllo del trasloco</a>.',
@@ -82,7 +82,7 @@ const copy: HousingPageCopy = {
       a: 'Sì, se il soggiorno dura almeno tre mesi. Se ritorna allo stesso indirizzo permanente entro un anno, il trasferimento è temporaneo e il Suo indirizzo permanente resta in vigore (Agenzia per i servizi digitali e i dati sulla popolazione).',
     },
     {
-      q: 'Posso chiudere un contratto a tempo determinato se finisce il mio lavoro?',
+      q: 'Posso disdire un contratto d’affitto a tempo determinato se finisce il mio lavoro?',
       a: 'Di solito no. Un contratto a tempo determinato dura fino alla data scritta al suo interno. Concordi con il locatore una fine anticipata, oppure scelga fin dall’inizio un contratto a tempo indeterminato, che l’inquilino può disdire.',
     },
   ],

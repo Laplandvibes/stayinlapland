@@ -39,9 +39,9 @@ const sivu: HousingCopyMap = {
         id: 'kanavat', kicker: 'Keneltä asuntoa haetaan', h2: 'Kunnan yhtiö, portaalit ja oma tontti.',
         cards: [
           { title: 'Kiinteistö Oy Ringinvatro', body: 'Yhtiö hoitaa kunnan vuokra-asuntoja Utsjoen kirkonkylällä, Karigasniemessä ja Nuorgamissa. Hakemus tehdään kunnan sivuilla ja on voimassa kolme kuukautta.', href: 'https://www.utsjoki.fi/vuokra-asuntohakemus/', linkLabel: 'Tee asuntohakemus', event: 'utsjoki_company' },
-          { title: 'Lukiolaisen soluasunto', body: 'Kauempaa tuleva lukiolainen saa solun, jonka vuokra on 399 euroa kuukaudessa. Oppivelvolliselle asuminen on maksutonta, ja vesi ja sähkö kuuluvat hintaan.', href: 'https://www.utsjoki.fi/kasvatus-ja-koulutus/lukio/asuminen-ja-vapaa-aika/', linkLabel: 'Lukiolaisen asuminen', event: 'utsjoki_student' },
-          { title: 'Oikotie ja Vuokraovi', body: 'Yksityisten ja välittäjien ilmoitukset kunnalla Utsjoki.', href: PORTAALIT('Utsjoki'), linkLabel: 'Oikotie, Utsjoki', event: 'oikotie' },
-          { title: 'Omakotitontti', body: 'Asuintontti maksaa 2,90 euroa neliöltä, tai sen voi vuokrata kuudella prosentilla hinnasta vuodessa. Talo rakennetaan kahdessa vuodessa.', href: 'https://www.utsjoki.fi/tontit-ja-rakennuspaikat/', linkLabel: 'Vapaat tontit', event: 'utsjoki_plots' },
+          { title: 'Lukiolaisen soluasunto', body: 'Kauempaa tuleva lukiolainen saa soluasunnon, jonka vuokra on 399 euroa kuukaudessa. Oppivelvolliselle asuminen on maksutonta, ja vesi ja sähkö kuuluvat hintaan.', href: 'https://www.utsjoki.fi/kasvatus-ja-koulutus/lukio/asuminen-ja-vapaa-aika/', linkLabel: 'Lukiolaisen asuminen', event: 'utsjoki_student' },
+          { title: 'Oikotie ja Vuokraovi', body: 'Yksityisten ja välittäjien ilmoitukset. Hae kunnan nimellä Utsjoki.', href: PORTAALIT('Utsjoki'), linkLabel: 'Oikotie, Utsjoki', event: 'oikotie' },
+          { title: 'Omakotitontti', body: 'Asuintontti maksaa 2,90 euroa neliöltä, tai sen voi vuokrata kuudella prosentilla hinnasta vuodessa. Talo on rakennettava kahdessa vuodessa.', href: 'https://www.utsjoki.fi/tontit-ja-rakennuspaikat/', linkLabel: 'Vapaat tontit', event: 'utsjoki_plots' },
         ],
       },
       {
@@ -98,7 +98,7 @@ const sivu: HousingCopyMap = {
       { q: 'Kuka saa Utsjoen opintolainahyvityksen?', a: 'Vastavalmistunut, joka muuttaa kuntaan ja tekee siellä töitä. Hyvitys on enintään 5 800 euroa kolmen vuoden aikana, ja hakemuksia käsitellään aikaisintaan 1.1.2027.' },
     ],
     cta: {
-      partner: 'hotels', kicker: 'Ensimmäiset yöt', h2: 'Majoitus näyttöjen ajaksi.', lead: 'Katso asunto paikan päällä ennen allekirjoitusta. Kumppanihaku näyttää vapaat huoneet päivän hinnoin.',
+      partner: 'hotels', kicker: 'Ensimmäiset yöt', h2: 'Majoitus näyttöjen ajaksi.', lead: 'Katso asunto paikan päällä ennen allekirjoitusta. Kumppanimme haku näyttää vapaat huoneet päivän hinnoin.',
       chips: [{ label: 'Utsjoki', destination: 'Utsjoki', sid: 'rentals_utsjoki_first_weeks' }, { label: 'Ivalo', destination: 'Ivalo', sid: 'rentals_utsjoki_ivalo' }],
     },
     sources: [...pickSources('fi', SOURCES), ...omat(OMAT, 'fi')],
@@ -122,7 +122,7 @@ const sivu: HousingCopyMap = {
           { title: 'Kiinteistö Oy Ringinvatro', body: 'The company manages the municipal flats in Utsjoki village, Karigasniemi and Nuorgam. You apply on the municipality’s site, and the application is valid for three months.', href: 'https://www.utsjoki.fi/vuokra-asuntohakemus/', linkLabel: 'Apply for a flat', event: 'utsjoki_company' },
           { title: 'Rooms for upper secondary students', body: 'Students from further away get a room for €399 a month. It is free for those in compulsory education, and water and electricity are included.', href: 'https://www.utsjoki.fi/kasvatus-ja-koulutus/lukio/asuminen-ja-vapaa-aika/', linkLabel: 'Student housing (in Finnish)', event: 'utsjoki_student' },
           { title: 'Oikotie and Vuokraovi', body: 'Listings by private landlords and agencies in the municipality of Utsjoki.', href: PORTAALIT('Utsjoki'), linkLabel: 'Oikotie, Utsjoki', event: 'oikotie' },
-          { title: 'A plot for a house', body: 'A residential plot costs €2.90 per m², or you can rent it for six percent of the price a year. The house must be built within two years.', href: 'https://www.utsjoki.fi/tontit-ja-rakennuspaikat/', linkLabel: 'Free plots (in Finnish)', event: 'utsjoki_plots' },
+          { title: 'A plot for a house', body: 'A residential plot costs €2.90 per m², or you can rent it for six percent of the price a year. The house must be built within two years.', href: 'https://www.utsjoki.fi/tontit-ja-rakennuspaikat/', linkLabel: 'Available plots (in Finnish)', event: 'utsjoki_plots' },
         ],
       },
       {
@@ -179,7 +179,7 @@ const sivu: HousingCopyMap = {
       { q: 'Who gets the student loan compensation in Utsjoki?', a: 'A recent graduate who moves to the municipality and works there. It is at most €5,800 over three years, and applications are handled from 1 January 2027 at the earliest.' },
     ],
     cta: {
-      partner: 'hotels', kicker: 'The first nights', h2: 'A place to stay while you view homes.', lead: 'See the flat in person before you sign. The partner search shows free rooms at today’s prices.',
+      partner: 'hotels', kicker: 'The first nights', h2: 'A place to stay while you view homes.', lead: 'See the flat in person before you sign. The partner search shows available rooms at today’s prices.',
       chips: [{ label: 'Utsjoki', destination: 'Utsjoki', sid: 'rentals_utsjoki_first_weeks' }, { label: 'Ivalo', destination: 'Ivalo', sid: 'rentals_utsjoki_ivalo' }],
     },
     sources: [...pickSources('en', SOURCES), ...omat(OMAT, 'en')],

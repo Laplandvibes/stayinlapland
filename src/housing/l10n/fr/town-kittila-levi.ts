@@ -24,8 +24,8 @@ const copy: HousingPageCopy = {
     'Population et croissance de Statistics Finland, Kittilän Vuokratalot Oy tiré des pages de la commune et de la société elles-mêmes, prix saisonniers de Levi tirés de Yle, 25 mai 2023. Vérifié le 24 décembre 2026.',
   checked: 'Vérifié le 24 décembre 2026',
   intro: [
-    'Kittilä comptait 6 973 habitants fin 2025 et sa population a augmenté de 2,0 % en un an, la deuxième plus forte hausse des communes de Laponie : seule Pelkosenniemi a crû plus vite, de 2,4 % (Statistics Finland). Le moteur, c’est Levi : en 2017, Levin Matkailu Oy estimait que la zone de la station embaucherait un peu plus de 2 000 saisonniers pour la saison d’hiver (Yle, 25 octobre 2017).',
-    'Le marché locatif de Levi suit la saison : un appartement de 80 m² de style alpin près du centre coûtait 750 € par mois de mai à novembre, 2 000 € par semaine en haute saison et 1 650 € par mois à l’année (Yle, 25 mai 2023). Il se peut aussi que vous ne puissiez pas obtenir d’adresse officielle dans un appartement de vacances.',
+    'Kittilä comptait 6 973 habitants fin 2025 et sa population a augmenté de 2,0 % en un an, la deuxième plus forte hausse des communes de Laponie. Seule Pelkosenniemi a crû plus vite, de 2,4 % (Statistics Finland). Le moteur, c’est Levi. En 2017, Levin Matkailu Oy estimait que la zone de la station embaucherait un peu plus de 2 000 saisonniers pour la saison d’hiver (Yle, 25 octobre 2017).',
+    'Le marché locatif de Levi suit la saison. Un appartement de 80 m² de style alpin près du centre coûtait 750 € par mois de mai à novembre, 2 000 € par semaine en haute saison et 1 650 € par mois à l’année (Yle, 25 mai 2023). Il se peut aussi que vous ne puissiez pas obtenir d’adresse officielle dans un appartement de vacances.',
     'Une location à l’année est plus probable dans le village de Kittilä qu’au centre de Levi. Les logements de la commune sont loués par Kittilän Vuokratalot Oy, et la demande se dépose par voie électronique sur le site de la société (kittila.fi, Kittilän Vuokratalot).',
   ],
   sections: [
@@ -37,7 +37,7 @@ const copy: HousingPageCopy = {
       cards: [
         {
           title: 'Kittilän Vuokratalot Oy',
-          body: 'Loue les logements locatifs de la commune. Les bureaux sont au rez-de-chaussée de la mairie (Valtatie 15, 99100 Kittilä). La société ne traite que les demandes électroniques faites par son site, avec les pièces jointes requises. Ses pages ne précisent pas combien de temps une demande reste valable : demandez-le à la société.',
+          body: 'Loue les logements locatifs de la commune. Les bureaux sont au rez-de-chaussée de la mairie (Valtatie 15, 99100 Kittilä). La société ne traite que les demandes électroniques faites par son site, avec les pièces jointes requises. Ses pages ne précisent pas combien de temps une demande reste valable, alors demandez-le à la société.',
           href: 'https://kittila.fi/asuminen-ja-ymparisto/asuminen/vuokra-asunnot',
           linkLabel: 'kittila.fi : logements à louer',
           event: 'kittila_city',
@@ -58,7 +58,7 @@ const copy: HousingPageCopy = {
         },
         {
           title: 'Le groupe Facebook sur le logement à Levi',
-          body: 'Le canal le plus rapide dans le village de fjeld, et là où les saisonniers trouvent souvent leur logement. Personne ne garantit les annonces : ne versez jamais de dépôt avant une visite, et obtenez le contrat par écrit.',
+          body: 'Le canal le plus rapide dans le village de fjeld, et là où les saisonniers trouvent souvent leur logement. Personne ne garantit les annonces. Ne versez jamais de dépôt avant une visite, et obtenez le contrat par écrit.',
         },
       ],
     },
@@ -104,7 +104,7 @@ const copy: HousingPageCopy = {
       h2: 'En été, avant le début des tarifs à la semaine.',
       bullets: [
         'La location mensuelle des appartements de vacances n’est possible que de mai à novembre, et en haute saison le prix est un tarif à la semaine (Yle, 25 mai 2023). Pour la saison d’hiver, trouvez le logement en été.',
-        'Déposez la demande de la société communale avant la saison et demandez à la société combien de temps elle reste valable.',
+        'Déposez votre demande auprès de la société communale avant la saison et demandez-lui combien de temps elle reste valable.',
         'Le dépôt de garantie est de trois mois de loyer au maximum (loi sur les baux d’habitation, article 8), et à partir du 1er octobre 2026, il est restitué dans les 14 jours suivant la fin du bail (Rakli).',
       ],
     },
@@ -112,7 +112,7 @@ const copy: HousingPageCopy = {
   faqs: [
     {
       q: 'Où trouver une location pour l’hiver à Levi ?',
-      a: 'Très probablement auprès de votre employeur : les entreprises de la station louent des maisons mitoyennes et des appartements de vacances pour le personnel pendant toute la saison. Sur le marché libre, les appartements de Levi se louent à la semaine l’hiver (Yle, 25 mai 2023) ; la location au mois se pratique donc surtout de mai à novembre. La société communale a des logements à la fois dans le village de Kittilä et à Sirkka, à Levi (Kittilän Vuokratalot).',
+      a: 'Très probablement auprès de votre employeur. Les entreprises de la station louent des maisons mitoyennes et des appartements de vacances pour le personnel pendant toute la saison. Sur le marché libre, les appartements de Levi se louent à la semaine l’hiver (Yle, 25 mai 2023) ; la location au mois se pratique donc surtout de mai à novembre. La société communale a des logements à la fois dans le village de Kittilä et à Sirkka, à Levi (Kittilän Vuokratalot).',
     },
     {
       q: 'Comment demander un logement communal à Kittilä ?',

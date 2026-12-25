@@ -15,7 +15,7 @@ export const COST: HousingCopyMap = {
       eyebrow: 'Elinkustannukset Lapissa',
       title: 'Mitä eläminen Lapissa maksaa?',
       subtitle:
-        'Vuokra on Lapissa halvempaa kuin muualla Suomessa, auto ja lämmitys kalliimpaa. Näin kuukauden menot koostuvat.',
+        'Vuokra on Lapissa halvempi kuin muualla Suomessa, auto ja lämmitys taas maksavat enemmän. Näin kuukauden menot koostuvat.',
     },
     authorNote:
       'Kaikki luvut ovat Tilastokeskuksen, Kelan ja Kuntaliiton julkaisuista. Esimerkit on laskettu näistä luvuista, ja kaava näkyy.',
@@ -109,7 +109,7 @@ export const COST: HousingCopyMap = {
         band: true,
         cards: [
           {
-            title: 'Vuokra on halvempaa',
+            title: 'Vuokra on halvempi',
             body: 'Lapissa neliö maksaa keskimäärin 13,14 euroa, koko maassa 15,99 euroa. Rovaniemi on näiden välissä, 14,63 euroa (Tilastokeskus, heinä-, elo- ja syyskuu 2026).',
           },
           {
@@ -153,8 +153,8 @@ export const COST: HousingCopyMap = {
     authorNote:
       'Every figure is from Statistics Finland, Kela or the Association of Finnish Municipalities; the examples are calculated from those figures and show their formula. No estimates.',
     intro: [
-      'There are two Laplands when it comes to costs. Rovaniemi is a university city where students and tourists compete for the studios; in the ski resorts the price follows the season. On the coast and in the small municipalities housing is roomiest and cheapest, but a car is compulsory.',
-      'Below are the four lines a monthly budget is really made of: rent, electricity, getting around and children. There is no Lapland-specific statistic on food prices, so we do not guess at one.',
+      'There are two Laplands when it comes to costs. Rovaniemi is a university city where students and tourists compete for the studios; in the ski resorts the price follows the season. On the coast and in the small municipalities housing is roomiest and cheapest, but you need a car.',
+      'Below are the four main items in a monthly budget, which are rent, electricity, getting around and children. There is no Lapland-specific statistic on food prices, so we do not guess at one.',
     ],
     sections: [
       {
@@ -167,14 +167,14 @@ export const COST: HousingCopyMap = {
           rows: [
             ['Studios', '18.63', '17.25', '20.49'],
             ['Two-room flats', '14.40', '12.87', '15.07'],
-            ['Three rooms and larger', '12.29', '11.08', '13.98'],
+            ['Three rooms or more', '12.29', '11.08', '13.98'],
             ['All flats', '14.63', '13.14', '15.99'],
           ],
           foot: 'Statistics Finland, rents 2026Q3, table 15fa.',
         },
         paras: [
-          '<strong>Examples:</strong> a 30 m² studio in Rovaniemi about €560 a month (18.63 × 30); a 50 m² two-room flat in Rovaniemi about €720 (14.40 × 50); a 75 m² three-room flat at the Lapland regional average about €830 (11.08 × 75).',
-          'The exception is winter in the ski resorts: near the centre of Levi an 80 m² alpine-style flat cost €750 a month from May to November but €2,000 a week in high season (Yle, 25 May 2023). A year-round lease on the same flat was €1,650 a month. The resort price is not the Lapland price.',
+          '<strong>Examples.</strong> A 30 m² studio in Rovaniemi costs about €560 a month (18.63 × 30), a 50 m² two-room flat in Rovaniemi about €720 (14.40 × 50) and a 75 m² three-room flat at the Lapland regional average about €830 (11.08 × 75).',
+          'The exception is winter in the ski resorts. Near the centre of Levi an 80 m² alpine-style flat cost €750 a month from May to November but €2,000 a week in high season (Yle, 25 May 2023). A year-round lease on the same flat was €1,650 a month. The resort price is not the Lapland price.',
         ],
       },
       {
@@ -193,17 +193,17 @@ export const COST: HousingCopyMap = {
           foot: 'Statistics Finland, price of electricity by type of consumer, table 13rb. Price includes energy, transmission and taxes.',
         },
         paras: [
-          '<strong>Examples:</strong> a two-room flat using 3,500 kWh a year: 3,500 × 0.237 = about €830 a year, or €69 a month; an electrically heated detached house using 18,000 kWh: 18,000 × 0.149 = about €2,680 a year, or €223 a month.',
-          'The price is a national average. Lapland’s heating season is longer than the south’s, so the same house burns more kilowatt-hours here; ask the previous tenant or the landlord for last year’s consumption, it is the best estimate you will get.',
+          '<strong>Examples.</strong> A two-room flat using 3,500 kWh a year costs 3,500 × 0.237 = about €830 a year, or €69 a month. An electrically heated detached house using 18,000 kWh costs 18,000 × 0.149 = about €2,680 a year, or €223 a month.',
+          'The price is a national average. Lapland’s heating season is longer than the south’s, so the same house uses more kilowatt-hours here. Ask the previous tenant or the landlord for last year’s consumption, because it is the best estimate you will get.',
         ],
       },
       {
         id: 'getting-around',
         kicker: 'Getting around',
-        h2: 'This is the line that is bigger in Lapland.',
+        h2: 'This is the item that costs more in Lapland.',
         paras: [
           '95E10 petrol averaged €2.09 a litre across Finland in June 2026 and diesel €2.15 (Statistics Finland). Distances from the LaplandVibes driving routes: Kemi–Rovaniemi 118 km, Rovaniemi–Ylläs 175 km, Sodankylä–Saariselkä 130 km.',
-          '<strong>Example:</strong> a 40 km daily commute, 22 working days, 7 l/100 km: 880 km × 0.07 l/km × €2.09 = about €129 a month in petrol. In central Rovaniemi you can live without a car; in a fell village the car is part of the rent even if the lease does not say so.',
+          '<strong>Example.</strong> A 40 km daily commute on 22 working days at 7 l/100 km comes to 880 km × 0.07 l/km × €2.09 = about €129 a month in petrol. In central Rovaniemi you can live without a car. In a fell village the car is part of the rent even if the lease does not say so.',
         ],
       },
       {
@@ -220,10 +220,10 @@ export const COST: HousingCopyMap = {
             ['4 persons', '981', '875'],
             ['Each additional person', '+134', '+129'],
           ],
-          foot: 'Kela, general housing allowance 2026. The allowance is at most 70 % of accepted housing costs, and an allowance below €15 is not paid.',
+          foot: 'Kela, general housing allowance 2026. The allowance is at most 70% of accepted housing costs, and an allowance below €15 is not paid.',
         },
         paras: [
-          '<strong>Example:</strong> living alone in Rovaniemi on a rent of €600. At most €447 counts, and the allowance is at most 70 % of that, so €313 a month (447 × 0.70) before income reduces it through the basic deductible. Kela’s calculator applies your own income.',
+          '<strong>Example.</strong> You live alone in Rovaniemi and the rent is €600. At most €447 counts, and the allowance is at most 70% of that, so €313 a month (447 × 0.70) before income reduces it through the basic deductible. Kela’s calculator applies your own income.',
         ],
       },
       {
@@ -242,15 +242,15 @@ export const COST: HousingCopyMap = {
         band: true,
         cards: [
           {
-            title: 'Cheaper: rent',
+            title: 'Rent is cheaper',
             body: 'Lapland’s average rent is €13.14 per m² against €15.99 nationally (Statistics Finland 2026Q3). Rovaniemi at €14.63 sits between the two.',
           },
           {
-            title: 'Dearer: getting around and heating',
+            title: 'Getting around and heating cost more',
             body: 'Hundred-kilometre distances and a long heating season. The price of a kilowatt-hour and a litre is the same as in the south; the quantity is not.',
           },
           {
-            title: 'The same: daycare and school',
+            title: 'Daycare and school cost the same',
             body: 'Early childhood education fees and free schooling are national. For a family with children the biggest saving in Lapland is the rent.',
           },
         ],
@@ -259,15 +259,15 @@ export const COST: HousingCopyMap = {
     faqs: [
       {
         q: 'Is Rovaniemi an expensive city to live in?',
-        a: 'Not by rents: the average €14.63 per m² is below the national €15.99 (Statistics Finland 2026Q3). Rovaniemi is cheaper than the country as a whole in every flat size, studios included (18.63 against 20.49). In new tenancies a Rovaniemi studio costs €20.14 per m²: a studio coming free now costs about 8 % more than one already let, but still less than a new-tenancy studio nationally (€21.11 per m²).',
+        a: 'Not going by rents. The average €14.63 per m² is below the national €15.99 (Statistics Finland 2026Q3). Rovaniemi is cheaper than the country as a whole in every flat size, studios included (18.63 against 20.49). In new tenancies a Rovaniemi studio costs €20.14 per m². A studio coming free now costs about 8% more than one already let, but still less than a new-tenancy studio nationally (€21.11 per m²).',
       },
       {
         q: 'How much does a single person need per month in Rovaniemi?',
-        a: 'We only calculate what has a source: a 30 m² studio about €560 a month (18.63 × 30) and electricity at 1,800 kWh a year about €42 a month (1,800 × 0.282 / 12). Food, internet, insurance and transport come on top according to your own habits.',
+        a: 'We only calculate what has a source. A 30 m² studio costs about €560 a month (18.63 × 30) and electricity at 1,800 kWh a year about €42 a month (1,800 × 0.282 / 12). Food, internet, insurance and transport come on top according to your own habits.',
       },
       {
         q: 'Can I get housing allowance in Lapland?',
-        a: 'On the same terms as anywhere in Finland. In Rovaniemi a single-person household’s housing costs count up to €447 a month, in other Lapland municipalities up to €394, and the allowance is at most 70 % of that (Kela 2026).',
+        a: 'On the same terms as anywhere in Finland. In Rovaniemi a single-person household’s housing costs count up to €447 a month, in other Lapland municipalities up to €394, and the allowance is at most 70% of that (Kela 2026).',
       },
     ],
     sources: pickSources('en', SOURCES),

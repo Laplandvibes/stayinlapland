@@ -38,7 +38,7 @@ const sivu: HousingCopyMap = {
         id: 'kanavat', kicker: 'Keneltä asuntoa haetaan', h2: 'Sallan Vuokratalot hoitaa myös kunnan asunnot.',
         cards: [
           { title: 'Sallan Vuokratalot Oy', body: 'Kunnan yhtiöllä on 243 vuokrahuoneistoa 17 kiinteistössä. Se vuokraa myös kunnan omat asunnot, jotka ovat pääosin kirkonkylällä. Hakemuksen voi tehdä verkossa tai paperilla. Vakuus on yhtiössä 300 euroa ja kunnan asunnoissa 200 euroa.', href: 'https://www.salla.fi/palvelut/asuminen-rakentaminen-ja-ymparisto/sallan-vuokratalot-oy/', linkLabel: 'Kohteet ja hakemus', event: 'salla_company' },
-          { title: 'Oikotie ja Vuokraovi', body: 'Yksityisten ja välittäjien ilmoitukset kunnalla Salla.', href: PORTAALIT('Salla'), linkLabel: 'Oikotie, Salla', event: 'oikotie' },
+          { title: 'Oikotie ja Vuokraovi', body: 'Yksityisten ja välittäjien ilmoitukset. Hae kunnan nimellä Salla.', href: PORTAALIT('Salla'), linkLabel: 'Oikotie, Salla', event: 'oikotie' },
           { title: 'Omakotitontti', body: 'Kirkonkylän Luomukylässä 900 neliön tontti maksaa 3 320 euroa, tai sen voi vuokrata 132,80 eurolla vuodessa. Liittymät maksetaan erikseen.', href: 'https://www.salla.fi/info/mita-jos-muuttaisit-sallaan/', linkLabel: 'Muuttajan sivu', event: 'salla_newcomer' },
         ],
       },
@@ -97,7 +97,7 @@ const sivu: HousingCopyMap = {
       { q: 'Onko Sallassa vapaita vuokra-asuntoja?', a: 'Yleensä on. Huhtikuussa 2026 valtion tukemissa vuokra-asunnoissa oli 22 tyhjää asuntoa ja yksi hakija (Varke).' },
     ],
     cta: {
-      partner: 'hotels', kicker: 'Ensimmäiset yöt', h2: 'Majoitus näyttöjen ajaksi.', lead: 'Katso asunto paikan päällä ennen allekirjoitusta. Kumppanihaku näyttää vapaat huoneet päivän hinnoin.',
+      partner: 'hotels', kicker: 'Ensimmäiset yöt', h2: 'Majoitus näyttöjen ajaksi.', lead: 'Katso asunto paikan päällä ennen allekirjoitusta. Kumppanimme haku näyttää vapaat huoneet päivän hinnoin.',
       chips: [{ label: 'Sallatunturi', destination: 'Salla', sid: 'rentals_salla_first_weeks' }, { label: 'Kemijärvi', destination: 'Kemijärvi', sid: 'rentals_salla_kemijarvi' }],
     },
     sources: [...pickSources('fi', SOURCES), ...omat(OMAT, 'fi')],
@@ -120,7 +120,7 @@ const sivu: HousingCopyMap = {
         cards: [
           { title: 'Sallan Vuokratalot Oy', body: 'The municipal company has 243 rental flats in 17 properties. It also lets the municipality’s own flats, most of them in Salla village. You can apply online or on paper. The deposit is €300 with the company and €200 in the municipality’s flats.', href: 'https://www.salla.fi/palvelut/asuminen-rakentaminen-ja-ymparisto/sallan-vuokratalot-oy/', linkLabel: 'Flats and application', event: 'salla_company' },
           { title: 'Oikotie and Vuokraovi', body: 'Listings by private landlords and agencies in the municipality of Salla.', href: PORTAALIT('Salla'), linkLabel: 'Oikotie, Salla', event: 'oikotie' },
-          { title: 'A plot for a house', body: 'In Luomukylä in Salla village a 900 m² plot costs €3,320, or you can rent it for €132.80 a year. Connections are paid separately.', href: 'https://www.salla.fi/info/mita-jos-muuttaisit-sallaan/', linkLabel: 'Page for newcomers', event: 'salla_newcomer' },
+          { title: 'A plot for a house', body: 'In Luomukylä in Salla village a 900 m² plot costs €3,320, or you can rent it for €132.80 a year. Utility connections are paid for separately.', href: 'https://www.salla.fi/info/mita-jos-muuttaisit-sallaan/', linkLabel: 'Page for newcomers', event: 'salla_newcomer' },
         ],
       },
       {
@@ -175,10 +175,10 @@ const sivu: HousingCopyMap = {
     faqs: [
       { q: 'How many people live in Salla?', a: 'Salla had 3,231 residents at the end of 2025 (Statistics Finland).' },
       { q: 'How do I apply for a municipal flat in Salla?', a: 'With the application of Sallan Vuokratalot Oy, online or on paper. The same company lets the municipality’s own flats.' },
-      { q: 'Are there free rental flats in Salla?', a: 'Usually yes. In April 2026 there were 22 empty state-subsidised flats and one applicant (Varke).' },
+      { q: 'Are there vacant rental flats in Salla?', a: 'Usually yes. In April 2026 there were 22 empty state-subsidised flats and one applicant (Varke).' },
     ],
     cta: {
-      partner: 'hotels', kicker: 'The first nights', h2: 'A place to stay while you view homes.', lead: 'See the flat in person before you sign. The partner search shows free rooms at today’s prices.',
+      partner: 'hotels', kicker: 'The first nights', h2: 'A place to stay while you view homes.', lead: 'See the flat in person before you sign. The partner search shows available rooms at today’s prices.',
       chips: [{ label: 'Sallatunturi', destination: 'Salla', sid: 'rentals_salla_first_weeks' }, { label: 'Kemijärvi', destination: 'Kemijärvi', sid: 'rentals_salla_kemijarvi' }],
     },
     sources: [...pickSources('en', SOURCES), ...omat(OMAT, 'en')],

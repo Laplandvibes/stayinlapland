@@ -41,7 +41,7 @@ const sivu: HousingCopyMap = {
         cards: [
           { title: 'Ainiovaaran Kiinteistöt Oy', body: 'Kunnan yhtiöllä on 207 asuntoa, enimmäkseen rivitaloissa, keskustassa ja muun muassa Aavasaksalla, Lohijärvellä, Mellakoskella ja Raanujärvellä. Hakemus tehdään verkossa ja on voimassa kuusi kuukautta. Asuntosihteeri vastaa numerossa 040 521 4925.', href: 'https://ylitornio.fi/asuminen-ja-ymparisto/vuokra-asuminen/', linkLabel: 'Vapaat asunnot ja hakemus', event: 'ylitornio_company' },
           { title: 'Kunnan kiinteistö- ja tonttipörssi', body: 'Yksityiset ilmoittavat täällä vuokrattavista ja myytävistä asunnoista ja tonteista.', href: 'https://ylitornio.fi/asuminen-ja-ymparisto/tonttiporssi/', linkLabel: 'Avaa pörssi', event: 'ylitornio_board' },
-          { title: 'Oikotie ja Vuokraovi', body: 'Yksityisten ja välittäjien ilmoitukset kunnalla Ylitornio.', href: PORTAALIT('Ylitornio'), linkLabel: 'Oikotie, Ylitornio', event: 'oikotie' },
+          { title: 'Oikotie ja Vuokraovi', body: 'Yksityisten ja välittäjien ilmoitukset. Hae kunnan nimellä Ylitornio.', href: PORTAALIT('Ylitornio'), linkLabel: 'Oikotie, Ylitornio', event: 'oikotie' },
         ],
       },
       {
@@ -98,7 +98,7 @@ const sivu: HousingCopyMap = {
       { q: 'Saako Ylitorniolta tontin eurolla?', a: 'Saa. Kunta myy Raanujärveltä omakotitontteja eurolla, ja alueella on jo vesi, sähkö ja kadut. Kunnan kanssa tehdään ensin aiesopimus.' },
     ],
     cta: {
-      partner: 'hotels', kicker: 'Ensimmäiset yöt', h2: 'Majoitus näyttöjen ajaksi.', lead: 'Katso asunto paikan päällä ennen allekirjoitusta. Kumppanihaku näyttää vapaat huoneet päivän hinnoin.',
+      partner: 'hotels', kicker: 'Ensimmäiset yöt', h2: 'Majoitus näyttöjen ajaksi.', lead: 'Katso asunto paikan päällä ennen allekirjoitusta. Kumppanimme haku näyttää vapaat huoneet päivän hinnoin.',
       chips: [{ label: 'Ylitornio', destination: 'Ylitornio', sid: 'rentals_ylitornio_first_weeks' }, { label: 'Tornio', destination: 'Tornio', sid: 'rentals_ylitornio_tornio' }],
     },
     sources: [...pickSources('fi', SOURCES), ...omat(OMAT, 'fi')],
@@ -119,7 +119,7 @@ const sivu: HousingCopyMap = {
       {
         id: 'channels', kicker: 'Who to apply to', h2: 'The municipal company and the municipal notice board.',
         cards: [
-          { title: 'Ainiovaaran Kiinteistöt Oy', body: 'The municipal company has 207 flats, mostly in terraced houses, in the centre and in villages such as Aavasaksa, Lohijärvi, Mellakoski and Raanujärvi. You apply online, and the application is valid for six months. The housing secretary answers on 040 521 4925.', href: 'https://ylitornio.fi/asuminen-ja-ymparisto/vuokra-asuminen/', linkLabel: 'Free flats and application', event: 'ylitornio_company' },
+          { title: 'Ainiovaaran Kiinteistöt Oy', body: 'The municipal company has 207 flats, mostly in terraced houses, in the centre and in villages such as Aavasaksa, Lohijärvi, Mellakoski and Raanujärvi. You apply online, and the application is valid for six months. The housing secretary answers on 040 521 4925.', href: 'https://ylitornio.fi/asuminen-ja-ymparisto/vuokra-asuminen/', linkLabel: 'Available flats and application', event: 'ylitornio_company' },
           { title: 'Municipal listings', body: 'Private owners advertise homes and plots for rent and for sale here.', href: 'https://ylitornio.fi/asuminen-ja-ymparisto/tonttiporssi/', linkLabel: 'Open the listings', event: 'ylitornio_board' },
           { title: 'Oikotie and Vuokraovi', body: 'Listings by private landlords and agencies in the municipality of Ylitornio.', href: PORTAALIT('Ylitornio'), linkLabel: 'Oikotie, Ylitornio', event: 'oikotie' },
         ],
@@ -175,10 +175,10 @@ const sivu: HousingCopyMap = {
     faqs: [
       { q: 'How many people live in Ylitornio?', a: 'Ylitornio had 3,673 residents at the end of 2025 (Statistics Finland).' },
       { q: 'How do I apply for a municipal flat in Ylitornio?', a: 'With the online application of Ainiovaaran Kiinteistöt Oy, linked from the municipality’s rental page. It is valid for six months.' },
-      { q: 'Can you really get a plot in Ylitornio for one euro?', a: 'Yes. The municipality sells plots for detached houses in Raanujärvi for one euro, and water, electricity and streets are in place. You first sign a letter of intent.' },
+      { q: 'Can you get a plot in Ylitornio for one euro?', a: 'Yes. The municipality sells plots for detached houses in Raanujärvi for one euro, and water, electricity and streets are in place. You first sign a letter of intent.' },
     ],
     cta: {
-      partner: 'hotels', kicker: 'The first nights', h2: 'A place to stay while you view homes.', lead: 'See the flat in person before you sign. The partner search shows free rooms at today’s prices.',
+      partner: 'hotels', kicker: 'The first nights', h2: 'A place to stay while you view homes.', lead: 'See the flat in person before you sign. The partner search shows available rooms at today’s prices.',
       chips: [{ label: 'Ylitornio', destination: 'Ylitornio', sid: 'rentals_ylitornio_first_weeks' }, { label: 'Tornio', destination: 'Tornio', sid: 'rentals_ylitornio_tornio' }],
     },
     sources: [...pickSources('en', SOURCES), ...omat(OMAT, 'en')],

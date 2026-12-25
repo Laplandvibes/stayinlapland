@@ -6,7 +6,7 @@ import { PORTAALIT, kelaMuut, omat, type LisaLahde } from '../sivuapu';
 /** Mitattu kysyntä: OpenSEO 23.12.2026, fi/2246 (Shared/Transfers/…/asumishaut-21-kuntaa.md). */
 const SOURCES = ['tkVaesto', 'tkVuokrat', 'kela', 'ahvl', 'rakli'] as const;
 const OMAT: readonly LisaLahde[] = [
-  ['pelKodia', 'Kiinteistö Oy Pellon Vuokra-asunnot: Vapaat asunnot ja hakemus (luettu 23.12.2026)', 'Kiinteistö Oy Pellon Vuokra-asunnot: Free flats and application (read 23 Dec 2026)', 'https://app.kodia.fi/public/kiinteist%C3%B6-oy-pellon-vuokra-asunnot/apply'],
+  ['pelKodia', 'Kiinteistö Oy Pellon Vuokra-asunnot: Vapaat asunnot ja hakemus (luettu 23.12.2026)', 'Kiinteistö Oy Pellon Vuokra-asunnot: Available flats and application (read 23 Dec 2026)', 'https://app.kodia.fi/public/kiinteist%C3%B6-oy-pellon-vuokra-asunnot/apply'],
   ['pelVuokra', 'Pellon kunta: Vuokra-asunnot (päivitetty 24.9.2025)', 'Municipality of Pello: Rental flats (updated 24 Sep 2025)', 'https://www.pello.fi/asuminen-ja-rakentaminen/vuokra-asunnot.html'],
   ['pelElinkaari', 'Yle 24.3.2026: Pellon elinkaariraha', 'Yle, 24 Mar 2026: Pello’s child bonus', 'https://yle.fi/a/74-20216856'],
 ];
@@ -38,7 +38,7 @@ const sivu: HousingCopyMap = {
         id: 'kanavat', kicker: 'Keneltä asuntoa haetaan', h2: 'Yhtiön hakupalvelu näyttää vapaat asunnot.',
         cards: [
           { title: 'Kiinteistö Oy Pellon Vuokra-asunnot', body: 'Yhtiö vuokraa omat ja kunnan asunnot keskustassa ja Nivanpäässä. Hakupalvelussa näet vapaat asunnot, vuokrat ja vapautumispäivät ja lähetät hakemuksen.', href: 'https://app.kodia.fi/public/kiinteist%C3%B6-oy-pellon-vuokra-asunnot/apply', linkLabel: 'Katso vapaat asunnot', event: 'pello_company' },
-          { title: 'Oikotie ja Vuokraovi', body: 'Yksityisten ja välittäjien ilmoitukset kunnalla Pello.', href: PORTAALIT('Pello'), linkLabel: 'Oikotie, Pello', event: 'oikotie' },
+          { title: 'Oikotie ja Vuokraovi', body: 'Yksityisten ja välittäjien ilmoitukset. Hae kunnan nimellä Pello.', href: PORTAALIT('Pello'), linkLabel: 'Oikotie, Pello', event: 'oikotie' },
           { title: 'Naapurikunnat', body: 'Ylitornio on 55 kilometrin päässä. Myös pohjoisen naapurissa Kolarissa on kunnan omia vuokra-asuntoja.', href: '/rentals', linkLabel: 'Kaikki Lapin kunnat', event: 'rentals_page' },
         ],
       },
@@ -96,7 +96,7 @@ const sivu: HousingCopyMap = {
       { q: 'Pysähtyykö yöjuna Pellossa?', a: 'Pysähtyy. Helsingistä klo 20.24 lähtevä yöjuna on Pellossa klo 10.01, ja asema on kylän keskustassa (VR, aikataulu 25.4.2027 asti).' },
     ],
     cta: {
-      partner: 'hotels', kicker: 'Ensimmäiset yöt', h2: 'Majoitus näyttöjen ajaksi.', lead: 'Katso asunto paikan päällä ennen allekirjoitusta. Kumppanihaku näyttää vapaat huoneet päivän hinnoin.',
+      partner: 'hotels', kicker: 'Ensimmäiset yöt', h2: 'Majoitus näyttöjen ajaksi.', lead: 'Katso asunto paikan päällä ennen allekirjoitusta. Kumppanimme haku näyttää vapaat huoneet päivän hinnoin.',
       chips: [{ label: 'Pello', destination: 'Pello', sid: 'rentals_pello_first_weeks' }, { label: 'Rovaniemi', destination: 'Rovaniemi', sid: 'rentals_pello_rovaniemi' }],
     },
     sources: [...pickSources('fi', SOURCES), ...omat(OMAT, 'fi')],
@@ -105,8 +105,8 @@ const sivu: HousingCopyMap = {
     metaTitle: 'Rentals in Pello: Free Flats and What They Cost',
     metaDescription: 'Pello has municipal rental flats you can move into at once, and the night train from Helsinki stops in the centre. See rents, how to apply and services.',
     breadcrumb: 'Pello',
-    hero: { eyebrow: 'Pello, 3,146 residents', title: 'Rentals in Pello.', subtitle: 'On the river Tornionjoki at the Swedish border. In December the municipal company listed 20 flats, and most were free at once.' },
-    authorNote: 'Free flats and rents from the search service of Kiinteistö Oy Pellon Vuokra-asunnot on 23 December 2026, other figures from the Municipality of Pello, Varke and Statistics Finland.',
+    hero: { eyebrow: 'Pello, 3,146 residents', title: 'Rentals in Pello.', subtitle: 'On the river Tornionjoki at the Swedish border. In December the municipal company listed 20 flats, and most were available at once.' },
+    authorNote: 'Available flats and rents from the search service of Kiinteistö Oy Pellon Vuokra-asunnot on 23 December 2026, other figures from the Municipality of Pello, Varke and Statistics Finland.',
     checked: 'Checked 23 December 2026',
     modified: '2026-12-24',
     intro: [
@@ -115,9 +115,9 @@ const sivu: HousingCopyMap = {
     ],
     sections: [
       {
-        id: 'channels', kicker: 'Who to apply to', h2: 'The company’s search service shows free flats.',
+        id: 'channels', kicker: 'Who to apply to', h2: 'The company’s search service shows available flats.',
         cards: [
-          { title: 'Kiinteistö Oy Pellon Vuokra-asunnot', body: 'The company lets its own and the municipality’s flats in the centre and in Nivanpää. The search service shows free flats, rents and move-in dates, and you send the application there.', href: 'https://app.kodia.fi/public/kiinteist%C3%B6-oy-pellon-vuokra-asunnot/apply', linkLabel: 'See free flats', event: 'pello_company' },
+          { title: 'Kiinteistö Oy Pellon Vuokra-asunnot', body: 'The company lets its own and the municipality’s flats in the centre and in Nivanpää. The search service shows available flats, rents and move-in dates, and you send the application there.', href: 'https://app.kodia.fi/public/kiinteist%C3%B6-oy-pellon-vuokra-asunnot/apply', linkLabel: 'See available flats', event: 'pello_company' },
           { title: 'Oikotie and Vuokraovi', body: 'Listings by private landlords and agencies in the municipality of Pello.', href: PORTAALIT('Pello'), linkLabel: 'Oikotie, Pello', event: 'oikotie' },
           { title: 'The neighbours', body: 'Ylitornio is 55 kilometres away. Kolari, the neighbour to the north, has municipal rental flats too.', href: '/rentals', linkLabel: 'All municipalities in Lapland', event: 'rentals_page' },
         ],
@@ -125,9 +125,9 @@ const sivu: HousingCopyMap = {
       {
         id: 'prices', kicker: 'What rent costs', h2: 'Two rooms for €575–735 a month.',
         table: {
-          caption: 'Free flats on 23 December 2026, €/month', head: ['Flat', 'Size', 'Rent'],
+          caption: 'Available flats on 23 December 2026, €/month', head: ['Flat', 'Size', 'Rent'],
           rows: [['Studio, Kotitie', '28 m²', '402'], ['Two rooms, Kyröntie', '53 m²', '574–600'], ['Two rooms, sauna, Nivanpää', '62–63 m²', '669–734'], ['Three rooms, Kyröntie', '75–78 m²', '810–831']],
-          foot: 'Kiinteistö Oy Pellon Vuokra-asunnot, search service, read 23 December 2026. Free flats and rents change.',
+          foot: 'Kiinteistö Oy Pellon Vuokra-asunnot, search service, read 23 December 2026. The available flats and rents change.',
         },
         paras: [
           'The average rent in state-subsidised flats in Pello is €11.0 per m² (Varke 2026). With private landlords the average was €8.52 per m² where the tenant gets housing allowance (November 2026).',
@@ -149,7 +149,7 @@ const sivu: HousingCopyMap = {
       kortit: [
         kortti('en', 'tyo', [
           ['Jobs market', 'Unemployment was 11.2 percent of the workforce in 2024. The figure for the whole country was 11.7 percent.'],
-          ['Jobs', 'There are 1,041 jobs. Services account for 71.8 percent, processing for 17.0 and primary production for 8.5.'],
+          ['Jobs', 'There are 1,041 jobs. Services account for 71.8 percent, secondary production for 17.0 and primary production for 8.5.'],
           ['Municipality', 'The municipality employs 79 people. Its vacancies are on Kuntarekry.'],
         ], ['https://laplandwork.com/', 'Open jobs in Lapland', 'laplandwork_arki']),
         kortti('en', 'koulut', [
@@ -172,11 +172,11 @@ const sivu: HousingCopyMap = {
     },
     faqs: [
       { q: 'How many people live in Pello?', a: 'Pello had 3,146 residents at the end of 2025 (Statistics Finland).' },
-      { q: 'Are there free rental flats in Pello?', a: 'Yes. When we checked on 23 December 2026, Kiinteistö Oy Pellon Vuokra-asunnot had 20 flats free or coming free, mostly with two rooms.' },
+      { q: 'Are there vacant rental flats in Pello?', a: 'Yes. When we checked on 23 December 2026, Kiinteistö Oy Pellon Vuokra-asunnot had 20 flats free or coming free, mostly with two rooms.' },
       { q: 'Does the night train stop in Pello?', a: 'Yes. The night train that leaves Helsinki at 20.24 reaches Pello at 10.01, and the station is in the centre (VR, timetable until 25 April 2027).' },
     ],
     cta: {
-      partner: 'hotels', kicker: 'The first nights', h2: 'A place to stay while you view homes.', lead: 'See the flat in person before you sign. The partner search shows free rooms at today’s prices.',
+      partner: 'hotels', kicker: 'The first nights', h2: 'A place to stay while you view homes.', lead: 'See the flat in person before you sign. The partner search shows available rooms at today’s prices.',
       chips: [{ label: 'Pello', destination: 'Pello', sid: 'rentals_pello_first_weeks' }, { label: 'Rovaniemi', destination: 'Rovaniemi', sid: 'rentals_pello_rovaniemi' }],
     },
     sources: [...pickSources('en', SOURCES), ...omat(OMAT, 'en')],

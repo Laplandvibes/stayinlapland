@@ -26,9 +26,9 @@ const copy: HousingPageCopy = {
   authorNote:
     'Dati sulla carenza dalle notizie di Yle e Kesko 2017–2026, canali di ricerca dalle pagine dei comuni. Il nostro sito gemello laplandwork.com si occupa dei lavori veri e propri.',
   intro: [
-    'L’area turistica di Levi assume poco più di 2.000 lavoratori stagionali per la stagione invernale, stimava già nel 2017 Kristiina Kukkohovi, amministratrice delegata di Levin Matkailu Oy, che diceva che la carenza di alloggi stava diventando un grosso problema in ogni stazione della Lapponia (Yle, 25 ottobre 2017). Non si è attenuata: nella primavera 2023 Yle ha raccontato di lavoratori di Levi e Ylläs che vivevano in appartamenti vacanza dove non potevano registrare un indirizzo.',
+    'L’area turistica di Levi assume poco più di 2.000 lavoratori stagionali per la stagione invernale, stimava già nel 2017 Kristiina Kukkohovi, amministratrice delegata di Levin Matkailu Oy, che diceva che la carenza di alloggi stava diventando un grosso problema in ogni stazione della Lapponia (Yle, 25 ottobre 2017). Non si è attenuata. Nella primavera 2023 Yle ha raccontato di lavoratori di Levi e Ylläs che vivevano in appartamenti vacanza dove non potevano registrare un indirizzo.',
     'Nel giugno 2026 i proprietari del K-Market Jounin Kauppa a Äkäslompolo hanno deciso di costruire tre case a schiera per il proprio personale, perché gli appartamenti sono troppo pochi e gli affitti sono saliti molto (Yle, 16 giugno 2026). Il negozio impiega ogni anno circa 20 lavoratori stagionali, e circa la metà ha bisogno di una casa in affitto (Kesko, 17 giugno 2026).',
-    'A Rovaniemi la società di reclutamento Career.fi ha portato in Lapponia circa 250 lavoratori e li ha alloggiati in una decina di posti diversi; due lavoratori estoni hanno trascorso due inverni a casa della famiglia del direttore dello sviluppo dopo che il loro appartamento in affitto era finito in ristrutturazione delle tubature. Trovare alloggio è «ogni anno un vero e proprio circo» (Yle, 9 marzo 2026).',
+    'A Rovaniemi la società di reclutamento Career.fi ha portato in Lapponia circa 250 lavoratori e li ha alloggiati in una decina di posti diversi; due lavoratori estoni hanno trascorso due inverni a casa della famiglia del direttore dello sviluppo dopo che nel loro appartamento in affitto erano iniziati i lavori di rifacimento delle tubature. Trovare alloggio è «ogni anno un vero e proprio circo» (Yle, 9 marzo 2026).',
   ],
   sections: [
     {
@@ -39,12 +39,12 @@ const copy: HousingPageCopy = {
         {
           title: '1. Alloggio del personale',
           body:
-            'La risposta più comune nelle stazioni sciistiche: il datore di lavoro affitta case a schiera, baite e appartamenti vacanza per il personale per tutta la stagione e trattiene l’affitto dalla busta paga. A Ruka un gruppo di ristoranti già nel 2017 affittava quattro immobili vacanza da novembre a maggio per i suoi dipendenti (Yle, 25 ottobre 2017). Il vantaggio: all’arrivo trova già un tetto. Il rischio: l’appartamento finisce quando finisce il lavoro.',
+            'È la risposta più comune nelle stazioni sciistiche. Il datore di lavoro affitta case a schiera, baite e appartamenti vacanza per il personale per tutta la stagione e trattiene l’affitto dalla busta paga. A Ruka un gruppo di ristoranti già nel 2017 affittava quattro immobili vacanza da novembre a maggio per i suoi dipendenti (Yle, 25 ottobre 2017). Il vantaggio è che all’arrivo trova già un tetto. Il rischio è che l’appartamento finisce quando finisce il lavoro.',
         },
         {
           title: '2. Un appartamento vacanza con affitto stagionale',
           body:
-            'Un appartamento di 80 m² in stile alpino a Levi: 750 € al mese da maggio a novembre, 2.000 € a settimana in alta stagione, 1.650 € al mese tutto l’anno (Yle, 25 maggio 2023). Economico in estate, impossibile in inverno. In più in un appartamento vacanza non si può ottenere un indirizzo ufficiale (Yle, 25 maggio 2023).',
+            'Un appartamento di 80 m² in stile alpino a Levi costava 750 € al mese da maggio a novembre, 2.000 € a settimana in alta stagione e 1.650 € al mese tutto l’anno (Yle, 25 maggio 2023). Economico in estate, impossibile in inverno. In più in un appartamento vacanza non si può ottenere un indirizzo ufficiale (Yle, 25 maggio 2023).',
         },
         {
           title: '3. Un alloggio comunale in affitto',
@@ -69,10 +69,10 @@ const copy: HousingPageCopy = {
           event: 'kittila',
         },
         {
-          title: 'Ylläs: Äkäslompolo e Ylläsjärvi',
+          title: 'Ylläs, Äkäslompolo e Ylläsjärvi',
           image: { src: '/images/housing-seasonal-card-yllas-tunturi.webp', alt: 'Ylläs vista dall’altra sponda del lago a Äkäslompolo in una mattina di settembre' },
           body:
-            'I commercianti costruiscono per sé: le tre case a schiera di Jounin Kauppa sono previste per novembre–dicembre 2026 allo stato attuale, con monolocali, appartamenti con due camere da letto pensati per la condivisione e appartamenti familiari con tre camere da letto, ciascuno con sauna (Kesko, 17 giugno 2026). Il primo edificio modulare del villaggio era quasi finito nell’ottobre 2025 (Yle, 16 giugno 2026).',
+            'I commercianti costruiscono per sé. Allo stato attuale le tre case a schiera di Jounin Kauppa sono previste per novembre–dicembre 2026, con monolocali, appartamenti con due camere da letto pensati per la condivisione e appartamenti familiari con tre camere da letto, ciascuno con sauna (Kesko, 17 giugno 2026). Il primo edificio modulare del villaggio era quasi finito nell’ottobre 2025 (Yle, 16 giugno 2026).',
           href: 'https://www.kesko.fi/media/uutiset-ja-tiedotteet/uutiset/2026/lapin-asuntopulaa-ratkomassa-k-market-jounin-kaupan-kauppiaat-rakennuttavat-kolme-rivitaloa-tyontekijoilleen/',
           linkLabel: 'Kesko, 17 giugno 2026',
           event: 'yllas',
@@ -90,7 +90,7 @@ const copy: HousingPageCopy = {
           title: 'Rovaniemi',
           image: { src: '/images/housing-rovaniemi-lappia-card.webp', alt: 'La Lappia House nel centro di Rovaniemi' },
           body:
-            'Studenti, turisti e lavoratori stagionali si contendono gli stessi monolocali nello stesso momento: nell’estate 2026 la fondazione per gli alloggi studenteschi DAS ha ricevuto circa 550 domande urgenti, il 15 percento in più di un anno prima, e quasi il 90 percento dei richiedenti voleva un monolocale (Yle, 27 luglio 2026).',
+            'Studenti, turisti e lavoratori stagionali si contendono gli stessi monolocali nello stesso momento. Nell’estate 2026 la fondazione per gli alloggi studenteschi DAS ha ricevuto circa 550 domande urgenti, il 15 percento in più di un anno prima, e quasi il 90 percento dei richiedenti voleva un monolocale (Yle, 27 luglio 2026).',
           href: 'https://yle.fi/a/74-20213937',
           linkLabel: 'Yle, 9 marzo 2026: carenza di alloggi a Rovaniemi',
           event: 'rovaniemi',
@@ -111,8 +111,8 @@ const copy: HousingPageCopy = {
       kicker: 'La stagione estiva',
       h2: 'L’estate non è tranquilla.',
       paras: [
-        'Il lavoro estivo in Lapponia è una stagione a sé: il turismo di Rovaniemi tutto l’anno, le aree escursionistiche, i cantieri e il picco estivo dei negozi. In estate gli appartamenti vacanza si affittano a mese (750 € al mese da maggio a novembre nell’esempio di Levi, Yle, 25 maggio 2023).',
-        'A Rovaniemi il direttore dello sviluppo di una società di reclutamento spera di sistemare i lavoratori stagionali sotto lo stesso tetto in inverno e in estate operai edili e squadre sportive (Yle, 9 marzo 2026). Per chi arriva in estate è una buona notizia: gli alloggi del personale costruiti per l’inverno restano vuoti in estate.',
+        'Il lavoro estivo in Lapponia è una stagione a sé, con il turismo di Rovaniemi attivo tutto l’anno, le aree escursionistiche, i cantieri e il picco estivo dei negozi. In estate gli appartamenti vacanza si affittano a mese (750 € al mese da maggio a novembre nell’esempio di Levi, Yle, 25 maggio 2023).',
+        'A Rovaniemi il direttore dello sviluppo di una società di reclutamento spera di sistemare i lavoratori stagionali sotto lo stesso tetto in inverno e in estate operai edili e squadre sportive (Yle, 9 marzo 2026). Per chi arriva in estate è una buona notizia, perché gli alloggi del personale costruiti per l’inverno restano vuoti in estate.',
       ],
       image: {
         src: '/images/housing-jouninkauppa.webp',
@@ -132,8 +132,8 @@ const copy: HousingPageCopy = {
         'Che cosa succede al contratto d’affitto se il lavoro finisce prima della stagione, o prosegue oltre?',
         'Può registrare lì il Suo indirizzo? La comunicazione del cambio di indirizzo al DVV va fatta entro una settimana dal trasloco, e un appartamento vacanza spesso non è idoneo.',
         'Chi paga elettricità, acqua e internet?',
-        'Come si arriva al lavoro senza auto: distanza, autobus, skibus?',
-        'C’è un deposito, e quando viene restituito? La legge: dal 1° ottobre 2026 entro 14 giorni dalla fine del contratto (Rakli).',
+        'Come si arriva al lavoro senza auto? Quanto dista, e c’è un autobus o uno skibus?',
+        'C’è un deposito, e quando viene restituito? Per legge, dal 1° ottobre 2026, entro 14 giorni dalla fine del contratto (Rakli).',
       ],
     },
   ],

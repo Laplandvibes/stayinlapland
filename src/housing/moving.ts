@@ -98,7 +98,7 @@ export const MOVING: HousingCopyMap = {
       kicker: 'Auto ensimmäisiksi viikoiksi',
       h2: 'Asuntonäytöt, muuttokuorma, kauppa.',
       lead:
-        'Oma auto tulee usein perässä. Vuokra-autolla hoidat näytöt ja ensimmäiset viikot. Kumppanihaku vertailee vuokraamot yhdellä haulla.',
+        'Oma auto tulee usein perässä. Vuokra-autolla hoidat näytöt ja ensimmäiset viikot. Kumppanimme palvelu vertailee vuokraamoja yhdellä haulla.',
       chips: [
         { label: 'Rovaniemi (RVN)', destination: 'RVN', sid: 'moving_car_rvn' },
         { label: 'Kittilä (KTT)', destination: 'KTT', sid: 'moving_car_ktt' },
@@ -114,15 +114,15 @@ export const MOVING: HousingCopyMap = {
       'Address notification, winter tyres, daycare fees, electricity and the polar night: what to sort out in your first month in Finnish Lapland.',
     breadcrumb: 'Moving to Lapland',
     hero: {
-      eyebrow: 'Moving to Lapland: the first 30 days',
+      eyebrow: 'The first 30 days in Lapland',
       title: 'Moving to Lapland.',
       subtitle:
-        'Change of address, winter tyres, daycare, the electricity contract and the polar night: what to sort out in the first month, and in what order.',
+        'Change of address, winter tyres, daycare, the electricity contract and the polar night. What to sort out in the first month, and in what order.',
     },
     authorNote:
       'Deadlines from DVV, Traficom and the Association of Finnish Municipalities, polar-night lengths from the Finnish Meteorological Institute, distances from LaplandVibes driving routes. Checked 15 November 2026.',
     intro: [
-      'The paperwork of moving to Lapland is the same as anywhere in Finland, but three things weigh more here than in the south: winter lasts half the year, distances are measured in hundreds of kilometres, and in small municipalities the services sit in one place. This page is a checklist in the order things need doing.',
+      'The paperwork of moving to Lapland is the same as anywhere in Finland, but three things weigh more here than in the south. Winter lasts half the year, distances are measured in hundreds of kilometres, and in small municipalities the services sit in one place. This page is a checklist in the order things need doing.',
       'If you are moving to Finland from abroad, residence permits, the personal identity code, the tax card and a bank account are covered on our sister site <a href="https://laplandwork.com/moving-to-finland" target="_blank" rel="noopener">laplandwork.com</a>. This page starts when the keys are in your hand.',
     ],
     sections: [
@@ -131,7 +131,7 @@ export const MOVING: HousingCopyMap = {
         kicker: 'The first week',
         h2: 'Four notifications, one deadline.',
         bullets: [
-          '<strong>Change-of-address notification to DVV</strong>: at the earliest one month before moving day and at the latest one week after the move (DVV). The same notification goes to Posti. Municipal services (daycare, school, health centre) follow your registered home municipality, so file it right away.',
+          '<strong>Change-of-address notification to DVV.</strong> Send it at the earliest one month before moving day and at the latest one week after the move (DVV). The same notification goes to Posti. Municipal services (daycare, school, health centre) follow your registered home municipality, so file it right away.',
           '<strong>Electricity contract.</strong> The total price of electricity for a household using 2,500–4,999 kWh a year averaged 23.7 cents per kWh across Finland in June 2026, and 14.9 cents in the class above 15,000 kWh, where an electrically heated house belongs (Statistics Finland). Lapland’s heating season is long, so estimate your consumption on the high side.',
           '<strong>Health care</strong> is run by the wellbeing services county of Lapland (Lapha). Non-urgent care goes through your local health centre; find the nearest one on the county’s site and register with Omakanta.',
           '<strong>Internet.</strong> Ask the housing company or landlord about fibre before you sign. In sparsely populated areas a mobile router is often the only option, and anyone working remotely should test the connection in the flat first.',
@@ -142,21 +142,21 @@ export const MOVING: HousingCopyMap = {
         kicker: 'Car and winter',
         h2: 'You can manage without a car in Rovaniemi. Not elsewhere.',
         bullets: [
-          '<strong>Winter tyres:</strong> in Finland winter tyres must be used from 1 November to 31 March if weather or road conditions require it. Studded tyres are allowed in the same period and at other times when conditions demand. The main grooves of a winter tyre must be at least 3.0 mm deep (Traficom).',
-          '<strong>Fuel:</strong> 95E10 petrol averaged €2.09 a litre across Finland in June 2026 and diesel €2.15 (Statistics Finland). Long distances make this a bigger line in Lapland than in the south.',
+          '<strong>Winter tyres.</strong> In Finland winter tyres must be used from 1 November to 31 March if weather or road conditions require it. Studded tyres are allowed in the same period and at other times when conditions demand. The main grooves of a winter tyre must be at least 3.0 mm deep (Traficom).',
+          '<strong>Fuel.</strong> 95E10 petrol averaged €2.09 a litre across Finland in June 2026 and diesel €2.15 (Statistics Finland). Long distances make this a bigger expense in Lapland than in the south.',
           '<strong>Distances</strong> from the LaplandVibes driving routes: Oulu–Kemi 105 km, Kemi–Rovaniemi 118 km, Rovaniemi–Ylläs (Äkäslompolo) 175 km, Sodankylä–Saariselkä 130 km, Levi–Kilpisjärvi 258 km. Lapland is bigger than it looks on the map.',
-          '<strong>Engine block heater and cabin heater.</strong> In hard frost the car is warmed before you leave; a heating post in the car park is standard equipment in Lapland. Get a parking space with a post written into the lease.',
+          '<strong>Engine block heater and cabin heater.</strong> In hard frost you warm the car before you leave, and a power socket for the heater is standard in Lapland car parks. Ask for a parking space with a socket to be written into the lease.',
         ],
         image: { src: '/images/housing-talvitie-kaarre.webp', alt: 'A snowy road curving through frosty forest' },
       },
       {
         id: 'children',
         kicker: 'Children',
-        h2: 'Daycare is priced by income, school costs nothing.',
+        h2: 'Daycare is priced by income, and school costs nothing.',
         bullets: [
-          '<strong>Early childhood education fees</strong> follow family income: from 1 August 2026 the highest fee is €335 a month per child and the lowest charged €32. The second child pays at most 40 % of the youngest child’s fee, so at most €134 (Association of Finnish Municipalities).',
+          '<strong>Early childhood education fees</strong> follow family income. From 1 August 2026 the highest fee is €335 a month per child and the lowest charged €32. The second child pays at most 40% of the youngest child’s fee, so at most €134 (Association of Finnish Municipalities).',
           '<strong>Pre-primary and basic education</strong> are free, learning materials and school meals included (Basic Education Act, section 31). School transport is arranged when the journey exceeds five kilometres (section 32), and in small municipalities it is part of everyday life.',
-          'You apply for a daycare place from the municipality, and the municipality is decided by the address registered with DVV. That is why the address notification comes first, not last.',
+          'You apply to the municipality for a daycare place, and your municipality is decided by the address registered with DVV. That is why the address notification comes first, not last.',
         ],
       },
       {
@@ -164,19 +164,19 @@ export const MOVING: HousingCopyMap = {
         kicker: 'Light and dark',
         h2: 'The polar night is shorter than you think. Except in Utsjoki.',
         paras: [
-          'Kaamos, the polar night, means the sun does not rise above the horizon. According to the Finnish Meteorological Institute it lasts almost two months in Nuorgam, Utsjoki, from 25 November to 17 January, and only four days just before Christmas in Sodankylä. The polar-night line runs slightly north of the Arctic Circle, so Rovaniemi has no true polar night (Foreca): in winter the sun stays low, but it rises.',
-          'Summer turns the tables. The midnight-sun line is reached at the Arctic Circle at Rovaniemi, and in Nuorgam the sun does not set from 16 May to 29 July (Finnish Meteorological Institute). Blackout curtains are the key summer purchase, a daylight lamp the winter one.',
+          'Kaamos, the polar night, means the sun does not rise above the horizon. According to the Finnish Meteorological Institute it lasts almost two months in Nuorgam, Utsjoki, from 25 November to 17 January, and only four days just before Christmas in Sodankylä. The polar-night line runs slightly north of the Arctic Circle, so Rovaniemi has no true polar night (Foreca). In winter the sun stays low, but it rises.',
+          'In summer it is the other way round. The midnight sun begins at the Arctic Circle at Rovaniemi, and in Nuorgam the sun does not set from 16 May to 29 July (Finnish Meteorological Institute). Blackout curtains are the key purchase for summer, and a daylight lamp is the one for winter.',
         ],
       },
       {
         id: 'before-signing',
         kicker: 'Before you sign',
-        h2: 'Ask the landlord these.',
+        h2: 'Ask the landlord these questions.',
         bullets: [
-          'Heating type and who pays for it: district heating is usually included in the rent, electric heating lands on your own bill.',
-          'A parking space with a heating post and storage for winter gear: skis, sledge, winter tyres.',
+          'Heating type and who pays for it. District heating is usually included in the rent, while electric heating goes on your own bill.',
+          'A parking space with a heater socket, and storage for winter gear such as skis, a sledge and winter tyres.',
           'Distance to the nearest shop, health centre and school, and whether a bus runs there in winter.',
-          'Deposit and its return: at most three months’ rent (Act on Residential Leases, section 8), and from 1 October 2026 a return within 14 days of the tenancy ending (Rakli).',
+          'The deposit and its return. The deposit is at most three months’ rent (Act on Residential Leases, section 8), and from 1 October 2026 it must be returned within 14 days of the tenancy ending (Rakli).',
         ],
       },
     ],
@@ -191,7 +191,7 @@ export const MOVING: HousingCopyMap = {
       },
       {
         q: 'Does Rovaniemi have a polar night?',
-        a: 'Not a true one: the polar-night line runs slightly north of the Arctic Circle (Foreca). In Sodankylä the sun stays down for four days before Christmas and in Nuorgam for almost two months (Finnish Meteorological Institute).',
+        a: 'Not a true one. The polar-night line runs slightly north of the Arctic Circle (Foreca). In Sodankylä the sun stays down for four days before Christmas and in Nuorgam for almost two months (Finnish Meteorological Institute).',
       },
     ],
     cta: {

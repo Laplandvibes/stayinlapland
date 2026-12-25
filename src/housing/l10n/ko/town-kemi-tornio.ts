@@ -15,7 +15,7 @@ const copy: HousingPageCopy = {
     '라플란드 해안 케미, 토르니오, 케민마의 임대 안내. Itätuuli와 Tornion Krunni 같은 지자체 주택회사, 민간 중개업체, Kela 지원을 정리했습니다.',
   breadcrumb: '케미와 토르니오',
   hero: {
-    eyebrow: '시 라플란드의 해안',
+    eyebrow: '라플란드 해안 지역',
     title: '케미, 토르니오, 케민마 임대.',
     subtitle:
       '지자체 주택회사가 수백 채를 보유하고 온라인으로 신청하는 해안의 쌍둥이 도시. 어디서 시작하는지, 월세는 얼마인지 안내합니다.',
@@ -72,7 +72,7 @@ const copy: HousingPageCopy = {
       band: true,
       cards: [
         {
-          title: '케미: Kiinteistö Oy Itätuuli',
+          title: '케미의 Kiinteistö Oy Itätuuli',
           body: '시 소유 임대 주택입니다. Itätuuli는 케미 최대의 임대주택 사업자이며, 주택은 중심가에서 다섯 킬로미터 이내에 있습니다. 자체 온라인 신청서는 넉 달간 유효하고 보증금은 받지 않습니다. Visit Kemi의 비즈니스 안내 페이지에는 민간 중개업체도 나열되어 있습니다. Forenom, Habita Kemi, HVC Group, Kiinteistömaailma, KVP Group, OP Koti Kemi, Pihlajaniemi & Co, Solecco, AJK Asunnot입니다.',
           href: 'https://www.kemi.fi/asuminen-ja-ymparisto/asuminen/vuokra-asunnot/',
           linkLabel: 'kemi.fi: 임대 주택',
@@ -86,7 +86,7 @@ const copy: HousingPageCopy = {
           event: 'keminmaa',
         },
         {
-          title: '토르니오: Tornion Krunni Oy',
+          title: '토르니오의 Tornion Krunni Oy',
           body: 'Tornion Vuokra-asunnot Oy, Tornion Oppilasasuntola Oy, Tornion Palveluasunnot Oy를 관리하며, 시가 직접 소유한 주택은 시의 시설 부서가 맡습니다. 주거 문의는 전화로 받고, 시 페이지에는 민간 집주인과 중개업체도 안내되어 있습니다.',
           href: 'https://www.tornio.fi/asuminen-ja-ymparisto/asuminen/vuokra-asunnot/',
           linkLabel: 'tornio.fi: 임대 주택',

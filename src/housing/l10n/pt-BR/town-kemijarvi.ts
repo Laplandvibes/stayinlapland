@@ -29,7 +29,7 @@ const copy: HousingPageCopy = {
   intro: [
     'Kemijärvi tinha 6.919 habitantes no fim de 2025, 35 a menos do que um ano antes (Statistics Finland). A cidade se descreve como a mais ao norte da Finlândia e diz que os serviços do centro podem ser acessados a pé (kemijarvi.fi).',
     'As duas empresas imobiliárias da cidade, Kemijärven Vuokratalot e Kemijärven Töveli, possuem 560 apartamentos de aluguel (kemijarvi.fi). O orçamento da cidade trata como meta realista ter de 80 a 85 por cento desses apartamentos alugados, então há apartamentos vazios.',
-    'Os aluguéis estão subindo: a Kemijärven Vuokratalot reajustou os seus aluguéis em 4,5 por cento em 1º de fevereiro de 2026 e a Töveli em 5 por cento em 1º de julho de 2026. Os mesmos reajustes estão previstos no plano para 2027 e 2028 (orçamento de 2026).',
+    'Os aluguéis estão subindo. A Kemijärven Vuokratalot reajustou os seus aluguéis em 4,5 por cento em 1º de fevereiro de 2026 e a Töveli em 5 por cento em 1º de julho de 2026. Os mesmos reajustes estão previstos no plano para 2027 e 2028 (orçamento de 2026).',
   ],
   sections: [
     {
@@ -47,7 +47,7 @@ const copy: HousingPageCopy = {
         },
         {
           title: 'Vuostimo, a 14 km de Pyhä',
-          body: 'Casas em fileira de 1987 pertencentes à cidade, em Vuostimo, cerca de 35 quilômetros ao norte do centro. A estação de esqui de Pyhätunturi fica a 14 quilômetros, o que faz destes os apartamentos de aluguel da cidade mais próximos de Pyhä.',
+          body: 'Casas geminadas de 1987 pertencentes à cidade, em Vuostimo, cerca de 35 quilômetros ao norte do centro. A estação de esqui de Pyhätunturi fica a 14 quilômetros, o que faz destes os apartamentos de aluguel da cidade mais próximos de Pyhä.',
           href: 'https://kemijarvi.fi/asuminen-ja-ymparisto/asuminen/kemijarven-kaupungin-vuokratalot/vuokratalokohteet/vuostimo/',
           linkLabel: 'kemijarvi.fi: Vuostimo',
           event: 'kemijarvi_vuostimo',
@@ -77,8 +77,8 @@ const copy: HousingPageCopy = {
         foot: 'Statistics Finland, aluguéis do 3º trimestre de 2026, tabela 15fa. Não há valor separado publicado para Kemijärvi, e o valor regional inclui Rovaniemi, que é mais cara.',
       },
       paras: [
-        '<strong>O valor próprio de Kemijärvi é de 2022.</strong> Na área do código postal do centro, 98100, as quitinetes do mercado livre custavam em média 12,15 € por m² e os apartamentos de dois cômodos 9,10 € por m² em janeiro–março de 2022. Todos os trimestres desde então foram suprimidos: a Statistics Finland não publica o valor de uma área de código postal quando há poucas observações (tabela 13eb).',
-        'Os aluguéis das empresas da cidade não estão on-line. Pergunte o valor do aluguel ao responsável pela moradia antes de aceitar uma oferta, e lembre-se de que os aluguéis subiram em 2026: 4,5 por cento na Vuokratalot e 5 por cento na Töveli.',
+        '<strong>O valor próprio de Kemijärvi é de 2022.</strong> Na área do código postal do centro, 98100, as quitinetes do mercado livre custavam em média 12,15 € por m² e os apartamentos de dois cômodos 9,10 € por m² em janeiro–março de 2022. Todos os trimestres desde então foram suprimidos, porque a Statistics Finland não publica o valor de uma área de código postal quando há poucas observações (tabela 13eb).',
+        'Os aluguéis das empresas da cidade não estão on-line. Pergunte o valor do aluguel ao responsável pela moradia antes de aceitar uma oferta, e lembre-se de que os aluguéis subiram em 2026, 4,5 por cento na Vuokratalot e 5 por cento na Töveli.',
       ],
     },
     {
@@ -121,26 +121,26 @@ const copy: HousingPageCopy = {
   ],
   faqs: [
     {
-      q: 'Como me candidato a um apartamento da cidade em Kemijärvi?',
+      q: 'Como me candidato a um apartamento da prefeitura em Kemijärvi?',
       a: 'Pela candidatura on-line no site da cidade, ou em formulário de papel no Sortteeri (Vapaudenkatu 8). A candidatura vale por quatro meses e pode ser renovada por mais quatro. O histórico de crédito é consultado, e a candidatura só é processada quando os anexos chegam. As reuniões de seleção de inquilinos costumam ser realizadas a cada duas quartas-feiras (kemijarvi.fi).',
     },
     {
-      q: 'Há apartamentos de aluguel livres em Kemijärvi?',
+      q: 'Há apartamentos vagos para alugar em Kemijärvi?',
       a: 'Muito provavelmente. O orçamento da cidade trata como meta realista ter de 80 a 85 por cento dos apartamentos das empresas alugados (orçamento de 2026). Pergunte ao responsável pela moradia quais apartamentos estão livres.',
     },
     {
       q: 'Quanto custa um apartamento de aluguel em Kemijärvi?',
-      a: 'Não há média atual publicada. O valor mais recente da área do código postal do centro é do início de 2022: quitinetes a 12,15 € por m² e apartamentos de dois cômodos a 9,10 € por m². A média da Lapônia foi de 13,14 € por m² em julho–setembro de 2026, e inclui Rovaniemi, que é mais cara (Statistics Finland).',
+      a: 'Não há média atual publicada. O valor mais recente da área do código postal do centro é do início de 2022, com quitinetes a 12,15 € por m² e apartamentos de dois cômodos a 9,10 € por m². A média da Lapônia foi de 13,14 € por m² em julho–setembro de 2026, e inclui Rovaniemi, que é mais cara (Statistics Finland).',
     },
     {
       q: 'Há moradia estudantil em Kemijärvi?',
-      a: 'O Centro de Educação da Lapônia REDU tem um alojamento estudantil em Kemijärvi. A moradia é gratuita para estudantes ainda na educação obrigatória, e as vagas que sobram são alugadas a outros estudantes pelo preço de tabela (redu.fi).',
+      a: 'O Centro de Educação da Lapônia REDU tem um alojamento estudantil em Kemijärvi. A moradia é gratuita para estudantes ainda na educação obrigatória, e os lugares que sobram são alugados a outros estudantes pelo preço de tabela (redu.fi).',
     },
   ],
   cta: {
     partner: 'hotels',
     kicker: 'As primeiras noites',
-    h2: 'Visitas pessoalmente.',
+    h2: 'Visitas presenciais.',
     lead: 'A busca do nosso parceiro mostra quartos e apartamentos livres em Kemijärvi e em Pyhä com os preços de hoje.',
     chips: [
       { label: 'Kemijärvi', destination: 'Kemijärvi', sid: 'rentals_kemijarvi_first_weeks' },

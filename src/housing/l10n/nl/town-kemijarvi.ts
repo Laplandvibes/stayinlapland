@@ -24,12 +24,12 @@ const copy: HousingPageCopy = {
       'De noordelijkste stad van Finland, waar de stad 560 huurwoningen bezit en een deel daarvan leegstaat. Waar u zich aanmeldt en wat u moet weten voordat u verhuist.',
   },
   authorNote:
-    'Bevolking van Statistics Finland, aantallen woningen en hoe u zich aanmeldt van de pagina’s van de stad Kemijärvi, huurverhogingen en bezettingsdoelen uit de begroting van de stad voor 2026. Gecontroleerd op 24 december 2026.',
+    'Bevolkingscijfers van Statistics Finland, aantallen woningen en informatie over de aanmelding van de pagina’s van de stad Kemijärvi, huurverhogingen en bezettingsdoelen uit de begroting van de stad voor 2026. Gecontroleerd op 24 december 2026.',
   checked: 'Gecontroleerd op 24 december 2026',
   intro: [
     'Kemijärvi had eind 2025 6.919 inwoners, 35 minder dan een jaar eerder (Statistics Finland). De stad noemt zichzelf de noordelijkste stad van Finland en zegt dat de voorzieningen in het centrum op loopafstand liggen (kemijarvi.fi).',
-    'De twee vastgoedbedrijven van de stad, Kemijärven Vuokratalot en Kemijärven Töveli, bezitten 560 huurwoningen (kemijarvi.fi). De begroting van de stad beschouwt het als een realistisch doel dat 80–85 procent van die woningen verhuurd is, dus er staan echt woningen leeg.',
-    'De huren stijgen: Kemijärven Vuokratalot verhoogde zijn huren op 1 februari 2026 met 4,5 procent en Töveli op 1 juli 2026 met 5 procent. Dezelfde verhogingen staan in het plan voor 2027 en 2028 (begroting 2026).',
+    'De twee vastgoedbedrijven van de stad, Kemijärven Vuokratalot en Kemijärven Töveli, bezitten 560 huurwoningen (kemijarvi.fi). De begroting van de stad beschouwt het als een realistisch doel dat 80–85 procent van die woningen verhuurd is, dus er staan woningen leeg.',
+    'De huren stijgen. Kemijärven Vuokratalot verhoogde zijn huren op 1 februari 2026 met 4,5 procent en Töveli op 1 juli 2026 met 5 procent. Dezelfde verhogingen staan in het plan voor 2027 en 2028 (begroting 2026).',
   ],
   sections: [
     {
@@ -77,8 +77,8 @@ const copy: HousingPageCopy = {
         foot: 'Statistics Finland, huren 2026Q3, tabel 15fa. Voor Kemijärvi wordt geen apart cijfer gepubliceerd, en het regionale cijfer omvat het duurdere Rovaniemi.',
       },
       paras: [
-        '<strong>Het eigen cijfer van Kemijärvi dateert uit 2022.</strong> In het postcodegebied 98100 in het stadscentrum bedroeg de gemiddelde huur van studio’s op de vrije markt € 12,15 per m² en van tweekamerwoningen € 9,10 per m² in januari–maart 2022. Sindsdien is het cijfer elk kwartaal achtergehouden: Statistics Finland publiceert het cijfer van een postcodegebied niet als er te weinig waarnemingen zijn (tabel 13eb).',
-        'De huren van de bedrijven van de stad staan niet online. Vraag de woonconsulent naar de huur voordat u een aanbod aanvaardt, en bedenk dat de huren in 2026 zijn gestegen: 4,5 procent bij Vuokratalot en 5 procent bij Töveli.',
+        '<strong>Het eigen cijfer van Kemijärvi dateert uit 2022.</strong> In het postcodegebied 98100 in het stadscentrum bedroeg de gemiddelde huur van studio’s op de vrije markt € 12,15 per m² en van tweekamerwoningen € 9,10 per m² in januari–maart 2022. Sindsdien ontbreekt het cijfer elk kwartaal, want Statistics Finland publiceert het cijfer van een postcodegebied niet als er te weinig waarnemingen zijn (tabel 13eb).',
+        'De huren van de bedrijven van de stad staan niet online. Vraag de woonconsulent naar de huur voordat u een aanbod aanvaardt, en bedenk dat de huren in 2026 zijn gestegen, met 4,5 procent bij Vuokratalot en 5 procent bij Töveli.',
       ],
     },
     {
@@ -122,15 +122,15 @@ const copy: HousingPageCopy = {
   faqs: [
     {
       q: 'Hoe vraag ik een woning van de stad aan in Kemijärvi?',
-      a: 'Met de onlineaanvraag op de site van de stad, of op een papieren formulier bij Sortteeri (Vapaudenkatu 8). De aanvraag is vier maanden geldig en kan nog eens vier maanden worden verlengd. Kredietgegevens worden gecontroleerd, en de aanvraag wordt pas behandeld als de bijlagen binnen zijn. Huurders worden meestal om de woensdag in een vergadering gekozen (kemijarvi.fi).',
+      a: 'Met de onlineaanvraag op de site van de stad, of met een papieren formulier van Sortteeri (Vapaudenkatu 8). De aanvraag is vier maanden geldig en kan nog eens vier maanden worden verlengd. Kredietgegevens worden gecontroleerd, en de aanvraag wordt pas behandeld als de bijlagen binnen zijn. Huurders worden meestal om de twee weken op woensdag in een vergadering gekozen (kemijarvi.fi).',
     },
     {
-      q: 'Zijn er vrije huurwoningen in Kemijärvi?',
+      q: 'Zijn er huurwoningen beschikbaar in Kemijärvi?',
       a: 'Hoogstwaarschijnlijk wel. De begroting van de stad beschouwt het als een realistisch doel dat 80–85 procent van de woningen van de bedrijven verhuurd is (begroting 2026). Vraag de woonconsulent welke woningen vrij zijn.',
     },
     {
       q: 'Wat kost een huurwoning in Kemijärvi?',
-      a: 'Er wordt geen actueel gemiddelde gepubliceerd. Het meest recente cijfer voor het postcodegebied in het stadscentrum dateert van begin 2022: studio’s € 12,15 per m² en tweekamerwoningen € 9,10 per m². Het gemiddelde voor Lapland was € 13,14 per m² in juli–september 2026, en dat omvat het duurdere Rovaniemi (Statistics Finland).',
+      a: 'Er wordt geen actueel gemiddelde gepubliceerd. Het meest recente cijfer voor het postcodegebied in het stadscentrum dateert van begin 2022, met € 12,15 per m² voor studio’s en € 9,10 per m² voor tweekamerwoningen. Het gemiddelde voor Lapland was € 13,14 per m² in juli–september 2026, en dat omvat het duurdere Rovaniemi (Statistics Finland).',
     },
     {
       q: 'Is er studentenhuisvesting in Kemijärvi?',
@@ -141,7 +141,7 @@ const copy: HousingPageCopy = {
     partner: 'hotels',
     kicker: 'De eerste nachten',
     h2: 'Bezichtigingen ter plaatse.',
-    lead: 'De partnerzoekmachine toont vrije kamers en appartementen in Kemijärvi en bij Pyhä tegen de prijzen van vandaag.',
+    lead: 'De zoekmachine van onze partner toont vrije kamers en appartementen in Kemijärvi en bij Pyhä tegen de prijzen van vandaag.',
     chips: [
       { label: 'Kemijärvi', destination: 'Kemijärvi', sid: 'rentals_kemijarvi_first_weeks' },
       { label: 'Pyhä', destination: 'Pyhä', sid: 'rentals_pyha_first_weeks' },

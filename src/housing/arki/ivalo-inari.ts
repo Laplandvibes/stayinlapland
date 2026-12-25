@@ -39,7 +39,7 @@ const arki: TownArkiMap = {
       kortti('fi', 'liikenne', [
         ['Lentoasema', 'Kentälle on Ivalosta noin 11 ja Saariselältä 25 kilometriä. Finnair lentää Helsinkiin päivittäin ympäri vuoden.'],
         ['Juna', 'Omaa asemaa ei ole. Lähimmät ovat Rovaniemellä ja Kemijärvellä, ja niiltä jatketaan bussilla.'],
-        ['Bussit', 'Rovaniemelle ajaa nopeimmin noin neljässä tunnissa. Ivalon ja Inarin välillä on arkisin yksi vuoro suuntaansa.'],
+        ['Bussit', 'Rovaniemelle pääsee nopeimmin noin neljässä tunnissa. Ivalon ja Inarin välillä on arkisin yksi vuoro suuntaansa.'],
         ['Ilman autoa', 'Kunnan mukaan julkista liikennettä on vähän, ja omalla autolla liikkuminen on helpompaa.'],
       ], ['https://www.inari.fi/fi/matkailu/liikenneyhteydet.html', 'Kunnan liikenneyhteydet', 'inari_transport']),
     ],

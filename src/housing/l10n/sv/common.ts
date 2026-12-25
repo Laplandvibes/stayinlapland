@@ -9,15 +9,15 @@ const common: HousingCommonCopy = {
   "ui": {
     "sources": "Källor",
     "sourcesSummary": "Källor och foton",
-    "sourcesLead": "Varje siffra på den här sidan kommer från någon av dessa. Uträknade siffror visar sin formel.",
+    "sourcesLead": "Varje siffra på den här sidan kommer från någon av dessa källor. Vid uträknade siffror visas formeln.",
     "updated": "Kontrollerat 15 november 2026",
     "readMore": "Läs mer",
-    "faqKicker": "Vanligaste frågorna",
+    "faqKicker": "Vanliga frågor",
     "faqH2": "Innan du flyttar.",
     "siblingsKicker": "Att bo i Lappland",
     "siblingsH2": "De andra boendesidorna.",
     "photoCredit": "Foto: LaplandVibes",
-    "affiliateNote": "Partnerlänk: en bokning ger oss provision; priset för dig är detsamma.",
+    "affiliateNote": "Det här är en partnerlänk. En bokning ger oss provision, och priset för dig är detsamma.",
     "onThisPage": "På den här sidan",
     "photo": "Foto",
     "photosHeading": "Bildkällor",
@@ -27,12 +27,12 @@ const common: HousingCommonCopy = {
     "kicker": "Systersajt · LaplandWork.com",
     "h2a": "Jobbet först,",
     "h2b": "sedan bostaden.",
-    "body": "LaplandWork.com listar de lediga jobben i Lappland: skidorter, hotell, aktivitetsföretag och hälso- och sjukvård. I säsongsjobb ingår ofta boende, så titta på de lediga tjänsterna innan du börjar leta bostad.",
-    "stripText": "LaplandWork.com: lediga jobb i Lapplands skidorter, hotell och hälso- och sjukvård.",
+    "body": "LaplandWork.com listar lediga jobb i Lappland på skidorter och hotell, i aktivitetsföretag och inom hälso- och sjukvården. I säsongsjobb ingår ofta boende, så titta på de lediga tjänsterna innan du börjar leta bostad.",
+    "stripText": "LaplandWork.com har lediga jobb på Lapplands skidorter och hotell och inom hälso- och sjukvården.",
     "cta": "Se lediga jobb",
     "image": "/images/housing-yllas-hiihtokeskus.webp",
     "alt": "Skiduthyrningen och skidskolan i Ylläs skidort på sommaren, snökanoner förvarade under skärmtaket",
-    "caption": "Ylläs i juli 2026: snökanonerna väntar på säsongen. Foto: LaplandVibes."
+    "caption": "Ylläs i juli 2026. Snökanonerna väntar på säsongen. Foto: LaplandVibes."
   },
   "sourceLabels": {
     "tkVuokrat": "Statistikcentralen: Bostadshyror, fritt finansierade hyresbostäder, genomsnittlig hyra per m² 2026Q3 (tabell 15fa, läst 24 dec 2026)",
@@ -126,7 +126,7 @@ const common: HousingCommonCopy = {
     "simerock": "Simerock 13–14 aug 2027",
     "arcticSnowHotel": "Arctic SnowHotel: öppnar 15 dec 2026"
   },
-  "adsNote": "Affiliatelänkar: om du registrerar dig via dem får vi en liten provision. Priset för dig är detsamma.",
+  "adsNote": "Det här är affiliatelänkar. Om du registrerar dig via dem får vi en liten provision. Priset för dig är detsamma.",
   "adsWrap": {
     "moving": {
       "kicker": "Annons · kring flytten",
@@ -135,7 +135,7 @@ const common: HousingCommonCopy = {
     },
     "electricity": {
       "kicker": "Annons · elavtal",
-      "title": "Hyr du? Elavtalet är oftast ditt eget att ordna",
+      "title": "Hyr du? Då ordnar du oftast elavtalet själv",
       "lead": "Tabellen ovan visar vad en kilowattimme kostar. Avtalet kan göras på nätet före flyttdagen."
     },
     "arrival": {
@@ -145,19 +145,19 @@ const common: HousingCommonCopy = {
     },
     "renting": {
       "kicker": "Annons · för hyresgäster",
-      "title": "Utöver hyran: el och mobilabonnemang",
+      "title": "El och mobilabonnemang utöver hyran",
       "lead": "Hyresgäster ordnar oftast sitt eget elavtal, och det går att göra på nätet före flyttdagen. Ett finskt telefonnummer gör bankärenden och Suomi.fi-tjänster enklare, och ett eSIM täcker de första dagarna tills du har ett finskt nummer."
     },
     "winter": {
       "kicker": "Annons · din första vinter",
       "title": "Rätt klädd för vintern i Lappland",
       "lead": "Vardagen i kylan kräver en varm jacka och ordentliga klädlager. Det är bra att ordna båda delarna innan kylan på allvar sätter in.",
-      "note": "Affiliatelänkar: om du handlar via dem får vi en liten provision. Priset för dig är detsamma."
+      "note": "Det här är affiliatelänkar. Om du handlar via dem får vi en liten provision. Priset för dig är detsamma."
     }
   },
   "cabins": {
     "ad": "Annons",
-    "kicker": "En stuga per vecka",
+    "kicker": "Stuga veckovis",
     "h2": "Lediga stugor med bilder.",
     "lead": "Stugorna hyrs ut en vecka i taget, även flera veckor i följd. Uppgifterna kommer från Lomarengas produktflöde och uppdateras varje dag.",
     "tabs": {
@@ -172,7 +172,7 @@ const common: HousingCommonCopy = {
     "size": "Storlek",
     "view": "Visa stugan",
     "browseAll": "Alla {count} stugor: {area}",
-    "note": "Affiliatelänkar: om du bokar via Lomarengas får vi en liten provision. Priset för dig är detsamma. Öppna en stuga för att se dess lediga veckor och priset för din vecka. Lomarengas bokningssida finns på finska och engelska och öppnas på engelska.",
+    "note": "Det här är affiliatelänkar. Om du bokar via Lomarengas får vi en liten provision. Priset för dig är detsamma. Öppna en stuga för att se dess lediga veckor och priset för din vecka. Lomarengas bokningssida finns på finska och engelska och öppnas på engelska.",
     "updated": "Flödet uppdaterat"
   }
 };

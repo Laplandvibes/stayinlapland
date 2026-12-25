@@ -18,12 +18,12 @@ const copy: HousingPageCopy = {
     eyebrow: 'Van een maand tot een winter',
     title: 'Een maand in Lapland.',
     subtitle:
-      'Een gemeubileerde huurwoning, een huisje per week of huisvesting van uw werkgever: drie manieren om van een maand tot een hele winter in Lapland te wonen, en wat elk contract van u vraagt.',
+      'Drie manieren om van een maand tot een hele winter in Lapland te wonen, in een gemeubileerde huurwoning, een huisje per week of een woning van uw werkgever, en wat elk contract van u vraagt.',
   },
   authorNote:
-    'Wetgeving van Finlex (Wet op de woninghuur 481/1995, wijziging 531/2026), adresmelding van het Finse agentschap voor digitale en bevolkingsgegevens, gegevens over huisjes uit de productfeed van Lomarengas. Gecontroleerd op 15 november 2026.',
+    'Wetgeving van Finlex (Wet op de woninghuur 481/1995, wijziging 531/2026), adresmelding van het Finse agentschap voor digitale en bevolkingsgegevens, gegevens over huisjes van Lomarengas. Gecontroleerd op 15 november 2026.',
   intro: [
-    'Een maand telewerken in Levi, een winter in Rovaniemi of een seizoen in een skigebied: een langer verblijf in Lapland komt meestal neer op een van drie opties. Ze verschillen in prijs, maar nog meer in het soort contract dat u krijgt en wat de wet dan beschermt.',
+    'Of u nu een maand in Levi telewerkt, een winter in Rovaniemi woont of een seizoen in een skigebied werkt, een langer verblijf in Lapland komt meestal neer op een van drie opties. Ze verschillen in prijs, maar nog meer in het soort contract dat u krijgt en wat de wet dan beschermt.',
     'Komt u op vakantie in plaats van om te wonen, dan staan hotels en huisjes op onze zustersite <a href="https://laplandstays.com/nl/" target="_blank" rel="noopener">laplandstays.com</a> en villa’s op <a href="https://laplandluxuryvillas.com/nl/" target="_blank" rel="noopener">laplandluxuryvillas.com</a>.',
   ],
   sections: [
@@ -34,7 +34,7 @@ const copy: HousingPageCopy = {
       cards: [
         {
           title: 'Gemeubileerde huurwoning',
-          body: 'Een <strong>huurovereenkomst voor woonruimte</strong>, bij een langer verblijf meestal voor bepaalde tijd. De huurwet beschermt u: de waarborgsom bedraagt hoogstens drie maanden huur, en vanaf 1 oktober 2026 moet ze binnen 14 dagen worden teruggegeven.',
+          body: 'Een <strong>huurovereenkomst voor woonruimte</strong>, bij een langer verblijf meestal voor bepaalde tijd. De huurwet beschermt u. De waarborgsom bedraagt hoogstens drie maanden huur, en vanaf 1 oktober 2026 moet ze binnen 14 dagen worden teruggegeven.',
           href: '/rentals',
           linkLabel: 'Huurwoningen plaats voor plaats',
         },
@@ -65,10 +65,10 @@ const copy: HousingPageCopy = {
     {
       id: 'address',
       kicker: 'Adresmelding',
-      h2: 'Drie maanden of langer: geef uw adres door.',
+      h2: 'Blijft u drie maanden of langer, geef dan uw adres door.',
       paras: [
         'Volgens het Finse agentschap voor digitale en bevolkingsgegevens meldt u een verhuizing telkens wanneer uw woonadres verandert en het verblijf minstens drie maanden duurt. Keert u binnen een jaar terug naar hetzelfde vaste adres, dan is de verhuizing tijdelijk en blijft uw vaste adres van kracht.',
-        'De melding doet u ten vroegste een maand vóór de verhuisdag en uiterlijk een week na de verhuizing. Voor een definitieve verhuizing staat de rest, zoals winterbanden, het energiecontract en uw gezondheidscentrum, op de <a href="/moving-to-lapland/">checklist voor verhuizen</a>.',
+        'De melding doet u op zijn vroegst een maand vóór de verhuisdag en uiterlijk een week na de verhuizing. Voor een definitieve verhuizing staat de rest, zoals winterbanden, het energiecontract en uw gezondheidscentrum, op de <a href="/moving-to-lapland/">checklist voor verhuizen</a>.',
       ],
     },
   ],

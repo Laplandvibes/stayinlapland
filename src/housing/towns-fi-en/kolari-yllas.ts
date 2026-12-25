@@ -36,7 +36,7 @@ const sivu: HousingCopyMap = {
     checked: 'Tarkistettu 23.12.2026',
     modified: '2026-12-24',
     intro: [
-      'Kolarissa asuu 4 001 ihmistä (Tilastokeskus 31.12.2025), ja asunnoista on pula varsinkin Ylläksen kylissä. Kunnan asunto-ohjelman mukaan pulaa on kaikenlaisista ja kaikentyyppisistä asunnoista.',
+      'Kolarissa asuu 4 001 ihmistä (Tilastokeskus 31.12.2025), ja asunnoista on pula varsinkin Ylläksen kylissä. Kunnan asunto-ohjelman mukaan pulaa on kaikenlaisista asunnoista.',
       'Yli puolet kunnan yritysten liikevaihdosta tulee matkailusta. Suurin sesonki kestää joulukuun alusta vappuun, ja silloin samoista asunnoista kilpailevat kausityöntekijät, lomalaiset ja vakituiset asukkaat.',
       'Asunto löytyy helpoimmin, kun jätät kunnan hakemuksen keväällä ja sovit työnantajan kanssa asumisesta ennen muuttoa.',
     ],
@@ -67,7 +67,7 @@ const sivu: HousingCopyMap = {
           },
           {
             title: 'Oikotie ja Vuokraovi',
-            body: 'Yksityisten ja välittäjien ilmoitukset. Hae kunnalla Kolari, niin näet myös Äkäslompolon ja Ylläsjärven asunnot.',
+            body: 'Yksityisten ja välittäjien ilmoitukset. Hae kunnan nimellä Kolari, niin näet myös Äkäslompolon ja Ylläsjärven asunnot.',
             href: PORTAALIT('Kolari'), linkLabel: 'Oikotie, Kolari', event: 'oikotie',
           },
         ],
@@ -125,7 +125,7 @@ const sivu: HousingCopyMap = {
         ], ['https://kuntarekry.fi/fi/tyonantajat/kolarin-kunta/', 'Kunnan avoimet työpaikat', 'kolari_jobs']),
         kortti('fi', 'koulut', [
           ['Päiväkodit', 'Kirkonkylällä, Äkäslompolossa ja Ylläsjärvellä. Vuorohoitoa on tarjolla.'],
-          ['Milloin haet', 'Neljä kuukautta ennen aloitusta. Äkillisessä työssä tai muutossa käsittely voi kestää kaksi viikkoa.'],
+          ['Milloin haet', 'Neljä kuukautta ennen aloitusta. Jos työ tai muutto tulee äkillisesti, käsittely voi kestää kaksi viikkoa.'],
           ['Peruskoulut', 'Kolarin koulussa on 263 oppilasta ja kaikki luokat. Alakoulut ovat Äkäslompolossa, Ylläsjärvellä ja Sieppijärvellä.'],
           ['Lukio', 'Kolarin lukio on kirkonkylällä samassa talossa peruskoulun kanssa.'],
         ], ['https://kolari.fi/fi/varhaiskasvatus-ja-koulutus/varhaiskasvatus', 'Hae päiväkotipaikkaa', 'kolari_daycare']),
@@ -153,7 +153,7 @@ const sivu: HousingCopyMap = {
       partner: 'hotels',
       kicker: 'Ensimmäiset yöt',
       h2: 'Hotelli tai huoneisto näyttöjen ajaksi.',
-      lead: 'Katso asunto paikan päällä ennen allekirjoitusta. Kumppanihaku näyttää vapaat huoneet päivän hinnoin.',
+      lead: 'Katso asunto paikan päällä ennen allekirjoitusta. Kumppanimme haku näyttää vapaat huoneet päivän hinnoin.',
       chips: [
         { label: 'Äkäslompolo', destination: 'Äkäslompolo', sid: 'rentals_akaslompolo_first_weeks' },
         { label: 'Kolari', destination: 'Kolari', sid: 'rentals_kolari_first_weeks' },
@@ -196,11 +196,11 @@ const sivu: HousingCopyMap = {
           },
           {
             title: 'Kolarin Palvelutaloyhdistys',
-            body: 'The association has 22 rental flats at Ruuttikatu 3 in Kolari village. Ask it directly about free flats. The contact details are on the municipal housing page.',
+            body: 'The association has 22 rental flats at Ruuttikatu 3 in Kolari village. Ask it directly about available flats. The contact details are on the municipal housing page.',
           },
           {
             title: 'Staff housing',
-            body: 'The modular houses in Äkäslompolo have nearly 150 rooms for seasonal workers, and companies rent whole buildings. Ask about housing already in the job interview.',
+            body: 'The modular houses in Äkäslompolo have nearly 150 rooms for seasonal workers, and companies rent whole buildings. Ask about housing at the job interview.',
             href: '/seasonal-worker-housing', linkLabel: 'Housing for seasonal workers', event: 'seasonal_page',
           },
           {
@@ -291,7 +291,7 @@ const sivu: HousingCopyMap = {
       partner: 'hotels',
       kicker: 'The first nights',
       h2: 'A hotel or holiday flat while you view homes.',
-      lead: 'See the flat in person before you sign. The partner search shows free rooms at today’s prices.',
+      lead: 'See the flat in person before you sign. The partner search shows available rooms at today’s prices.',
       chips: [
         { label: 'Äkäslompolo', destination: 'Äkäslompolo', sid: 'rentals_akaslompolo_first_weeks' },
         { label: 'Kolari', destination: 'Kolari', sid: 'rentals_kolari_first_weeks' },

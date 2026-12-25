@@ -18,12 +18,12 @@ const copy: HousingPageCopy = {
     eyebrow: 'D’un mois à tout un hiver',
     title: 'Un mois en Laponie.',
     subtitle:
-      'Un appartement meublé en location, un chalet à la semaine ou un logement fourni par l’employeur : trois façons de vivre en Laponie d’un mois à tout un hiver, et ce que chaque contrat exige de vous.',
+      'Un appartement meublé en location, un chalet à la semaine ou un logement fourni par l’employeur, voilà trois façons de vivre en Laponie d’un mois à tout un hiver, et ce que chaque contrat exige de vous.',
   },
   authorNote:
-    'Législation tirée de Finlex (loi sur les baux d’habitation 481/1995, modification 531/2026), déclaration d’adresse tirée de l’Agence des services numériques et des données de population, détails des chalets tirés du flux de produits de Lomarengas. Vérifié le 15 novembre 2026.',
+    'Textes de loi tirés de Finlex (loi sur les baux d’habitation 481/1995, modification 531/2026), déclaration d’adresse d’après l’Agence des services numériques et des données de population, informations sur les chalets fournies par Lomarengas. Vérifié le 15 novembre 2026.',
   intro: [
-    'Un mois de télétravail à Levi, un hiver à Rovaniemi ou une saison dans une station de ski : un séjour plus long en Laponie se résume en général à l’une de trois options. Elles diffèrent par le prix, mais plus encore par le type de contrat auquel vous aboutissez et par ce que la loi protège alors.',
+    'Qu’il s’agisse d’un mois de télétravail à Levi, d’un hiver à Rovaniemi ou d’une saison dans une station de ski, un séjour plus long en Laponie se résume en général à l’une de trois options. Elles diffèrent par le prix, mais plus encore par le type de contrat que vous signez et par ce que la loi protège alors.',
     'Si vous venez en vacances plutôt que pour vivre ici, les hôtels et les chalets sont sur notre site jumeau <a href="https://laplandstays.com/fr/" target="_blank" rel="noopener">laplandstays.com</a> et les villas sur <a href="https://laplandluxuryvillas.com/fr/" target="_blank" rel="noopener">laplandluxuryvillas.com</a>.',
   ],
   sections: [
@@ -34,7 +34,7 @@ const copy: HousingPageCopy = {
       cards: [
         {
           title: 'Appartement meublé en location',
-          body: 'Un <strong>bail d’habitation</strong>, en général à durée déterminée pour un séjour plus long. La loi sur les baux vous protège : le dépôt de garantie est de trois mois de loyer au maximum, et à partir du 1er octobre 2026, il doit être restitué dans les 14 jours.',
+          body: 'Un <strong>bail d’habitation</strong>, en général à durée déterminée pour un séjour plus long. La loi sur les baux vous protège. Le dépôt de garantie est de trois mois de loyer au maximum, et à partir du 1er octobre 2026, il doit être restitué dans les 14 jours.',
           href: '/rentals',
           linkLabel: 'Louer commune par commune',
         },
@@ -56,8 +56,8 @@ const copy: HousingPageCopy = {
       h2: 'Un bail à durée déterminée ne peut pas être résilié avant le terme.',
       bullets: [
         '<strong>Un bail à durée déterminée court jusqu’à la date qui y est inscrite.</strong> Le locataire ne peut pas donner congé en cours de bail. Il ne peut prendre fin plus tôt que d’un commun accord avec le bailleur ou dans les situations précises prévues par la loi (Union finlandaise des consommateurs, loi sur les baux).',
-        '<strong>Si vous ne savez pas combien de temps vous resterez,</strong> demandez plutôt un bail à durée indéterminée. Le locataire peut y donner congé, et le préavis du locataire ne change pas avec la réforme du 1er octobre 2026 (Rakli).',
-        '<strong>Des baux courts enchaînés :</strong> si un même locataire se voit proposer plus de deux fois de suite un bail à durée déterminée de trois mois ou moins, le bail est réputé à durée indéterminée, quelle que soit la date de fin qu’il porte.',
+        '<strong>Si vous ne savez pas combien de temps vous resterez,</strong> demandez plutôt un bail à durée indéterminée. Le locataire peut le résilier, et son préavis ne change pas avec la réforme du 1er octobre 2026 (Rakli).',
+        '<strong>Des baux courts enchaînés.</strong> Si un même locataire se voit proposer plus de deux fois de suite un bail à durée déterminée de trois mois ou moins, le bail est réputé à durée indéterminée, quelle que soit la date de fin qu’il porte.',
         '<strong>La loi sur les baux ne couvre pas tout.</strong> Elle s’applique à un logement loué pour y habiter, mais pas à l’activité des entreprises d’hébergement (loi sur les baux d’habitation, articles 1 et 2). Avant de signer, demandez si vous obtenez un bail d’habitation ou un contrat d’hébergement.',
         '<strong>Le dépôt de garantie</strong> est de trois mois de loyer au maximum. À partir du 1er octobre 2026, il doit être restitué, ou sa retenue notifiée, dans les 14 jours suivant la fin du bail.',
       ],
@@ -65,7 +65,7 @@ const copy: HousingPageCopy = {
     {
       id: 'address',
       kicker: 'Déclaration d’adresse',
-      h2: 'Trois mois ou plus : déclarez votre adresse.',
+      h2: 'À partir de trois mois, déclarez votre adresse.',
       paras: [
         'Selon l’Agence des services numériques et des données de population, vous déclarez un déménagement chaque fois que votre adresse de résidence change et que le séjour dure au moins trois mois. Si vous revenez à la même adresse permanente dans l’année, le déménagement est temporaire et votre adresse permanente reste en vigueur.',
         'La déclaration se fait au plus tôt un mois avant le jour du déménagement et au plus tard une semaine après. Pour un déménagement définitif, le reste, comme les pneus hiver, le contrat d’électricité et votre centre de santé, figure dans la <a href="/moving-to-lapland/">liste de contrôle de l’installation</a>.',
@@ -83,7 +83,7 @@ const copy: HousingPageCopy = {
     },
     {
       q: 'Puis-je résilier un bail à durée déterminée si mon emploi s’arrête ?',
-      a: 'En général non. Un bail à durée déterminée court jusqu’à la date qui y est inscrite. Convenez d’une fin anticipée avec le bailleur, ou choisissez dès le départ un bail à durée indéterminée, auquel le locataire peut donner congé.',
+      a: 'En général non. Un bail à durée déterminée court jusqu’à la date qui y est inscrite. Convenez d’une fin anticipée avec le bailleur, ou choisissez dès le départ un bail à durée indéterminée, que le locataire peut résilier.',
     },
   ],
   sources: pickSources('fr', SOURCES, common.sourceLabels),

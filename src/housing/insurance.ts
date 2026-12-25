@@ -199,7 +199,7 @@ export const INSURANCE: HousingCopyMap = {
         paras: [
           'Useimmat yhtiöt myöntävät tapaturma- tai sairauskuluvakuutuksen vain, jos asut Suomessa vakituisesti tai kuulut Suomen sosiaaliturvaan. Kotivakuutuksen saa yleensä myös tilapäisesti asuva. Vaatimukset ovat yhtiöiden omia, joten kysy ne ennen muuttoa (Info Pohjola).',
           'Jos ostat auton toisesta ETA-maasta ja tuot sen Suomeen, vakuuta se heti, kun olet hyväksynyt toimituksen. Velvollisuus alkaa jo ennen kuin auto on rekisteröity Suomessa (liikennevakuutuslaki 6 §).',
-          'Henkilötunnuksen, verokortin ja pankkitilin hankkiminen neuvotaan sisarsivustollamme <a href="https://laplandwork.com/fi/moving-to-finland/" target="_blank" rel="noopener">laplandwork.comissa</a>.',
+          'Henkilötunnuksen, verokortin ja pankkitilin hankkimiseen saat ohjeet sisarsivustoltamme <a href="https://laplandwork.com/fi/moving-to-finland/" target="_blank" rel="noopener">laplandwork.comista</a>.',
         ],
       },
     ],

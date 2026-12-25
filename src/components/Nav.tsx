@@ -19,7 +19,7 @@ const samePath = (a: string, b: string) => a.replace(/\/+$/, '') === b.replace(/
 // omassa otsikossa ("Ort für Ort", "Localidad por localidad"). Uusi paikkakunta tulee valikkoon TOWN_SHORTista.
 const TOWNS_LABEL: Record<Lang, string> = {
   en: 'Towns', fi: 'Paikkakunnat', sv: 'Orter', de: 'Orte',
-  fr: 'Villes', es: 'Localidades', it: 'Città', nl: 'Plaatsen',
+  fr: 'Communes', es: 'Localidades', it: 'Città', nl: 'Plaatsen',
   'pt-BR': 'Cidades', ja: 'エリア', ko: '지역', 'zh-CN': '城镇',
 };
 

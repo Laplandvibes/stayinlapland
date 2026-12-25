@@ -6,7 +6,7 @@ import { PORTAALIT, kelaMuut, omat, type LisaLahde } from '../sivuapu';
 /** Mitattu kysyntä (OpenSEO 23.12.2026, fi/2246): "vuokra-asunnot ranua" 320/kk, "ranua vuokra-asunnot" 140, "avoimet työpaikat ranua" 320. */
 const SOURCES = ['tkVaesto', 'tkVuokrat', 'kela', 'ahvl', 'rakli'] as const;
 const OMAT: readonly LisaLahde[] = [
-  ['ranKodia', 'Ranuan Vuokra-asunnot Oy: Vapaat asunnot ja hakemus (luettu 23.12.2026)', 'Ranuan Vuokra-asunnot Oy: Free flats and application (read 23 Dec 2026)', 'https://app.kodia.fi/public/Ranuan-Vuokra-asunnot-Oy/apply'],
+  ['ranKodia', 'Ranuan Vuokra-asunnot Oy: Vapaat asunnot ja hakemus (luettu 23.12.2026)', 'Ranuan Vuokra-asunnot Oy: Available flats and application (read 23 Dec 2026)', 'https://app.kodia.fi/public/Ranuan-Vuokra-asunnot-Oy/apply'],
   ['ranVuokra', 'Ranuan kunta: Vuokra-asunnot (luettu 23.12.2026)', 'Municipality of Ranua: Rental flats (read 23 Dec 2026)', 'https://ranua.fi/asuminen-ja-rakentaminen/asuminen/vuokra-asunnot/'],
   ['ranTa', 'Ranuan kunnan talousarvio 2027', 'Municipality of Ranua: Budget 2027', 'https://ranua.fi/wp-content/uploads/2026/12/Vuoden-2027-talousarvio-ja-taloussuunnitelma-2028-2029-julkaistu.pdf'],
 ];
@@ -38,7 +38,7 @@ const sivu: HousingCopyMap = {
         cards: [
           { title: 'Ranuan Vuokra-asunnot Oy', body: 'Kunnan yhtiö vuokraa asuntoja kirkonkylällä ja sivukylillä. Hakupalvelussa näet vapaat asunnot, vuokrat ja vapautumispäivät, ja lähetät hakemuksen samasta paikasta.', href: 'https://app.kodia.fi/public/Ranuan-Vuokra-asunnot-Oy/apply', linkLabel: 'Katso vapaat asunnot', event: 'ranua_company' },
           { title: 'Eläkeläisen asunto', body: 'Vanhustentalojen asunnot vuokraa Ranuan Vanhusten ja Eläkeläisten Tukiyhdistys. Yhteystiedot ovat kunnan sivulla.', href: 'https://ranua.fi/asuminen-ja-rakentaminen/asuminen/vuokra-asunnot/', linkLabel: 'Kunnan vuokra-asuntosivu', event: 'ranua_housing' },
-          { title: 'Oikotie ja Vuokraovi', body: 'Yksityisten ja välittäjien ilmoitukset kunnalla Ranua.', href: PORTAALIT('Ranua'), linkLabel: 'Oikotie, Ranua', event: 'oikotie' },
+          { title: 'Oikotie ja Vuokraovi', body: 'Yksityisten ja välittäjien ilmoitukset. Hae kunnan nimellä Ranua.', href: PORTAALIT('Ranua'), linkLabel: 'Oikotie, Ranua', event: 'oikotie' },
         ],
       },
       {
@@ -95,7 +95,7 @@ const sivu: HousingCopyMap = {
       { q: 'Kuinka pitkä matka Ranualta on Rovaniemelle?', a: 'Matkaa on 82 kilometriä, ja bussi kulkee joka päivä. Rovaniemellä ovat myös lähin juna-asema ja lentokenttä.' },
     ],
     cta: {
-      partner: 'hotels', kicker: 'Ensimmäiset yöt', h2: 'Majoitus näyttöjen ajaksi.', lead: 'Katso asunto paikan päällä ennen allekirjoitusta. Kumppanihaku näyttää vapaat huoneet päivän hinnoin.',
+      partner: 'hotels', kicker: 'Ensimmäiset yöt', h2: 'Majoitus näyttöjen ajaksi.', lead: 'Katso asunto paikan päällä ennen allekirjoitusta. Kumppanimme haku näyttää vapaat huoneet päivän hinnoin.',
       chips: [{ label: 'Ranua', destination: 'Ranua', sid: 'rentals_ranua_first_weeks' }, { label: 'Rovaniemi', destination: 'Rovaniemi', sid: 'rentals_ranua_rovaniemi' }],
     },
     sources: [...pickSources('fi', SOURCES), ...omat(OMAT, 'fi')],
@@ -104,8 +104,8 @@ const sivu: HousingCopyMap = {
     metaTitle: 'Rentals in Ranua: Free Flats and What They Cost',
     metaDescription: 'Ranua has municipal rental flats you can move into at once. See example rents for two and three rooms, how to apply, and schools, health and transport.',
     breadcrumb: 'Ranua',
-    hero: { eyebrow: 'Ranua, 3,530 residents', title: 'Rentals in Ranua.', subtitle: 'You do not have to queue for a flat here. In December the municipal company listed over 30 flats, and most were free at once.' },
-    authorNote: 'Free flats and rents from the search service of Ranuan Vuokra-asunnot Oy on 23 December 2026, other figures from the municipality, Varke and Statistics Finland.',
+    hero: { eyebrow: 'Ranua, 3,530 residents', title: 'Rentals in Ranua.', subtitle: 'You do not have to queue for a flat here. In December the municipal company listed over 30 flats, and most were available at once.' },
+    authorNote: 'Available flats and rents from the search service of Ranuan Vuokra-asunnot Oy on 23 December 2026, other figures from the municipality, Varke and Statistics Finland.',
     checked: 'Checked 23 December 2026',
     modified: '2026-12-24',
     intro: [
@@ -114,9 +114,9 @@ const sivu: HousingCopyMap = {
     ],
     sections: [
       {
-        id: 'channels', kicker: 'Who to apply to', h2: 'The municipal company shows its free flats online.',
+        id: 'channels', kicker: 'Who to apply to', h2: 'The municipal company shows its available flats online.',
         cards: [
-          { title: 'Ranuan Vuokra-asunnot Oy', body: 'The municipal company lets flats in Ranua village and in the smaller villages. The search service shows free flats, rents and move-in dates, and you send the application in the same place.', href: 'https://app.kodia.fi/public/Ranuan-Vuokra-asunnot-Oy/apply', linkLabel: 'See free flats', event: 'ranua_company' },
+          { title: 'Ranuan Vuokra-asunnot Oy', body: 'The municipal company lets flats in Ranua village and in the smaller villages. The search service shows available flats, rents and move-in dates, and you send the application in the same place.', href: 'https://app.kodia.fi/public/Ranuan-Vuokra-asunnot-Oy/apply', linkLabel: 'See available flats', event: 'ranua_company' },
           { title: 'Homes for pensioners', body: 'The flats for older residents are let by a local pensioners’ association. The contact details are on the municipality’s page.', href: 'https://ranua.fi/asuminen-ja-rakentaminen/asuminen/vuokra-asunnot/', linkLabel: 'Municipal housing page', event: 'ranua_housing' },
           { title: 'Oikotie and Vuokraovi', body: 'Listings by private landlords and agencies in the municipality of Ranua.', href: PORTAALIT('Ranua'), linkLabel: 'Oikotie, Ranua', event: 'oikotie' },
         ],
@@ -124,9 +124,9 @@ const sivu: HousingCopyMap = {
       {
         id: 'prices', kicker: 'What rent costs', h2: 'Two rooms for €500–700 a month.',
         table: {
-          caption: 'Free flats on 23 December 2026, €/month', head: ['Flat', 'Size', 'Rent'],
+          caption: 'Available flats on 23 December 2026, €/month', head: ['Flat', 'Size', 'Rent'],
           rows: [['Two rooms, sauna, Mustikkatie', '56 m²', '501'], ['Two rooms, Laurintie', '57 m²', '636'], ['Three rooms, sauna, Peurantie', '70 m²', '635'], ['Three rooms, sauna, Tikantie', '74.5 m²', '889'], ['Two rooms, sauna, Pohjasperä', '58.5 m²', '509']],
-          foot: 'Ranuan Vuokra-asunnot Oy, search service, read 23 December 2026. Free flats and rents change.',
+          foot: 'Ranuan Vuokra-asunnot Oy, search service, read 23 December 2026. The available flats and rents change.',
         },
         paras: [
           'The average rent in state-subsidised flats in Ranua is €10.6 per m² (Varke 2026). With private landlords the average was €9.36 per m² where the tenant gets housing allowance (November 2026).',
@@ -139,7 +139,7 @@ const sivu: HousingCopyMap = {
         bullets: [
           '<strong>Village or centre.</strong> Pohjasperä and Portimo have affordable flats, but the shops, schools and health centre are in Ranua village.',
           '<strong>The deposit</strong> may by law be at most three months’ rent, and it is returned within 14 days of the tenancy ending (Rakli).',
-          '<strong>A plot.</strong> You can buy or rent a municipal plot, and the free ones are on the municipality’s map service.',
+          '<strong>A plot.</strong> You can buy or rent a municipal plot, and the available ones are on the municipality’s map service.',
         ],
       },
     ],
@@ -171,11 +171,11 @@ const sivu: HousingCopyMap = {
     },
     faqs: [
       { q: 'How many people live in Ranua?', a: 'Ranua had 3,530 residents at the end of 2025 (Statistics Finland).' },
-      { q: 'Are there free rental flats in Ranua?', a: 'Yes. When we checked on 23 December 2026, Ranuan Vuokra-asunnot Oy had over 30 flats free or coming free. Most had two or three rooms.' },
+      { q: 'Are there vacant rental flats in Ranua?', a: 'Yes. When we checked on 23 December 2026, Ranuan Vuokra-asunnot Oy had over 30 flats free or coming free. Most had two or three rooms.' },
       { q: 'How far is Ranua from Rovaniemi?', a: 'It is 82 kilometres, and a bus runs every day. The nearest railway station and airport are also in Rovaniemi.' },
     ],
     cta: {
-      partner: 'hotels', kicker: 'The first nights', h2: 'A place to stay while you view homes.', lead: 'See the flat in person before you sign. The partner search shows free rooms at today’s prices.',
+      partner: 'hotels', kicker: 'The first nights', h2: 'A place to stay while you view homes.', lead: 'See the flat in person before you sign. The partner search shows available rooms at today’s prices.',
       chips: [{ label: 'Ranua', destination: 'Ranua', sid: 'rentals_ranua_first_weeks' }, { label: 'Rovaniemi', destination: 'Rovaniemi', sid: 'rentals_ranua_rovaniemi' }],
     },
     sources: [...pickSources('en', SOURCES), ...omat(OMAT, 'en')],

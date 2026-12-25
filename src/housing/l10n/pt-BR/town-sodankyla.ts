@@ -30,7 +30,7 @@ const copy: HousingPageCopy = {
   checked: 'Verificado em 24 de dezembro de 2026',
   intro: [
     'Sodankylä tinha 8.095 habitantes no fim de 2025 (Statistics Finland). O município possui cerca de 720 apartamentos de aluguel, alugados pela sua subsidiária Asentopuulaaki Oy (sodankyla.fi). Quase todos os apartamentos da lista da empresa ficam no vilarejo principal; os demais ficam em Aska, Orajärvi, Riipi, Torvinen e Vaalajärvi.',
-    'Segundo o município, a falta de moradia que castigou Sodankylä por anos diminuiu: no verão de 2025, o Käpyriihi, com 36 apartamentos novos, foi concluído junto ao rio Jeesiöjoki (Município de Sodankylä, 2 de julho de 2025). A busca de apartamentos da empresa lista os apartamentos que estão livres ou ficarão livres a cada momento, com o aluguel e a data em que ficam livres (Asentopuulaaki).',
+    'Segundo o município, a falta de moradia que castigou Sodankylä por anos diminuiu. No verão de 2025, o Käpyriihi, com 36 apartamentos novos, foi concluído junto ao rio Jeesiöjoki (Município de Sodankylä, 2 de julho de 2025). A busca de apartamentos da empresa lista os apartamentos que estão livres ou ficarão livres a cada momento, com o aluguel e a data em que ficam livres (Asentopuulaaki).',
     'A falta de moradia não acabou por completo. Em setembro de 2025, o diretor técnico do município disse à Yle que ela ainda dificulta trazer trabalhadores para Sodankylä, embora haja empregos (Yle, 11 de setembro de 2025).',
   ],
   sections: [
@@ -44,15 +44,15 @@ const copy: HousingPageCopy = {
         rows: [
           ['Käpyriihi, concluído em 2025', '18,00'],
           ['Peuranpalas 2013 e Kehtoranta 2015', '12,80–13,00'],
-          ['Casas em fileira, prédios com galeria e prédios de apartamentos de 1977–1998', '8,80–12,50'],
+          ['Casas geminadas, prédios com galeria e prédios de apartamentos de 1977–1998', '8,80–12,50'],
           ['Prédios de apartamentos no centro, 1968–1970', '10,20'],
-          ['Casas em fileira nos vilarejos afastados', '7,40–10,90'],
+          ['Casas geminadas nos vilarejos afastados', '7,40–10,90'],
         ],
-        foot: 'Calculado a partir do aluguel de cada apartamento da lista de imóveis da Asentopuulaaki Oy, 15 de novembro de 2026: 42 prédios, 597 apartamentos. A caução é de um mês de aluguel, a água é cobrada antecipadamente e o inquilino paga a eletricidade doméstica. Nas casas dos vilarejos com aquecimento elétrico, o inquilino também paga o aquecimento, que a empresa estima em cerca de 100 € por mês no verão e 200 € no inverno.',
+        foot: 'Calculado a partir do aluguel de cada apartamento da lista de imóveis da Asentopuulaaki Oy, 15 de novembro de 2026, com 42 prédios e 597 apartamentos. A caução é de um mês de aluguel, a água é cobrada antecipadamente e o inquilino paga a eletricidade doméstica. Nas casas dos vilarejos com aquecimento elétrico, o inquilino também paga o aquecimento, que a empresa estima em cerca de 100 € por mês no verão e 200 € no inverno.',
       },
       paras: [
-        '<strong>Exemplos:</strong> um apartamento de dois cômodos de 55 m² em um prédio central, 632 € por mês; um apartamento de dois cômodos de 42 m² no Käpyriihi, 756 €; uma casa em fileira de três cômodos de 80 m² em Kaanaanmaa, 800 €.',
-        '<strong>Aluguéis particulares:</strong> os apartamentos de dois cômodos do mercado livre custaram em média 11,73 € por m² na área do código postal do centro de Sodankylä em outubro–dezembro de 2025 (Statistics Finland, tabela 13eb). Não há valor municipal mais recente: Sodankylä não está na tabela de aluguéis atual da Statistics Finland.',
+        '<strong>Exemplos:</strong> um apartamento de dois cômodos de 55 m² em um prédio central, 632 € por mês; um apartamento de dois cômodos de 42 m² no Käpyriihi, 756 €; uma casa geminada de três cômodos de 80 m² em Kaanaanmaa, 800 €.',
+        '<strong>Aluguéis particulares.</strong> Os apartamentos de dois cômodos do mercado livre custaram em média 11,73 € por m² na área do código postal do centro de Sodankylä em outubro–dezembro de 2025 (Statistics Finland, tabela 13eb). Não há valor municipal mais recente, porque Sodankylä não está na tabela de aluguéis atual da Statistics Finland.',
       ],
     },
     {
@@ -128,7 +128,7 @@ const copy: HousingPageCopy = {
       bullets: [
         'Em Sodankylä, a noite polar dura apenas quatro dias, pouco antes do Natal (Instituto Meteorológico da Finlândia).',
         'O aeroporto mais próximo é o de Kittilä, a 93 km, e o centro de Rovaniemi fica a 130 km (OpenStreetMap).',
-        'Para estudantes: a REDU tem um alojamento estudantil em Sodankylä, e em março de 2026 o município anunciou um alojamento para estudantes do ensino médio e da educação de adultos em apartamentos grandes da Asentopuulaaki (redu.fi; Município de Sodankylä, 5 de março de 2026).',
+        'Para estudantes, a REDU tem um alojamento estudantil em Sodankylä, e em março de 2026 o município anunciou um alojamento para estudantes do ensino médio e da educação de adultos em apartamentos grandes da Asentopuulaaki (redu.fi; Município de Sodankylä, 5 de março de 2026).',
       ],
     },
     {
@@ -136,7 +136,7 @@ const copy: HousingPageCopy = {
       kicker: 'O contrato',
       h2: 'Um mês de aviso prévio.',
       bullets: [
-        'Na Asentopuulaaki, o prazo de aviso prévio é de um mês corrido, e a caução é devolvida cerca de duas semanas depois de você sair (Asentopuulaaki).',
+        'Na Asentopuulaaki, o prazo de aviso prévio é de um mês de calendário, e a caução é devolvida cerca de duas semanas depois de você sair (Asentopuulaaki).',
         'A caução é de no máximo três meses de aluguel (Lei de Locação Residencial, artigo 8).',
         'A partir de 1º de outubro de 2026, a caução deve ser devolvida, ou a sua retenção explicada por escrito, em até 14 dias após o fim da locação (Rakli).',
       ],
@@ -149,7 +149,7 @@ const copy: HousingPageCopy = {
     },
     {
       q: 'Quanto custa um apartamento de aluguel em Sodankylä?',
-      a: 'Nos prédios antigos da empresa municipal, cerca de 10 € por m²; nas casas em fileira e nos prédios com galeria, em geral 10–12,50 €; e no Käpyriihi, concluído em 2025, 18 €, o que dá 756 € por mês por um apartamento de dois cômodos de 42 m² (Asentopuulaaki, 15 de novembro de 2026). Os apartamentos de dois cômodos do mercado livre no centro custaram em média 11,73 € por m² em outubro–dezembro de 2025 (Statistics Finland).',
+      a: 'Nos prédios antigos da empresa municipal, cerca de 10 € por m²; nas casas geminadas e nos prédios com galeria, em geral 10–12,50 €; e no Käpyriihi, concluído em 2025, 18 €, o que dá 756 € por mês por um apartamento de dois cômodos de 42 m² (Asentopuulaaki, 15 de novembro de 2026). Os apartamentos de dois cômodos do mercado livre no centro custaram em média 11,73 € por m² em outubro–dezembro de 2025 (Statistics Finland).',
     },
     {
       q: 'Há falta de moradia em Sodankylä?',
@@ -163,7 +163,7 @@ const copy: HousingPageCopy = {
   cta: {
     partner: 'hotels',
     kicker: 'As primeiras noites',
-    h2: 'Visitas pessoalmente.',
+    h2: 'Visitas presenciais.',
     lead: 'A busca do nosso parceiro mostra quartos e apartamentos livres em Sodankylä e em Luosto com os preços de hoje.',
     chips: [
       { label: 'Sodankylä', destination: 'Sodankylä', sid: 'rentals_sodankyla_first_weeks' },

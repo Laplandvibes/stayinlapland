@@ -18,7 +18,7 @@ const copy: HousingPageCopy = {
     eyebrow: 'Comune di Inari, 7.244 abitanti',
     title: 'Affitti a Ivalo e Inari.',
     subtitle:
-      'Il mercato degli affitti più settentrionale della Finlandia: una società comunale, pochi locatori privati e la stagione di Saariselkä. Da dove cominciare.',
+      'Il mercato degli affitti più settentrionale della Finlandia ha una società comunale, pochi locatori privati e la stagione di Saariselkä. Ecco da dove cominciare.',
   },
   authorNote:
     'Inarin Vuokra-asunnot Oy e i locatori privati dalla pagina sull’abitare del Comune di Inari, popolazione da Statistics Finland, affitti al m² da Statistics Finland (regione della Lapponia 2026T3). Verificato il 24 dicembre 2026.',
@@ -37,13 +37,13 @@ const copy: HousingPageCopy = {
       cards: [
         {
           title: 'Inarin Vuokra-asunnot Oy',
-          body: 'La società comunale di alloggi: oltre 500 appartamenti a Ivalo, Inari, Saariselkä, Nellim e Sevettijärvi, a breve distanza dai servizi di base. Appartamenti liberi e domande sul sito della società.',
+          body: 'La società comunale di alloggi ha oltre 500 appartamenti a Ivalo, Inari, Saariselkä, Nellim e Sevettijärvi, a breve distanza dai servizi di base. Appartamenti liberi e domande sul sito della società.',
           href: 'https://inarinvuokra-asunnot.fi/',
           linkLabel: 'inarinvuokra-asunnot.fi',
           event: 'inari_company',
         },
         {
-          title: 'Comune di Inari: locatori privati',
+          title: 'Locatori privati indicati dal Comune di Inari',
           body: 'La pagina del comune sull’abitare elenca Bilto Oy, Ivalon vuokra-asunnot, IvaloCenter, Rakennusliike Holmberg Oy e Uni Kodit con i recapiti, oltre al gruppo Facebook degli affitti Sodankylä–Inari–Utsjoki. Altre informazioni da inari@inari.fi.',
           href: 'https://www.inari.fi/fi/palvelut/asuminen.html',
           linkLabel: 'inari.fi: Abitare',
@@ -115,7 +115,7 @@ const copy: HousingPageCopy = {
     },
     {
       q: 'Ci sono affitti a Saariselkä?',
-      a: 'Anche la società comunale ha appartamenti a Saariselkä, e i datori di lavoro alloggiano da sé il personale stagionale. Sul mercato libero gli appartamenti di Saariselkä sono per lo più case vacanza.',
+      a: 'La società comunale ha appartamenti anche a Saariselkä, e i datori di lavoro alloggiano da sé il personale stagionale. Sul mercato libero gli appartamenti di Saariselkä sono per lo più case vacanza.',
     },
   ],
   cta: {

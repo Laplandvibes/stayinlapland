@@ -86,7 +86,7 @@ export const TOWN_KEMIJARVI: HousingCopyMap = {
       {
         id: 'tyo',
         kicker: 'Työ ja yhteydet',
-        h2: 'Työpaikka kannattaa sopia ennen muuttoa.',
+        h2: 'Työpaikasta kannattaa sopia ennen muuttoa.',
         bullets: [
           'Kaupungin mukaan merkittäviä työnantajia ovat kaupungin itsensä lisäksi Keitele Group, Festivo Porkka Group ja Kelan yhteyskeskus sekä kauppa-, palvelu- ja matkailuyritykset (talousarvio 2026).',
           'Työttömiä oli 15,6 prosenttia työvoimasta vuonna 2024, kun koko maassa osuus oli 11,7 prosenttia (Tilastokeskus).',
@@ -126,7 +126,7 @@ export const TOWN_KEMIJARVI: HousingCopyMap = {
       partner: 'hotels',
       kicker: 'Ensimmäiset yöt',
       h2: 'Näytöt paikan päällä.',
-      lead: 'Kumppanihaku näyttää Kemijärven ja Pyhän vapaat huoneet ja huoneistot päivän hinnoin.',
+      lead: 'Kumppanimme haku näyttää Kemijärven ja Pyhän vapaat huoneet ja huoneistot päivän hinnoin.',
       chips: [
         { label: 'Kemijärvi', destination: 'Kemijärvi', sid: 'rentals_kemijarvi_first_weeks' },
         { label: 'Pyhä', destination: 'Pyhä', sid: 'rentals_pyha_first_weeks' },
@@ -151,7 +151,7 @@ export const TOWN_KEMIJARVI: HousingCopyMap = {
     intro: [
       'Kemijärvi had 6,919 residents at the end of 2025, 35 fewer than a year earlier (Statistics Finland). The city calls itself Finland’s northernmost town and says the services in the centre are within walking distance (kemijarvi.fi).',
       'The city’s two property companies, Kemijärven Vuokratalot and Kemijärven Töveli, own 560 rental flats (kemijarvi.fi). The city budget treats having 80–85 percent of those flats let as a realistic target, so empty flats do exist.',
-      'Rents are rising: Kemijärven Vuokratalot raised its rents by 4.5 percent on 1 February 2026 and Töveli by 5 percent on 1 July 2026. The same increases are written into the plan for 2027 and 2028 (budget 2026).',
+      'Rents are rising. Kemijärven Vuokratalot raised its rents by 4.5 percent on 1 February 2026 and Töveli by 5 percent on 1 July 2026. The same increases are written into the plan for 2027 and 2028 (budget 2026).',
     ],
     sections: [
       {
@@ -178,7 +178,7 @@ export const TOWN_KEMIJARVI: HousingCopyMap = {
             title: 'Oikotie and Vuokraovi',
             body: 'Private and agency listings under the municipality Kemijärvi. The city’s housing pages list no private landlords, so their flats are found on the portals.',
             href: 'https://asunnot.oikotie.fi/vuokra-asunnot/kemij%C3%A4rvi',
-            linkLabel: 'Oikotie: rentals in Kemijärvi',
+            linkLabel: 'Rentals in Kemijärvi on Oikotie',
             event: 'oikotie',
           },
         ],
@@ -193,14 +193,14 @@ export const TOWN_KEMIJARVI: HousingCopyMap = {
           rows: [
             ['Studios', '17.25', '20.49'],
             ['Two-room flats', '12.87', '15.07'],
-            ['Three rooms and larger', '11.08', '13.98'],
+            ['Three rooms or more', '11.08', '13.98'],
             ['All flats', '13.14', '15.99'],
           ],
           foot: 'Statistics Finland, rents 2026Q3, table 15fa. No separate figure is published for Kemijärvi, and the regional figure includes the dearer Rovaniemi.',
         },
         paras: [
-          '<strong>Kemijärvi’s own figure dates from 2022.</strong> In the town-centre postal area 98100, free-market studios averaged €12.15 per m² and two-room flats €9.10 per m² in January–March 2022. Every quarter since has been suppressed: Statistics Finland does not publish a postal area’s figure when there are too few observations (table 13eb).',
-          'The city companies’ rents are not online. Ask the housing secretary for the rent before you accept an offer, and remember that rents went up in 2026: 4.5 percent at Vuokratalot and 5 percent at Töveli.',
+          '<strong>Kemijärvi’s own figure dates from 2022.</strong> In the town-centre postal area 98100, free-market studios averaged €12.15 per m² and two-room flats €9.10 per m² in January–March 2022. Every quarter since has been left out, because Statistics Finland does not publish a postal area’s figure when there are too few observations (table 13eb).',
+          'The city companies’ rents are not online. Ask the housing secretary for the rent before you accept an offer, and remember that rents went up in 2026, by 4.5 percent at Vuokratalot and by 5 percent at Töveli.',
         ],
       },
       {
@@ -217,7 +217,7 @@ export const TOWN_KEMIJARVI: HousingCopyMap = {
             ['4 persons', '875'],
             ['Each additional person', '+129'],
           ],
-          foot: 'Kela, general housing allowance 2026. The allowance is at most 70 % of accepted housing costs; an allowance below €15 is not paid.',
+          foot: 'Kela, general housing allowance 2026. The allowance is at most 70% of accepted housing costs; an allowance below €15 is not paid.',
         },
       },
       {
@@ -247,12 +247,12 @@ export const TOWN_KEMIJARVI: HousingCopyMap = {
         a: 'With the online application on the city’s site, or on a paper form from Sortteeri (Vapaudenkatu 8). The application is valid for four months and can be renewed for another four. Credit records are checked, and the application is not processed until its attachments have arrived. Tenant selection meetings are usually held every other Wednesday (kemijarvi.fi).',
       },
       {
-        q: 'Are there free rental flats in Kemijärvi?',
+        q: 'Are there vacant rental flats in Kemijärvi?',
         a: 'Most likely. The city budget treats having 80–85 percent of the companies’ flats let as a realistic target (budget 2026). Ask the housing secretary which flats are free.',
       },
       {
         q: 'What does a rental flat cost in Kemijärvi?',
-        a: 'No current average is published. The latest figure for the town-centre postal area is from early 2022: studios €12.15 per m² and two-room flats €9.10 per m². The Lapland average was €13.14 per m² in July–September 2026, and it includes the dearer Rovaniemi (Statistics Finland).',
+        a: 'No current average is published. The latest figures for the town-centre postal area are from early 2022, when studios cost €12.15 per m² and two-room flats €9.10 per m². The Lapland average was €13.14 per m² in July–September 2026, and it includes the dearer Rovaniemi (Statistics Finland).',
       },
       {
         q: 'Is there student housing in Kemijärvi?',
@@ -263,7 +263,7 @@ export const TOWN_KEMIJARVI: HousingCopyMap = {
       partner: 'hotels',
       kicker: 'The first nights',
       h2: 'Viewings in person.',
-      lead: 'The partner search shows free rooms and apartments in Kemijärvi and at Pyhä at today’s prices.',
+      lead: 'The partner search shows available rooms and apartments in Kemijärvi and at Pyhä at today’s prices.',
       chips: [
         { label: 'Kemijärvi', destination: 'Kemijärvi', sid: 'rentals_kemijarvi_first_weeks' },
         { label: 'Pyhä', destination: 'Pyhä', sid: 'rentals_pyha_first_weeks' },

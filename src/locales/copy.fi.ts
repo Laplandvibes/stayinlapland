@@ -2,7 +2,7 @@ import type { SectionCopy } from './copy';
 
 export const copyFI: SectionCopy = {
   nav: {
-    longStays: 'Pitkät jaksot',
+    longStays: 'Kuukaudeksi tai talveksi',
     hotels: 'Hotellit',
     glassIgloos: 'Lasi-iglut',
     wilderness: 'Erämaa',
@@ -32,13 +32,13 @@ export const copyFI: SectionCopy = {
     subscribe: 'Tilaa',
     subscribing: 'Tilataan…',
     success:
-      'Melkein valmista: käy vahvistamassa tilaus sähköpostiisi tulleesta viestistä.',
+      'Melkein valmista. Käy vahvistamassa tilaus sähköpostiisi tulleesta viestistä.',
     errorPrefix: 'Tilaus ei onnistunut, ',
     pleaseTryAgain: 'yritä uudelleen',
     footnote: 'Emme lähetä roskapostia. Peruuta yhdellä klikkauksella.',
   },
   authorByline: {
-    reviewed: 'Tarkastettu LaplandVibesin toimitusverkostossa',
+    reviewed: 'Tarkistanut LaplandVibesin toimitus',
     defaultNote:
       'Kirjoitettu Suomesta ja faktatarkastettu paikallisten kumppaneiden kanssa eri puolilla Lappia. Saamme komission varauksista, mutta se ei vaikuta siihen, mitä kohteita suosittelemme. Lähteet ovat näkyvillä.',
   },
@@ -431,7 +431,7 @@ export const copyFI: SectionCopy = {
       {
         title: 'Miten päästä perille',
         body: [
-          'Useimmat tulevat kolmen lentokentän kautta. Rovaniemi (RVN) on lähin Joulupukin pajakylälle ja Etelä-Lapille, Kittilä (KTT) Leville ja Ylläkselle ja Ivalo (IVL) Saariselälle, Inariin ja pohjoiseen.',
+          'Useimmat tulevat kolmen lentokentän kautta. Rovaniemi (RVN) on lähinnä Joulupukin pajakylää ja Etelä-Lappia, Kittilä (KTT) Leviä ja Yllästä ja Ivalo (IVL) Saariselkää, Inaria ja pohjoista.',
           'Lento Helsingistä Lappiin kestää noin puolitoista tuntia. Joulukuusta maaliskuuhun Lappiin lennetään suoraan myös Lontoosta, Berliinistä ja Pariisista.',
           'Yöjuna Helsingistä Rovaniemelle on hitaampi, mutta saat nukkua matkan. Loppumatka kulkee Kemin kautta.',
         ],
@@ -700,9 +700,9 @@ export const copyFI: SectionCopy = {
     },
   ],
   allCategoriesSummary: [
-    { slug: 'long-stays', description: 'Viikko- ja kuukausivuokraukset, huvilat, design-mökit, hiihtoasunnot.' },
-    { slug: 'hotels', description: 'Boutique-, design- ja klassiset Lapin hotellit lyhyisiin jaksoihin.' },
-    { slug: 'glass-igloos', description: 'Lapin ikoninen muoto, neljä lomakohdetta, jotka ansaitsevat nimen.' },
-    { slug: 'wilderness', description: 'Viimeisen tien jälkeen, kaksi retreatia vakaville matkaajille.' },
+    { slug: 'long-stays', description: 'Huviloita, design-mökkejä ja huoneistoja hiihtokeskuksissa, viikoksi tai kuukaudeksi.' },
+    { slug: 'hotels', description: 'Boutique- ja design-hotelleja sekä perinteisiä Lapin hotelleja lyhyelle lomalle.' },
+    { slug: 'glass-igloos', description: 'Neljä lomakohdetta, joissa voit yöpyä lasi-iglussa.' },
+    { slug: 'wilderness', description: 'Kaksi erämaahotellia kaukana kaikesta.' },
   ],
 };

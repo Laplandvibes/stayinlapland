@@ -21,11 +21,11 @@ const copy: HousingPageCopy = {
       'De tweelingsteden aan de kust, waar de gemeentelijke woningbedrijven honderden woningen hebben en aanvragen online worden ingediend. Waar u het best begint en wat huur kost.',
   },
   authorNote:
-    'Aantallen woningen van de woningbedrijven van de eigen pagina’s van de gemeenten Kemi, Tornio en Keminmaa, aanvraagvoorwaarden van de eigen pagina’s van de bedrijven, huren per m² van Statistics Finland (regio Lapland 2026Q3). Gecontroleerd op 24 december 2026.',
+    'De aantallen woningen komen van de eigen pagina’s van de gemeenten Kemi, Tornio en Keminmaa, de aanvraagvoorwaarden van de eigen pagina’s van de bedrijven en de huren per m² van Statistics Finland (regio Lapland 2026Q3). Gecontroleerd op 24 december 2026.',
   checked: 'Gecontroleerd op 24 december 2026',
   intro: [
     'Kemi heeft 19.339 inwoners, Tornio 20.823 en Keminmaa 7.576 (Statistics Finland, 31 december 2025). De drie gemeenten grenzen aan elkaar, dus de woning kan in een andere gemeente liggen dan het werk.',
-    'De gemeentelijke woningbedrijven zijn het eerste adres: de gemeentelijke woningen van Kemi worden beheerd door Kiinteistö Oy Itätuuli (kemi.fi), de grootste verhuurder van huurwoningen in de stad, met woningen binnen vijf kilometer van het centrum (kiinteistoitatuuli.fi). Keminmaan Vuokra-asunnot Oy heeft 18 objecten met ongeveer 300 woningen (keminmaa.fi). Elk bedrijf heeft een eigen onlineaanvraag. In Tornio worden de woningen van de stad beheerd door Tornion Krunni Oy, waartoe Tornion Vuokra-asunnot Oy behoort (tornio.fi).',
+    'De gemeentelijke woningbedrijven zijn het eerste adres. De gemeentelijke woningen van Kemi worden beheerd door Kiinteistö Oy Itätuuli (kemi.fi), de grootste verhuurder van huurwoningen in de stad, met woningen binnen vijf kilometer van het centrum (kiinteistoitatuuli.fi). Keminmaan Vuokra-asunnot Oy heeft 18 objecten met ongeveer 300 woningen (keminmaa.fi). Elk bedrijf heeft een eigen onlineaanvraag. In Tornio worden de woningen van de stad beheerd door Tornion Krunni Oy, waartoe Tornion Vuokra-asunnot Oy behoort (tornio.fi).',
     'De huidige huurtabel van Statistics Finland heeft geen aparte rij voor Kemi of Tornio, dus hieronder staat het regionale cijfer voor Lapland. De cijfers van Rovaniemi staan op een eigen pagina.',
   ],
   sections: [
@@ -73,28 +73,28 @@ const copy: HousingPageCopy = {
       cards: [
         {
           title: 'Kemi: Kiinteistö Oy Itätuuli',
-          body: 'De huurwoningen van de stad. Itätuuli is de grootste verhuurder van huurwoningen in Kemi, en de woningen liggen binnen vijf kilometer van het centrum. De eigen onlineaanvraag is vier maanden geldig, en er wordt geen waarborgsom gevraagd. De zakelijke infopagina van Visit Kemi noemt ook de particuliere makelaars: Forenom, Habita Kemi, HVC Group, Kiinteistömaailma, KVP Group, OP Koti Kemi, Pihlajaniemi & Co, Solecco en AJK Asunnot.',
+          body: 'De huurwoningen van de stad. Itätuuli is de grootste verhuurder van huurwoningen in Kemi, en de woningen liggen binnen vijf kilometer van het centrum. De eigen onlineaanvraag is vier maanden geldig, en er wordt geen waarborgsom gevraagd. De zakelijke infopagina van Visit Kemi noemt ook de particuliere makelaars Forenom, Habita Kemi, HVC Group, Kiinteistömaailma, KVP Group, OP Koti Kemi, Pihlajaniemi & Co, Solecco en AJK Asunnot.',
           href: 'https://www.kemi.fi/asuminen-ja-ymparisto/asuminen/vuokra-asunnot/',
           linkLabel: 'kemi.fi: huurwoningen',
           event: 'kemi_city',
         },
         {
           title: 'Keminmaan Vuokra-asunnot Oy',
-          body: 'Het woningbedrijf van de gemeente: 18 objecten met ongeveer 300 woningen, en water en verwarming zijn bij de huur inbegrepen. De eigen onlineaanvraag is drie maanden geldig, en de waarborgsom is een maand huur.',
+          body: 'Het woningbedrijf van de gemeente heeft 18 objecten met ongeveer 300 woningen, en water en verwarming zijn bij de huur inbegrepen. De eigen onlineaanvraag is drie maanden geldig, en de waarborgsom is een maand huur.',
           href: 'https://www.keminmaanvuokra-asunnot.fi/asunnonhaku.html',
           linkLabel: 'Keminmaan Vuokra-asunnot: hoe u zich aanmeldt',
           event: 'keminmaa',
         },
         {
           title: 'Tornio: Tornion Krunni Oy',
-          body: 'Beheert Tornion Vuokra-asunnot Oy, Tornion Oppilasasuntola Oy en Tornion Palveluasunnot Oy; de vastgoedafdeling van de stad behandelt ook woningen die de stad rechtstreeks bezit. Vragen over wonen telefonisch, en de pagina van de stad verwijst ook naar particuliere verhuurders en makelaars.',
+          body: 'Beheert Tornion Vuokra-asunnot Oy, Tornion Oppilasasuntola Oy en Tornion Palveluasunnot Oy; de vastgoedafdeling van de stad beheert ook woningen die de stad rechtstreeks bezit. Vragen over woningen stelt u telefonisch, en de pagina van de stad verwijst ook naar particuliere verhuurders en makelaars.',
           href: 'https://www.tornio.fi/asuminen-ja-ymparisto/asuminen/vuokra-asunnot/',
           linkLabel: 'tornio.fi: huurwoningen',
           event: 'tornio_city',
         },
         {
           title: 'Oikotie en Vuokraovi',
-          body: 'Advertenties van particulieren en makelaars. Zoek Kemi, Tornio en Keminmaa één voor één: op de portalen is elke gemeente een aparte zoekopdracht.',
+          body: 'Advertenties van particulieren en makelaars. Zoek Kemi, Tornio en Keminmaa één voor één, want op de portalen is elke gemeente een aparte zoekopdracht.',
           href: 'https://asunnot.oikotie.fi/vuokra-asunnot/kemi',
           linkLabel: 'Oikotie: huurwoningen in Kemi',
           event: 'oikotie',

@@ -15,7 +15,7 @@ const copy: HousingPageCopy = {
     'Alugar em Kemi, Tornio e Keminmaa, no litoral da Lapônia: empresas municipais como Itätuuli e Tornion Krunni, imobiliárias e apoio da Kela.',
   breadcrumb: 'Kemi e Tornio',
   hero: {
-    eyebrow: 'O litoral da Lapônia do mar',
+    eyebrow: 'O litoral da Lapônia',
     title: 'Aluguel em Kemi, Tornio e Keminmaa.',
     subtitle:
       'As cidades gêmeas do litoral, onde as empresas municipais de habitação têm centenas de apartamentos e as candidaturas são feitas on-line. Por onde começar e quanto custa o aluguel.',
@@ -25,7 +25,7 @@ const copy: HousingPageCopy = {
   checked: 'Verificado em 24 de dezembro de 2026',
   intro: [
     'Kemi tem 19.339 habitantes, Tornio 20.823 e Keminmaa 7.576 (Statistics Finland, 31 de dezembro de 2025). Os três municípios fazem divisa entre si, então o apartamento pode ficar em um município diferente daquele onde fica o emprego.',
-    'As empresas municipais de habitação são o primeiro endereço: os apartamentos municipais de Kemi são administrados pela Kiinteistö Oy Itätuuli (kemi.fi), a maior locadora residencial da cidade, com imóveis a até cinco quilômetros do centro (kiinteistoitatuuli.fi). A Keminmaan Vuokra-asunnot Oy tem 18 imóveis com cerca de 300 apartamentos (keminmaa.fi). Cada empresa tem a sua própria candidatura on-line. Em Tornio, os apartamentos da cidade são administrados pela Tornion Krunni Oy, que inclui a Tornion Vuokra-asunnot Oy (tornio.fi).',
+    'As empresas municipais de habitação são o primeiro lugar a procurar. Os apartamentos municipais de Kemi são administrados pela Kiinteistö Oy Itätuuli (kemi.fi), a maior locadora residencial da cidade, com imóveis a até cinco quilômetros do centro (kiinteistoitatuuli.fi). A Keminmaan Vuokra-asunnot Oy tem 18 imóveis com cerca de 300 apartamentos (keminmaa.fi). Cada empresa tem a sua própria candidatura on-line. Em Tornio, os apartamentos da cidade são administrados pela Tornion Krunni Oy, que inclui a Tornion Vuokra-asunnot Oy (tornio.fi).',
     'A tabela de aluguéis atual da Statistics Finland não tem uma linha separada para Kemi ou Tornio, então abaixo aparece o valor regional da Lapônia. Os números de Rovaniemi estão na página própria da cidade.',
   ],
   sections: [
@@ -73,28 +73,28 @@ const copy: HousingPageCopy = {
       cards: [
         {
           title: 'Kemi: Kiinteistö Oy Itätuuli',
-          body: 'Os apartamentos de aluguel da cidade. A Itätuuli é a maior locadora residencial de Kemi, e os seus imóveis ficam a até cinco quilômetros do centro. A candidatura on-line da própria empresa vale por quatro meses e não se cobra caução. A página de informações empresariais do Visit Kemi também lista as imobiliárias particulares: Forenom, Habita Kemi, HVC Group, Kiinteistömaailma, KVP Group, OP Koti Kemi, Pihlajaniemi & Co, Solecco e AJK Asunnot.',
+          body: 'Os apartamentos de aluguel da cidade. A Itätuuli é a maior locadora residencial de Kemi, e os seus imóveis ficam a até cinco quilômetros do centro. A candidatura on-line da própria empresa vale por quatro meses e não se cobra caução. A página de informações empresariais do Visit Kemi também lista as imobiliárias particulares Forenom, Habita Kemi, HVC Group, Kiinteistömaailma, KVP Group, OP Koti Kemi, Pihlajaniemi & Co, Solecco e AJK Asunnot.',
           href: 'https://www.kemi.fi/asuminen-ja-ymparisto/asuminen/vuokra-asunnot/',
           linkLabel: 'kemi.fi: habitação de aluguel',
           event: 'kemi_city',
         },
         {
           title: 'Keminmaan Vuokra-asunnot Oy',
-          body: 'A empresa de habitação pertencente ao município: 18 imóveis com cerca de 300 apartamentos, com água e aquecimento incluídos no aluguel. A candidatura on-line da própria empresa vale por três meses, e a caução é de um mês de aluguel.',
+          body: 'A empresa de habitação pertencente ao município tem 18 imóveis com cerca de 300 apartamentos, com água e aquecimento incluídos no aluguel. A candidatura on-line da própria empresa vale por três meses, e a caução é de um mês de aluguel.',
           href: 'https://www.keminmaanvuokra-asunnot.fi/asunnonhaku.html',
           linkLabel: 'Keminmaan Vuokra-asunnot: como se candidatar',
           event: 'keminmaa',
         },
         {
           title: 'Tornio: Tornion Krunni Oy',
-          body: 'Administra a Tornion Vuokra-asunnot Oy, a Tornion Oppilasasuntola Oy e a Tornion Palveluasunnot Oy; a unidade de instalações da cidade também cuida dos apartamentos que a cidade possui diretamente. Consultas sobre moradia por telefone, e a página da cidade indica também locadores e imobiliárias particulares.',
+          body: 'Administra a Tornion Vuokra-asunnot Oy, a Tornion Oppilasasuntola Oy e a Tornion Palveluasunnot Oy; o setor de imóveis da cidade também cuida dos apartamentos que a cidade possui diretamente. Consultas sobre moradia por telefone, e a página da cidade indica também locadores e imobiliárias particulares.',
           href: 'https://www.tornio.fi/asuminen-ja-ymparisto/asuminen/vuokra-asunnot/',
           linkLabel: 'tornio.fi: habitação de aluguel',
           event: 'tornio_city',
         },
         {
           title: 'Oikotie e Vuokraovi',
-          body: 'Anúncios particulares e de imobiliárias. Pesquise Kemi, Tornio e Keminmaa um de cada vez: nos portais, cada município é uma busca separada.',
+          body: 'Anúncios particulares e de imobiliárias. Pesquise Kemi, Tornio e Keminmaa um de cada vez, porque nos portais cada município é uma busca separada.',
           href: 'https://asunnot.oikotie.fi/vuokra-asunnot/kemi',
           linkLabel: 'Oikotie: aluguel em Kemi',
           event: 'oikotie',
@@ -124,7 +124,7 @@ const copy: HousingPageCopy = {
   cta: {
     partner: 'hotels',
     kicker: 'As primeiras semanas',
-    h2: 'Visitas pessoalmente.',
+    h2: 'Visitas presenciais.',
     lead: 'Reserve um lugar para ficar durante as visitas e veja o apartamento antes de assinar.',
     chips: [
       { label: 'Kemi', destination: 'Kemi', sid: 'rentals_kemi_first_weeks' },

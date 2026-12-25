@@ -26,7 +26,7 @@ export const LONG_STAYS: HousingCopyMap = {
     metaTitle: 'Kuukaudeksi Lappiin, kalustettu asunto vai mökki',
     metaDescription:
       'Haluatko asua Lapissa kuukauden tai koko talven? Vertaa kalustettua vuokra-asuntoa, mökkiä ja työnantajan asuntoa, ja katso, mitä laki turvaa.',
-    breadcrumb: 'Pitkät jaksot',
+    breadcrumb: 'Kuukaudeksi tai talveksi',
     hero: {
       eyebrow: 'Kuukaudesta talveen',
       title: 'Kuukaudeksi Lappiin.',
@@ -34,7 +34,7 @@ export const LONG_STAYS: HousingCopyMap = {
         'Kalustettu vuokra-asunto, mökki viikkovuokralla tai työnantajan asunto. Vertaa hintaa ja sopimusta ennen kuin varaat.',
     },
     authorNote:
-      'Lainsäädäntö Finlexistä (laki asuinhuoneiston vuokrauksesta 481/1995, muutos 531/2026), muuttoilmoitus Digi- ja väestötietovirastolta, mökkien tiedot Lomarenkaan tuotesyötteestä. Tarkistettu 15.11.2026.',
+      'Lainsäädäntö Finlexistä (laki asuinhuoneiston vuokrauksesta 481/1995, muutos 531/2026), muuttoilmoitus Digi- ja väestötietovirastolta, mökkien tiedot Lomarenkaalta. Tarkistettu 15.11.2026.',
     intro: [
       'Kuukausi etätöitä Levillä, talvi Rovaniemellä tai kausi hiihtokeskuksessa onnistuu yleensä yhdellä kolmesta tavasta. Ne eroavat hinnaltaan, mutta vielä enemmän siinä, millaisen sopimuksen teet ja mitä laki silloin turvaa.',
       'Jos tulet lomalle etkä asumaan, hotellit ja mökit löytyvät sisarsivustoltamme <a href="https://laplandstays.com/fi/" target="_blank" rel="noopener">laplandstays.com</a> ja huvilat sivustolta <a href="https://laplandluxuryvillas.com/fi/" target="_blank" rel="noopener">laplandluxuryvillas.com</a>.',
@@ -69,7 +69,7 @@ export const LONG_STAYS: HousingCopyMap = {
         h2: 'Määräaikaista sopimusta ei irtisanota kesken.',
         bullets: [
           '<strong>Määräaikainen sopimus on voimassa siihen päivään asti, joka siinä lukee.</strong> Vuokralainen ei voi irtisanoa sitä kesken kauden. Sen voi päättää aiemmin sopimalla vuokranantajan kanssa tai laissa erikseen mainituissa tilanteissa (Kuluttajaliitto, vuokralaki).',
-          '<strong>Jos et tiedä, kauanko jäät,</strong> kysy toistaiseksi voimassa olevaa sopimusta. Sen vuokralainen voi irtisanoa, ja vuokralaisen irtisanomisaika ei muutu 1.10.2026 lakiuudistuksessa (Rakli).',
+          '<strong>Jos et tiedä, kauanko jäät,</strong> kysy toistaiseksi voimassa olevaa sopimusta. Sen vuokralainen voi irtisanoa, ja vuokralaisen irtisanomisaika ei muuttunut 1.10.2026 voimaan tulleessa lakiuudistuksessa (Rakli).',
           '<strong>Lyhyet sopimukset peräkkäin</strong> voivat muuttua pysyviksi. Jos samalle vuokralaiselle tehdään yli kaksi kertaa peräkkäin enintään kolmen kuukauden sopimus, se on toistaiseksi voimassa, vaikka paperissa lukisi loppupäivä.',
           '<strong>Vuokralaki ei koske kaikkea.</strong> Sitä sovelletaan asumiseen vuokrattuun huoneistoon, mutta ei majoitusliikkeiden toimintaan (vuokralaki 1 ja 2 §). Kysy siksi ennen allekirjoitusta, tehdäänkö asuinhuoneiston vuokrasopimus vai majoitussopimus.',
           '<strong>Vakuus</strong> on enintään kolmen kuukauden vuokra. Se palautetaan 14 päivässä vuokrasuhteen päättymisestä, tai sen pidättämisestä kerrotaan kirjallisesti samassa ajassa.',
@@ -110,12 +110,12 @@ export const LONG_STAYS: HousingCopyMap = {
       eyebrow: 'From a month to a winter',
       title: 'A month in Lapland.',
       subtitle:
-        'A furnished rental flat, a cabin by the week or housing from your employer: three ways to live in Lapland from a month to a whole winter, and what each contract asks of you.',
+        'A furnished rental flat, a cabin by the week and housing from your employer are three ways to live in Lapland from a month to a whole winter. This page shows what each contract asks of you.',
     },
     authorNote:
-      'Legislation from Finlex (Act on Residential Leases 481/1995, amendment 531/2026), address notification from the Digital and Population Data Services Agency, cabin details from the Lomarengas product feed. Checked 15 Nov 2026.',
+      'Legislation from Finlex (Act on Residential Leases 481/1995, amendment 531/2026), address notification from the Digital and Population Data Services Agency, cabin details from Lomarengas. Checked 15 Nov 2026.',
     intro: [
-      'A month of remote work in Levi, a winter in Rovaniemi or a season at a ski resort: a longer stay in Lapland usually comes down to one of three options. They differ in price, but even more in what kind of contract you end up with and what the law then protects.',
+      'Whether it is a month of remote work in Levi, a winter in Rovaniemi or a season at a ski resort, a longer stay in Lapland usually comes down to one of three options. They differ in price, but even more in what kind of contract you end up with and what the law then protects.',
       'If you are coming on holiday rather than to live, hotels and cabins are on our sister site <a href="https://laplandstays.com/" target="_blank" rel="noopener">laplandstays.com</a> and villas on <a href="https://laplandluxuryvillas.com/" target="_blank" rel="noopener">laplandluxuryvillas.com</a>.',
     ],
     sections: [
@@ -126,7 +126,7 @@ export const LONG_STAYS: HousingCopyMap = {
         cards: [
           {
             title: 'Furnished rental flat',
-            body: 'A <strong>residential lease</strong>, for a longer stay usually fixed-term. The tenancy law protects you: the deposit is at most three months’ rent, and from 1 October 2026 it must be returned within 14 days.',
+            body: 'A <strong>residential lease</strong>, for a longer stay usually fixed-term. The tenancy law protects you. The deposit is at most three months’ rent, and from 1 October 2026 it must be returned within 14 days.',
             href: '/rentals',
             linkLabel: 'Rentals town by town',
           },
@@ -149,17 +149,17 @@ export const LONG_STAYS: HousingCopyMap = {
         bullets: [
           '<strong>A fixed-term lease runs until the date written in it.</strong> The tenant cannot give notice mid-term. It can end earlier only by agreement with the landlord or in the specific situations set out in the law (Finnish Consumers’ Union, tenancy law).',
           '<strong>If you do not know how long you will stay,</strong> ask for an open-ended lease instead. The tenant can give notice on it, and the tenant’s notice period does not change in the reform of 1 October 2026 (Rakli).',
-          '<strong>Short leases back to back:</strong> if the same tenant is given a fixed-term lease of three months or less more than twice in a row, the lease counts as open-ended, whatever end date it carries.',
+          '<strong>Short leases back to back.</strong> If the same tenant is given a fixed-term lease of three months or less more than twice in a row, the lease counts as open-ended, whatever end date it carries.',
           '<strong>The tenancy law does not cover everything.</strong> It applies to a flat rented for living in, but not to the activities of accommodation businesses (Act on Residential Leases, sections 1 and 2). Before you sign, ask whether you are getting a residential lease or an accommodation contract.',
-          '<strong>The deposit</strong> is at most three months’ rent. From 1 October 2026 it must be returned, or its retention notified, within 14 days of the end of the tenancy.',
+          '<strong>The deposit</strong> is at most three months’ rent. From 1 October 2026 it must be returned, or you must be told that it will be withheld, within 14 days of the end of the tenancy.',
         ],
       },
       {
         id: 'address',
         kicker: 'Address notification',
-        h2: 'Three months or more: notify your address.',
+        h2: 'Register your address if you stay three months or more.',
         paras: [
-          'According to the Digital and Population Data Services Agency, you notify a move whenever your residential address changes and the stay lasts at least three months. If you return to the same permanent address within a year, the move is temporary and your permanent address stays in force.',
+          'According to the Digital and Population Data Services Agency, you must report a move whenever your residential address changes and the stay lasts at least three months. If you return to the same permanent address within a year, the move is temporary and your permanent address stays in force.',
           'The notification is made at the earliest one month before moving day and at the latest one week after the move. For a permanent move, the rest, such as winter tyres, the electricity contract and your health centre, is on the <a href="/moving-to-lapland/">moving checklist</a>.',
         ],
       },

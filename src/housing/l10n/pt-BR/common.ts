@@ -12,12 +12,12 @@ const common: HousingCommonCopy = {
     "sourcesLead": "Cada número desta página vem de uma destas fontes. Os valores calculados mostram a fórmula.",
     "updated": "Verificado em 15 de novembro de 2026",
     "readMore": "Saiba mais",
-    "faqKicker": "Mais perguntados",
+    "faqKicker": "Perguntas frequentes",
     "faqH2": "Antes de se mudar.",
     "siblingsKicker": "Viver na Lapônia",
     "siblingsH2": "As outras páginas sobre moradia.",
     "photoCredit": "Foto: LaplandVibes",
-    "affiliateNote": "Link de parceiro: uma reserva nos rende comissão, e o preço para você é o mesmo.",
+    "affiliateNote": "Este é um link de parceiro. Uma reserva nos rende comissão, e o preço para você é o mesmo.",
     "onThisPage": "Nesta página",
     "photo": "Foto",
     "photosHeading": "Créditos das fotos",
@@ -27,12 +27,12 @@ const common: HousingCommonCopy = {
     "kicker": "Site irmão · LaplandWork.com",
     "h2a": "Primeiro o trabalho,",
     "h2b": "depois a casa.",
-    "body": "O LaplandWork.com lista as vagas abertas na Lapônia: estações de esqui, hotéis, empresas de atividades e saúde. Vagas sazonais costumam incluir moradia, então veja as vagas antes de sair à procura de um apartamento.",
-    "stripText": "LaplandWork.com: vagas abertas em estações de esqui, hotéis e na saúde da Lapônia.",
+    "body": "O LaplandWork.com lista as vagas abertas na Lapônia em estações de esqui, hotéis, empresas de atividades e na área da saúde. Os empregos sazonais costumam incluir moradia, então veja as vagas antes de sair à procura de um apartamento.",
+    "stripText": "O LaplandWork.com tem vagas abertas em estações de esqui, hotéis e na saúde da Lapônia.",
     "cta": "Ver vagas",
     "image": "/images/housing-yllas-hiihtokeskus.webp",
     "alt": "A locação de esquis e a escola de esqui da estação de Ylläs no verão, com os canhões de neve guardados sob a cobertura",
-    "caption": "Ylläs em julho de 2026: os canhões de neve esperam pela temporada. Foto: LaplandVibes."
+    "caption": "Ylläs em julho de 2026, com os canhões de neve à espera da temporada. Foto: LaplandVibes."
   },
   "sourceLabels": {
     "tkVuokrat": "Statistics Finland: aluguéis de moradias, imóveis de aluguel no mercado livre, aluguel médio por m² no 3º trimestre de 2026 (tabela 15fa, consultada em 24 de dezembro de 2026)",
@@ -57,7 +57,7 @@ const common: HousingCommonCopy = {
     "yle2025das": "Yle, 27 de julho de 2026: a falta de moradia em Rovaniemi continua grave: centenas de estudantes procuram casa enquanto os turistas ficam com as quitinetes",
     "lapinKansaDas": "Lapin Kansa, 12 de julho de 2017: a corrida por moradia começou: a DAS consegue abrigar apenas 30 por cento dos candidatos",
     "yle2026yllas": "Yle, 16 de junho de 2026: em Ylläs, os comerciantes decidem enfrentar a falta de moradia",
-    "kesko2026": "Kesko, 17 de junho de 2026: os donos do K-Market Jounin Kauppa constroem três casas em fileira para os funcionários",
+    "kesko2026": "Kesko, 17 de junho de 2026: os donos do K-Market Jounin Kauppa constroem três conjuntos de casas geminadas para os funcionários",
     "yle2026rovaniemi": "Yle, 9 de março de 2026: a falta de moradia em Rovaniemi gerou uma solução criativa: trabalhadores sazonais moraram com o chefe",
     "rovaniemi": "Cidade de Rovaniemi: moradia (locadores e serviços de busca)",
     "das": "Fundação Domus Arctica (DAS): como se candidatar a moradia estudantil",
@@ -72,7 +72,7 @@ const common: HousingCommonCopy = {
     "tkAvainluvut": "Statistics Finland: números-chave dos municípios (parcela de desempregados na força de trabalho, 2024)",
     "kemijarvi": "Cidade de Kemijärvi: a habitação de aluguel da cidade (560 apartamentos)",
     "kemijarviHaku": "Cidade de Kemijärvi: como se candidatar a um apartamento (candidatura válida por quatro meses)",
-    "kemijarviVuostimo": "Cidade de Kemijärvi: imóveis de aluguel, Vuostimo (casas em fileira, a 14 km de Pyhätunturi)",
+    "kemijarviVuostimo": "Cidade de Kemijärvi: imóveis de aluguel, Vuostimo (casas geminadas, a 14 km de Pyhätunturi)",
     "kemijarviToihin": "Cidade de Kemijärvi: trabalhar em Kemijärvi",
     "kemijarviTietoa": "Cidade de Kemijärvi: sobre Kemijärvi",
     "kemijarviTalousarvio": "Cidade de Kemijärvi: orçamento de 2026 e plano financeiro de 2027–2028 (conselho municipal, 16 de dezembro de 2025): reajustes de aluguel, metas de ocupação, empregadores",
@@ -126,10 +126,10 @@ const common: HousingCommonCopy = {
     "simerock": "Simerock, 13–14 de agosto de 2027",
     "arcticSnowHotel": "Arctic SnowHotel: abertura em 15 de dezembro de 2026"
   },
-  "adsNote": "Links de afiliado: se você se cadastrar por eles, recebemos uma pequena comissão. O seu preço é o mesmo.",
+  "adsNote": "Estes são links de afiliado. Se você se cadastrar por eles, recebemos uma pequena comissão. O seu preço é o mesmo.",
   "adsWrap": {
     "moving": {
-      "kicker": "Anúncio · em torno da mudança",
+      "kicker": "Anúncio · na hora da mudança",
       "title": "Eletricidade e internet resolvidas antes do dia da mudança",
       "lead": "Os dois podem ser contratados on-line antes de você ter as chaves na mão, para que a nova casa já tenha energia e conexão na primeira noite."
     },
@@ -141,25 +141,25 @@ const common: HousingCommonCopy = {
     "arrival": {
       "kicker": "Anúncio · chegada",
       "title": "Chegando do exterior? Dados móveis e um número finlandês para os primeiros dias",
-      "lead": "Mapas, banco e as mensagens do empregador funcionam desde o pouso, quando os dados já estão no celular."
+      "lead": "Mapas, banco e as mensagens do empregador funcionam desde o pouso se o plano de dados já estiver no celular."
     },
     "renting": {
       "kicker": "Anúncio · para inquilinos",
-      "title": "Além do aluguel: eletricidade e um plano de celular",
+      "title": "Além do aluguel, eletricidade e um plano de celular",
       "lead": "O inquilino geralmente cuida sozinho do contrato de eletricidade, e dá para fazer isso on-line antes do dia da mudança. Um número finlandês facilita as operações bancárias e os serviços do Suomi.fi, e um eSIM cobre os primeiros dias até você ter um número finlandês."
     },
     "winter": {
       "kicker": "Anúncio · seu primeiro inverno",
       "title": "Agasalhe-se bem para o inverno na Lapônia",
       "lead": "O dia a dia no frio pede um casaco quente e camadas de roupa adequadas. Vale resolver as duas coisas antes de o frio chegar para valer.",
-      "note": "Links de afiliado: se você comprar por eles, recebemos uma pequena comissão. O seu preço é o mesmo."
+      "note": "Estes são links de afiliado. Se você comprar por eles, recebemos uma pequena comissão. O seu preço é o mesmo."
     }
   },
   "cabins": {
     "ad": "Anúncio",
     "kicker": "Uma cabana por semana",
     "h2": "Cabanas disponíveis, com fotos.",
-    "lead": "As cabanas são alugadas por semana, também por várias semanas seguidas. Os detalhes vêm do feed de produtos da Lomarengas e são atualizados todos os dias.",
+    "lead": "As cabanas são alugadas por semana, também por várias semanas seguidas. Os detalhes vêm da Lomarengas e são atualizados todos os dias.",
     "tabs": {
       "levi": "Levi",
       "yllas": "Ylläs",
@@ -172,8 +172,8 @@ const common: HousingCommonCopy = {
     "size": "Tamanho",
     "view": "Ver cabana",
     "browseAll": "Todas as {count} cabanas: {area}",
-    "note": "Links de afiliado: se você reservar pela Lomarengas, recebemos uma pequena comissão. O seu preço é o mesmo. Abra uma cabana para ver as semanas livres e o preço da sua semana. A página de reserva da Lomarengas abre em inglês, pois o serviço existe em finlandês e inglês.",
-    "updated": "Feed atualizado"
+    "note": "Estes são links de afiliado. Se você reservar pela Lomarengas, recebemos uma pequena comissão. O seu preço é o mesmo. Abra uma cabana para ver as semanas livres e o preço da sua semana. A página de reserva da Lomarengas abre em inglês, pois o serviço existe em finlandês e inglês.",
+    "updated": "Dados atualizados"
   }
 };
 

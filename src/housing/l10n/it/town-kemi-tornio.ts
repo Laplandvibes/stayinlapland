@@ -25,7 +25,7 @@ const copy: HousingPageCopy = {
   checked: 'Verificato il 24 dicembre 2026',
   intro: [
     'Kemi ha 19.339 abitanti, Tornio 20.823 e Keminmaa 7.576 (Statistics Finland, 31 dicembre 2025). I tre comuni confinano tra loro, quindi l’appartamento può trovarsi in un comune diverso da quello del lavoro.',
-    'Le società comunali di alloggi sono il primo indirizzo: gli appartamenti comunali di Kemi sono gestiti da Kiinteistö Oy Itätuuli (kemi.fi), il maggiore fornitore di alloggi in affitto della città, con appartamenti entro cinque chilometri dal centro (kiinteistoitatuuli.fi). Keminmaan Vuokra-asunnot Oy ha 18 immobili con circa 300 appartamenti (keminmaa.fi). Ogni società ha la propria domanda online. A Tornio gli appartamenti della città sono gestiti da Tornion Krunni Oy, che comprende Tornion Vuokra-asunnot Oy (tornio.fi).',
+    'Le società comunali di alloggi sono il primo indirizzo a cui rivolgersi. Gli appartamenti comunali di Kemi sono gestiti da Kiinteistö Oy Itätuuli (kemi.fi), il maggiore fornitore di alloggi in affitto della città, con appartamenti entro cinque chilometri dal centro (kiinteistoitatuuli.fi). Keminmaan Vuokra-asunnot Oy ha 18 immobili con circa 300 appartamenti (keminmaa.fi). Ogni società ha la propria domanda online. A Tornio gli appartamenti della città sono gestiti da Tornion Krunni Oy, che comprende Tornion Vuokra-asunnot Oy (tornio.fi).',
     'L’attuale tabella degli affitti di Statistics Finland non ha una riga separata per Kemi o Tornio, quindi qui sotto è riportato il dato regionale della Lapponia. I dati di Rovaniemi sono nella sua pagina.',
   ],
   sections: [
@@ -73,14 +73,14 @@ const copy: HousingPageCopy = {
       cards: [
         {
           title: 'Kemi: Kiinteistö Oy Itätuuli',
-          body: 'Gli appartamenti in affitto della città. Itätuuli è il maggiore fornitore di alloggi in affitto di Kemi, e i suoi appartamenti sono entro cinque chilometri dal centro. La sua domanda online ha una validità di quattro mesi e non si chiede alcun deposito. La pagina di informazioni per le imprese di Visit Kemi elenca anche le agenzie private: Forenom, Habita Kemi, HVC Group, Kiinteistömaailma, KVP Group, OP Koti Kemi, Pihlajaniemi & Co, Solecco e AJK Asunnot.',
+          body: 'Gli appartamenti in affitto della città. Itätuuli è il maggiore fornitore di alloggi in affitto di Kemi, e i suoi appartamenti sono entro cinque chilometri dal centro. La sua domanda online ha una validità di quattro mesi e non si chiede alcun deposito. La pagina di informazioni per le imprese di Visit Kemi elenca anche le agenzie private Forenom, Habita Kemi, HVC Group, Kiinteistömaailma, KVP Group, OP Koti Kemi, Pihlajaniemi & Co, Solecco e AJK Asunnot.',
           href: 'https://www.kemi.fi/asuminen-ja-ymparisto/asuminen/vuokra-asunnot/',
           linkLabel: 'kemi.fi: Alloggi in affitto',
           event: 'kemi_city',
         },
         {
           title: 'Keminmaan Vuokra-asunnot Oy',
-          body: 'La società di alloggi di proprietà del comune: 18 immobili con circa 300 appartamenti, e acqua e riscaldamento sono compresi nell’affitto. La sua domanda online ha una validità di tre mesi, e il deposito è pari a una mensilità.',
+          body: 'La società di alloggi di proprietà del comune ha 18 immobili con circa 300 appartamenti, e acqua e riscaldamento sono compresi nell’affitto. La sua domanda online ha una validità di tre mesi, e il deposito è pari a una mensilità.',
           href: 'https://www.keminmaanvuokra-asunnot.fi/asunnonhaku.html',
           linkLabel: 'Keminmaan Vuokra-asunnot: come fare domanda',
           event: 'keminmaa',
@@ -94,7 +94,7 @@ const copy: HousingPageCopy = {
         },
         {
           title: 'Oikotie e Vuokraovi',
-          body: 'Annunci di privati e agenzie. Cerchi Kemi, Tornio e Keminmaa uno alla volta: sui portali ogni comune è una ricerca a sé.',
+          body: 'Annunci di privati e agenzie. Cerchi Kemi, Tornio e Keminmaa uno alla volta, perché sui portali ogni comune è una ricerca a sé.',
           href: 'https://asunnot.oikotie.fi/vuokra-asunnot/kemi',
           linkLabel: 'Oikotie: affitti a Kemi',
           event: 'oikotie',
@@ -118,7 +118,7 @@ const copy: HousingPageCopy = {
     },
     {
       q: 'Quanto costa l’affitto a Kemi e Tornio?',
-      a: 'L’attuale tabella di Statistics Finland non ha una riga separata per le città. La media regionale della Lapponia era di 13,14 € al m² a luglio–settembre 2026 (monolocali 17,25, bilocali 12,87), e quel dato include la più cara Rovaniemi.',
+      a: 'L’attuale tabella di Statistics Finland non ha una riga separata per le città. La media regionale della Lapponia era di 13,14 € al m² a luglio–settembre 2026 (monolocali 17,25, bilocali 12,87), e quel dato include Rovaniemi, che è più cara.',
     },
   ],
   cta: {

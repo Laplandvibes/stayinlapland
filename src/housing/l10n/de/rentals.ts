@@ -28,7 +28,7 @@ const copy: HousingPageCopy = {
     'Mieten pro m²: Mietstatistik von Statistik Finnland, frei finanzierte Mietwohnungen, Juli–September 2026. Angaben zu den kommunalen Wohnungsgesellschaften am 24. Dezember 2026 auf den eigenen Seiten der Gemeinden und Gesellschaften geprüft.',
   checked: 'Geprüft am 24. Dezember 2026',
   intro: [
-    'In Lappland kommt eine Mietwohnung aus einer von drei Quellen: von der kommunalen Wohnungsgesellschaft, von den landesweiten Portalen oder aus lokalen Gruppen. Beginnen Sie bei der Gemeinde. Deren Gesellschaften besitzen Hunderte Wohnungen, zum Beispiel rund 300 in Keminmaa, rund 720 in Sodankylä, 560 in Kemijärvi und über 500 in Inari, und Sie können sich auch bewerben, wenn gerade nichts frei ist.',
+    'In Lappland finden Sie Mietwohnungen auf drei Wegen, über die kommunale Wohnungsgesellschaft, die landesweiten Portale oder lokale Gruppen. Beginnen Sie bei der Gemeinde. Deren Gesellschaften besitzen Hunderte Wohnungen, zum Beispiel rund 300 in Keminmaa, rund 720 in Sodankylä, 560 in Kemijärvi und über 500 in Inari, und Sie können sich auch bewerben, wenn gerade nichts frei ist.',
     'Der Preis hängt davon ab, wohin Sie ziehen. In Rovaniemi kostet ein Studio von 30 m² im Durchschnitt etwa 560 € im Monat, im übrigen Lappland weniger. In den Fjäll-Dörfern folgt die Miete der Saison. Fragen Sie für den Winter deshalb zuerst Ihren Arbeitgeber nach einer Personalunterkunft.',
   ],
   sections: [
@@ -36,7 +36,7 @@ const copy: HousingPageCopy = {
       id: 'towns',
       kicker: 'Wo die Wohnungen sind',
       h2: 'Ort für Ort.',
-      lead: 'Jeder Ort hat seine eigene Seite: die kommunale Wohnungsgesellschaft und die Bewerbung, das Mietniveau und die Obergrenze von Kela. Personalunterkünfte in Ylläs behandelt die Seite für Saisonkräfte.',
+      lead: 'Jede Gemeinde hat ihre eigene Seite mit Vermietern, Bewerbung, Mieten und Alltag. Die übrigen stehen in der Liste unter den Karten. Personalunterkünfte in Ylläs behandelt die Seite für Saisonkräfte.',
       band: true,
       cards: [
         {
@@ -59,7 +59,7 @@ const copy: HousingPageCopy = {
           title: 'Kemijärvi',
           image: { src: '/images/housing-kemijarvi-card-kerrostalo.webp', alt: 'Ein Mehrfamilienhaus und eine alte Kiefer in Kemijärvi an einem Juliabend' },
           body:
-            'Die beiden Immobiliengesellschaften der Stadt besitzen 560 Mietwohnungen, und der Haushalt strebt eine Vermietung von 80–85 Prozent an, es gibt also tatsächlich leere Wohnungen. Eine Bewerbung gilt vier Monate. Die Reihenhäuser von Vuostimo liegen 14 km vom Pyhätunturi entfernt.',
+            'Die beiden Immobiliengesellschaften der Stadt besitzen 560 Mietwohnungen, und der Haushalt strebt eine Vermietung von 80–85 Prozent an, es stehen also Wohnungen leer. Eine Bewerbung gilt vier Monate. Die Reihenhäuser von Vuostimo liegen 14 km vom Pyhätunturi entfernt.',
           href: '/rentals/kemijarvi',
           linkLabel: 'Mietwohnungen in Kemijärvi',
         },
@@ -120,13 +120,13 @@ const copy: HousingPageCopy = {
         foot: 'Statistik Finnland, Mieten 2026Q3, Tabelle 15fa. Neuvermietung = Verträge, die im Quartal begonnen haben. Sie zeigen, was gerade verlangt wird.',
       },
       paras: [
-        '<strong>So rechnen Sie:</strong> Multiplizieren Sie die Miete pro m² mit der Wohnfläche. In Rovaniemi kostet ein Studio von 30 m² im Durchschnitt etwa 560 € im Monat (18,63 × 30) und bei einer Neuvermietung etwa 600 € (20,14 × 30, der Wert für Studios bei Neuvermietung in Rovaniemi). Eine Zweizimmerwohnung von 50 m²: etwa 720 € im Monat (14,40 × 50). Wasser und Strom kommen meist hinzu.',
+        '<strong>So rechnen Sie.</strong> Multiplizieren Sie die Miete pro m² mit der Wohnfläche. In Rovaniemi kostet ein Studio von 30 m² im Durchschnitt etwa 560 € im Monat (18,63 × 30) und bei einer Neuvermietung etwa 600 € (20,14 × 30, der Wert für Studios bei Neuvermietung in Rovaniemi). Eine Zweizimmerwohnung von 50 m² kostet etwa 720 € im Monat (14,40 × 50). Wasser und Strom kommen meist hinzu.',
         'Lapplands Mieten pro Quadratmeter liegen in jeder Wohnungsgröße unter dem Landesdurchschnitt, und der Abstand ist bei Zweizimmerwohnungen am kleinsten.',
       ],
       note: {
         label: 'Was die Statistik nicht erfasst',
         body:
-          'Saisonvermietungen in den Skigebieten und möblierte Kurzzeitmieten sind in diesen Zahlen nicht enthalten. Nahe dem Zentrum von Levi kostete eine Wohnung von 80 m² in einem Haus im Alpenstil von Mai bis November 750 € im Monat, in der Hochsaison 2.000 € pro Woche und ganzjährig 1.650 € im Monat (Yle, 25. Mai 2023): dieselbe Wohnung zu drei Preisen.',
+          'Saisonvermietungen in den Skigebieten und möblierte Kurzzeitmieten sind in diesen Zahlen nicht enthalten. Nahe dem Zentrum von Levi kostete eine Wohnung von 80 m² in einem Haus im Alpenstil von Mai bis November 750 € im Monat, in der Hochsaison 2.000 € pro Woche und ganzjährig 1.650 € im Monat (Yle, 25. Mai 2023). Das ist dieselbe Wohnung zu drei Preisen.',
       },
     },
     {
@@ -134,7 +134,7 @@ const copy: HousingPageCopy = {
       kicker: 'Wohngeld von Kela',
       h2: 'Die Obergrenze hängt von der Gemeinde ab.',
       lead:
-        'Das allgemeine Wohngeld deckt höchstens 70 % der anerkannten Wohnkosten, und für die anerkannten Kosten gilt eine Obergrenze, die von der Gemeinde und der Haushaltsgröße abhängt. Kela ordnet die Gemeinden drei Gruppen zu: Rovaniemi gehört zur Gruppe der 24 größeren Gemeinden, alle übrigen Gemeinden Lapplands fallen unter „übrige Gemeinden“ mit niedrigerer Obergrenze.',
+        'Das allgemeine Wohngeld deckt höchstens 70 % der anerkannten Wohnkosten, und für die anerkannten Kosten gilt eine Obergrenze, die von der Gemeinde und der Haushaltsgröße abhängt. Kela ordnet die Gemeinden drei Gruppen zu. Rovaniemi gehört zur Gruppe der 24 größeren Gemeinden, alle übrigen Gemeinden Lapplands fallen unter „übrige Gemeinden“ mit niedrigerer Obergrenze.',
       table: {
         caption: 'Höchstgrenze der Wohnkosten 2026, €/Monat',
         head: ['Haushaltsgröße', 'Rovaniemi', 'Übrige Gemeinden Lapplands'],
@@ -148,7 +148,7 @@ const copy: HousingPageCopy = {
         foot: 'Kela, allgemeines Wohngeld 2026. Ein Wohngeld unter 15 € wird nicht ausgezahlt.',
       },
       paras: [
-        'Die Obergrenze bedeutet: In Rovaniemi wird die Miete eines Einpersonenhaushalts nur bis 447 € angerechnet, auch wenn sie 600 € beträgt. Den Rest zahlen Sie selbst. Das Einkommen mindert das Wohngeld über den Grundselbstbehalt. Der Rechner von Kela zeigt Ihren eigenen Fall.',
+        'Wegen der Obergrenze wird in Rovaniemi die Miete eines Einpersonenhaushalts nur bis 447 € angerechnet, auch wenn sie 600 € beträgt. Den Rest zahlen Sie selbst. Das Einkommen mindert das Wohngeld über den Grundselbstbehalt. Der Rechner von Kela zeigt Ihren eigenen Fall.',
       ],
     },
     {
@@ -159,7 +159,7 @@ const copy: HousingPageCopy = {
         '<strong>Die Kaution beträgt höchstens drei Monatsmieten</strong> (Wohnraummietgesetz, § 8). Üblich sind ein oder zwei Monate.',
         '<strong>Ab dem 1. Oktober 2026 muss die Kaution zurückgezahlt werden</strong>, oder ihr Einbehalt muss schriftlich begründet werden, und zwar binnen 14 Tagen nach Ende des Mietverhältnisses oder nach der Rückgabe der Wohnung (Reform in Kraft seit 1. Oktober 2026, Rakli).',
         '<strong>Die Kündigungsfrist des Mieters beträgt einen Monat.</strong> Bei Verträgen, die am oder nach dem 1. Oktober 2026 geschlossen werden, beträgt die Kündigungsfrist des Vermieters drei Monate, und vier Monate, wenn das Mietverhältnis ununterbrochen mindestens zwei Jahre bestanden hat (Rakli). Für Verträge, die vor dem 1. Oktober 2026 geschlossen wurden, gelten weiter die alten Fristen (Kuluttajaliitto).',
-        '<strong>Ein befristeter Vertrag bindet beide Seiten bis zum Ende.</strong> Bei Saisonarbeit ist die Wohnung des Arbeitgebers oft an die Stelle gekoppelt: Lesen Sie nach, was geschieht, wenn der Job endet, bevor die Saison vorbei ist.',
+        '<strong>Ein befristeter Vertrag bindet beide Seiten bis zum Ende.</strong> Bei Saisonarbeit ist die Wohnung des Arbeitgebers oft an die Stelle gekoppelt. Lesen Sie nach, was geschieht, wenn der Job endet, bevor die Saison vorbei ist.',
         '<strong>Die Bonität wird fast immer geprüft.</strong> Ein Eintrag wegen Zahlungsausfalls schließt das Mieten nicht aus, aber dann passen eine kommunale Wohnungsgesellschaft oder ein privater Vermieter eher als die großen Ketten.',
       ],
     },
@@ -170,7 +170,7 @@ const copy: HousingPageCopy = {
       bullets: [
         'Zahlen Sie niemals eine Kaution vor einer Besichtigung oder einem Video-Rundgang, bei dem Sie die Wohnung und die Schlüssel im selben Bild sehen.',
         'Der Vertrag muss schriftlich sein, mit Namen und Unternehmenskennung (Y-Tunnus) oder Personenkennzahl des Vermieters. Eine kommunale Wohnungsgesellschaft ist der sicherste Einstieg, wenn Sie den Markt nicht kennen.',
-        'Eine möblierte Kurzzeitmiete ist kein Mietverhältnis: Eine Ferienwohnung bekommt womöglich keine amtliche Adresse, und die fehlende Adresse erschwert den Umgang mit Firmen, zum Beispiel bei Bonitätsprüfungen (Yle, 25. Mai 2023).',
+        'Eine möblierte Kurzzeitmiete ist kein Mietverhältnis. In einer Ferienwohnung erhalten Sie womöglich keine amtliche Adresse, und ohne sie werden alltägliche Dinge wie Bonitätsprüfungen schwieriger (Yle, 25. Mai 2023).',
       ],
     },
   ],

@@ -18,14 +18,14 @@ const copy: HousingPageCopy = {
     eyebrow: 'Kittilä, 6.973 inwoners',
     title: 'Huren in Kittilä en Levi.',
     subtitle:
-      'Een van de snelstgroeiende gemeenten van Lapland en haar skigebied, waar dezelfde woning in de zomer een maandhuur kost en in de winter een weektarief. Waar u zich aanmeldt en wanneer.',
+      'Een van de snelstgroeiende gemeenten van Lapland en haar skigebied, waar u voor dezelfde woning in de zomer een maandhuur betaalt en in de winter een weektarief. Waar u zich aanmeldt en wanneer.',
   },
   authorNote:
-    'Bevolking en groei van Statistics Finland, Kittilän Vuokratalot Oy van de eigen pagina’s van de gemeente en het bedrijf, seizoensprijzen in Levi van Yle, 25 mei 2023. Gecontroleerd op 24 december 2026.',
+    'Bevolkings- en groeicijfers van Statistics Finland, Kittilän Vuokratalot Oy van de eigen pagina’s van de gemeente en het bedrijf, seizoensprijzen in Levi van Yle, 25 mei 2023. Gecontroleerd op 24 december 2026.',
   checked: 'Gecontroleerd op 24 december 2026',
   intro: [
-    'Kittilä had eind 2025 6.973 inwoners en groeide in een jaar met 2,0 procent, de op één na snelste van de gemeenten in Lapland: alleen Pelkosenniemi groeide sneller, met 2,4 procent (Statistics Finland). De motor is Levi: in 2017 schatte Levin Matkailu Oy dat het skigebied voor het winterseizoen ruim 2.000 seizoenswerkers zou aannemen (Yle, 25 oktober 2017).',
-    'De huurmarkt van Levi volgt het seizoen: een appartement van 80 m² in een gebouw in alpenstijl vlak bij het centrum kostte € 750 per maand van mei tot november, € 2.000 per week in het hoogseizoen en € 1.650 per maand het hele jaar door (Yle, 25 mei 2023). Bovendien krijgt u in een vakantieappartement mogelijk geen officieel adres.',
+    'Kittilä had eind 2025 6.973 inwoners en groeide in een jaar met 2,0 procent. Van de gemeenten in Lapland groeide alleen Pelkosenniemi sneller, met 2,4 procent (Statistics Finland). De motor achter de groei is Levi. In 2017 schatte Levin Matkailu Oy dat het skigebied voor het winterseizoen ruim 2.000 seizoenswerkers zou aannemen (Yle, 25 oktober 2017).',
+    'De huurmarkt van Levi volgt het seizoen. Een appartement van 80 m² in een gebouw in alpenstijl vlak bij het centrum kostte € 750 per maand van mei tot november, € 2.000 per week in het hoogseizoen en € 1.650 per maand het hele jaar door (Yle, 25 mei 2023). Bovendien krijgt u in een vakantieappartement mogelijk geen officieel adres.',
     'Een vaste huurwoning vindt u eerder in het dorp Kittilä dan in het centrum van Levi. De woningen van de gemeente worden verhuurd door Kittilän Vuokratalot Oy, en u meldt zich online aan via de site van het bedrijf (kittila.fi, Kittilän Vuokratalot).',
   ],
   sections: [
@@ -58,7 +58,7 @@ const copy: HousingPageCopy = {
         },
         {
           title: 'De Facebookgroep voor woningen in Levi',
-          body: 'Het snelste kanaal in het fjelddorp, en daar vinden seizoenswerkers vaak hun woning. Niemand staat er garant voor: betaal nooit een waarborgsom vóór een bezichtiging en laat het contract schriftelijk vastleggen.',
+          body: 'Het snelste kanaal in het fjelddorp, en daar vinden seizoenswerkers vaak hun woning. Niemand staat er garant voor, dus betaal nooit een waarborgsom vóór een bezichtiging en laat het contract schriftelijk vastleggen.',
         },
       ],
     },
@@ -112,7 +112,7 @@ const copy: HousingPageCopy = {
   faqs: [
     {
       q: 'Waar vind ik in Levi een woning voor de winter?',
-      a: 'Hoogstwaarschijnlijk bij uw werkgever: bedrijven in het skigebied huren rijtjeshuizen en vakantieappartementen voor personeel voor het hele seizoen. Op de vrije markt worden de woningen in Levi in de winter per week verhuurd (Yle, 25 mei 2023), dus maandhuur is vooral van mei tot november mogelijk. Het gemeentelijke bedrijf heeft woningen in het dorp Kittilä en in Sirkka bij Levi (Kittilän Vuokratalot).',
+      a: 'Hoogstwaarschijnlijk bij uw werkgever. Bedrijven in het skigebied huren rijtjeshuizen en vakantieappartementen voor personeel voor het hele seizoen. Op de vrije markt worden de woningen in Levi in de winter per week verhuurd (Yle, 25 mei 2023), dus maandhuur is vooral van mei tot november mogelijk. Het gemeentelijke bedrijf heeft woningen in het dorp Kittilä en in Sirkka bij Levi (Kittilän Vuokratalot).',
     },
     {
       q: 'Hoe vraag ik een gemeentelijke woning aan in Kittilä?',
@@ -123,7 +123,7 @@ const copy: HousingPageCopy = {
     partner: 'hotels',
     kicker: 'De eerste nachten',
     h2: 'Voordat de woning vrij is.',
-    lead: 'De partnerzoekmachine toont vrije kamers en appartementen in Levi en Kittilä tegen de prijzen van vandaag.',
+    lead: 'De zoekmachine van onze partner toont vrije kamers en appartementen in Levi en Kittilä tegen de prijzen van vandaag.',
     chips: [
       { label: 'Levi', destination: 'Levi', sid: 'rentals_levi_first_weeks' },
       { label: 'Kittilä', destination: 'Kittilä', sid: 'rentals_kittila_first_weeks' },

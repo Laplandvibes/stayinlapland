@@ -17,7 +17,7 @@ const common: HousingCommonCopy = {
     "siblingsKicker": "Wohnen in Lappland",
     "siblingsH2": "Die übrigen Wohnseiten.",
     "photoCredit": "Foto: LaplandVibes",
-    "affiliateNote": "Partnerlink: Bei einer Buchung erhalten wir eine Provision, der Preis für Sie bleibt gleich.",
+    "affiliateNote": "Dies ist ein Partnerlink. Bei einer Buchung erhalten wir eine Provision, der Preis für Sie bleibt gleich.",
     "onThisPage": "Auf dieser Seite",
     "photo": "Foto",
     "photosHeading": "Bildnachweise",
@@ -27,12 +27,12 @@ const common: HousingCommonCopy = {
     "kicker": "Schwesterseite · LaplandWork.com",
     "h2a": "Erst der Job,",
     "h2b": "dann die Wohnung.",
-    "body": "LaplandWork.com listet die offenen Stellen in Lappland auf: Skigebiete, Hotels, Aktivitätsanbieter und Gesundheitswesen. Saisonjobs bringen oft eine Unterkunft mit. Sehen Sie sich also zuerst die Stellenangebote an, bevor Sie nach einer Wohnung suchen.",
-    "stripText": "LaplandWork.com: offene Stellen in Lapplands Skigebieten, Hotels und im Gesundheitswesen.",
+    "body": "LaplandWork.com listet die offenen Stellen in Lappland auf, in Skigebieten, Hotels, bei Aktivitätsanbietern und im Gesundheitswesen. Saisonjobs bringen oft eine Unterkunft mit. Sehen Sie sich also zuerst die Stellenangebote an, bevor Sie nach einer Wohnung suchen.",
+    "stripText": "LaplandWork.com zeigt offene Stellen in Lapplands Skigebieten, Hotels und im Gesundheitswesen.",
     "cta": "Stellen ansehen",
     "image": "/images/housing-yllas-hiihtokeskus.webp",
     "alt": "Skiverleih und Skischule im Skigebiet Ylläs im Sommer, die Schneekanonen lagern unter dem Vordach",
-    "caption": "Ylläs im Juli 2026: Die Schneekanonen warten auf die Saison. Foto: LaplandVibes."
+    "caption": "Im Juli 2026 warten in Ylläs die Schneekanonen auf die Saison. Foto: LaplandVibes."
   },
   "sourceLabels": {
     "tkVuokrat": "Statistik Finnland: Mieten von Wohnungen, frei finanzierte Mietwohnungen, Durchschnittsmiete pro m² 2026Q3 (Tabelle 15fa, abgerufen am 24. Dezember 2026)",
@@ -126,7 +126,7 @@ const common: HousingCommonCopy = {
     "simerock": "Simerock 13.–14. August 2027",
     "arcticSnowHotel": "Arctic SnowHotel: Eröffnung am 15. Dezember 2026"
   },
-  "adsNote": "Affiliate-Links: Wenn Sie sich darüber anmelden, erhalten wir eine kleine Provision. Ihr Preis bleibt gleich.",
+  "adsNote": "Dies sind Affiliate-Links. Wenn Sie sich darüber anmelden, erhalten wir eine kleine Provision. Ihr Preis bleibt gleich.",
   "adsWrap": {
     "moving": {
       "kicker": "Anzeige · rund um den Umzug",
@@ -141,7 +141,7 @@ const common: HousingCommonCopy = {
     "arrival": {
       "kicker": "Anzeige · Ankunft",
       "title": "Sie kommen aus dem Ausland? Datenvolumen und eine finnische Nummer für die ersten Tage",
-      "lead": "Karten, Online-Banking und die Nachrichten Ihres Arbeitgebers funktionieren ab der Landung, wenn die Daten schon auf Ihrem Handy sind."
+      "lead": "Karten, Online-Banking und die Nachrichten Ihres Arbeitgebers funktionieren ab der Landung, wenn das Datenpaket schon auf Ihrem Handy eingerichtet ist."
     },
     "renting": {
       "kicker": "Anzeige · für Mieter",
@@ -152,14 +152,14 @@ const common: HousingCommonCopy = {
       "kicker": "Anzeige · Ihr erster Winter",
       "title": "Warm angezogen für den Winter in Lappland",
       "lead": "Der Alltag in der Kälte verlangt eine warme Jacke und mehrere gute Kleidungsschichten. Beides besorgen Sie am besten, bevor der Frost richtig einsetzt.",
-      "note": "Affiliate-Links: Wenn Sie darüber einkaufen, erhalten wir eine kleine Provision. Ihr Preis bleibt gleich."
+      "note": "Dies sind Affiliate-Links. Wenn Sie darüber einkaufen, erhalten wir eine kleine Provision. Ihr Preis bleibt gleich."
     }
   },
   "cabins": {
     "ad": "Anzeige",
     "kicker": "Hütte zur Wochenmiete",
     "h2": "Verfügbare Hütten mit Fotos.",
-    "lead": "Hütten werden wochenweise vermietet, auch für mehrere Wochen in Folge. Die Angaben stammen aus dem Produktfeed von Lomarengas und werden täglich aktualisiert.",
+    "lead": "Hütten werden wochenweise vermietet, auch für mehrere Wochen in Folge. Die Angaben stammen aus den Produktdaten von Lomarengas und werden täglich aktualisiert.",
     "tabs": {
       "levi": "Levi",
       "yllas": "Ylläs",
@@ -172,8 +172,8 @@ const common: HousingCommonCopy = {
     "size": "Größe",
     "view": "Hütte ansehen",
     "browseAll": "Alle {count} Hütten: {area}",
-    "note": "Affiliate-Links: Wenn Sie über Lomarengas buchen, erhalten wir eine kleine Provision. Ihr Preis bleibt gleich. Öffnen Sie eine Hütte, um die freien Wochen und den Preis für Ihre Woche zu sehen. Die Buchungsseite von Lomarengas öffnet sich auf Englisch.",
-    "updated": "Feed aktualisiert"
+    "note": "Dies sind Affiliate-Links. Wenn Sie über Lomarengas buchen, erhalten wir eine kleine Provision. Ihr Preis bleibt gleich. Öffnen Sie eine Hütte, um die freien Wochen und den Preis für Ihre Woche zu sehen. Die Buchungsseite von Lomarengas öffnet sich auf Englisch.",
+    "updated": "Daten aktualisiert"
   }
 };
 

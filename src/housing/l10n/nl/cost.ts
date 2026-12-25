@@ -20,19 +20,19 @@ const copy: HousingPageCopy = {
     eyebrow: 'Kosten van levensonderhoud in Lapland',
     title: 'Wat kost wonen in Lapland?',
     subtitle:
-      'Huren zijn in Lapland goedkoper dan in de rest van Finland; de auto en de verwarming zijn duurder. Zo ziet een maandbudget eruit.',
+      'Huren is in Lapland goedkoper dan in de rest van Finland; de auto en de verwarming zijn duurder. Zo ziet een maandbudget eruit.',
   },
   authorNote:
     'Elk cijfer komt van Statistics Finland, Kela of de Vereniging van Finse gemeenten; de voorbeelden zijn uit die cijfers berekend en tonen hun formule. Geen schattingen.',
   intro: [
     'Als het om kosten gaat, zijn er twee Laplanden. Rovaniemi is een universiteitsstad waar studenten en toeristen om de studio’s strijden; in de skigebieden volgt de prijs het seizoen. Aan de kust en in de kleine gemeenten woont u het ruimst en het goedkoopst, maar een auto is onmisbaar.',
-    'Hieronder staan de vier posten waaruit een maandbudget echt bestaat: huur, elektriciteit, vervoer en kinderen. Voor voedselprijzen bestaat geen aparte statistiek voor Lapland, dus daar doen we geen gok naar.',
+    'Hieronder staan de vier posten van een maandbudget, namelijk huur, elektriciteit, vervoer en kinderen. Voor voedselprijzen bestaat geen aparte statistiek voor Lapland, dus daar doen we geen gok naar.',
   ],
   sections: [
     {
       id: 'rent',
       kicker: 'Huur',
-      h2: 'Goedkoper dan het landelijke gemiddelde, behalve wanneer dat niet zo is.',
+      h2: 'Goedkoper dan het landelijke gemiddelde, op één uitzondering na.',
       table: {
         caption: 'Gemiddelde huur €/m²/maand, vrijesectorhuurwoningen, 2026Q3',
         head: ['', 'Rovaniemi', 'Lapland (regio)', 'Heel Finland'],
@@ -46,7 +46,7 @@ const copy: HousingPageCopy = {
       },
       paras: [
         '<strong>Voorbeelden:</strong> een studio van 30 m² in Rovaniemi ongeveer € 560 per maand (18,63 × 30); een tweekamerwoning van 50 m² in Rovaniemi ongeveer € 720 (14,40 × 50); een driekamerwoning van 75 m² tegen het regionale gemiddelde van Lapland ongeveer € 830 (11,08 × 75).',
-        'De uitzondering is de winter in de skigebieden: vlak bij het centrum van Levi kostte een appartement van 80 m² in een gebouw in alpenstijl € 750 per maand van mei tot november, maar € 2.000 per week in het hoogseizoen (Yle, 25 mei 2023). Een jaarcontract voor dezelfde woning kostte € 1.650 per maand. De prijs in een skigebied is niet de prijs voor Lapland.',
+        'De uitzondering is de winter in de skigebieden. Vlak bij het centrum van Levi kostte een appartement van 80 m² in een gebouw in alpenstijl € 750 per maand van mei tot november, maar € 2.000 per week in het hoogseizoen (Yle, 25 mei 2023). Een jaarcontract voor dezelfde woning kostte € 1.650 per maand. De prijs in een skigebied is niet de prijs voor Lapland.',
       ],
     },
     {
@@ -95,7 +95,7 @@ const copy: HousingPageCopy = {
         foot: 'Kela, algemene huurtoeslag 2026. De toeslag bedraagt hoogstens 70 % van de erkende woonkosten, en een toeslag van minder dan € 15 wordt niet uitbetaald.',
       },
       paras: [
-        '<strong>Voorbeeld:</strong> u woont alleen in Rovaniemi en betaalt € 600 huur. Hoogstens € 447 telt mee, en de toeslag bedraagt hoogstens 70 % daarvan, dus € 313 per maand (447 × 0,70), voordat het inkomen de toeslag via het basisbedrag verlaagt. De rekenmodule van Kela houdt rekening met uw eigen inkomen.',
+        '<strong>Voorbeeld:</strong> u woont alleen in Rovaniemi en betaalt € 600 huur. Hoogstens € 447 telt mee, en de toeslag bedraagt hoogstens 70 % daarvan, dus € 313 per maand (447 × 0,70), voordat er een eigen bijdrage afgaat die van uw inkomen afhangt. De rekenmodule van Kela houdt rekening met uw eigen inkomen.',
       ],
     },
     {
@@ -103,8 +103,8 @@ const copy: HousingPageCopy = {
       kicker: 'Kinderen',
       h2: 'Kinderopvang naar inkomen, school gratis.',
       bullets: [
-        'Vanaf 1 augustus 2026 bedraagt de hoogste bijdrage voor kinderopvang € 335 per maand per kind, de laagste in rekening gebrachte € 32, en het tweede kind betaalt hoogstens € 134 (Vereniging van Finse gemeenten). De bijdrage volgt het gezinsinkomen, dus bij een laag inkomen kan ze nul zijn.',
-        'Voorschools en basisonderwijs zijn gratis, inclusief leermiddelen en schoolmaaltijden (Wet op het basisonderwijs, paragraaf 31). Bij een schoolreis van meer dan vijf kilometer regelt de gemeente het vervoer (paragraaf 32).',
+        'Vanaf 1 augustus 2026 bedraagt de hoogste bijdrage voor kinderopvang € 335 per maand per kind, de laagste in rekening gebrachte € 32, en voor het tweede kind betaalt u hoogstens € 134 (Vereniging van Finse gemeenten). De bijdrage volgt het gezinsinkomen, dus bij een laag inkomen kan ze nul zijn.',
+        'Voorschools onderwijs en basisonderwijs zijn gratis, inclusief leermiddelen en schoolmaaltijden (Wet op het basisonderwijs, paragraaf 31). Is de weg naar school langer dan vijf kilometer, dan regelt de gemeente het vervoer (paragraaf 32).',
       ],
     },
     {
@@ -114,15 +114,15 @@ const copy: HousingPageCopy = {
       band: true,
       cards: [
         {
-          title: 'Goedkoper: huur',
+          title: 'De huur is goedkoper',
           body: 'De gemiddelde huur in Lapland is € 13,14 per m² tegenover € 15,99 landelijk (Statistics Finland 2026Q3). Rovaniemi met € 14,63 zit ertussen.',
         },
         {
-          title: 'Duurder: vervoer en verwarming',
+          title: 'Vervoer en verwarming zijn duurder',
           body: 'Afstanden van honderd kilometer en een lang stookseizoen. De prijs van een kilowattuur en een liter is dezelfde als in het zuiden; de hoeveelheid niet.',
         },
         {
-          title: 'Hetzelfde: kinderopvang en school',
+          title: 'Kinderopvang en school kosten hetzelfde',
           body: 'De kosten van kinderopvang en het gratis onderwijs gelden landelijk. Voor een gezin met kinderen is de grootste besparing in Lapland de huur.',
         },
       ],
@@ -131,11 +131,11 @@ const copy: HousingPageCopy = {
   faqs: [
     {
       q: 'Is Rovaniemi een dure stad om in te wonen?',
-      a: 'Niet qua huur: het gemiddelde van € 14,63 per m² ligt onder het landelijke € 15,99 (Statistics Finland 2026Q3), en Rovaniemi is bij elke woninggrootte goedkoper dan het hele land, studio’s inbegrepen (18,63 tegenover 20,49). Bij nieuwe huurcontracten kost een studio in Rovaniemi € 20,14 per m²: een studio die nu vrijkomt kost ongeveer 8 % meer dan een die al verhuurd is, maar nog steeds minder dan een studio met een nieuw huurcontract landelijk, € 21,11 per m².',
+      a: 'Niet qua huur. Het gemiddelde van € 14,63 per m² ligt onder het landelijke € 15,99 (Statistics Finland 2026Q3), en Rovaniemi is bij elke woninggrootte goedkoper dan heel Finland gemiddeld, studio’s inbegrepen (18,63 tegenover 20,49). Bij nieuwe huurcontracten kost een studio in Rovaniemi € 20,14 per m². Een studio die nu vrijkomt kost ongeveer 8 % meer dan een die al verhuurd is, maar nog steeds minder dan een studio met een nieuw huurcontract landelijk, € 21,11 per m².',
     },
     {
       q: 'Hoeveel heeft een alleenstaande per maand nodig in Rovaniemi?',
-      a: 'We rekenen alleen met cijfers die een bron hebben: een studio van 30 m² ongeveer € 560 per maand (18,63 × 30) en elektriciteit bij 1.800 kWh per jaar ongeveer € 42 per maand (1.800 × 0,282 / 12). Eten, internet, verzekeringen en vervoer komen erbovenop, afhankelijk van uw eigen gewoonten.',
+      a: 'We rekenen alleen met cijfers die een bron hebben. Een studio van 30 m² kost ongeveer € 560 per maand (18,63 × 30) en elektriciteit bij 1.800 kWh per jaar ongeveer € 42 per maand (1.800 × 0,282 / 12). Eten, internet, verzekeringen en vervoer komen erbovenop, afhankelijk van uw eigen gewoonten.',
     },
     {
       q: 'Kan ik in Lapland huurtoeslag krijgen?',

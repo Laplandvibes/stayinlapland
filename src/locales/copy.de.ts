@@ -18,7 +18,7 @@ export const copyDE: SectionCopy = {
     h1Line1: 'Lappland ist mehr',
     h1Line2: 'als eine Woche Urlaub.',
     lead:
-      'Blockhütten zur Wochenmiete, Designhotels in Rovaniemi, Glasiglus für die Nächte auf der Wunschliste und Wildnishütten jenseits der letzten Straße.',
+      'Blockhütten zur Wochenmiete, Designhotels in Rovaniemi, Glasiglus für besondere Nächte und Wildnishütten weit weg von allem.',
     liveLabel: 'Live-Verfügbarkeit · Sembo-Suche',
     browseLongStays: 'Langzeitaufenthalte ansehen',
     seeHotels: 'Hotels anzeigen',
@@ -32,13 +32,13 @@ export const copyDE: SectionCopy = {
     subscribe: 'Abonnieren',
     subscribing: 'Wird abonniert…',
     success:
-      'Fast geschafft: Bestätigen Sie Ihr Abo über die E-Mail, die wir Ihnen gerade geschickt haben.',
+      'Fast geschafft. Bestätigen Sie Ihr Abo über die E-Mail, die wir Ihnen gerade geschickt haben.',
     errorPrefix: 'Abonnement nicht möglich, ',
     pleaseTryAgain: 'bitte erneut versuchen',
     footnote: 'Wir versenden niemals Spam. Mit einem Klick abbestellbar.',
   },
   authorByline: {
-    reviewed: 'Geprüft vom redaktionellen Netzwerk von LaplandVibes',
+    reviewed: 'Geprüft von der Redaktion des LaplandVibes-Netzwerks',
     defaultNote:
       'Verfasst und faktengeprüft mit Partnern vor Ort in ganz Finnisch-Lappland. Wir erhalten Affiliate-Provisionen aus Buchungen, sie beeinflussen jedoch nie unsere Empfehlung.',
   },
@@ -69,7 +69,7 @@ export const copyDE: SectionCopy = {
   workInLaplandPromo: {
     inlineEyebrow: 'Kommen Sie zum Arbeiten nach Lappland?',
     inlineBodyPrefix:
-      'Saisonjobs, Remote-Work-Standorte und offene Stellen in Ski-Resorts finden Sie auf unserer Schwesterseite ',
+      'Saisonjobs, Orte für Remote-Arbeit und offene Stellen in Skigebieten finden Sie auf unserer Schwesterseite ',
     inlineBodyBrand: 'laplandwork.com',
     inlineBodySuffix: '.',
     inlineCta: 'Stellen ansehen',
@@ -77,16 +77,16 @@ export const copyDE: SectionCopy = {
     fullH2A: 'Kommen Sie nach Lappland',
     fullH2B: 'zum Arbeiten?',
     fullP1:
-      'Viele Langzeitaufenthalte auf dieser Seite werden von Menschen gebucht, die für eine Skisaison, einen arktischen Ingenieursauftrag oder einen Remote-Work-Monat anreisten und blieben. Wenn das auf Sie zutrifft, hat die Arbeitsseite ihre eigene Plattform.',
+      'Viele Langzeitaufenthalte auf dieser Seite buchen Menschen, die für eine Skisaison, einen Ingenieurauftrag in der Arktis oder einen Monat Remote-Arbeit kamen und gern geblieben sind. Wenn das auf Sie zutrifft, gibt es für das Thema Arbeit eine eigene Website.',
     fullP2A: 'LaplandWork.com',
     fullP2B:
-      ' ist die zentrale Stellenbörse für Finnisch-Lappland, saisonale Hotellerie, Ski-Resort-Rollen, Husky-Zwinger-Stellen, Krankenhaus- und Ingenieursjobs in Rovaniemi, Levi, Saariselkä und Inari. Kostenfrei für Bewerber, drei Tarife für Arbeitgeber.',
+      ' ist die zentrale Stellenbörse für Finnisch-Lappland, mit Saisonjobs in Hotels und Gastronomie, Stellen in Skigebieten und auf Huskyfarmen sowie Jobs in Krankenhäusern und im Ingenieurwesen in Rovaniemi, Levi, Saariselkä und Inari. Kostenlos für Bewerber, drei Tarife für Arbeitgeber.',
     fullCta: 'Jobs in Lappland ansehen',
     blocks: [
-      { label: 'Saisonale Hotellerie', tag: 'Levi · Ylläs · Saariselkä' },
-      { label: 'Husky-Zwinger', tag: 'Nov.–Apr. saisonal' },
-      { label: 'Remote-Work-Standorte', tag: 'Ganzjährig, Glasfaser' },
-      { label: 'Gesundheit + IT', tag: 'Feste Positionen' },
+      { label: 'Saisonjobs in Hotels', tag: 'Levi · Ylläs · Saariselkä' },
+      { label: 'Huskyfarmen', tag: 'Nov.–Apr. saisonal' },
+      { label: 'Remote-Arbeit', tag: 'Ganzjährig, Glasfaser' },
+      { label: 'Gesundheit + IT', tag: 'Feste Stellen' },
     ],
   },
   longTermRentals: {
@@ -124,21 +124,21 @@ export const copyDE: SectionCopy = {
         forWho: 'Erste Reise · 4–6 Nächte · mit Kindern',
         recommendation: 'Boutique-Hotel in Rovaniemi',
         rationale:
-          'Ein Designhotel wie Arctic Light oder Arctic TreeHouse bietet die Flughafennähe, eine echte Gastronomie und die Logistik des Weihnachtsmanndorfs, ohne die Familie in eine abgelegene Hütte zu zwingen, wo das Heizen zur Abendaufgabe wird.',
+          'Ein Designhotel wie Arctic Light oder Arctic TreeHouse bietet kurze Wege zum Flughafen, zu Restaurants und zum Weihnachtsmanndorf, und die Familie muss nicht in eine abgelegene Hütte, in der das Heizen zur Abendaufgabe wird.',
         ctaLabel: 'Hotels anzeigen',
       },
       {
         forWho: 'Wiederkehrender Gast · 7–14 Nächte · ein fester Standort',
-        recommendation: 'Langzeithütte in Levi oder Saariselkä',
+        recommendation: 'Hütte für längere Aufenthalte in Levi oder Saariselkä',
         rationale:
-          'Eine Woche bleiben. Ein Zwei-Zimmer-Apartment im Levi Spirit oder eine Hügelhütte bei Saariselkä bietet Wochenpreise, eine private Sauna und genug Zeit, um sich wirklich in Lappland einzuleben, statt zwischen Wunschnächten zu pendeln.',
+          'Bleiben Sie eine Woche. Ein Apartment mit zwei Schlafzimmern im Levi Spirit oder eine Hütte auf einer Anhöhe bei Saariselkä bietet Wochenpreise, eine eigene Sauna und genug Zeit, um in Lappland anzukommen, statt von einem Höhepunkt zum nächsten zu eilen.',
         ctaLabel: 'Langzeitaufenthalte ansehen',
       },
       {
         forWho: 'Hochzeitstag · Ruhestand · Gruppenbuchung',
         recommendation: 'Eine Wildnishütte',
         rationale:
-          'Eine Wildnishütte ist der exklusivste Weg, den Anlass zu feiern. Eine Iso-Syöte Eagle View Suite bietet Abgeschiedenheit oberhalb der Baumgrenze, und eine Wilderness Hotel Nangu Villa ergänzt sie um samisch geführte Aktivitäten am Inarisee, beide privat genug, dass sich die ganze Landschaft wie Ihre eigene anfühlt, und das ohne den Preis einer Exklusivbuchung.',
+          'Eine Wildnishütte ist die exklusivste Art, den Anlass zu feiern. Eine Iso-Syöte Eagle View Suite bietet Abgeschiedenheit oberhalb der Baumgrenze, und zu einer Villa im Wilderness Hotel Nangu kommen von Sámi geführte Aktivitäten am Inarisee hinzu. Beide sind so privat, dass sich die ganze Landschaft wie Ihre eigene anfühlt, ohne den Preis für eine Exklusivbuchung des ganzen Hauses.',
         ctaLabel: 'Wildnishütten ansehen',
       },
     ],
@@ -152,8 +152,8 @@ export const copyDE: SectionCopy = {
     stats: { stays: 'Kuratierte Unterkünfte', bases: 'Standorte in Lappland', categories: 'Arten zu wohnen', months: 'Bewertete Monate' },
     intro: {
       p1: 'Eine gute Lappland-Reise verbindet oft mehr als eine Art von Unterkunft. Dieser Leitfaden hilft Ihnen, für jeden Teil Ihrer Reise die passende zu wählen.',
-      p2: 'Lappland-Unterkünfte werden in vier Kategorien gegliedert, Langzeitmieten, Hotels, Glasiglus und Wildnishütten, und unten sind die sechzehn Häuser aufgeführt, die ihren Platz verdienen. Daraus lässt sich eine Reise zusammenstellen: eine Woche Blockhütte bei Levi, zwei Stadtnächte in einem Designhotel in Rovaniemi, eine einzige Glasiglu-Nacht vor dem Heimflug. So belohnt Lappland einen längeren Aufenthalt wirklich.',
-      p3: 'Drei Dinge tut dieser Leitfaden nicht: Preise aggregieren, Bewertungen recyceln oder so tun, als deckten wir Orte ab, an denen niemand aus dem Netzwerk je wirklich übernachtet hat.',
+      p2: 'Wir teilen Lapplands Unterkünfte in vier Kategorien ein, Langzeitmieten, Hotels, Glasiglus und Wildnishütten. Unten finden Sie die sechzehn Häuser, die wir ausgewählt haben. Daraus lässt sich eine Reise zusammenstellen, etwa eine Woche Blockhütte bei Levi, zwei Stadtnächte in einem Designhotel in Rovaniemi und eine Nacht im Glasiglu vor dem Heimflug. So lohnt sich ein längerer Aufenthalt in Lappland.',
+      p3: 'Dieser Leitfaden sammelt keine Preise aus Portalen, schreibt keine Bewertungen ab und tut nicht so, als deckten wir Orte ab, an denen niemand aus dem Netzwerk je übernachtet hat.',
     },
     authorNote:
       'Eine kuratierte Auswahl, verfasst und faktengeprüft mit Partnern vor Ort in ganz Finnisch-Lappland.',
@@ -162,7 +162,7 @@ export const copyDE: SectionCopy = {
       h2A: 'Wählen Sie eine.',
       h2B: 'Oder verbinden Sie zwei.',
       lead:
-        'Wählen Sie die Kategorie, die zu Ihrer Reise passt. Dann wählen Sie einen Ort. Leser mit Langzeitplänen kombinieren am häufigsten zwei, eine Woche Hüttenbasis und zwei Kontrastnächte.',
+        'Wählen Sie die Kategorie, die zu Ihrer Reise passt. Dann wählen Sie einen Ort. Wer länger bleibt, kombiniert meist zwei, eine Woche in der Hütte und zwei Nächte in einer anderen Unterkunft.',
     },
     propertyWord: 'Unterkunft',
     propertiesWord: 'Unterkünfte',
@@ -173,7 +173,7 @@ export const copyDE: SectionCopy = {
       attr: 'Lappland-Unterkunftsbericht · Lapin Liitto, 2024',
     },
     tripKicker: 'Wissen Sie schon, was Sie ungefähr suchen?',
-    tripH2: 'Die Abkürzungen der Einheimischen.',
+    tripH2: 'Tipps von Einheimischen.',
     destKicker: 'Fünf Standorte in Lappland',
     readGuide: 'Lesen Sie den',
     faqKicker: 'Echte Fragen, echte Antworten',
@@ -181,15 +181,15 @@ export const copyDE: SectionCopy = {
     faqs: [
       {
         q: 'Wie lang ist ein „Langzeitaufenthalt“ auf dieser Seite?',
-        a: 'Alles ab vier Nächten zählt als Langzeitaufenthalt, das ist die Schwelle, ab der die meisten Häuser in Lappland Wochenpreise anbieten und eine echte Küche zu zählen beginnt. Die vorgestellten Objekte verlangen je nach Einheit 3 bis 7 Nächte Mindestaufenthalt; jede Karte zeigt das Minimum.',
+        a: 'Als Langzeitaufenthalt gilt alles ab vier Nächten. Ab dieser Dauer bieten die meisten Häuser in Lappland Wochenpreise an, und eine eigene Küche wird wichtig. Die vorgestellten Objekte verlangen je nach Einheit einen Mindestaufenthalt von 3 bis 7 Nächten. Wie viele es sind, steht auf jeder Karte.',
       },
       {
-        q: 'Warum fokussiert die Startseite Langzeitaufenthalte und nicht Glasiglus?',
-        a: 'Glasiglus sind das ikonische Format Lapplands und haben eine eigene Seite. Doch die am längsten geliebten Lappland-Reisen sind keine Drei-Nächte-Wunschaufenthalte in einer Glaskuppel, es sind einwöchige Standorte in einer Hütte oder einem Designhotel, mit ein bis zwei Nächten anderswo. Die Seite spiegelt, wie Lappland wiederkehrende Reisende tatsächlich belohnt.',
+        q: 'Warum stellt die Startseite Langzeitaufenthalte in den Mittelpunkt und nicht Glasiglus?',
+        a: 'Glasiglus gehören zu Lappland und haben eine eigene Seite. Am liebsten erinnern sich Reisende aber nicht an drei Nächte in einer Glaskuppel, sondern an eine Woche in einer Hütte oder einem Designhotel mit ein bis zwei Nächten anderswo. Danach ist diese Seite aufgebaut.',
       },
       {
-        q: 'Ist Kakslauttanen den hohen Preis wirklich wert?',
-        a: 'Ja, aber nur die Kelo-Glas-Iglus, nicht die klassischen Glas-Iglus. Kelo-Glas verbindet das Panorama-Glasdach mit einer beheizten Blockhütte, einer Kochnische und einem privaten Kamin. Zwei Nächte Minimum holt das Beste heraus. Beste Polarlicht-Fenster: Anfang Februar und Ende März.',
+        q: 'Ist Kakslauttanen den hohen Preis wert?',
+        a: 'Ja, aber nur die Kelo-Glasiglus, nicht die klassischen Glasiglus. Ein Kelo-Glasiglu verbindet das Panorama-Glasdach mit einer beheizten Blockhütte, einer Kochnische und einem eigenen Kamin. Bleiben Sie mindestens zwei Nächte. Die beste Zeit für Polarlichter ist Anfang Februar und Ende März.',
       },
       {
         q: 'Wo sollte ich übernachten, wenn der Langzeitaufenthalt ortsunabhängiges Arbeiten einschließt?',
@@ -200,8 +200,8 @@ export const copyDE: SectionCopy = {
     categoryDescriptions: {
       longStays: 'Wochen- und Monatsmieten, Villen, Designhütten, Skiapartments.',
       hotels: 'Boutique-, Design- und klassische Lappland-Hotels für kurze Aufenthalte.',
-      glassIgloos: 'Das ikonische Format Lapplands, vier Resorts, die den Namen verdienen.',
-      wilderness: 'Jenseits der letzten Straße, zwei Refugien für anspruchsvolle Reisende.',
+      glassIgloos: 'Vier Resorts mit Glasiglus in Lappland.',
+      wilderness: 'Zwei Häuser in der Wildnis, weit weg von allem.',
     },
     categoryNames: {
       longStays: 'Langzeitaufenthalte',
@@ -414,68 +414,68 @@ export const copyDE: SectionCopy = {
       'Praktischer Lappland-Buchungsleitfaden: wann anreisen für die besten Polarlichter, Anreise, Packliste, echte Kosten, Stornobedingungen, Insider-Tipps.',
     breadcrumb: 'Buchungsleitfaden',
     pageHero: {
-      eyebrow: 'Eine echte Reise planen',
+      eyebrow: 'Ihre Reise planen',
       title: 'Der Lappland-Buchungsleitfaden.',
       subtitle:
-        'Praktischer, meinungsstarker Rat. Wann anreisen, wie hinkommen, was einpacken, was es wirklich kostet.',
+        'Praktische Tipps mit klarer Meinung. Wann Sie anreisen, wie Sie hinkommen, was Sie einpacken und was es kostet.',
     },
     sections: [
       {
         title: 'Wann anreisen',
         body: [
-          'Die Polarlicht-Saison reicht von Ende August bis Anfang April. Die stärksten Fenster sind September–Oktober und Februar–März, wenn lange dunkle Nächte mit aktivem Sonnenwetter zusammentreffen.',
-          'Meiden Sie Ende November bis Mitte Dezember: dunkel, aber der Schnee ist oft fleckig und viele Aktivitäten haben nicht begonnen.',
-          'Weihnachten und Neujahr sind 9 Monate im Voraus ausgebucht und die Preise verdreifachen sich. Die lokale Wahl ist die zweite Januarhälfte, ruhiger, kälter, bessere Polarlichter.',
+          'Die Polarlicht-Saison reicht von Ende August bis Anfang April. Am besten sind September–Oktober und Februar–März, wenn lange dunkle Nächte mit hoher Sonnenaktivität zusammentreffen.',
+          'Ende November und Anfang Dezember ist es dunkel, aber der Schnee kann noch dünn sein, und nicht alle Aktivitäten haben begonnen. Prüfen Sie vor der Buchung, wann die Saison der Unterkunft beginnt.',
+          'Weihnachten und Neujahr sind zuerst ausgebucht, und die Preise sind dann am höchsten im ganzen Jahr. Die zweite Januarhälfte ist ruhiger und kälter, und der Himmel ist noch dunkel genug für Polarlichter.',
         ],
       },
       {
         title: 'Anreise',
         body: [
           'Drei Flughäfen in Lappland decken das meiste ab. Rovaniemi (RVN) für das Weihnachtsmanndorf und den Süden, Kittilä (KTT) für Levi und Ylläs, Ivalo (IVL) für Saariselkä, Inari und den Norden.',
-          'Helsinki (HEL) → Lappland ist ein 90-minütiger Inlandsflug. Direktflüge aus London, Berlin und Paris gibt es ebenfalls von Dezember bis März.',
-          'Bahn: Der Nachtzug Helsinki–Rovaniemi ist langsam, aber die Fahrt die Küste des Bottnischen Meerbusens hinauf über Kemi ist tatsächlich schön und der Wagen voller Einheimischer auf derselben Reise.',
+          'Der Inlandsflug von Helsinki (HEL) nach Lappland dauert 90 Minuten. Von Dezember bis März gibt es auch Direktflüge aus London, Berlin und Paris.',
+          'Der Nachtzug Helsinki–Rovaniemi ist langsam, aber die Fahrt die Küste des Bottnischen Meerbusens hinauf über Kemi ist schön, und im Wagen sitzen viele Einheimische, die dieselbe Reise machen.',
         ],
       },
       {
         title: 'Packliste',
         body: [
-          'Die meisten Häuser stellen arktische Außenkleidung (-30 °C-Anzüge, Stiefel, Handschuhe, Mützen) kostenlos oder gegen eine kleine Tagesgebühr zur Verfügung. Bestätigen Sie das, bevor Sie mit einem Koffer voller Skiausrüstung fliegen.',
-          'Schichten sind wichtiger als Dicke, Merino-Basis + Fleece-Mittellage + winddichte Schale. Baumwolle hat draußen nichts zu suchen.',
-          'Kameras: Reserveakkus in der Innenjacke tragen. Kälte leert sie schnell.',
+          'Die meisten Häuser stellen arktische Außenkleidung (-30 °C-Anzüge, Stiefel, Handschuhe, Mützen) kostenlos oder gegen eine kleine Tagesgebühr zur Verfügung. Klären Sie das, bevor Sie mit einem Koffer voller Skiausrüstung fliegen.',
+          'Schichten sind wichtiger als dicke Kleidung. Tragen Sie Merinowäsche, darüber Fleece und außen eine winddichte Jacke. Baumwolle hat draußen nichts zu suchen.',
+          'Tragen Sie Reserveakkus für die Kamera in der Innentasche der Jacke. Kälte leert sie schnell.',
         ],
       },
       {
-        title: 'Budget-Realität',
+        title: 'Was die Reise kostet',
         body: [
           'Blockhütte pro Woche: 800–1\u00a0700 €, für 4–6 Personen im Januar.',
           'Hotel in Rovaniemi: 240–400 €, pro Nacht für zwei im Januar.',
           'Glasiglu: 765–1\u00a0850 €, pro Nacht für zwei im Winter.',
           'Wildnishotel: 480–1\u00a0450 €, pro Nacht für zwei im Januar.',
           'In Levi und Ylläs kostet eine vergleichbare Hütte in den finnischen Skiferien Anfang März 1\u00a0600–3\u00a0300 €. Bei Glasiglu und Wildnishotel ist das Frühstück inbegriffen.',
-          'Ausflüge bezahlen Sie extra. Eine Nordlichttour kostet 119–159 € pro Erwachsenem, eine Huskysafari rund 170 € und eine ganztägige Schneemobilsafari 259 €.',
+          'Ausflüge bezahlen Sie extra. Eine Nordlichttour kostet 119–159 € pro Erwachsenen, eine Huskysafari rund 170 € und eine ganztägige Schneemobilsafari 259 €.',
           'Wir haben die Preise am 24. Dezember 2026 auf den Websites von Lomarengas, Sembo, Ranua Resort und der Veranstalter gelesen. Sie ändern sich täglich. Prüfen Sie deshalb vor der Buchung Ihren eigenen Termin.',
         ],
       },
       {
         title: 'Stornobedingungen',
         body: [
-          'Die meisten Häuser in Lappland sind in Hochsaisonwochen zu nicht erstattbaren Raten übergegangen. Lesen Sie das Kleingedruckte vor dem Klick auf „Buchen“.',
+          'Die meisten Häuser in Lappland verkaufen die Wochen der Hochsaison inzwischen zu nicht erstattbaren Preisen. Lesen Sie das Kleingedruckte vor dem Klick auf „Buchen“.',
           'Für eine teure Reise lohnt sich eine Reiseversicherung mit Rücktrittsschutz. Lesen Sie in den Bedingungen nach, welche Gründe sie abdeckt.',
-          'Unsere Buchungspartner halten die bei der Buchung angezeigten Stornobedingungen ein, buchen Sie über die Weiterleitung dieser Seite, um den Preis sichtbar und konsistent zu halten.',
+          'Unsere Buchungspartner halten die bei der Buchung angezeigten Stornobedingungen ein. Buchen Sie über die Weiterleitung auf dieser Seite, damit Sie durchgehend denselben Preis sehen.',
         ],
       },
       {
         title: 'Insider-Tipps',
         body: [
-          'Saariselkä und Inari sind kälter, dunkler und haben stärkere Polarlichter als Rovaniemi, aber Rovaniemi hat den Flughafen, die Aktivitäten, das Weihnachtsmanndorf. Standorte mischen.',
+          'Saariselkä und Inari sind kälter, dunkler und haben stärkere Polarlichter als Rovaniemi, aber Rovaniemi hat den Flughafen, die Aktivitäten, das Weihnachtsmanndorf. Kombinieren Sie beides.',
           'Wenn Sie nur 3 Nächte haben, verbringen Sie sie an einem Ort. Lappland ist größer als erwartet, und Transfers verschlingen Tage.',
-          'Polarlicht-Vorhersagen (NOAA, Aurora Service Europe) sind 30–90 Minuten im Voraus genau, nicht Tage. Bleiben Sie flexibel.',
+          'Polarlicht-Vorhersagen (NOAA, Aurora Service Europe) sind 30–90 Minuten im Voraus genau, nicht Tage im Voraus. Bleiben Sie flexibel.',
         ],
       },
     ],
     readyTitle: 'Bereit zur Buchung?',
     readyLead:
-      'Durchsuchen Sie handverlesene Objekte nach Kategorie oder springen Sie direkt zur Live-Verfügbarkeit bei Sembo.',
+      'Sehen Sie sich handverlesene Objekte nach Kategorie an oder prüfen Sie direkt die aktuelle Verfügbarkeit bei Sembo.',
     browseAll: 'Alle Lappland-Unterkünfte ansehen',
     landscapeAlt: 'Winterlandschaft',
   },
@@ -702,7 +702,7 @@ export const copyDE: SectionCopy = {
   allCategoriesSummary: [
     { slug: 'long-stays', description: 'Wochen- und Monatsmieten, Villen, Designhütten, Skiapartments.' },
     { slug: 'hotels', description: 'Boutique-, Design- und klassische Lappland-Hotels für kurze Aufenthalte.' },
-    { slug: 'glass-igloos', description: 'Das ikonische Format Lapplands, vier Resorts, die den Namen verdienen.' },
-    { slug: 'wilderness', description: 'Jenseits der letzten Straße, zwei Refugien für anspruchsvolle Reisende.' },
+    { slug: 'glass-igloos', description: 'Vier Resorts mit Glasiglus in Lappland.' },
+    { slug: 'wilderness', description: 'Zwei Häuser in der Wildnis, weit weg von allem.' },
   ],
 };

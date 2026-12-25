@@ -30,7 +30,7 @@ const copy: HousingPageCopy = {
   checked: 'Geprüft am 24. Dezember 2026',
   intro: [
     'Sodankylä hatte Ende 2025 8.095 Einwohner (Statistik Finnland). Der Gemeinde gehören rund 720 Mietwohnungen, die ihre Tochtergesellschaft Asentopuulaaki Oy vermietet (sodankyla.fi). Fast jede Wohnung auf der Liste der Gesellschaft liegt im Hauptort, die übrigen in Aska, Orajärvi, Riipi, Torvinen und Vaalajärvi.',
-    'Laut der Gemeinde hat sich der Wohnungsmangel, der Sodankylä jahrelang plagte, entspannt: Im Sommer 2025 wurde am Fluss Jeesiöjoki Käpyriihi mit 36 neuen Wohnungen fertiggestellt (Gemeinde Sodankylä, 2. Juli 2025). Die Wohnungssuche der Gesellschaft führt die jeweils freien oder bald freien Wohnungen mit Miete und Datum der Verfügbarkeit auf (Asentopuulaaki).',
+    'Laut der Gemeinde hat sich der Wohnungsmangel, der Sodankylä jahrelang plagte, entspannt. Im Sommer 2025 wurde am Fluss Jeesiöjoki Käpyriihi mit 36 neuen Wohnungen fertiggestellt (Gemeinde Sodankylä, 2. Juli 2025). Die Wohnungssuche der Gesellschaft führt die jeweils freien oder bald freien Wohnungen mit Miete und Datum der Verfügbarkeit auf (Asentopuulaaki).',
     'Der Mangel ist nicht ganz vorbei. Im September 2025 sagte der technische Leiter der Gemeinde gegenüber Yle, er erschwere es weiterhin, Arbeitskräfte nach Sodankylä zu holen, obwohl es Arbeit gibt (Yle, 11. September 2025).',
   ],
   sections: [
@@ -52,7 +52,7 @@ const copy: HousingPageCopy = {
       },
       paras: [
         '<strong>Beispiele:</strong> eine Zweizimmerwohnung von 55 m² in einem zentralen Wohnblock 632 € im Monat, eine Zweizimmerwohnung von 42 m² in Käpyriihi 756 €, ein Reihenhaus mit drei Zimmern und 80 m² in Kaanaanmaa 800 €.',
-        '<strong>Private Mieten:</strong> Frei finanzierte Zweizimmerwohnungen kosteten im Postleitzahlgebiet Zentrum Sodankylä von Oktober bis Dezember 2025 im Durchschnitt 11,73 € pro m² (Statistik Finnland, Tabelle 13eb). Einen neueren Wert für die Gemeinde gibt es nicht: Sodankylä steht nicht in der aktuellen Mietentabelle von Statistik Finnland.',
+        '<strong>Private Mieten.</strong> Frei finanzierte Zweizimmerwohnungen kosteten im Postleitzahlgebiet Zentrum Sodankylä von Oktober bis Dezember 2025 im Durchschnitt 11,73 € pro m² (Statistik Finnland, Tabelle 13eb). Einen neueren Wert für die Gemeinde gibt es nicht, denn Sodankylä steht nicht in der aktuellen Mietentabelle von Statistik Finnland.',
       ],
     },
     {
@@ -89,7 +89,7 @@ const copy: HousingPageCopy = {
       kicker: 'Für Zuziehende',
       h2: 'Bis zu 5.800 € für frische Absolventen.',
       paras: [
-        'Sodankylä, Inari und Utsjoki erstatten die Studienkredite frischer Absolventen, die dorthin ziehen und mindestens in Teilzeit mit 50 Prozent oder selbstständig arbeiten. Die Erstattung beträgt höchstens 5.800 €, rückwirkend ausgezahlt über höchstens drei Jahre in 12-Monats-Zeiträumen (Gemeinde Sodankylä).',
+        'Sodankylä, Inari und Utsjoki erstatten die Studienkredite frischer Absolventen, die dorthin ziehen und mindestens mit 50 Prozent einer Vollzeitstelle oder selbstständig arbeiten. Die Erstattung beträgt höchstens 5.800 €, rückwirkend ausgezahlt über höchstens drei Jahre in 12-Monats-Zeiträumen (Gemeinde Sodankylä).',
         'Sie umfasst Studienkredite für einen beruflichen Abschluss der Sekundarstufe II oder einen Abschluss an einer Fachhochschule oder Universität, und Sie müssen Ihren Abschluss in den vorangegangenen zwei Jahren gemacht haben. Das Antragsformular steht auf der Website der Gemeinde, und Anträge werden erstmals im Januar 2027 bearbeitet (Gemeinde Sodankylä).',
       ],
     },
@@ -128,7 +128,7 @@ const copy: HousingPageCopy = {
       bullets: [
         'In Sodankylä dauert die Polarnacht nur vier Tage, kurz vor Weihnachten (Finnisches Meteorologisches Institut).',
         'Der nächste Flughafen ist Kittilä, 93 km entfernt, und das Zentrum von Rovaniemi liegt 130 km entfernt (OpenStreetMap).',
-        'Für Studierende: REDU hat in Sodankylä ein Studierendenwohnheim, und im März 2026 kündigte die Gemeinde ein Wohnheim für Schüler der Sekundarstufe II und Erwachsenenstudierende in großen Wohnungen von Asentopuulaaki an (redu.fi; Gemeinde Sodankylä, 5. März 2026).',
+        'Für Studierende hat REDU in Sodankylä ein Wohnheim, und im März 2026 kündigte die Gemeinde ein Wohnheim für Schüler der Sekundarstufe II und Erwachsenenstudierende in großen Wohnungen von Asentopuulaaki an (redu.fi; Gemeinde Sodankylä, 5. März 2026).',
       ],
     },
     {
@@ -157,7 +157,7 @@ const copy: HousingPageCopy = {
     },
     {
       q: 'Wer bekommt die Erstattung des Studienkredits?',
-      a: 'Ein frischer Absolvent, der nach Sodankylä, Inari oder Utsjoki zieht und mindestens in Teilzeit mit 50 Prozent oder selbstständig arbeitet. Die Erstattung beträgt höchstens 5.800 € über drei Jahre, und Anträge werden erstmals im Januar 2027 bearbeitet (Gemeinde Sodankylä).',
+      a: 'Ein frischer Absolvent, der nach Sodankylä, Inari oder Utsjoki zieht und mindestens mit 50 Prozent einer Vollzeitstelle oder selbstständig arbeitet. Die Erstattung beträgt höchstens 5.800 € über drei Jahre, und Anträge werden erstmals im Januar 2027 bearbeitet (Gemeinde Sodankylä).',
     },
   ],
   cta: {

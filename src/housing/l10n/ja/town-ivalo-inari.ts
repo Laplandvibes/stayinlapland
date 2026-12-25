@@ -43,7 +43,7 @@ const copy: HousingPageCopy = {
           event: 'inari_company',
         },
         {
-          title: 'イナリ町：民間の貸主',
+          title: 'イナリ町が紹介する民間の貸主',
           body: '町の住まいのページには、Bilto Oy、Ivalon vuokra-asunnot、IvaloCenter、Rakennusliike Holmberg Oy、Uni Koditが連絡先つきで載っているほか、Facebookの「ソダンキュラ・イナリ・ウツヨキ」賃貸グループも紹介されています。詳しくはinari@inari.fiへお問い合わせください。',
           href: 'https://www.inari.fi/fi/palvelut/asuminen.html',
           linkLabel: 'inari.fi：住まい',

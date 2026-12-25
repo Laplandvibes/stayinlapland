@@ -29,12 +29,12 @@ const copy: HousingPageCopy = {
   intro: [
     'Kemijärvi tenía 6919 habitantes a finales de 2025, 35 menos que un año antes (Statistics Finland). La ciudad se define como la más septentrional de Finlandia y dice que los servicios del centro están a poca distancia a pie (kemijarvi.fi).',
     'Las dos empresas inmobiliarias de la ciudad, Kemijärven Vuokratalot y Kemijärven Töveli, poseen 560 viviendas de alquiler (kemijarvi.fi). El presupuesto municipal considera realista un objetivo de que entre el 80 y el 85 por ciento de esas viviendas estén alquiladas, de modo que sí hay viviendas vacías.',
-    'Los alquileres suben: Kemijärven Vuokratalot los subió un 4,5 por ciento el 1 de febrero de 2026 y Töveli un 5 por ciento el 1 de julio de 2026. Las mismas subidas figuran en el plan para 2027 y 2028 (presupuesto 2026).',
+    'Los alquileres suben. Kemijärven Vuokratalot los subió un 4,5 por ciento el 1 de febrero de 2026 y Töveli un 5 por ciento el 1 de julio de 2026. Las mismas subidas figuran en el plan para 2027 y 2028 (presupuesto 2026).',
   ],
   sections: [
     {
       id: 'channels',
-      kicker: 'A quién solicitar',
+      kicker: 'Dónde solicitar',
       h2: 'Primero las empresas de la ciudad, después los portales.',
       band: true,
       cards: [
@@ -70,15 +70,15 @@ const copy: HousingPageCopy = {
         head: ['', 'Laponia (región)', 'Todo el país'],
         rows: [
           ['Estudios', '17,25', '20,49'],
-          ['Apartamentos de dos habitaciones', '12,87', '15,07'],
-          ['Tres habitaciones o más', '11,08', '13,98'],
+          ['Apartamentos de un dormitorio', '12,87', '15,07'],
+          ['Dos dormitorios o más', '11,08', '13,98'],
           ['Todas las viviendas', '13,14', '15,99'],
         ],
         foot: 'Statistics Finland, alquileres del 3.er trimestre de 2026, tabla 15fa. No se publica una cifra aparte para Kemijärvi, y la cifra regional incluye a Rovaniemi, más cara.',
       },
       paras: [
-        '<strong>La cifra propia de Kemijärvi es de 2022.</strong> En el distrito postal del centro, 98100, los estudios del mercado libre costaban de media 12,15 € por m² y los apartamentos de un dormitorio 9,10 € por m² en enero–marzo de 2022. Todos los trimestres posteriores se han suprimido: Statistics Finland no publica la cifra de un distrito postal cuando hay muy pocas observaciones (tabla 13eb).',
-        'Los alquileres de las empresas de la ciudad no están en internet. Pregunte el alquiler al responsable de vivienda antes de aceptar una oferta, y recuerde que los alquileres subieron en 2026: un 4,5 por ciento en Vuokratalot y un 5 por ciento en Töveli.',
+        '<strong>La cifra propia de Kemijärvi es de 2022.</strong> En el distrito postal del centro, 98100, los estudios del mercado libre costaban de media 12,15 € por m² y los apartamentos de un dormitorio 9,10 € por m² en enero–marzo de 2022. Todos los trimestres posteriores se han suprimido, porque Statistics Finland no publica la cifra de un distrito postal cuando hay muy pocas observaciones (tabla 13eb).',
+        'Los alquileres de las empresas de la ciudad no están en internet. Pregunte el alquiler al responsable de vivienda antes de aceptar una oferta, y recuerde que los alquileres subieron en 2026, un 4,5 por ciento en Vuokratalot y un 5 por ciento en Töveli.',
       ],
     },
     {
@@ -121,7 +121,7 @@ const copy: HousingPageCopy = {
   ],
   faqs: [
     {
-      q: '¿Cómo solicito una vivienda de la ciudad en Kemijärvi?',
+      q: '¿Cómo solicito una vivienda municipal en Kemijärvi?',
       a: 'Con la solicitud en línea de la web de la ciudad, o con un formulario en papel en Sortteeri (Vapaudenkatu 8). La solicitud es válida durante cuatro meses y se puede renovar otros cuatro. Se consulta el historial crediticio, y la solicitud no se tramita hasta que han llegado sus anexos. Las reuniones de selección de inquilinos suelen celebrarse un miércoles de cada dos (kemijarvi.fi).',
     },
     {
@@ -130,7 +130,7 @@ const copy: HousingPageCopy = {
     },
     {
       q: '¿Cuánto cuesta un apartamento de alquiler en Kemijärvi?',
-      a: 'No se publica una media actual. La última cifra del distrito postal del centro es de principios de 2022: estudios a 12,15 € por m² y apartamentos de un dormitorio a 9,10 € por m². La media de Laponia fue de 13,14 € por m² en julio–septiembre de 2026, e incluye a Rovaniemi, más cara (Statistics Finland).',
+      a: 'No se publica una media actual. La última cifra del distrito postal del centro es de principios de 2022, con estudios a 12,15 € por m² y apartamentos de un dormitorio a 9,10 € por m². La media de Laponia fue de 13,14 € por m² en julio–septiembre de 2026, e incluye a Rovaniemi, más cara (Statistics Finland).',
     },
     {
       q: '¿Hay vivienda para estudiantes en Kemijärvi?',

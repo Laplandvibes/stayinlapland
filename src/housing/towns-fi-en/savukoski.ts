@@ -10,7 +10,7 @@ const OMAT: readonly LisaLahde[] = [
   ['savuTippa', 'Savukosken kunta: Tippakujan yksiö (8.10.2025)', 'Municipality of Savukoski: Studio on Tippakuja (8 Oct 2025)', 'https://www.savukoski.fi/apartment-article/tippakuja-10-as-7-2/'],
   ['savuTp', 'Savukosken kunnan tilinpäätös 2024', 'Municipality of Savukoski: Financial statements 2024', 'https://www.savukoski.fi/wp-content/uploads/2025/12/tilinpaatos-2024.pdf'],
   ['savuLukio', 'Savukosken kunta: Savukosken lukio (luettu 23.12.2026)', 'Municipality of Savukoski: Savukoski High School (read 23 Dec 2026)', 'https://www.savukoski.fi/sivistyspalvelut/lukiot/'],
-  ['savuTontit', 'Savukosken kunta: Vapaat tontit ja hinta (luettu 23.12.2026)', 'Municipality of Savukoski: Free plots and price (read 23 Dec 2026)', 'https://www.savukoski.fi/vapaat-savukosken-kunnan-tontit/'],
+  ['savuTontit', 'Savukosken kunta: Vapaat tontit ja hinta (luettu 23.12.2026)', 'Municipality of Savukoski: Available plots and price (read 23 Dec 2026)', 'https://www.savukoski.fi/vapaat-savukosken-kunnan-tontit/'],
 ];
 const ARKI: readonly Lahde[] = [
   ['savuEta', 'Savukosken kunta: Etätyöpiste (luettu 23.12.2026)', 'Municipality of Savukoski: Remote work room (read 23 Dec 2026)', 'https://www.savukoski.fi/elinkeino/etatyopiste/'],
@@ -100,7 +100,7 @@ const sivu: HousingCopyMap = {
       { q: 'Onko Savukoskella lukio?', a: 'On. Lukiossa on noin 20 opiskelijaa, ja opiskelija-asunto on maksuton.' },
     ],
     cta: {
-      partner: 'hotels', kicker: 'Ensimmäiset yöt', h2: 'Hotelli näyttöjen ajaksi.', lead: 'Katso asunto paikan päällä ennen allekirjoitusta. Kumppanihaku näyttää vapaat huoneet päivän hinnoin.',
+      partner: 'hotels', kicker: 'Ensimmäiset yöt', h2: 'Hotelli näyttöjen ajaksi.', lead: 'Katso asunto paikan päällä ennen allekirjoitusta. Kumppanimme haku näyttää vapaat huoneet päivän hinnoin.',
       chips: [{ label: 'Pyhä', destination: 'Pyhä', sid: 'rentals_savukoski_pyha' }, { label: 'Salla', destination: 'Salla', sid: 'rentals_savukoski_salla' }],
     },
     sources: [...pickSources('fi', SOURCES), ...omat(OMAT, 'fi')],
@@ -110,21 +110,21 @@ const sivu: HousingCopyMap = {
     metaDescription: 'The Municipality of Savukoski has 42 rental flats, and a 42 m² studio costs €260 a month. See free flats, how to apply, plots and local services.',
     breadcrumb: 'Savukoski',
     hero: { eyebrow: 'Savukoski, 974 residents', title: 'Rentals in Savukoski.', subtitle: 'The home of Korvatunturi fell has some of the lowest rents in Lapland. The municipality lets its flats itself, and you apply online.' },
-    authorNote: 'Free flats, rents and application advice from the Municipality of Savukoski on 23 December 2026, the number of flats from its financial statements 2024, other figures from Varke and Statistics Finland.',
+    authorNote: 'Available flats, rents and application advice from the Municipality of Savukoski on 23 December 2026, the number of flats from its financial statements 2024, other figures from Varke and Statistics Finland.',
     checked: 'Checked 23 December 2026',
     modified: '2026-12-24',
     intro: [
       'Savukoski has 974 residents (Statistics Finland, 31 Dec 2025). Salla is 82 kilometres away, Kemijärvi 95 and Rovaniemi 175, so look for a home and a job in the same municipality.',
-      'The municipality had 42 rental flats, and 35 of them were let at the end of 2024. That left seven free.',
+      'The municipality had 42 rental flats, and 35 of them were let at the end of 2024. That left seven empty.',
     ],
     sections: [
       {
         id: 'channels', kicker: 'Who to apply to', h2: 'The municipality, private landlords and portals.',
         cards: [
           { title: 'Municipality of Savukoski', body: 'The municipality lets its flats itself. Fill in the online form and call the office too, because some of the listings are old.', href: 'https://www.savukoski.fi/asuminen-ja-ymparisto/myytavat-ja-vuokrattavat-asunnot/vuokra-asunto-hakemus/', linkLabel: 'Application form (in Finnish)', event: 'savukoski_muni' },
-          { title: 'Listings on the municipal website', body: 'One page lists the municipality’s free flats and private rentals, such as terraced flats on Tippakuja.', href: 'https://www.savukoski.fi/asuminen-ja-ymparisto/myytavat-ja-vuokrattavat-asunnot/', linkLabel: 'See the listings (in Finnish)', event: 'savukoski_list' },
+          { title: 'Listings on the municipal website', body: 'One page lists the municipality’s available flats and private rentals, such as terraced flats on Tippakuja.', href: 'https://www.savukoski.fi/asuminen-ja-ymparisto/myytavat-ja-vuokrattavat-asunnot/', linkLabel: 'See the listings (in Finnish)', event: 'savukoski_list' },
           { title: 'Oikotie and Vuokraovi', body: 'Listings by agencies and private landlords. There are few in Savukoski, so start with the municipality.', href: PORTAALIT('Savukoski'), linkLabel: 'Oikotie, Savukoski', event: 'oikotie' },
-          { title: 'A plot for a house', body: 'The municipality has 40 plots for houses in the village. They cost €3 per m², plus parcelling and connection fees.', href: 'https://www.savukoski.fi/vapaat-savukosken-kunnan-tontit/', linkLabel: 'Free plots (in Finnish)', event: 'savukoski_plots' },
+          { title: 'A plot for a house', body: 'The municipality has 40 plots for houses in the village. They cost €3 per m², plus parcelling and connection fees.', href: 'https://www.savukoski.fi/vapaat-savukosken-kunnan-tontit/', linkLabel: 'Available plots (in Finnish)', event: 'savukoski_plots' },
         ],
       },
       {
@@ -164,7 +164,7 @@ const sivu: HousingCopyMap = {
         ], ['https://www.savukoski.fi/sivistyspalvelut/varhaiskasvatus/', 'Apply for daycare (in Finnish)', 'savukoski_daycare']),
         kortti('en', 'terveys', [
           ['Health centre', 'Uittotie 2, appointments on 040 563 7757. Open Mon–Thu from 8 to 15.30 and Fri from 8 to 14.30.'],
-          ['Emergencies', 'At other times call 116117. In Kemijärvi a doctor is on call also on weekends from 10 to 16.'],
+          ['Emergencies', 'At other times call 116117. In Kemijärvi a doctor is also on call on weekends from 10 to 16.'],
           ['Shops', 'There is a Sale on Uittotie. The branch pharmacy is open on Mondays, Wednesdays and Fridays from 9 to 16.30.'],
         ], ['https://lapha.fi/hoitajan-ja-laakarin-kiireeton-vastaanotto', 'Health centre details (in Finnish)', 'lapha_savukoski']),
         kortti('en', 'liikenne', [
@@ -181,7 +181,7 @@ const sivu: HousingCopyMap = {
       { q: 'Is there an upper secondary school in Savukoski?', a: 'Yes. It has about 20 students, and student housing is free of charge.' },
     ],
     cta: {
-      partner: 'hotels', kicker: 'The first nights', h2: 'A hotel while you view homes.', lead: 'See the flat in person before you sign. The partner search shows free rooms at today’s prices.',
+      partner: 'hotels', kicker: 'The first nights', h2: 'A hotel while you view homes.', lead: 'See the flat in person before you sign. The partner search shows available rooms at today’s prices.',
       chips: [{ label: 'Pyhä', destination: 'Pyhä', sid: 'rentals_savukoski_pyha' }, { label: 'Salla', destination: 'Salla', sid: 'rentals_savukoski_salla' }],
     },
     sources: [...pickSources('en', SOURCES), ...omat(OMAT, 'en')],

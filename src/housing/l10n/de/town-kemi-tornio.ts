@@ -25,7 +25,7 @@ const copy: HousingPageCopy = {
   checked: 'Geprüft am 24. Dezember 2026',
   intro: [
     'Kemi hat 19.339 Einwohner, Tornio 20.823 und Keminmaa 7.576 (Statistik Finnland, 31. Dezember 2025). Die drei Gemeinden grenzen aneinander, die Wohnung kann also in einer anderen Gemeinde liegen als der Arbeitsplatz.',
-    'Die kommunalen Wohnungsgesellschaften sind die erste Adresse: Die kommunalen Wohnungen in Kemi betreibt Kiinteistö Oy Itätuuli (kemi.fi), der größte Anbieter von Mietwohnungen der Stadt, mit Wohnungen im Umkreis von fünf Kilometern um das Zentrum (kiinteistoitatuuli.fi). Keminmaan Vuokra-asunnot Oy hat 18 Objekte mit rund 300 Wohnungen (keminmaa.fi). Jede Gesellschaft hat ihre eigene Online-Bewerbung. In Tornio verwaltet Tornion Krunni Oy, zu der auch Tornion Vuokra-asunnot Oy gehört, die städtischen Wohnungen (tornio.fi).',
+    'Die kommunalen Wohnungsgesellschaften sind die erste Adresse. Die kommunalen Wohnungen in Kemi betreibt Kiinteistö Oy Itätuuli (kemi.fi), der größte Anbieter von Mietwohnungen der Stadt, mit Wohnungen im Umkreis von fünf Kilometern um das Zentrum (kiinteistoitatuuli.fi). Keminmaan Vuokra-asunnot Oy hat 18 Objekte mit rund 300 Wohnungen (keminmaa.fi). Jede Gesellschaft hat ihre eigene Online-Bewerbung. In Tornio verwaltet Tornion Krunni Oy, zu der auch Tornion Vuokra-asunnot Oy gehört, die städtischen Wohnungen (tornio.fi).',
     'In der aktuellen Mietentabelle von Statistik Finnland gibt es keine eigene Zeile für Kemi oder Tornio, deshalb steht unten der Wert für die Region Lappland. Die Zahlen für Rovaniemi stehen auf einer eigenen Seite.',
   ],
   sections: [
@@ -68,33 +68,33 @@ const copy: HousingPageCopy = {
     {
       id: 'channels',
       kicker: 'Bei wem Sie sich bewerben',
-      h2: 'Zuerst die kommunale Gesellschaft, dann die Agenturen.',
+      h2: 'Zuerst die kommunale Gesellschaft, dann die Makler.',
       band: true,
       cards: [
         {
           title: 'Kemi: Kiinteistö Oy Itätuuli',
-          body: 'Die städtischen Mietwohnungen. Itätuuli ist Kemis größter Anbieter von Mietwohnungen, und die Wohnungen liegen im Umkreis von fünf Kilometern um das Zentrum. Die eigene Online-Bewerbung ist vier Monate gültig, und es wird keine Kaution erhoben. Die Unternehmensinfo-Seite von Visit Kemi führt auch die privaten Agenturen auf: Forenom, Habita Kemi, HVC Group, Kiinteistömaailma, KVP Group, OP Koti Kemi, Pihlajaniemi & Co, Solecco und AJK Asunnot.',
+          body: 'Die städtischen Mietwohnungen. Itätuuli ist Kemis größter Anbieter von Mietwohnungen, und die Wohnungen liegen im Umkreis von fünf Kilometern um das Zentrum. Die eigene Online-Bewerbung ist vier Monate gültig, und es wird keine Kaution erhoben. Die Unternehmensinfo-Seite von Visit Kemi führt auch die privaten Anbieter auf (Forenom, Habita Kemi, HVC Group, Kiinteistömaailma, KVP Group, OP Koti Kemi, Pihlajaniemi & Co, Solecco und AJK Asunnot).',
           href: 'https://www.kemi.fi/asuminen-ja-ymparisto/asuminen/vuokra-asunnot/',
           linkLabel: 'kemi.fi: Mietwohnungen',
           event: 'kemi_city',
         },
         {
           title: 'Keminmaan Vuokra-asunnot Oy',
-          body: 'Die Wohnungsgesellschaft im Besitz der Gemeinde: 18 Objekte mit rund 300 Wohnungen, Wasser und Heizung sind in der Miete enthalten. Die eigene Online-Bewerbung ist drei Monate gültig, und die Kaution beträgt eine Monatsmiete.',
+          body: 'Die Wohnungsgesellschaft der Gemeinde hat 18 Objekte mit rund 300 Wohnungen. Wasser und Heizung sind in der Miete enthalten. Die eigene Online-Bewerbung ist drei Monate gültig, und die Kaution beträgt eine Monatsmiete.',
           href: 'https://www.keminmaanvuokra-asunnot.fi/asunnonhaku.html',
           linkLabel: 'Keminmaan Vuokra-asunnot: So bewerben Sie sich',
           event: 'keminmaa',
         },
         {
           title: 'Tornio: Tornion Krunni Oy',
-          body: 'Verwaltet Tornion Vuokra-asunnot Oy, Tornion Oppilasasuntola Oy und Tornion Palveluasunnot Oy. Die Liegenschaftseinheit der Stadt betreut außerdem Wohnungen, die der Stadt direkt gehören. Wohnungsanfragen telefonisch, und die Seite der Stadt verweist auch auf private Vermieter und Agenturen.',
+          body: 'Verwaltet Tornion Vuokra-asunnot Oy, Tornion Oppilasasuntola Oy und Tornion Palveluasunnot Oy. Das Liegenschaftsamt der Stadt betreut außerdem Wohnungen, die der Stadt direkt gehören. Wohnungsanfragen telefonisch, und die Seite der Stadt verweist auch auf private Vermieter und Makler.',
           href: 'https://www.tornio.fi/asuminen-ja-ymparisto/asuminen/vuokra-asunnot/',
           linkLabel: 'tornio.fi: Mietwohnungen',
           event: 'tornio_city',
         },
         {
           title: 'Oikotie und Vuokraovi',
-          body: 'Private und Agentur-Inserate. Suchen Sie Kemi, Tornio und Keminmaa einzeln: In den Portalen ist jede Gemeinde eine eigene Suche.',
+          body: 'Inserate von Privatleuten und Maklern. Suchen Sie Kemi, Tornio und Keminmaa einzeln, denn in den Portalen ist jede Gemeinde eine eigene Suche.',
           href: 'https://asunnot.oikotie.fi/vuokra-asunnot/kemi',
           linkLabel: 'Oikotie: Mietwohnungen in Kemi',
           event: 'oikotie',

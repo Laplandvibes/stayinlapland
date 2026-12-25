@@ -17,7 +17,7 @@ const common: HousingCommonCopy = {
     "siblingsKicker": "在拉普兰生活",
     "siblingsH2": "其他住房页面。",
     "photoCredit": "摄影：LaplandVibes",
-    "affiliateNote": "合作伙伴链接：通过它预订，我们会获得佣金，您支付的价格不变。",
+    "affiliateNote": "这是合作伙伴链接。通过它预订，我们会获得佣金，您支付的价格不变。",
     "onThisPage": "本页内容",
     "photo": "照片",
     "photosHeading": "图片来源",
@@ -27,12 +27,12 @@ const common: HousingCommonCopy = {
     "kicker": "姐妹站点 · LaplandWork.com",
     "h2a": "先有工作，",
     "h2b": "再有住处。",
-    "body": "LaplandWork.com 列出拉普兰的在招职位：滑雪场、酒店、活动公司和医疗保健。季节性工作往往包住宿，所以在四处找房之前，不妨先看看职位空缺。",
-    "stripText": "LaplandWork.com：拉普兰滑雪场、酒店和医疗机构的在招职位。",
+    "body": "LaplandWork.com 列出拉普兰滑雪场、酒店、活动公司和医疗机构的在招职位。季节性工作往往包住宿，所以在四处找房之前，不妨先看看职位空缺。",
+    "stripText": "LaplandWork.com 提供拉普兰滑雪场、酒店和医疗机构的在招职位。",
     "cta": "浏览职位",
     "image": "/images/housing-yllas-hiihtokeskus.webp",
     "alt": "夏季的于拉斯滑雪场，滑雪装备租赁店和滑雪学校，造雪机存放在雨棚下",
-    "caption": "2026年7月的于拉斯：造雪机在等待雪季。摄影：LaplandVibes。"
+    "caption": "2026年7月的于拉斯，造雪机在等待雪季。摄影：LaplandVibes。"
   },
   "sourceLabels": {
     "tkVuokrat": "芬兰统计局：住宅租金，自由市场出租公寓，2026年第3季度每平方米平均租金（表15fa，2026年12月24日查阅）",
@@ -126,7 +126,7 @@ const common: HousingCommonCopy = {
     "simerock": "Simerock，2027年8月13–14日",
     "arcticSnowHotel": "Arctic SnowHotel：2026年12月15日开业"
   },
-  "adsNote": "联盟链接：如果您通过这些链接注册，我们会获得少量佣金。您支付的价格不变。",
+  "adsNote": "这些是联盟链接。如果您通过它们注册，我们会获得少量佣金，您支付的价格不变。",
   "adsWrap": {
     "moving": {
       "kicker": "广告 · 搬家前后",
@@ -145,21 +145,21 @@ const common: HousingCommonCopy = {
     },
     "renting": {
       "kicker": "广告 · 面向租客",
-      "title": "除了房租：电力合同和手机套餐",
+      "title": "房租之外，还有电力合同和手机套餐",
       "lead": "租客通常要自己办理电力合同，搬家日之前就可以在线办好。有了芬兰手机号，办理银行业务和使用 Suomi.fi 服务会更方便，在拿到号码之前的头几天，可以先用 eSIM 应急。"
     },
     "winter": {
       "kicker": "广告 · 您的第一个冬天",
       "title": "为拉普兰的冬天穿对衣服",
       "lead": "在寒冷的环境中生活，需要保暖的外套和合理的分层穿着。两样最好在严寒来临之前准备好。",
-      "note": "联盟链接：如果您通过这些链接购买，我们会获得少量佣金。您支付的价格不变。"
+      "note": "这些是联盟链接。如果您通过它们购买，我们会获得少量佣金，您支付的价格不变。"
     }
   },
   "cabins": {
     "ad": "广告",
     "kicker": "按周出租的木屋",
     "h2": "可预订的木屋，附照片。",
-    "lead": "木屋按周出租，也可以连续租几周。详细信息来自 Lomarengas 的产品数据源，每天更新。",
+    "lead": "木屋按周出租，也可以连续租几周。详细信息来自 Lomarengas 的房源数据，每天更新。",
     "tabs": {
       "levi": "莱维",
       "yllas": "于拉斯",
@@ -171,8 +171,8 @@ const common: HousingCommonCopy = {
     "bedrooms": "卧室",
     "size": "面积",
     "view": "查看木屋",
-    "browseAll": "全部{count}栋木屋：{area}",
-    "note": "联盟链接：如果您通过 Lomarengas 预订，我们会获得少量佣金。您支付的价格不变。打开木屋页面，可查看空闲的周次和您所选那一周的价格。Lomarengas 的预订页面以英文显示（该网站提供芬兰语和英语）。",
+    "browseAll": "{area}全部{count}栋木屋",
+    "note": "这些是联盟链接。如果您通过 Lomarengas 预订，我们会获得少量佣金，您支付的价格不变。打开木屋页面，可查看空闲的周次和您所选那一周的价格。Lomarengas 的预订页面以英文显示（该网站提供芬兰语和英语）。",
     "updated": "数据更新于"
   }
 };

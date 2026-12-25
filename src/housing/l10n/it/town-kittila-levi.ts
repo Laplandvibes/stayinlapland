@@ -24,8 +24,8 @@ const copy: HousingPageCopy = {
     'Popolazione e crescita da Statistics Finland, Kittilän Vuokratalot Oy dalle pagine del comune e della società, prezzi stagionali di Levi da Yle, 25 maggio 2023. Verificato il 24 dicembre 2026.',
   checked: 'Verificato il 24 dicembre 2026',
   intro: [
-    'Kittilä aveva 6.973 abitanti alla fine del 2025 ed è cresciuta del 2,0 percento in un anno, la seconda più rapida tra i comuni della Lapponia: solo Pelkosenniemi è cresciuto di più, del 2,4 percento (Statistics Finland). Il motore è Levi: nel 2017 Levin Matkailu Oy stimava che l’area della stazione avrebbe assunto poco più di 2.000 lavoratori stagionali per la stagione invernale (Yle, 25 ottobre 2017).',
-    'Il mercato degli affitti di Levi segue la stagione: un appartamento di 80 m² in stile alpino vicino al centro costava 750 € al mese da maggio a novembre, 2.000 € a settimana in alta stagione e 1.650 € al mese tutto l’anno (Yle, 25 maggio 2023). Inoltre, in un appartamento vacanza potrebbe non riuscire a ottenere un indirizzo ufficiale.',
+    'Kittilä aveva 6.973 abitanti alla fine del 2025 ed è cresciuta del 2,0 percento in un anno, la seconda crescita più rapida tra i comuni della Lapponia. Solo Pelkosenniemi è cresciuto di più, del 2,4 percento (Statistics Finland). Il motore è Levi. Nel 2017 Levin Matkailu Oy stimava che l’area della stazione avrebbe assunto poco più di 2.000 lavoratori stagionali per la stagione invernale (Yle, 25 ottobre 2017).',
+    'Il mercato degli affitti di Levi segue la stagione. Un appartamento di 80 m² in stile alpino vicino al centro costava 750 € al mese da maggio a novembre, 2.000 € a settimana in alta stagione e 1.650 € al mese tutto l’anno (Yle, 25 maggio 2023). Inoltre, in un appartamento vacanza potrebbe non riuscire a ottenere un indirizzo ufficiale.',
     'Un affitto a lungo termine è più probabile nel villaggio di Kittilä che nel centro di Levi. Gli appartamenti del comune sono affittati da Kittilän Vuokratalot Oy, e la domanda si presenta in via elettronica sul sito della società (kittila.fi, Kittilän Vuokratalot).',
   ],
   sections: [
@@ -58,7 +58,7 @@ const copy: HousingPageCopy = {
         },
         {
           title: 'Il gruppo Facebook sugli alloggi di Levi',
-          body: 'Il canale più rapido nel villaggio ai piedi del fjäll e dove i lavoratori stagionali trovano spesso il loro appartamento. Nessuno garantisce per gli annunci: non versi mai un deposito prima di una visita e si faccia dare il contratto per iscritto.',
+          body: 'È il canale più rapido nel villaggio ai piedi del fjäll, e qui i lavoratori stagionali trovano spesso il loro appartamento. Nessuno garantisce per gli annunci, quindi non versi mai un deposito prima di una visita e si faccia dare il contratto per iscritto.',
         },
       ],
     },
@@ -112,7 +112,7 @@ const copy: HousingPageCopy = {
   faqs: [
     {
       q: 'Dove trovo un affitto invernale a Levi?',
-      a: 'Molto probabilmente dal datore di lavoro: le aziende della stazione sciistica affittano case a schiera e appartamenti vacanza per il personale per tutta la stagione. Sul mercato libero gli appartamenti di Levi in inverno si affittano a settimana (Yle, 25 maggio 2023), quindi l’affitto mensile è possibile soprattutto da maggio a novembre. La società comunale ha appartamenti sia nel villaggio di Kittilä sia a Sirkka, a Levi (Kittilän Vuokratalot).',
+      a: 'Molto probabilmente dal datore di lavoro. Le aziende della stazione sciistica affittano case a schiera e appartamenti vacanza per il personale per tutta la stagione. Sul mercato libero gli appartamenti di Levi in inverno si affittano a settimana (Yle, 25 maggio 2023), quindi l’affitto mensile è possibile soprattutto da maggio a novembre. La società comunale ha appartamenti sia nel villaggio di Kittilä sia a Sirkka, a Levi (Kittilän Vuokratalot).',
     },
     {
       q: 'Come si fa domanda per un appartamento comunale a Kittilä?',

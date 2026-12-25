@@ -96,7 +96,7 @@ const sivu: HousingCopyMap = {
       { q: 'Mitä yksiö maksaa Keminmaassa?', a: 'Kunnan yhtiön 39 neliön yksiö maksoi 398–407 euroa kuukaudessa, kun hinta tarkistettiin 23.12.2026. Vesi sisältyy vuokraan.' },
     ],
     cta: {
-      partner: 'hotels', kicker: 'Ensimmäiset yöt', h2: 'Hotelli näyttöjen ajaksi.', lead: 'Katso asunto paikan päällä ennen allekirjoitusta. Kumppanihaku näyttää vapaat huoneet päivän hinnoin.',
+      partner: 'hotels', kicker: 'Ensimmäiset yöt', h2: 'Hotelli näyttöjen ajaksi.', lead: 'Katso asunto paikan päällä ennen allekirjoitusta. Kumppanimme haku näyttää vapaat huoneet päivän hinnoin.',
       chips: [{ label: 'Kemi', destination: 'Kemi', sid: 'rentals_keminmaa_kemi' }, { label: 'Tornio', destination: 'Tornio', sid: 'rentals_keminmaa_tornio' }],
     },
     sources: [...pickSources('fi', SOURCES), ...omat(OMAT, 'fi')],
@@ -117,7 +117,7 @@ const sivu: HousingCopyMap = {
       {
         id: 'channels', kicker: 'Who to apply to', h2: 'The municipal company first, then the portals.',
         cards: [
-          { title: 'Keminmaan Vuokra-asunnot Oy', body: 'The municipal company has 162 flats in apartment blocks and 138 in terraced houses. You apply online or on paper, and the application is valid for three months. Free flats are not shown on the site, so apply and ask. The deposit is one month’s rent.', href: 'https://www.keminmaanvuokra-asunnot.fi/asunnonhaku.html', linkLabel: 'Apply for a flat', event: 'keminmaa_company' },
+          { title: 'Keminmaan Vuokra-asunnot Oy', body: 'The municipal company has 162 flats in apartment blocks and 138 in terraced houses. You apply online or on paper, and the application is valid for three months. Available flats are not shown on the site, so apply and ask. The deposit is one month’s rent.', href: 'https://www.keminmaanvuokra-asunnot.fi/asunnonhaku.html', linkLabel: 'Apply for a flat', event: 'keminmaa_company' },
           { title: 'Oikotie and Vuokraovi', body: 'Listings by private landlords and agencies. Widen the search to Kemi and Tornio for more choice.', href: PORTAALIT('Keminmaa'), linkLabel: 'Oikotie, Keminmaa', event: 'oikotie' },
           { title: 'Landlords in Kemi and Tornio', body: 'Itätuuli handles the city’s flats in Kemi and Tornion Krunni in Tornio. Both are less than half an hour away.', href: '/rentals/kemi-tornio', linkLabel: 'Rentals in Kemi and Tornio', event: 'kemi_tornio_page' },
         ],
@@ -140,7 +140,7 @@ const sivu: HousingCopyMap = {
         bullets: [
           '<strong>The application</strong> expires after three months, so renew it if you have not found a flat.',
           '<strong>The deposit</strong> is one month’s rent. By law it may be at most three months’ rent, and it is returned within 14 days (Rakli).',
-          '<strong>Daycare</strong> is applied for four months ahead.',
+          '<strong>Daycare.</strong> Apply for a place four months ahead.',
           '<strong>A car</strong> makes daily life easier, because buses run mainly on weekdays and school days.',
         ],
       },
@@ -177,7 +177,7 @@ const sivu: HousingCopyMap = {
       { q: 'What does a studio cost in Keminmaa?', a: 'A 39 m² studio from the municipal company cost €398–407 a month when we checked on 23 December 2026. Water is included.' },
     ],
     cta: {
-      partner: 'hotels', kicker: 'The first nights', h2: 'A hotel while you view homes.', lead: 'See the flat in person before you sign. The partner search shows free rooms at today’s prices.',
+      partner: 'hotels', kicker: 'The first nights', h2: 'A hotel while you view homes.', lead: 'See the flat in person before you sign. The partner search shows available rooms at today’s prices.',
       chips: [{ label: 'Kemi', destination: 'Kemi', sid: 'rentals_keminmaa_kemi' }, { label: 'Tornio', destination: 'Tornio', sid: 'rentals_keminmaa_tornio' }],
     },
     sources: [...pickSources('en', SOURCES), ...omat(OMAT, 'en')],

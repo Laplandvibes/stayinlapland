@@ -122,7 +122,7 @@ export const RENTALS: HousingCopyMap = {
           'Lapissa neliö maksaa vähemmän kuin Suomessa keskimäärin, oli asunto minkä kokoinen tahansa. Ero on pienin kaksioissa.',
         ],
         note: {
-          label: 'Mitä tilasto ei näe',
+          label: 'Mitä tilasto ei kerro',
           body:
             'Tunturikeskusten kausivuokrat ja kalustetut lyhytvuokrat eivät ole näissä luvuissa. Levin keskustan lähellä sama 80 neliön asunto maksoi Ylen (25.5.2023) mukaan toukokuusta marraskuuhun 750 euroa kuukaudessa, sesongissa 2 000 euroa viikossa ja ympäri vuoden vuokrattuna 1 650 euroa kuukaudessa.',
         },
@@ -154,10 +154,10 @@ export const RENTALS: HousingCopyMap = {
         kicker: 'Vuokrasopimus',
         h2: 'Viisi asiaa ennen allekirjoitusta.',
         bullets: [
-          '<strong>Vakuus on enintään kolmen kuukauden vuokra</strong> (laki asuinhuoneiston vuokrauksesta 8 §). Yksi tai kaksi kuukautta on tavallinen.',
+          '<strong>Vakuus on enintään kolmen kuukauden vuokra</strong> (laki asuinhuoneiston vuokrauksesta 8 §). Tavallisesti se on yhden tai kahden kuukauden vuokra.',
           '<strong>Vakuus palautetaan 14 päivässä</strong> siitä, kun vuokrasuhde päättyy tai asunto luovutetaan. Jos vuokranantaja pidättää vakuuden, siitä pitää kertoa kirjallisesti samassa ajassa (laki 1.10.2026 alkaen, Rakli).',
           '<strong>Vuokralaisen irtisanomisaika on yksi kuukausi.</strong> Vuokranantajan aika on kolme kuukautta, tai neljä kuukautta, jos vuokrasuhde on kestänyt vähintään kaksi vuotta (Rakli). Ennen 1.10.2026 tehdyissä sopimuksissa noudatetaan vanhoja aikoja (Kuluttajaliitto).',
-          '<strong>Määräaikainen sopimus sitoo molempia sen loppuun.</strong> Kausityössä työnantajan asunto on usein sidottu työsuhteeseen. Lue, mitä tapahtuu, jos työ loppuu ennen kautta.',
+          '<strong>Määräaikainen sopimus sitoo molempia loppuun asti.</strong> Kausityössä työnantajan asunto on usein sidottu työsuhteeseen. Lue, mitä tapahtuu, jos työ loppuu ennen kauden päättymistä.',
           '<strong>Luottotiedot tarkistetaan lähes aina.</strong> Maksuhäiriömerkintä ei estä vuokraamista, mutta kunnan vuokrayhtiö ja suora vuokranantaja ovat silloin todennäköisempiä kuin isot ketjut.',
         ],
       },
@@ -195,7 +195,7 @@ export const RENTALS: HousingCopyMap = {
       kicker: 'Ensimmäiset viikot',
       h2: 'Näyttö tehdään paikan päällä.',
       lead:
-        'Varaa ensimmäisiksi viikoiksi hotelli tai huoneistohotelli ja katso asunnot itse ennen kuin allekirjoitat. Kumppanihaku näyttää vapaat huoneet päivän hinnoin.',
+        'Varaa ensimmäisiksi viikoiksi hotelli tai huoneistohotelli ja katso asunnot itse ennen kuin allekirjoitat. Kumppanimme haku näyttää vapaat huoneet päivän hinnoin.',
       chips: [
         { label: 'Rovaniemi', destination: 'Rovaniemi', sid: 'rentals_first_weeks_rovaniemi' },
         { label: 'Levi', destination: 'Levi', sid: 'rentals_first_weeks_levi' },
@@ -220,7 +220,7 @@ export const RENTALS: HousingCopyMap = {
       'Rents per m²: Statistics Finland rent statistics, free-market rental flats, July–September 2026. Municipal housing companies checked on the municipalities’ and companies’ own sites on 24 December 2026.',
     checked: 'Checked 24 December 2026',
     intro: [
-      'In Lapland a rental flat comes from one of three places: the municipality’s own housing company, the national portals or local groups. Start with the municipality. Their companies own hundreds of flats, for example about 300 in Keminmaa, about 720 in Sodankylä, 560 in Kemijärvi and over 500 in Inari, and you can apply even when nothing is free right now.',
+      'In Lapland you find a rental flat in one of three places, which are the municipality’s own housing company, the national portals and local groups. Start with the municipality. Municipal companies own hundreds of flats, for example about 300 in Keminmaa, about 720 in Sodankylä, 560 in Kemijärvi and over 500 in Inari, and you can apply even when nothing is free right now.',
       'The price depends on where you move. In Rovaniemi a 30 m² studio averages about €560 a month, elsewhere in Lapland less. In the fell villages rent follows the season, so for the winter ask your employer about staff housing first.',
     ],
     sections: [
@@ -267,7 +267,7 @@ export const RENTALS: HousingCopyMap = {
             title: 'Kittilä and Levi',
             image: { src: '/images/housing-kittila-levi-card-kyla.webp', alt: 'Levi village from the top of Levi fell in November, a lake and fells beyond' },
             body:
-              'Kittilän Vuokratalot Oy lets the municipality’s own rental flats; the office is on the ground floor of the municipal hall (Valtatie 15). The application is filed online on the company’s website. Levi’s holiday apartments go on monthly rent mainly from May to November; in winter the same flat is let by the week.',
+              'Kittilän Vuokratalot Oy lets the municipality’s own rental flats; the office is on the ground floor of the municipal hall (Valtatie 15). The application is filed online on the company’s website. Levi’s holiday apartments are let by the month mainly from May to November. In winter the same flats are let by the week.',
             href: '/rentals/kittila-levi',
             linkLabel: 'Rentals in Kittilä and Levi',
           },
@@ -286,11 +286,11 @@ export const RENTALS: HousingCopyMap = {
         kicker: 'Portals and groups',
         h2: 'The same channels as the rest of Finland.',
         bullets: [
-          '<a href="https://asunnot.oikotie.fi/vuokra-asunnot/rovaniemi" target="_blank" rel="noopener">Oikotie</a>: national. Filter by municipality, not just by village.',
-          '<a href="https://www.vuokraovi.com/vuokra-asunnot/rovaniemi" target="_blank" rel="noopener">Vuokraovi</a>: rentals only.',
-          '<a href="https://qasa.fi" target="_blank" rel="noopener">Qasa</a>: listed by the City of Rovaniemi; the contract is signed electronically on the platform.',
-          '<a href="https://www.tori.fi" target="_blank" rel="noopener">Tori</a>: a classifieds site that also carries rental flats. Read below what to check before you pay.',
-          'Facebook groups: Levi housing search, Kemi–Keminmaa and Sodankylä–Inari–Utsjoki. The fastest channel in the fell villages, but nobody vouches for the listings.',
+          '<a href="https://asunnot.oikotie.fi/vuokra-asunnot/rovaniemi" target="_blank" rel="noopener">Oikotie</a> covers the whole country. Filter by municipality, not just by village.',
+          '<a href="https://www.vuokraovi.com/vuokra-asunnot/rovaniemi" target="_blank" rel="noopener">Vuokraovi</a> has rentals only.',
+          '<a href="https://qasa.fi" target="_blank" rel="noopener">Qasa</a> is listed by the City of Rovaniemi. The contract is signed electronically on the platform.',
+          '<a href="https://www.tori.fi" target="_blank" rel="noopener">Tori</a> is a classifieds site that also carries rental flats. Read below what to check before you pay.',
+          'Facebook has the groups Levi housing search, Kemi–Keminmaa and Sodankylä–Inari–Utsjoki. They are the fastest channel in the fell villages, but nobody vouches for the listings.',
         ],
       },
       {
@@ -298,27 +298,27 @@ export const RENTALS: HousingCopyMap = {
         kicker: 'What rent costs',
         h2: 'Per square metre, not by feel.',
         lead:
-          'Statistics Finland publishes rents every quarter. Below, the average rent of free-market rental flats in July–September 2026, euros per square metre per month.',
+          'Statistics Finland publishes rents every quarter. Below is the average rent of free-market rental flats in July–September 2026, in euros per square metre per month.',
         table: {
           caption: 'Average rent €/m²/month, free-market rental flats, 2026Q3',
           head: ['', 'Rovaniemi', 'Lapland (region)', 'Whole country'],
           rows: [
             ['Studios', '18.63', '17.25', '20.49'],
             ['Two-room flats', '14.40', '12.87', '15.07'],
-            ['Three rooms and larger', '12.29', '11.08', '13.98'],
+            ['Three rooms or more', '12.29', '11.08', '13.98'],
             ['All flats', '14.63', '13.14', '15.99'],
             ['New tenancies, all flats', '15.93', '13.39', '16.72'],
           ],
           foot: 'Statistics Finland, rents 2026Q3, table 15fa. New tenancy = contracts that started during the quarter; they show what is being asked right now.',
         },
         paras: [
-          '<strong>How to calculate:</strong> multiply the rent per m² by the floor area. In Rovaniemi a 30 m² studio averages about €560 a month (18.63 × 30) and about €600 in a new tenancy (20.14 × 30, the new-tenancy studio figure for Rovaniemi). A 50 m² two-room flat: about €720 a month (14.40 × 50). Water and electricity usually come on top.',
+          '<strong>How to calculate.</strong> Multiply the rent per m² by the floor area. In Rovaniemi a 30 m² studio averages about €560 a month (18.63 × 30) and about €600 in a new tenancy (20.14 × 30, the new-tenancy studio figure for Rovaniemi). A 50 m² two-room flat costs about €720 a month (14.40 × 50). Water and electricity usually come on top.',
           'Lapland’s rents per square metre are below the national average in every flat size, and the gap is smallest in two-room flats.',
         ],
         note: {
-          label: 'What the statistics do not see',
+          label: 'What the statistics leave out',
           body:
-            'Seasonal lets in the ski resorts and furnished short-term rentals are not in these figures. Near the centre of Levi an 80 m² alpine-style flat cost €750 a month from May to November, €2,000 a week in high season and €1,650 a month year-round (Yle, 25 May 2023): the same flat at three prices.',
+            'Seasonal lets in the ski resorts and furnished short-term rentals are not in these figures. Near the centre of Levi an 80 m² alpine-style flat cost €750 a month from May to November, €2,000 a week in high season and €1,650 a month year-round (Yle, 25 May 2023). It is the same flat at three prices.',
         },
       },
       {
@@ -326,7 +326,7 @@ export const RENTALS: HousingCopyMap = {
         kicker: 'Kela housing allowance',
         h2: 'The ceiling depends on the municipality.',
         lead:
-          'General housing allowance covers at most 70 % of accepted housing costs, and accepted costs have a ceiling that depends on the municipality and household size. Kela sorts municipalities into three groups: Rovaniemi is in the group of 24 larger municipalities, and every other Lapland municipality falls under “other municipalities”, which has a lower ceiling.',
+          'General housing allowance covers at most 70% of accepted housing costs, and accepted costs have a ceiling that depends on the municipality and household size. Kela sorts municipalities into three groups. Rovaniemi is in the group of 24 larger municipalities, and every other Lapland municipality falls under “other municipalities”, which has a lower ceiling.',
         table: {
           caption: 'Maximum housing costs 2026, €/month',
           head: ['Household size', 'Rovaniemi', 'Other Lapland municipalities'],
@@ -351,7 +351,7 @@ export const RENTALS: HousingCopyMap = {
           '<strong>The deposit is at most three months’ rent</strong> (Act on Residential Leases, section 8). One or two months is usual.',
           '<strong>From 1 October 2026 the deposit must be returned</strong>, or its retention explained in writing, within 14 days of the tenancy ending or the flat being handed back (reform in force 1 Oct 2026, Rakli).',
           '<strong>The tenant’s notice period is one month.</strong> For contracts made on or after 1 October 2026 the landlord’s notice period is three months, and four months if the tenancy has lasted continuously for at least two years (Rakli). Contracts made before 1 October 2026 keep the old notice periods (Kuluttajaliitto).',
-          '<strong>A fixed-term contract binds both sides to the end.</strong> In seasonal work an employer’s flat is often tied to the job: read what happens if the job ends before the season does.',
+          '<strong>A fixed-term contract binds both sides to the end.</strong> In seasonal work an employer’s flat is often tied to the job, so read what happens if the job ends before the season does.',
           '<strong>Credit records are almost always checked.</strong> A default entry does not rule out renting, but a municipal housing company or a private landlord is then a likelier match than the large chains.',
         ],
       },
@@ -361,8 +361,8 @@ export const RENTALS: HousingCopyMap = {
         h2: 'Three rules that save your deposit.',
         bullets: [
           'Never pay a deposit before a viewing or a video tour in which you see the flat and the keys in the same frame.',
-          'Contract in writing, with the landlord’s name and business ID or personal identity code on it. A municipal housing company is the safest start if you do not know the market.',
-          'A furnished short-term let is not a tenancy: you may not be able to get an official address at a holiday apartment, and without one, everyday dealings such as credit checks get harder (Yle, 25 May 2023).',
+          'Get the contract in writing, with the landlord’s name and business ID or personal identity code on it. A municipal housing company is the safest start if you do not know the market.',
+          'A furnished short-term let is not a tenancy. You may not be able to get an official address at a holiday apartment, and without one, everyday dealings such as credit checks get harder (Yle, 25 May 2023).',
         ],
       },
     ],
@@ -389,7 +389,7 @@ export const RENTALS: HousingCopyMap = {
       kicker: 'The first weeks',
       h2: 'View the flat in person.',
       lead:
-        'Book a hotel or aparthotel for the first weeks and see the flats yourself before you sign. Our partner search shows free rooms at today’s prices.',
+        'Book a hotel or aparthotel for the first weeks and see the flats yourself before you sign. Our partner search shows available rooms at today’s prices.',
       chips: [
         { label: 'Rovaniemi', destination: 'Rovaniemi', sid: 'rentals_first_weeks_rovaniemi' },
         { label: 'Levi', destination: 'Levi', sid: 'rentals_first_weeks_levi' },

@@ -130,7 +130,7 @@ export const KUNTA_TEKSTIT: Record<Lang, KuntaTekstit> = {
   },
   it: {
     asukasta: 'abitanti', vuokra: '€/m² di affitto medio negli alloggi sovvenzionati', vuokraVapaa: '€/m² di affitto medio dai privati',
-    tyhjat: (h) => `alloggi vuoti, ${h} richiedenti`, tyottomat: 'della forza lavoro disoccupata',
+    tyhjat: (h) => `alloggi vuoti, ${h} richiedenti`, tyottomat: 'della forza lavoro è disoccupata',
     ajat: 'Popolazione al 31.12.2025, affitto 2026, alloggi vuoti e richiedenti aprile 2026, disoccupazione 2024.',
     listaAjat: 'Popolazione al 31.12.2025. Richiedenti e alloggi vuoti riguardano gli alloggi in affitto sovvenzionati ad aprile 2026 (Varke).',
     rivi: (h, t) => `${h} richiedenti, ${t} alloggi vuoti`, eiTietoa: 'nessun dato sui richiedenti',
@@ -158,7 +158,7 @@ export const KUNTA_TEKSTIT: Record<Lang, KuntaTekstit> = {
     ajat: '人口は2025年12月31日、家賃は2026年、空き住宅と申込者は2026年4月、失業率は2024年。',
     listaAjat: '人口は2025年12月31日。申込者と空き住宅は、公的補助のある賃貸住宅の2026年4月の数字（Varke）。',
     rivi: (h, t) => `申込者 ${h} 人、空き ${t} 戸`, eiTietoa: '申込者の統計なし',
-    tuki1: '1人世帯の補助上限', tuki2: '2人世帯の補助上限',
+    tuki1: '1人世帯の住宅手当の上限', tuki2: '2人世帯の住宅手当の上限',
   },
   ko: {
     asukasta: '명 거주', vuokra: '€/m² 공적 지원 주택 평균 임대료', vuokraVapaa: '€/m² 민간 임대 평균 임대료',

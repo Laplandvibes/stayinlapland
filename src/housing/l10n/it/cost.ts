@@ -26,7 +26,7 @@ const copy: HousingPageCopy = {
     'Ogni dato proviene da Statistics Finland, Kela o dall’Associazione dei comuni finlandesi; gli esempi sono calcolati a partire da quei dati e mostrano la formula. Nessuna stima.',
   intro: [
     'Per i costi esistono due Lapponie. Rovaniemi è una città universitaria dove studenti e turisti si contendono i monolocali; nelle stazioni sciistiche il prezzo segue la stagione. Sulla costa e nei piccoli comuni gli alloggi sono i più ampi e i più economici, ma l’auto è obbligatoria.',
-    'Qui sotto ci sono le quattro voci di cui è fatto davvero un budget mensile: affitto, elettricità, spostamenti e figli. Non esiste una statistica specifica della Lapponia sui prezzi del cibo, quindi non ne azzardiamo una.',
+    'Qui sotto ci sono le quattro voci di un budget mensile, cioè affitto, elettricità, spostamenti e figli. Non esiste una statistica specifica della Lapponia sui prezzi del cibo, quindi non ne azzardiamo una.',
   ],
   sections: [
     {
@@ -46,7 +46,7 @@ const copy: HousingPageCopy = {
       },
       paras: [
         '<strong>Esempi:</strong> un monolocale di 30 m² a Rovaniemi circa 560 € al mese (18,63 × 30); un bilocale di 50 m² a Rovaniemi circa 720 € (14,40 × 50); un trilocale di 75 m² alla media regionale della Lapponia circa 830 € (11,08 × 75).',
-        'L’eccezione è l’inverno nelle stazioni sciistiche: vicino al centro di Levi un appartamento di 80 m² in stile alpino costava 750 € al mese da maggio a novembre ma 2.000 € a settimana in alta stagione (Yle, 25 maggio 2023). Un contratto annuale per lo stesso appartamento costava 1.650 € al mese. Il prezzo di una stazione sciistica non è il prezzo della Lapponia.',
+        'L’eccezione è l’inverno nelle stazioni sciistiche. Vicino al centro di Levi un appartamento di 80 m² in stile alpino costava 750 € al mese da maggio a novembre ma 2.000 € a settimana in alta stagione (Yle, 25 maggio 2023). Un contratto annuale per lo stesso appartamento costava 1.650 € al mese. Il prezzo di una stazione sciistica non è il prezzo della Lapponia.',
       ],
     },
     {
@@ -66,7 +66,7 @@ const copy: HousingPageCopy = {
       },
       paras: [
         '<strong>Esempi:</strong> un bilocale che consuma 3.500 kWh all’anno: 3.500 × 0,237 = circa 830 € all’anno, cioè 69 € al mese; una casa indipendente con riscaldamento elettrico che consuma 18.000 kWh: 18.000 × 0,149 = circa 2.680 € all’anno, cioè 223 € al mese.',
-        'Il prezzo è una media nazionale. La stagione di riscaldamento della Lapponia è più lunga di quella del sud, quindi la stessa casa qui brucia più chilowattora; chieda all’inquilino precedente o al locatore il consumo dell’anno scorso, è la stima migliore che potrà ottenere.',
+        'Il prezzo è una media nazionale. La stagione di riscaldamento della Lapponia è più lunga di quella del sud, quindi la stessa casa qui consuma più chilowattora; chieda all’inquilino precedente o al locatore il consumo dell’anno scorso, è la stima migliore che potrà ottenere.',
       ],
     },
     {
@@ -114,15 +114,15 @@ const copy: HousingPageCopy = {
       band: true,
       cards: [
         {
-          title: 'Costa meno: l’affitto',
+          title: 'L’affitto costa meno',
           body: 'L’affitto medio della Lapponia è di 13,14 € al m² contro 15,99 € a livello nazionale (Statistics Finland 2026T3). Rovaniemi, con 14,63 €, sta nel mezzo.',
         },
         {
-          title: 'Costa di più: spostamenti e riscaldamento',
+          title: 'Spostamenti e riscaldamento costano di più',
           body: 'Distanze di cento chilometri e una lunga stagione di riscaldamento. Il prezzo di un chilowattora e di un litro è lo stesso del sud; la quantità no.',
         },
         {
-          title: 'Uguale: asilo e scuola',
+          title: 'Asilo e scuola costano uguale',
           body: 'Le rette dell’educazione della prima infanzia e la scuola gratuita sono nazionali. Per una famiglia con figli il risparmio maggiore in Lapponia è l’affitto.',
         },
       ],
@@ -131,11 +131,11 @@ const copy: HousingPageCopy = {
   faqs: [
     {
       q: 'Rovaniemi è una città cara in cui vivere?',
-      a: 'Non per gli affitti: la media di 14,63 € al m² è inferiore ai 15,99 € nazionali (Statistics Finland 2026T3), e Rovaniemi costa meno del paese nel suo insieme in ogni taglio di appartamento, monolocali compresi (18,63 contro 20,49). Nei nuovi contratti un monolocale a Rovaniemi costa 20,14 € al m²: un monolocale che si libera adesso costa circa l’8% in più di uno già affittato, ma comunque meno di un monolocale in nuovo contratto a livello nazionale, 21,11 € al m².',
+      a: 'Non per gli affitti. La media di 14,63 € al m² è inferiore ai 15,99 € nazionali (Statistics Finland 2026T3), e Rovaniemi costa meno del paese nel suo insieme in ogni taglio di appartamento, monolocali compresi (18,63 contro 20,49). Nei nuovi contratti un monolocale a Rovaniemi costa 20,14 € al m². Un monolocale che si libera adesso costa circa l’8% in più di uno già affittato, ma comunque meno di un monolocale in nuovo contratto a livello nazionale, 21,11 € al m².',
     },
     {
       q: 'Di quanto ha bisogno al mese una persona sola a Rovaniemi?',
-      a: 'Calcoliamo solo ciò che ha una fonte: un monolocale di 30 m² circa 560 € al mese (18,63 × 30) e l’elettricità a 1.800 kWh all’anno circa 42 € al mese (1.800 × 0,282 / 12). Cibo, internet, assicurazioni e trasporti si aggiungono secondo le Sue abitudini.',
+      a: 'Calcoliamo solo ciò che ha una fonte. Un monolocale di 30 m² costa circa 560 € al mese (18,63 × 30) e l’elettricità a 1.800 kWh all’anno circa 42 € al mese (1.800 × 0,282 / 12). Cibo, internet, assicurazioni e trasporti si aggiungono secondo le Sue abitudini.',
     },
     {
       q: 'Posso ottenere il sussidio abitativo in Lapponia?',

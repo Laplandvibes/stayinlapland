@@ -13,7 +13,7 @@ export const kelaMuut = (lang: HousingLang, h2: string): Section => (lang === 'f
   }
   : {
     id: 'housing-allowance', kicker: 'Kela housing allowance', h2,
-    lead: 'General housing allowance is at most 70 % of accepted housing costs, and the costs have a ceiling. Your income reduces the allowance.',
+    lead: 'General housing allowance is at most 70% of accepted housing costs, and the costs have a ceiling. Your income reduces the allowance.',
     table: {
       caption: 'Maximum housing costs 2026, €/month, Kela’s group “other municipalities”', head: ['Household size', 'Maximum housing costs'],
       rows: [['1 person', '394'], ['2 persons', '574'], ['3 persons', '734'], ['4 persons', '875'], ['Each additional person', '+129']],

@@ -29,7 +29,7 @@ export const copyEN: SectionCopy = {
     placeholder: 'Your email address',
     subscribe: 'Subscribe',
     subscribing: 'Subscribing…',
-    success: 'Almost there: confirm your subscription from the email we just sent you.',
+    success: 'Almost there. Confirm your subscription in the email we just sent you.',
     errorPrefix: 'Could not subscribe, ',
     pleaseTryAgain: 'please try again',
     footnote: 'We never spam. Unsubscribe with one click.',
@@ -405,16 +405,16 @@ export const copyEN: SectionCopy = {
       'Practical Lapland booking guide, when to come for the best aurora, how to get there, what to pack, what it costs, and cancellation tips.',
     breadcrumb: 'Booking Guide',
     pageHero: {
-      eyebrow: 'Plan a real trip',
+      eyebrow: 'Plan your trip',
       title: 'The Lapland Booking Guide.',
       subtitle:
-        'Practical, opinionated advice. When to come, how to get there, what to pack, what it actually costs.',
+        'Practical, opinionated advice on when to come, how to get there, what to pack and what it costs.',
     },
     sections: [
       {
         title: 'When to come',
         body: [
-          'Aurora season is late August through early April. The strongest windows are September–October and February–March, when long dark nights overlap with active solar weather.',
+          'The aurora season runs from late August to early April. The best periods are September–October and February–March, when long dark nights overlap with active solar weather.',
           'Late November and early December are dark, but the snow can still be thin and not every activity has started. Check the property’s season before you book.',
           'Christmas and New Year fill first, and prices are then at their highest of the year. The second half of January is quieter and colder, and the sky is still dark enough for the aurora.',
         ],
@@ -423,16 +423,16 @@ export const copyEN: SectionCopy = {
         title: 'How to get there',
         body: [
           'Three Lapland airports cover most of what you would book. Rovaniemi (RVN) for Santa Claus Village and the south, Kittilä (KTT) for Levi and Ylläs, Ivalo (IVL) for Saariselkä, Inari and the north.',
-          'Helsinki (HEL) → Lapland is a 90-minute domestic flight. Direct flights from London, Berlin and Paris also exist December–March.',
-          'Trains: the Helsinki–Rovaniemi overnight sleeper is slow, but the run up the Bothnian Bay coast through Kemi is genuinely beautiful and the cabin is full of locals doing the same trip.',
+          'Helsinki (HEL) to Lapland is a 90-minute domestic flight. There are also direct flights from London, Berlin and Paris from December to March.',
+          'The overnight sleeper train from Helsinki to Rovaniemi is slow, but the run up the Bothnian Bay coast through Kemi is beautiful and the carriages are full of locals doing the same trip.',
         ],
       },
       {
         title: 'What to pack',
         body: [
-          'Most properties supply Arctic outerwear (-30°C suits, boots, gloves, hats) included or for a small daily fee. Confirm before flying with a checked bag full of ski gear.',
-          'Layers matter more than thickness, merino base + fleece mid + windproof shell. Cotton kills.',
-          'Cameras: bring spare batteries inside your jacket. Cold drains them fast.',
+          'Most properties supply Arctic outerwear (-30°C suits, boots, gloves, hats), either included or for a small daily fee. Check this before you fly with a bag full of ski gear.',
+          'Layers matter more than thickness. Wear a merino base layer, a fleece mid layer and a windproof shell. Leave cotton at home.',
+          'Carry spare camera batteries inside your jacket, because the cold drains them fast.',
         ],
       },
       {
@@ -452,13 +452,13 @@ export const copyEN: SectionCopy = {
         body: [
           'Most Lapland properties have moved to non-refundable rates for peak weeks. Read the fine print before clicking “book”.',
           'For an expensive trip, take travel insurance that covers cancellation. Check the terms to see which reasons it accepts.',
-          'Our booking partners honour the cancellation terms shown at checkout, book through the redirect on this site to keep the rate visible and consistent.',
+          'Our booking partners honour the cancellation terms shown at checkout. Book through the links on this site to keep the rate visible and consistent.',
         ],
       },
       {
         title: 'Insider tips',
         body: [
-          'Saariselkä and Inari are colder, darker and have stronger aurora than Rovaniemi, but Rovaniemi has the airport, the activities, the Santa Claus Village. Mix bases.',
+          'Saariselkä and Inari are colder and darker and have stronger auroras than Rovaniemi, but Rovaniemi has the airport, the activities and Santa Claus Village. Stay in both if you can.',
           'If you only have 3 nights, do them in one location. Lapland is bigger than people expect and transfers eat days.',
           'Aurora forecasts (NOAA, Aurora Service Europe) are accurate 30–90 minutes ahead, not days. Stay flexible.',
         ],
@@ -691,9 +691,9 @@ export const copyEN: SectionCopy = {
     },
   ],
   allCategoriesSummary: [
-    { slug: 'long-stays', description: 'Weekly + monthly rentals, villas, design cabins, ski apartments.' },
+    { slug: 'long-stays', description: 'Weekly and monthly rentals, from villas and design cabins to ski apartments.' },
     { slug: 'hotels', description: 'Boutique, design and classic Lapland hotels for short stays.' },
-    { slug: 'glass-igloos', description: 'The iconic Lapland format, four resorts that earn the name.' },
-    { slug: 'wilderness', description: 'Past the last road, two retreats for serious travellers.' },
+    { slug: 'glass-igloos', description: 'Four glass igloo resorts in Lapland.' },
+    { slug: 'wilderness', description: 'Two remote lodges beyond the end of the road.' },
   ],
 };

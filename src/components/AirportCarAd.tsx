@@ -28,8 +28,8 @@ const TEXT = {
   fi: {
     ad: 'Mainos',
     kicker: 'Kentältä perille',
-    title: 'Mille kentälle laskeudut? Vertaa sieltä noudettavat vuokra-autot.',
-    lead: 'Valitse kenttä, niin haku avautuu DiscoverCarsissa juuri sille lentoasemalle. Valitse matkasi päivät siellä. Omalla autolla retket ja kylien väliset siirtymät eivät odota aikataulua.',
+    title: 'Mille kentälle laskeudut? Vertaa sieltä noudettavia vuokra-autoja.',
+    lead: 'Valitse kenttä, niin haku avautuu DiscoverCarsissa juuri sille lentoasemalle. Valitse matkasi päivät siellä. Vuokra-autolla teet retket ja siirryt kylien välillä oman aikataulusi mukaan.',
     note: 'Kumppanilinkki: autovuokraus DiscoverCarsin kautta. Jos varaat, saamme pienen palkkion. Sinulle hinta on sama.',
   },
   en: {

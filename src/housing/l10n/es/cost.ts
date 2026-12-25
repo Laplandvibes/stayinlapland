@@ -15,9 +15,9 @@ const copy: HousingPageCopy = {
   metaTitle: 'Costo de vida en Laponia: alquiler, luz y combustible',
   metaDescription:
     'Cuánto cuesta vivir en la Laponia finlandesa: alquiler por m² (Statistics Finland), electricidad, combustible, ayuda de Kela y guardería, con ejemplos.',
-  breadcrumb: 'Costo de vida',
+  breadcrumb: 'Coste de vida',
   hero: {
-    eyebrow: 'Costo de vida en Laponia',
+    eyebrow: 'Coste de vida en Laponia',
     title: '¿Cuánto cuesta vivir en Laponia?',
     subtitle:
       'El alquiler es más barato en Laponia que en el resto de Finlandia; el coche y la calefacción, más caros. Así se compone un presupuesto mensual.',
@@ -25,8 +25,8 @@ const copy: HousingPageCopy = {
   authorNote:
     'Todas las cifras proceden de Statistics Finland, Kela o la Asociación de Municipios de Finlandia; los ejemplos se calculan a partir de esas cifras y muestran su fórmula. Nada de estimaciones.',
   intro: [
-    'En cuanto a costos, hay dos Laponias. Rovaniemi es una ciudad universitaria donde estudiantes y turistas compiten por los estudios; en las estaciones de esquí el precio sigue a la temporada. En la costa y en los municipios pequeños la vivienda es más amplia y barata, pero el coche es imprescindible.',
-    'A continuación están las cuatro partidas de las que realmente se compone un presupuesto mensual: alquiler, electricidad, desplazamientos y niños. No existe una estadística específica de Laponia sobre los precios de la comida, así que no la inventamos.',
+    'En cuanto a costes, hay dos Laponias. Rovaniemi es una ciudad universitaria donde estudiantes y turistas compiten por los estudios; en las estaciones de esquí el precio varía según la temporada. En la costa y en los municipios pequeños la vivienda es más amplia y barata, pero el coche es imprescindible.',
+    'A continuación están las cuatro partidas de las que se compone un presupuesto mensual, que son alquiler, electricidad, desplazamientos y niños. No existe una estadística específica de Laponia sobre los precios de la comida, así que no damos ninguna cifra.',
   ],
   sections: [
     {
@@ -46,7 +46,7 @@ const copy: HousingPageCopy = {
       },
       paras: [
         '<strong>Ejemplos:</strong> un estudio de 30 m² en Rovaniemi, unos 560 € al mes (18,63 × 30); un apartamento de un dormitorio de 50 m² en Rovaniemi, unos 720 € (14,40 × 50); un apartamento de dos dormitorios de 75 m² con el alquiler medio regional de Laponia, unos 830 € (11,08 × 75).',
-        'La excepción es el invierno en las estaciones de esquí: cerca del centro de Levi, un apartamento de 80 m² de estilo alpino costaba 750 € al mes de mayo a noviembre, pero 2000 € por semana en temporada alta (Yle, 25 de mayo de 2023). Un contrato anual del mismo apartamento costaba 1650 € al mes. El precio de la estación de esquí no es el precio de Laponia.',
+        'La excepción es el invierno en las estaciones de esquí. Cerca del centro de Levi, un apartamento de 80 m² de estilo alpino costaba 750 € al mes de mayo a noviembre, pero 2000 € por semana en temporada alta (Yle, 25 de mayo de 2023). Un contrato anual del mismo apartamento costaba 1650 € al mes. El precio de la estación de esquí no es el precio de Laponia.',
       ],
     },
     {
@@ -103,8 +103,8 @@ const copy: HousingPageCopy = {
       kicker: 'Niños',
       h2: 'Guardería según los ingresos, escuela gratuita.',
       bullets: [
-        'Desde el 1 de agosto de 2026 la tarifa máxima de educación infantil es de 335 € al mes por niño, la mínima que se cobra es de 32 €, y el segundo hijo paga como máximo 134 € (Asociación de Municipios de Finlandia). La tarifa sigue los ingresos familiares, así que con ingresos bajos puede ser cero.',
-        'La educación preprimaria y básica son gratuitas, con material escolar y comidas incluidos (Ley de educación básica, artículo 31). Si el trayecto escolar supera los cinco kilómetros, el municipio organiza el transporte (artículo 32).',
+        'Desde el 1 de agosto de 2026 la tarifa máxima de educación infantil es de 335 € al mes por niño, la mínima que se cobra es de 32 €, y el segundo hijo paga como máximo 134 € (Asociación de Municipios de Finlandia). La tarifa depende de los ingresos familiares, así que con ingresos bajos puede ser cero.',
+        'La educación preprimaria y la básica son gratuitas, con material escolar y comidas incluidos (Ley de educación básica, artículo 31). Si el trayecto escolar supera los cinco kilómetros, el municipio organiza el transporte (artículo 32).',
       ],
     },
     {
@@ -114,15 +114,15 @@ const copy: HousingPageCopy = {
       band: true,
       cards: [
         {
-          title: 'Más barato: el alquiler',
+          title: 'El alquiler es más barato',
           body: 'El alquiler medio de Laponia es de 13,14 € por m² frente a 15,99 € a nivel nacional (Statistics Finland, 3.er trimestre de 2026). Rovaniemi, con 14,63 €, queda entre ambos.',
         },
         {
-          title: 'Más caro: desplazamientos y calefacción',
+          title: 'Los desplazamientos y la calefacción son más caros',
           body: 'Distancias de cien kilómetros y una larga temporada de calefacción. El precio de un kilovatio hora y de un litro es el mismo que en el sur; la cantidad, no.',
         },
         {
-          title: 'Igual: guardería y escuela',
+          title: 'La guardería y la escuela cuestan lo mismo',
           body: 'Las tarifas de educación infantil y la escolarización gratuita son nacionales. Para una familia con hijos, el mayor ahorro en Laponia es el alquiler.',
         },
       ],
@@ -131,11 +131,11 @@ const copy: HousingPageCopy = {
   faqs: [
     {
       q: '¿Es Rovaniemi una ciudad cara para vivir?',
-      a: 'No por los alquileres: la media de 14,63 € por m² está por debajo de los 15,99 € nacionales (Statistics Finland, 3.er trimestre de 2026), y Rovaniemi es más barata que el conjunto del país en todos los tamaños de vivienda, estudios incluidos (18,63 frente a 20,49). En los contratos nuevos un estudio de Rovaniemi cuesta 20,14 € por m²: un estudio que queda libre ahora cuesta alrededor de un 8 % más que uno ya alquilado, pero aun así menos que un estudio de contrato nuevo a nivel nacional, 21,11 € por m².',
+      a: 'No por los alquileres. La media de 14,63 € por m² está por debajo de los 15,99 € nacionales (Statistics Finland, 3.er trimestre de 2026), y Rovaniemi es más barata que el conjunto del país en todos los tamaños de vivienda, estudios incluidos (18,63 frente a 20,49). En los contratos nuevos un estudio de Rovaniemi cuesta 20,14 € por m². Un estudio que queda libre ahora cuesta alrededor de un 8 % más que uno ya alquilado, pero aun así menos que un estudio de contrato nuevo a nivel nacional, 21,11 € por m².',
     },
     {
       q: '¿Cuánto necesita al mes una persona sola en Rovaniemi?',
-      a: 'Solo calculamos lo que tiene una fuente: un estudio de 30 m² cuesta unos 560 € al mes (18,63 × 30) y la electricidad con 1800 kWh al año, unos 42 € al mes (1800 × 0,282 / 12). La comida, el internet, los seguros y el transporte se suman según sus propios hábitos.',
+      a: 'Solo calculamos lo que tiene una fuente. Un estudio de 30 m² cuesta unos 560 € al mes (18,63 × 30) y la electricidad con 1800 kWh al año, unos 42 € al mes (1800 × 0,282 / 12). La comida, el internet, los seguros y el transporte se suman según sus propios hábitos.',
     },
     {
       q: '¿Puedo recibir la ayuda a la vivienda en Laponia?',

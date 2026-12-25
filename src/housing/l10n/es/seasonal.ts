@@ -21,12 +21,12 @@ const copy: HousingPageCopy = {
     eyebrow: 'Trabajo de temporada, en invierno y en verano',
     title: '¿Dónde viven los trabajadores de temporada?',
     subtitle:
-      'Un apartamento compartido del personal, un apartamento vacacional con contrato de temporada o un alquiler municipal. La escasez de vivienda en las estaciones de esquí es real, y así es como la gente convive con ella.',
+      'Un apartamento compartido del personal, un apartamento vacacional con contrato de temporada o un alquiler municipal. En las estaciones de esquí falta vivienda, y así es como se las arregla la gente.',
   },
   authorNote:
     'Cifras de escasez de las noticias de Yle y Kesko de 2017–2026, canales de búsqueda de las propias páginas de los municipios. Nuestro sitio hermano laplandwork.com se ocupa de los empleos en sí.',
   intro: [
-    'La zona turística de Levi contrata a algo más de 2000 trabajadores de temporada para la temporada de invierno, calculaba ya en 2017 Kristiina Kukkohovi, directora gerente de Levin Matkailu Oy, y decía que la escasez de vivienda se estaba convirtiendo en un gran problema en todas las estaciones de Laponia (Yle, 25 de octubre de 2017). No ha mejorado: en la primavera de 2023 Yle informó de trabajadores de Levi y Ylläs que vivían en apartamentos vacacionales donde no podían registrar su dirección.',
+    'La zona turística de Levi contrata a algo más de 2000 trabajadores de temporada para la temporada de invierno, calculaba ya en 2017 Kristiina Kukkohovi, directora gerente de Levin Matkailu Oy, y decía que la escasez de vivienda se estaba convirtiendo en un gran problema en todas las estaciones de Laponia (Yle, 25 de octubre de 2017). No ha mejorado. En la primavera de 2023 Yle informó de trabajadores de Levi y Ylläs que vivían en apartamentos vacacionales donde no podían registrar su dirección.',
     'En junio de 2026 los propietarios del K-Market Jounin Kauppa de Äkäslompolo decidieron construir tres casas adosadas para su propio personal, porque hay pocos apartamentos y los alquileres se han disparado (Yle, 16 de junio de 2026). La tienda emplea a unos 20 trabajadores de temporada al año, y aproximadamente la mitad necesita una vivienda de alquiler (Kesko, 17 de junio de 2026).',
     'En Rovaniemi la empresa de contratación Career.fi llevó a unos 250 trabajadores a Laponia y los alojó en una decena de lugares distintos; dos trabajadores estonios pasaron dos inviernos viviendo con la familia del director de crecimiento después de que su apartamento de alquiler entrara en obras de renovación de tuberías. Encontrar alojamiento es «todo un circo cada año» (Yle, 9 de marzo de 2026).',
   ],
@@ -39,17 +39,17 @@ const copy: HousingPageCopy = {
         {
           title: '1. Alojamiento del empleador',
           body:
-            'La respuesta más habitual en las estaciones de esquí: el empleador alquila casas adosadas, cabañas y apartamentos vacacionales para el personal durante toda la temporada y descuenta el alquiler de su salario. En Ruka, un grupo de restaurantes ya alquilaba en 2017 cuatro propiedades vacacionales de noviembre a mayo para su personal (Yle, 25 de octubre de 2017). La ventaja: al llegar ya hay un techo. El riesgo: la vivienda se acaba cuando se acaba el trabajo.',
+            'Es la respuesta más habitual en las estaciones de esquí. El empleador alquila casas adosadas, cabañas y apartamentos vacacionales para el personal durante toda la temporada y descuenta el alquiler de su salario. En Ruka, un grupo de restaurantes ya alquilaba en 2017 cuatro propiedades vacacionales de noviembre a mayo para su personal (Yle, 25 de octubre de 2017). La ventaja es que al llegar ya hay un techo. El riesgo es que la vivienda se acaba cuando se acaba el trabajo.',
         },
         {
           title: '2. Un apartamento vacacional con contrato de temporada',
           body:
-            'Un apartamento de 80 m² de estilo alpino en Levi: 750 € al mes de mayo a noviembre, 2000 € por semana en temporada alta, 1650 € al mes todo el año (Yle, 25 de mayo de 2023). Barato en verano, imposible en invierno. Además, en un apartamento vacacional no se puede obtener una dirección oficial (Yle, 25 de mayo de 2023).',
+            'Un apartamento de 80 m² de estilo alpino en Levi costaba 750 € al mes de mayo a noviembre, 2000 € por semana en temporada alta y 1650 € al mes todo el año (Yle, 25 de mayo de 2023). Barato en verano, imposible en invierno. Además, en un apartamento vacacional no se puede obtener una dirección oficial (Yle, 25 de mayo de 2023).',
         },
         {
           title: '3. Un alquiler municipal',
           body:
-            'Kittilän Vuokratalot Oy, Inarin Vuokra-asunnot Oy (más de 500 viviendas en Ivalo, Inari y Saariselkä) y Asentopuulaaki en Sodankylä (unas 720 viviendas). Solicite en verano, antes de que empiece la temporada; pregunte a la empresa cuánto tiempo sigue vigente una solicitud.',
+            'Kittilän Vuokratalot Oy, Inarin Vuokra-asunnot Oy (más de 500 viviendas en Ivalo, Inari y Saariselkä) y Asentopuulaaki en Sodankylä (unas 720 viviendas). Presente la solicitud en verano, antes de que empiece la temporada; pregunte a la empresa cuánto tiempo sigue vigente una solicitud.',
         },
       ],
     },
@@ -69,10 +69,10 @@ const copy: HousingPageCopy = {
           event: 'kittila',
         },
         {
-          title: 'Ylläs: Äkäslompolo y Ylläsjärvi',
+          title: 'Äkäslompolo y Ylläsjärvi, en Ylläs',
           image: { src: '/images/housing-seasonal-card-yllas-tunturi.webp', alt: 'Ylläs visto al otro lado del lago de Äkäslompolo una mañana de septiembre' },
           body:
-            'Los comerciantes construyen para sí mismos: las tres casas adosadas de Jounin Kauppa están previstas, según el calendario actual, para noviembre–diciembre de 2026, con estudios, apartamentos de dos dormitorios pensados para compartir y apartamentos familiares de tres dormitorios, todos con sauna (Kesko, 17 de junio de 2026). El primer edificio modular del pueblo estaba casi terminado en octubre de 2025 (Yle, 16 de junio de 2026).',
+            'Los comerciantes construyen para sí mismos. Las tres casas adosadas de Jounin Kauppa están previstas, según el calendario actual, para noviembre–diciembre de 2026, con estudios, apartamentos de dos dormitorios pensados para compartir y apartamentos familiares de tres dormitorios, todos con sauna (Kesko, 17 de junio de 2026). El primer edificio modular del pueblo estaba casi terminado en octubre de 2025 (Yle, 16 de junio de 2026).',
           href: 'https://www.kesko.fi/media/uutiset-ja-tiedotteet/uutiset/2026/lapin-asuntopulaa-ratkomassa-k-market-jounin-kaupan-kauppiaat-rakennuttavat-kolme-rivitaloa-tyontekijoilleen/',
           linkLabel: 'Kesko, 17 de junio de 2026',
           event: 'yllas',
@@ -90,7 +90,7 @@ const copy: HousingPageCopy = {
           title: 'Rovaniemi',
           image: { src: '/images/housing-rovaniemi-lappia-card.webp', alt: 'La Casa Lappia en el centro de Rovaniemi' },
           body:
-            'Estudiantes, turistas y trabajadores de temporada compiten a la vez por los mismos estudios: en el verano de 2026 la fundación de vivienda estudiantil DAS recibió unas 550 solicitudes urgentes, un 15 por ciento más que un año antes, y casi el 90 por ciento de los solicitantes quería un estudio (Yle, 27 de julio de 2026).',
+            'Estudiantes, turistas y trabajadores de temporada compiten a la vez por los mismos estudios. En el verano de 2026 la fundación de vivienda estudiantil DAS recibió unas 550 solicitudes urgentes, un 15 por ciento más que un año antes, y casi el 90 por ciento de los solicitantes quería un estudio (Yle, 27 de julio de 2026).',
           href: 'https://yle.fi/a/74-20213937',
           linkLabel: 'Yle, 9 de marzo de 2026: escasez de vivienda en Rovaniemi',
           event: 'rovaniemi',
@@ -111,8 +111,8 @@ const copy: HousingPageCopy = {
       kicker: 'La temporada de verano',
       h2: 'El verano no es tranquilo.',
       paras: [
-        'El trabajo de verano en Laponia es una temporada propia: el turismo de todo el año de Rovaniemi, las zonas de senderismo, las obras y el pico veraniego de las tiendas. En verano los apartamentos vacacionales se alquilan por meses (750 € al mes de mayo a noviembre en el ejemplo de Levi, Yle, 25 de mayo de 2023).',
-        'En Rovaniemi, el director de crecimiento de una empresa de contratación espera alojar bajo un mismo techo a trabajadores de temporada en invierno y a obreros de la construcción y equipos deportivos en verano (Yle, 9 de marzo de 2026). Para quien llega en verano es una buena noticia: el alojamiento de personal construido para el invierno está vacío en verano.',
+        'El trabajo de verano en Laponia es una temporada propia, con el turismo de todo el año de Rovaniemi, las zonas de senderismo, las obras y el pico veraniego de las tiendas. En verano los apartamentos vacacionales se alquilan por meses (750 € al mes de mayo a noviembre en el ejemplo de Levi, Yle, 25 de mayo de 2023).',
+        'En Rovaniemi, el director de crecimiento de una empresa de contratación espera alojar bajo un mismo techo a trabajadores de temporada en invierno y a obreros de la construcción y equipos deportivos en verano (Yle, 9 de marzo de 2026). Para quien llega en verano es una buena noticia, porque el alojamiento de personal construido para el invierno está vacío en verano.',
       ],
       image: {
         src: '/images/housing-jouninkauppa.webp',
@@ -132,8 +132,8 @@ const copy: HousingPageCopy = {
         '¿Qué ocurre con el contrato de alquiler si el empleo termina antes que la temporada, o continúa más allá de ella?',
         '¿Puede registrar allí su dirección? La notificación de cambio de domicilio a DVV debe hacerse en el plazo de una semana desde la mudanza, y un apartamento vacacional a menudo no lo permite.',
         '¿Quién paga la electricidad, el agua y el internet?',
-        '¿Cómo llega al trabajo sin coche: distancia, autobús, autobús de esquí?',
-        '¿Hay fianza y cuándo se devuelve? Según la ley: desde el 1 de octubre de 2026, en un plazo de 14 días desde el fin del contrato (Rakli).',
+        '¿Cómo llegará al trabajo sin coche? ¿A qué distancia está y hay autobús o autobús de esquí?',
+        '¿Hay fianza y cuándo se devuelve? Según la ley, desde el 1 de octubre de 2026 debe devolverse en un plazo de 14 días desde el fin del contrato (Rakli).',
       ],
     },
   ],
@@ -144,7 +144,7 @@ const copy: HousingPageCopy = {
     },
     {
       q: '¿Cuándo debo empezar a buscar vivienda para la temporada de invierno?',
-      a: 'En verano. Solicite a las empresas municipales de vivienda (Kittilä, Inari, Sodankylä) antes de la temporada; en el ejemplo de Levi, un apartamento vacacional solo se podía alquilar por meses de mayo a noviembre (Yle, 25 de mayo de 2023).',
+      a: 'En verano. Presente la solicitud en las empresas municipales de vivienda (Kittilä, Inari, Sodankylä) antes de la temporada; en el ejemplo de Levi, un apartamento vacacional solo se podía alquilar por meses de mayo a noviembre (Yle, 25 de mayo de 2023).',
     },
     {
       q: '¿Puedo vivir en un apartamento vacacional durante toda la temporada?',

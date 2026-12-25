@@ -9,6 +9,8 @@ import {
   type CabinsApiData,
 } from '../lib/lomarengas';
 import { useLang, type Lang } from '../i18n/useLang';
+import { paikanNimi } from '../data/paikat';
+import { kirjaaPaikka, luePaikka } from '../lib/paikka';
 import { sido, taustat } from './osat/apu';
 
 /**
@@ -39,24 +41,24 @@ type BandCopy = {
 
 const COPY: Record<Lang, BandCopy> = {
   en: {
-    eyebrow: 'Straight from the inventory',
-    h2: (d) => `Real cabins in ${d}, real photos.`,
-    lead: 'A live pick from what Lomarengas currently rents out around the village. These are privately-owned cabins, booked by the week, and every photo below is of the actual property.',
-    weekFrom: 'week from {price} €',
+    eyebrow: 'Straight from the listings',
+    h2: (d) => `Cabins in ${d}, shown in their own photos.`,
+    lead: 'A selection of the cabins Lomarengas currently rents out around the village. They are privately owned and booked by the week, and every photo below shows the cabin itself.',
+    weekFrom: 'week from €{price}',
     guestsLabel: 'guests',
     bedroomsLabel: 'bedrooms',
     sizeLabel: 'size',
     viewCabin: 'View cabin',
     browseAll: 'Browse all {count} cabins in the area',
-    dataNote: 'Photos from Lomarengas product data, refreshed daily. Open a cabin to see its free weeks and the price for your week.',
+    dataNote: 'Photos from Lomarengas, updated daily. Open a cabin to see which weeks are available and the price for your week.',
   },
   fi: {
     eyebrow: 'Suoraan valikoimasta',
     // Colon construction on purpose: Finnish would need the place name in a
     // local case ("Ylläkseltä", "Leviltä", "Saariselältä") and those cannot be
     // built from the nominative, so the name stays uninflected before the colon.
-    h2: (d) => `${d}: aitoja mökkejä, aidot kuvat.`,
-    lead: 'Poimintoja siitä, mitä Lomarenkaalla on juuri nyt vuokralla kylän ympäriltä. Nämä ovat yksityisten omistamia mökkejä, jotka vuokrataan viikoksi kerrallaan, ja jokainen kuva on itse kohteesta.',
+    h2: (d) => `Vuokramökkejä kuvineen, ${d}.`,
+    lead: 'Poimintoja mökeistä, joita Lomarenkaalla on juuri nyt vuokralla kylän ympäristössä. Ne ovat yksityisten omistamia ja vuokrataan viikoksi kerrallaan. Jokainen kuva on kohteesta itsestään.',
     weekFrom: 'vko alkaen {price} €',
     guestsLabel: 'henkilöä',
     bedroomsLabel: 'makuuhuonetta',
@@ -67,7 +69,7 @@ const COPY: Record<Lang, BandCopy> = {
   },
   sv: {
     eyebrow: 'Direkt ur utbudet',
-    h2: (d) => `Riktiga stugor i ${d}, riktiga bilder.`,
+    h2: (d) => `Stugor i ${d}, med bilder på varje stuga.`,
     lead: 'Ett urval av det Lomarengas hyr ut runt byn just nu. Det här är privatägda stugor som hyrs veckovis, och varje bild är på det faktiska objektet.',
     weekFrom: 'vecka från {price} €',
     guestsLabel: 'personer',
@@ -79,8 +81,8 @@ const COPY: Record<Lang, BandCopy> = {
   },
   de: {
     eyebrow: 'Direkt aus dem Angebot',
-    h2: (d) => `Echte Hütten in ${d}, echte Fotos.`,
-    lead: 'Eine Auswahl aus dem, was Lomarengas rund um das Dorf gerade vermietet. Es sind privat geführte Hütten, wochenweise gebucht, und jedes Foto zeigt das tatsächliche Objekt.',
+    h2: (d) => `Hütten in ${d} mit Fotos vom Objekt.`,
+    lead: 'Eine Auswahl aus dem, was Lomarengas rund um das Dorf gerade vermietet. Die Hütten sind in Privatbesitz und werden wochenweise vermietet, und jedes Foto zeigt die Hütte selbst.',
     weekFrom: 'Woche ab {price} €',
     guestsLabel: 'Personen',
     bedroomsLabel: 'Schlafzimmer',
@@ -91,19 +93,19 @@ const COPY: Record<Lang, BandCopy> = {
   },
   fr: {
     eyebrow: 'Directement du catalogue',
-    h2: (d) => `De vrais chalets à ${d}, de vraies photos.`,
-    lead: 'Une sélection de ce que Lomarengas loue actuellement autour du village. Ce sont des chalets de propriétaires particuliers, loués à la semaine, et chaque photo montre le bien réel.',
+    h2: (d) => `Des chalets à louer à ${d}, photos à l'appui.`,
+    lead: 'Une sélection de ce que Lomarengas loue actuellement autour du village. Ce sont des chalets de propriétaires particuliers, loués à la semaine, et chaque photo montre le chalet en question.',
     weekFrom: 'semaine à partir de {price} €',
     guestsLabel: 'personnes',
     bedroomsLabel: 'chambres',
     sizeLabel: 'surface',
     viewCabin: 'Voir le chalet',
     browseAll: 'Voir les {count} chalets de la région',
-    dataNote: 'Photos issues des données produit Lomarengas, actualisées chaque jour. Ouvrez un chalet pour voir les semaines libres et le prix de votre semaine.',
+    dataNote: 'Photos fournies par Lomarengas, actualisées chaque jour. Ouvrez un chalet pour voir les semaines libres et le prix de votre semaine.',
   },
   es: {
     eyebrow: 'Directo del catálogo',
-    h2: (d) => `Cabañas reales en ${d}, fotos reales.`,
+    h2: (d) => `Cabañas en ${d}, con fotos de cada una.`,
     lead: 'Una selección de lo que Lomarengas alquila ahora mismo alrededor del pueblo. Son cabañas de propietarios particulares, alquiladas por semanas, y cada foto es del alojamiento real.',
     weekFrom: 'semana desde {price} €',
     guestsLabel: 'personas',
@@ -111,47 +113,47 @@ const COPY: Record<Lang, BandCopy> = {
     sizeLabel: 'tamaño',
     viewCabin: 'Ver cabaña',
     browseAll: 'Ver las {count} cabañas de la zona',
-    dataNote: 'Fotos de los datos de producto de Lomarengas, actualizadas a diario. Abra una cabaña para ver las semanas libres y el precio de su semana.',
+    dataNote: 'Fotos del catálogo de Lomarengas, actualizadas a diario. Abra una cabaña para ver las semanas libres y el precio de su semana.',
   },
   it: {
     eyebrow: 'Direttamente dal catalogo',
-    h2: (d) => `Baite vere a ${d}, foto vere.`,
+    h2: (d) => `Baite a ${d}, con foto.`,
     lead: 'Una selezione di ciò che Lomarengas affitta in questo momento intorno al villaggio. Sono baite di proprietari privati, affittate a settimana, e ogni foto ritrae la struttura reale.',
     weekFrom: 'settimana da {price} €',
     guestsLabel: 'persone',
     bedroomsLabel: 'camere',
-    sizeLabel: 'dimensione',
+    sizeLabel: 'superficie',
     viewCabin: 'Veda la baita',
     browseAll: 'Sfogli tutte le {count} baite della zona',
     dataNote: 'Foto dai dati di prodotto Lomarengas, aggiornate ogni giorno. Apra una baita per vedere le settimane libere e il prezzo della Sua settimana.',
   },
   nl: {
     eyebrow: 'Rechtstreeks uit het aanbod',
-    h2: (d) => `Echte huisjes in ${d}, echte foto’s.`,
-    lead: 'Een greep uit wat Lomarengas op dit moment rond het dorp verhuurt. Dit zijn particuliere huisjes die per week worden verhuurd, en elke foto is van het werkelijke object.',
+    h2: (d) => `Huisjes in ${d}, met foto’s van elk huisje.`,
+    lead: 'Een greep uit wat Lomarengas op dit moment rond het dorp verhuurt. Dit zijn particuliere huisjes die per week worden verhuurd, en elke foto hieronder is van het huisje zelf.',
     weekFrom: 'week vanaf {price} €',
     guestsLabel: 'personen',
     bedroomsLabel: 'slaapkamers',
     sizeLabel: 'oppervlakte',
     viewCabin: 'Bekijk huisje',
     browseAll: 'Bekijk alle {count} huisjes in de omgeving',
-    dataNote: 'Foto’s uit de Lomarengas-productgegevens, dagelijks bijgewerkt. Open een huisje om de vrije weken en de prijs voor uw week te zien.',
+    dataNote: 'Foto’s van Lomarengas, dagelijks bijgewerkt. Open een huisje om de vrije weken en de prijs voor uw week te zien.',
   },
   'pt-BR': {
     eyebrow: 'Direto do catálogo',
-    h2: (d) => `Chalés de verdade em ${d}, fotos de verdade.`,
-    lead: 'Uma seleção do que a Lomarengas aluga agora em torno do vilarejo. São chalés de proprietários particulares, alugados por semana, e cada foto é do imóvel real.',
+    h2: (d) => `Chalés para alugar em ${d}, com fotos do próprio imóvel.`,
+    lead: 'Uma seleção do que a Lomarengas aluga agora ao redor do vilarejo. São chalés de proprietários particulares, alugados por semana, e cada foto é do próprio imóvel.',
     weekFrom: 'semana a partir de {price} €',
     guestsLabel: 'pessoas',
     bedroomsLabel: 'quartos',
     sizeLabel: 'tamanho',
     viewCabin: 'Ver chalé',
     browseAll: 'Ver todos os {count} chalés da região',
-    dataNote: 'Fotos dos dados de produto da Lomarengas, atualizadas diariamente. Abra um chalé para ver as semanas livres e o preço da sua semana.',
+    dataNote: 'Fotos fornecidas pela Lomarengas, atualizadas diariamente. Abra um chalé para ver as semanas livres e o preço da sua semana.',
   },
   ja: {
-    eyebrow: '取扱い在庫から',
-    h2: (d) => `${d}の本物のコテージ、本物の写真。`,
+    eyebrow: '取扱物件から',
+    h2: (d) => `${d}のコテージを、実物の写真で。`,
     lead: 'Lomarengas が今この村の周辺で貸し出している物件からのセレクションです。個人所有のコテージを1週間単位で借りるかたちで、以下の写真はすべて実際の物件のものです。',
     weekFrom: '1週間 {price} € から',
     guestsLabel: '定員',
@@ -162,10 +164,10 @@ const COPY: Record<Lang, BandCopy> = {
     dataNote: '写真は Lomarengas の商品データより、毎日更新。コテージを開くと、空いている週とご希望の週の料金を確認できます。',
   },
   ko: {
-    eyebrow: '보유 물량에서 바로',
-    h2: (d) => `${d}의 진짜 통나무집, 진짜 사진.`,
-    lead: 'Lomarengas가 지금 이 마을 주변에서 임대 중인 물건 가운데 고른 것들입니다. 개인이 소유한 통나무집을 주 단위로 빌리는 방식이며, 아래 사진은 모두 실제 숙소의 사진입니다.',
-    weekFrom: '주 {price} € 부터',
+    eyebrow: 'Lomarengas의 통나무집',
+    h2: (d) => `${d}의 통나무집을 사진으로 확인하세요.`,
+    lead: 'Lomarengas가 지금 이 마을 주변에서 임대하는 숙소 가운데 고른 곳들입니다. 개인이 소유한 통나무집을 주 단위로 빌리는 방식이며, 아래 사진은 모두 해당 숙소의 사진입니다.',
+    weekFrom: '주 {price} €부터',
     guestsLabel: '인원',
     bedroomsLabel: '침실',
     sizeLabel: '면적',
@@ -175,7 +177,7 @@ const COPY: Record<Lang, BandCopy> = {
   },
   'zh-CN': {
     eyebrow: '直接来自在租房源',
-    h2: (d) => `${d}的真实木屋，真实照片。`,
+    h2: (d) => `${d}的木屋，照片均为实拍。`,
     lead: 'Lomarengas 目前在村庄周边出租的房源精选。这些都是私人所有的木屋，按周出租，下面每一张照片拍的都是房源本身。',
     weekFrom: '每周 {price} € 起',
     guestsLabel: '可住人数',
@@ -183,7 +185,7 @@ const COPY: Record<Lang, BandCopy> = {
     sizeLabel: '面积',
     viewCabin: '查看木屋',
     browseAll: '浏览本区域全部 {count} 处木屋',
-    dataNote: '照片来自 Lomarengas 商品数据，每日更新。打开木屋即可查看可订周次以及您所选周次的价格。',
+    dataNote: '照片来自 Lomarengas 的房源数据，每日更新。点开木屋即可查看可预订的周次和您所选那一周的价格。',
   },
 };
 
@@ -223,9 +225,9 @@ export default function CabinBand({
   const lang = useLang();
   const c = COPY[lang];
   const tabs = areas && areas.length ? areas : null;
-  const [tab, setTab] = useState<CabinArea>(tabs ? tabs[0] : (area as CabinArea));
+  const [tab, setTab] = useState<CabinArea>(() => (tabs ? (tabs.find((k) => k === luePaikka().alue) ?? tabs[0]) : (area as CabinArea)));
   const active: CabinArea = tabs ? tab : (area as CabinArea);
-  const activeName = destName && !tabs ? destName : AREA_NAMES[active];
+  const activeName = destName && !tabs ? destName : paikanNimi(AREA_NAMES[active], lang);
   const [data, setData] = useState<CabinsApiData | null>(getCachedCabins());
   const [failed, setFailed] = useState(false);
 
@@ -277,9 +279,9 @@ export default function CabinBand({
                 type="button"
                 role="tab"
                 aria-selected={active === key}
-                onClick={() => setTab(key)}
+                onClick={() => { setTab(key); kirjaaPaikka({ alue: key }); }}
               >
-                {AREA_NAMES[key]}
+                {paikanNimi(AREA_NAMES[key], lang)}
               </button>
             ))}
           </div>

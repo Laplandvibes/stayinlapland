@@ -76,14 +76,14 @@ const copy: HousingPageCopy = {
       band: true,
       cards: [
         {
-          title: 'ロヴァニエミ市：貸主',
+          title: 'ロヴァニエミ市が紹介する貸主',
           body: '市のページでは、法人の貸主としてKAS asunnot、M2-Kodit、Tarveasunnot、Avara、Lumo、物件検索サービスとしてOikotie、Vuokraovi、Qasaが紹介されています。貸主ごとに独自のオンライン申込みがあるので、複数に同時に申し込みましょう。',
           href: 'https://www.rovaniemi.fi/Asuminen-ja-ymparisto/Asuminen',
           linkLabel: 'rovaniemi.fi：住まい',
           event: 'rovaniemi_city',
         },
         {
-          title: 'DAS：学生向け',
+          title: '学生向けのDAS',
           body: 'Domus Arctica財団には約1,700戸があり、うち700戸がワンルーム、460戸が二部屋の住戸で、平均家賃はm²あたり€12.50です（Yle、2026年7月27日）。申込みは随時受け付けられ、有効期間は三か月で、8月と9月は新入生が優先されます。ロヴァニエミで義務教育修了後の教育機関に通っていれば申し込めます。',
           href: 'https://www.das.fi/en/apply/applying-info',
           linkLabel: 'das.fi：申込み案内',
@@ -111,7 +111,7 @@ const copy: HousingPageCopy = {
           event: 'oikotie',
         },
         {
-          title: 'NAL Rovaniemi：30歳未満',
+          title: '30歳未満向けのNAL Rovaniemi',
           body: 'フィンランド若者住宅協会のロヴァニエミ支部は、30歳未満向けの若者住宅を提供しています（市のリストより）。DASを利用できず、学生でもない場合の選択肢です。',
           href: 'https://www.rovaniemi.fi/Asuminen-ja-ymparisto/Asuminen',
           linkLabel: 'rovaniemi.fi：若者向け住宅',
@@ -125,7 +125,7 @@ const copy: HousingPageCopy = {
       h2: '一年に二度の混雑。',
       bullets: [
         '<strong>8月〜9月</strong>が最も厳しい時期です。DASは申込者全員を入居させられず、民間賃貸のワンルームも不足します（Yle、2026年7月27日）。',
-        '<strong>11月〜12月：</strong>一部のワンルームは、冬のシーズンに観光客向けの短期賃貸に回されます。定期借家契約は10月下旬に終わることが多いです（Yle、2026年7月27日）。',
+        '<strong>11月〜12月</strong>は、一部のワンルームが冬のシーズンに観光客向けの短期賃貸に回されます。定期借家契約は10月下旬に終わることが多いです（Yle、2026年7月27日）。',
         '<strong>春には</strong>、冬のシーズン向けに貸されていたワンルームが市場に戻ってきます。',
         '<strong>敷金</strong>は家賃三か月分が上限です（住宅賃貸借法第8条）。2026年10月1日からは、賃貸借の終了後14日以内に返還しなければなりません（Rakli）。',
       ],

@@ -17,7 +17,7 @@ const common: HousingCommonCopy = {
     "siblingsKicker": "Vivir en Laponia",
     "siblingsH2": "Las otras páginas sobre vivienda.",
     "photoCredit": "Foto: LaplandVibes",
-    "affiliateNote": "Enlace de socio: una reserva nos genera una comisión, el precio para usted es el mismo.",
+    "affiliateNote": "Enlace de afiliado. Si reserva, recibimos una comisión y el precio para usted es el mismo.",
     "onThisPage": "En esta página",
     "photo": "Foto",
     "photosHeading": "Créditos de las fotos",
@@ -27,12 +27,12 @@ const common: HousingCommonCopy = {
     "kicker": "Sitio hermano · LaplandWork.com",
     "h2a": "Primero el empleo,",
     "h2b": "la vivienda viene después.",
-    "body": "LaplandWork.com publica los empleos abiertos en Laponia: estaciones de esquí, hoteles, empresas de actividades y sanidad. Los empleos de temporada suelen incluir vivienda, así que mire las ofertas antes de buscar apartamento.",
-    "stripText": "LaplandWork.com: empleos abiertos en las estaciones de esquí, hoteles y sanidad de Laponia.",
+    "body": "LaplandWork.com publica las ofertas de empleo de Laponia en estaciones de esquí, hoteles, empresas de actividades y sanidad. Los empleos de temporada suelen incluir vivienda, así que mire las ofertas antes de buscar apartamento.",
+    "stripText": "En LaplandWork.com hay ofertas de empleo en las estaciones de esquí, los hoteles y la sanidad de Laponia.",
     "cta": "Ver empleos",
     "image": "/images/housing-yllas-hiihtokeskus.webp",
     "alt": "El alquiler de esquís y la escuela de esquí de la estación de Ylläs en verano, con los cañones de nieve guardados bajo el porche",
-    "caption": "Ylläs en julio de 2026: los cañones de nieve esperan a la temporada. Foto: LaplandVibes."
+    "caption": "En Ylläs, en julio de 2026, los cañones de nieve esperan a la temporada. Foto: LaplandVibes."
   },
   "sourceLabels": {
     "tkVuokrat": "Statistics Finland: Alquileres de viviendas, viviendas de alquiler del mercado libre, alquiler medio por m² 3.er trimestre de 2026 (tabla 15fa, consultada el 24 dic 2026)",
@@ -102,8 +102,8 @@ const common: HousingCommonCopy = {
     "fmi1991": "Instituto Meteorológico Finlandés: Estadísticas climáticas de Finlandia 1991–2020 (Informes 2021:8), estaciones de Rovaniemi, Sodankylä y Utsjoki Kevo",
     "fmiLumi": "Instituto Meteorológico Finlandés: Estadísticas de nieve (inicio y fin de la nieve permanente 1991–2020)",
     "fmiVuodenajat": "Instituto Meteorológico Finlandés: Estaciones astronómicas (noche polar y sol de medianoche)",
-    "fmiRevontulet": "Instituto Meteorológico Finlandés: Las auroras, preguntas y respuestas",
-    "fmiRevontuletMissa": "Instituto Meteorológico Finlandés: ¿Dónde y cuándo se ven las auroras?",
+    "fmiRevontulet": "Instituto Meteorológico Finlandés: Las auroras boreales, preguntas y respuestas",
+    "fmiRevontuletMissa": "Instituto Meteorológico Finlandés: ¿Dónde y cuándo se ven las auroras boreales?",
     "fmiJoulu": "Instituto Meteorológico Finlandés: La época navideña (nieve en Nochebuena, 1991–2020)",
     "fmiPilvi": "Instituto Meteorológico Finlandés: Se acerca de nuevo la época más oscura del año (5 dic 2014)",
     "timeanddate": "timeanddate.com: salida y puesta del sol 2027 (Rovaniemi, Sodankylä, Kittilä, Ivalo, Utsjoki; fuente secundaria)",
@@ -126,7 +126,7 @@ const common: HousingCommonCopy = {
     "simerock": "Simerock 13–14 ago 2027",
     "arcticSnowHotel": "Arctic SnowHotel: apertura el 15 dic 2026"
   },
-  "adsNote": "Enlaces de afiliados: si se registra a través de ellos, ganamos una pequeña comisión. Su precio es el mismo.",
+  "adsNote": "Enlaces de afiliados. Si se registra a través de ellos, ganamos una pequeña comisión. Su precio es el mismo.",
   "adsWrap": {
     "moving": {
       "kicker": "Anuncio · en torno a la mudanza",
@@ -145,14 +145,14 @@ const common: HousingCommonCopy = {
     },
     "renting": {
       "kicker": "Anuncio · para inquilinos",
-      "title": "Además del alquiler: electricidad y una tarifa móvil",
+      "title": "Además del alquiler, la electricidad y una tarifa móvil",
       "lead": "El inquilino suele contratar por su cuenta la electricidad, y se puede hacer en línea antes del día de la mudanza. Un número finlandés facilita los trámites bancarios y los servicios de Suomi.fi, y una eSIM cubre los primeros días hasta que tenga un número finlandés."
     },
     "winter": {
       "kicker": "Anuncio · su primer invierno",
       "title": "Abríguese bien para el invierno en Laponia",
       "lead": "El día a día con frío exige un abrigo cálido y buenas capas de ropa. Conviene tener ambas cosas antes de que llegue el frío fuerte.",
-      "note": "Enlaces de afiliados: si compra a través de ellos, ganamos una pequeña comisión. Su precio es el mismo."
+      "note": "Enlaces de afiliados. Si compra a través de ellos, ganamos una pequeña comisión. Su precio es el mismo."
     }
   },
   "cabins": {
@@ -172,7 +172,7 @@ const common: HousingCommonCopy = {
     "size": "Superficie",
     "view": "Ver cabaña",
     "browseAll": "Las {count} cabañas: {area}",
-    "note": "Enlaces de afiliados: si reserva a través de Lomarengas, ganamos una pequeña comisión. Su precio es el mismo. Abra una cabaña para ver sus semanas libres y el precio de su semana. La página de reserva de Lomarengas se abre en inglés, ya que Lomarengas está disponible en finés e inglés.",
+    "note": "Enlaces de afiliados. Si reserva a través de Lomarengas, ganamos una pequeña comisión. Su precio es el mismo. Abra una cabaña para ver sus semanas libres y el precio de su semana. La página de reserva de Lomarengas se abre en inglés, ya que Lomarengas está disponible en finés e inglés.",
     "updated": "Catálogo actualizado"
   }
 };

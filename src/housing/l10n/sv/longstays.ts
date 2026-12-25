@@ -18,12 +18,12 @@ const copy: HousingPageCopy = {
     eyebrow: 'Från en månad till en vinter',
     title: 'En månad i finska Lappland.',
     subtitle:
-      'En möblerad hyreslägenhet, en stuga per vecka eller boende från din arbetsgivare: tre sätt att bo i Lappland från en månad till en hel vinter, och vad varje avtal kräver av dig.',
+      'En möblerad hyreslägenhet, en stuga som hyrs veckovis eller boende från din arbetsgivare. Här är tre sätt att bo i Lappland från en månad till en hel vinter, och vad varje avtal kräver av dig.',
   },
   authorNote:
     'Lagstiftning från Finlex (lagen om hyra av bostadslägenhet 481/1995, ändring 531/2026), adressanmälan från Digitaliserings- och befolkningsdatabyrån, stugornas uppgifter från Lomarengas produktflöde. Kontrollerat den 15 november 2026.',
   intro: [
-    'En månads distansarbete i Levi, en vinter i Rovaniemi eller en säsong i en skidort: en längre vistelse i Lappland handlar oftast om ett av tre alternativ. De skiljer sig i pris, men ännu mer i vilket slags avtal du får och vad lagen då skyddar.',
+    'Det kan gälla en månads distansarbete i Levi, en vinter i Rovaniemi eller en säsong på en skidort. En längre vistelse i Lappland handlar oftast om ett av tre alternativ. De skiljer sig i pris, men ännu mer i vilket slags avtal du får och vad lagen då skyddar.',
     'Om du kommer på semester och inte för att bo finns hotell och stugor på vår systersajt <a href="https://laplandstays.com/sv/" target="_blank" rel="noopener">laplandstays.com</a> och villor på <a href="https://laplandluxuryvillas.com/sv/" target="_blank" rel="noopener">laplandluxuryvillas.com</a>.',
   ],
   sections: [
@@ -34,12 +34,12 @@ const copy: HousingPageCopy = {
       cards: [
         {
           title: 'Möblerad hyreslägenhet',
-          body: 'Ett <strong>hyresavtal för bostad</strong>, vid en längre vistelse oftast tidsbundet. Hyreslagen skyddar dig: depositionen är högst tre månadshyror, och från och med 1 oktober 2026 ska den betalas tillbaka inom 14 dagar.',
+          body: 'Ett <strong>hyresavtal för bostad</strong>, vid en längre vistelse oftast tidsbundet. Hyreslagen skyddar dig. Depositionen är högst tre månadshyror, och från och med 1 oktober 2026 ska den betalas tillbaka inom 14 dagar.',
           href: '/rentals',
-          linkLabel: 'Hyresbostäder stad för stad',
+          linkLabel: 'Hyresbostäder ort för ort',
         },
         {
-          title: 'Stuga per vecka',
+          title: 'Stuga veckovis',
           body: 'Semesterstugor hyrs ut per vecka via en förmedlare, och villkoren är oftast förmedlarens boknings- och avbokningsvillkor. Hyreslagen gäller en lägenhet som hyrs för boende, inte logiföretagens verksamhet. Lediga stugor med bilder finns nedan.',
         },
         {
@@ -65,7 +65,7 @@ const copy: HousingPageCopy = {
     {
       id: 'address',
       kicker: 'Adressanmälan',
-      h2: 'Tre månader eller mer: anmäl din adress.',
+      h2: 'Stannar du i tre månader eller längre ska du anmäla din adress.',
       paras: [
         'Enligt Digitaliserings- och befolkningsdatabyrån ska du alltid göra flyttanmälan när din bostadsadress ändras och vistelsen varar minst tre månader. Om du återvänder till samma permanenta adress inom ett år är flytten tillfällig och din permanenta adress gäller fortfarande.',
         'Anmälan görs tidigast en månad före flyttdagen och senast en vecka efter flytten. Vid en permanent flytt finns resten, som vinterdäck, elavtal och din hälsocentral, i <a href="/moving-to-lapland/">flyttchecklistan</a>.',

@@ -18,13 +18,13 @@ const copy: HousingPageCopy = {
     eyebrow: 'Commune d’Inari, 7 244 habitants',
     title: 'Louer à Ivalo et Inari.',
     subtitle:
-      'Le marché locatif le plus septentrional de Finlande : une société communale, quelques bailleurs privés et la saison de Saariselkä. Par où commencer.',
+      'Sur le marché locatif le plus septentrional de Finlande, il y a une société communale, quelques bailleurs privés et la saison de Saariselkä. Par où commencer.',
   },
   authorNote:
     'Inarin Vuokra-asunnot Oy et les bailleurs privés tirés de la page logement de la commune d’Inari, population de Statistics Finland, loyers au m² de Statistics Finland (région de Laponie 2026T3). Vérifié le 24 décembre 2026.',
   checked: 'Vérifié le 24 décembre 2026',
   intro: [
-    'La commune d’Inari compte 7 244 habitants (Statistics Finland, 31 décembre 2025), et selon la commune, l’intérêt pour s’y installer a augmenté, ce qui l’a conduite à dresser sur sa page une liste de prestataires de location (inari.fi).',
+    'La commune d’Inari compte 7 244 habitants (Statistics Finland, 31 décembre 2025), et selon la commune, l’intérêt pour s’y installer a augmenté, ce qui l’a conduite à dresser sur sa page une liste de bailleurs (inari.fi).',
     'La société communale Inarin Vuokra-asunnot Oy loue plus de 500 logements à Ivalo, Inari, Saariselkä, Nellim et Sevettijärvi, du studio au logement familial. Les bailleurs privés de la liste de la commune sont Bilto Oy, Ivalon vuokra-asunnot, IvaloCenter, Rakennusliike Holmberg Oy et Uni Kodit (inari.fi).',
     'Statistics Finland ne publie pas de chiffre de loyer distinct pour Inari ; le chiffre régional de la Laponie est donc affiché ci-dessous. Le logement des saisonniers de Saariselkä a sa propre page.',
   ],
@@ -37,13 +37,13 @@ const copy: HousingPageCopy = {
       cards: [
         {
           title: 'Inarin Vuokra-asunnot Oy',
-          body: 'La société de logement communale : plus de 500 logements à Ivalo, Inari, Saariselkä, Nellim et Sevettijärvi, à proximité des services de base. Logements vacants et demandes sur le site de la société.',
+          body: 'La société de logement communale loue plus de 500 logements à Ivalo, Inari, Saariselkä, Nellim et Sevettijärvi, à proximité des services de base. Logements vacants et demandes sur le site de la société.',
           href: 'https://inarinvuokra-asunnot.fi/',
           linkLabel: 'inarinvuokra-asunnot.fi',
           event: 'inari_company',
         },
         {
-          title: 'Commune d’Inari : les bailleurs privés',
+          title: 'Les bailleurs privés recensés par la commune d’Inari',
           body: 'La page logement de la commune recense Bilto Oy, Ivalon vuokra-asunnot, IvaloCenter, Rakennusliike Holmberg Oy et Uni Kodit avec leurs coordonnées, ainsi que le groupe Facebook de location Sodankylä–Inari–Utsjoki. Plus d’informations : inari@inari.fi.',
           href: 'https://www.inari.fi/fi/palvelut/asuminen.html',
           linkLabel: 'inari.fi : se loger',
@@ -51,7 +51,7 @@ const copy: HousingPageCopy = {
         },
         {
           title: 'Oikotie et Vuokraovi',
-          body: 'Annonces de particuliers pour la commune d’Inari ; les logements d’Ivalo et de Saariselkä sont dans la même recherche. Les annonces sont peu nombreuses : créez donc une alerte de recherche.',
+          body: 'Annonces de particuliers pour la commune d’Inari ; les logements d’Ivalo et de Saariselkä sont dans la même recherche. Les annonces sont peu nombreuses, alors créez une alerte de recherche.',
           href: 'https://asunnot.oikotie.fi/vuokra-asunnot/inari',
           linkLabel: 'Oikotie : locations à Inari',
           event: 'oikotie',

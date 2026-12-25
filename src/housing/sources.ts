@@ -12,8 +12,8 @@ const DEFS = {
   tkVuokrat: {
     fi: 'Tilastokeskus: Vuokrat, vapaarahoitteiset vuokra-asunnot, keskineliövuokra 2026Q3 (taulukko 15fa, luettu 24.12.2026)',
     en: 'Statistics Finland: Rents of dwellings, free-market rental flats, average rent per m² 2026Q3 (table 15fa, read 24 Dec 2026)',
-    fr: 'Statistics Finland : loyers des logements, logements locatifs du marché libre, loyer moyen au m² 2026Q3 (tableau 15fa, consulté le 24 décembre 2026)',
-    nl: 'Statistics Finland: huren van woningen, vrije-sectorhuurwoningen, gemiddelde huur per m² 2026Q3 (tabel 15fa, geraadpleegd op 24 december 2026)',
+    fr: 'Statistics Finland : loyers des logements, logements locatifs du marché libre, loyer moyen au m² 2026T3 (tableau 15fa, consulté le 24 décembre 2026)',
+    nl: 'Statistics Finland: huren van woningen, vrijesectorhuurwoningen, gemiddelde huur per m² 2026Q3 (tabel 15fa, geraadpleegd op 24 december 2026)',
     url: 'https://pxdata.stat.fi/PxWeb/pxweb/fi/StatFin/StatFin__asvu/15fa.px/',
   },
   tkVaesto: {
@@ -142,7 +142,7 @@ const DEFS = {
   },
   yle2026rovaniemi: {
     fi: 'Yle 9.3.2026: Rovaniemen asuntopula synnytti luovan ratkaisun – sesonkityöntekijät asuivat pomonsa luona',
-    en: 'Yle, 9 Mar 2026: Rovaniemi’s housing shortage produced a creative fix – seasonal workers lived with their boss',
+    en: 'Yle, 9 Mar 2026: Rovaniemi’s housing shortage produced a creative fix, with seasonal workers living with their boss',
     url: 'https://yle.fi/a/74-20213937',
   },
   rovaniemi: {
@@ -256,7 +256,7 @@ const DEFS = {
   },
   asentopuulaakiVapaat: {
     fi: 'Asentopuulaaki Oy: Asuntohaku, vapaat ja vapautuvat asunnot (luettu 24.12.2026)',
-    en: 'Asentopuulaaki Oy: Flat search, free and soon-free flats (read 24 Dec 2026)',
+    en: 'Asentopuulaaki Oy: Flat search, flats available now or soon (read 24 Dec 2026)',
     url: 'https://www.asentopuulaaki.fi/asuntohaku/',
   },
   asentopuulaakiMuutto: {

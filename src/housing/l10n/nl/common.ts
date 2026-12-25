@@ -53,7 +53,7 @@ const common: HousingCommonCopy = {
     "asentopuulaaki": "Asentopuulaaki Oy: objecten, met de huur van elke woning (geraadpleegd op 24 december 2026)",
     "asentopuulaakiHaku": "Asentopuulaaki Oy: een woning aanvragen",
     "asentopuulaakiVapaat": "Asentopuulaaki Oy: zoekfunctie, vrije woningen en woningen die binnenkort vrijkomen (geraadpleegd op 24 december 2026)",
-    "asentopuulaakiMuutto": "Asentopuulaaki Oy: uitverhuizen (opzegtermijn en teruggave van de waarborgsom)",
+    "asentopuulaakiMuutto": "Asentopuulaaki Oy: verhuizen uit de woning (opzegtermijn en teruggave van de waarborgsom)",
     "sodankyla2025": "Gemeente Sodankylä, 2 juli 2025: 36 nieuwe woningen opgeleverd in Sodankylä, het woningaanbod groeit",
     "sodankylaAsuntola": "Gemeente Sodankylä, 5 maart 2026: de gemeente richt een studentenhuis in",
     "sodankylaOpintolaina": "Gemeente Sodankylä: proef met regionale compensatie voor studieleningen",
@@ -117,7 +117,7 @@ const common: HousingCommonCopy = {
     },
     "renting": {
       "kicker": "Advertentie · voor huurders",
-      "title": "Naast de huur: stroom en een mobiel abonnement",
+      "title": "Naast de huur ook stroom en een mobiel abonnement",
       "lead": "Huurders regelen meestal zelf hun stroomcontract, en dat kan online vóór de verhuisdag. Met een Fins telefoonnummer gaan bankzaken en Suomi.fi-diensten makkelijker, en een eSIM overbrugt de eerste dagen totdat u een Fins nummer hebt."
     },
     "winter": {
@@ -131,7 +131,7 @@ const common: HousingCommonCopy = {
     "ad": "Advertentie",
     "kicker": "Een huisje per week",
     "h2": "Beschikbare huisjes met foto’s.",
-    "lead": "Huisjes worden per week verhuurd, ook voor meerdere weken achter elkaar. De gegevens komen uit de productfeed van Lomarengas en worden elke dag bijgewerkt.",
+    "lead": "Huisjes worden per week verhuurd, ook voor meerdere weken achter elkaar. De gegevens komen van Lomarengas en worden elke dag bijgewerkt.",
     "tabs": {
       "levi": "Levi",
       "yllas": "Ylläs",
@@ -145,7 +145,7 @@ const common: HousingCommonCopy = {
     "view": "Huisje bekijken",
     "browseAll": "Alle {count} huisjes: {area}",
     "note": "Affiliatelinks: als u via Lomarengas boekt, ontvangen wij een kleine commissie. Uw prijs blijft hetzelfde. Open een huisje om de vrije weken en de prijs voor uw week te zien. De boekingspagina van Lomarengas opent in het Engels (Lomarengas is beschikbaar in het Fins en het Engels).",
-    "updated": "Feed bijgewerkt"
+    "updated": "Gegevens bijgewerkt"
   }
 };
 

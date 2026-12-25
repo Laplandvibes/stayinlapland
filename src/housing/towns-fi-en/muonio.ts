@@ -41,7 +41,7 @@ const sivu: HousingCopyMap = {
           { title: 'Muonion kunta', body: 'Kunnalla on yli sata vuokra-asuntoa, enimmäkseen yksiöitä, kaksioita ja kolmioita, kaikki aivan keskustan tuntumassa. Hakemus tehdään verkossa. Kysymyksiin vastaa asumisneuvonta@muonio.fi.', href: 'https://www.muonio.fi/asuminen-ja-ymparisto/asuminen/kunnan-vuokra-asunnot.html', linkLabel: 'Asunnot ja hakemus', event: 'muonio_municipality' },
           { title: 'Kalustettu huone soluasunnosta', body: 'Pirkantiellä huone maksaa 385 euroa kuukaudessa, ja hintaan sisältyvät lämpö, sähkö ja vesi. Vakuus on 350 euroa. Opiskelijat sekä kunnalle ja hyvinvointialueelle töihin tulevat ovat etusijalla.', href: 'https://www.muonio.fi/asuminen-ja-ymparisto/asuminen/kunnan-vuokra-asunnot/soluasunnot.html', linkLabel: 'Soluasunnot', event: 'muonio_shared' },
           { title: 'Asumisneuvonta', body: 'Kunnan maksuton neuvonta auttaa asunnon etsimisessä ja muutossa. Myös yksityiset vuokranantajat ilmoittavat sille asunnoistaan.', href: 'https://www.muonio.fi/asuminen-ja-ymparisto/asuminen/asumisneuvonta-2.html', linkLabel: 'Kunnan asumisneuvonta', event: 'muonio_advice' },
-          { title: 'Oikotie ja Vuokraovi', body: 'Yksityisten ja välittäjien ilmoitukset kunnalla Muonio.', href: PORTAALIT('Muonio'), linkLabel: 'Oikotie, Muonio', event: 'oikotie' },
+          { title: 'Oikotie ja Vuokraovi', body: 'Yksityisten ja välittäjien ilmoitukset. Hae kunnan nimellä Muonio.', href: PORTAALIT('Muonio'), linkLabel: 'Oikotie, Muonio', event: 'oikotie' },
         ],
       },
       {
@@ -98,7 +98,7 @@ const sivu: HousingCopyMap = {
       { q: 'Mistä Muoniosta saa asunnon talveksi?', a: 'Kysy ensin työnantajalta ja ota yhteyttä kunnan maksuttomaan asumisneuvontaan. Kunnan asuntoihin hakijoita on moninkertaisesti, joten jätä hakemus hyvissä ajoin.' },
     ],
     cta: {
-      partner: 'hotels', kicker: 'Ensimmäiset yöt', h2: 'Majoitus näyttöjen ajaksi.', lead: 'Katso asunto paikan päällä ennen allekirjoitusta. Kumppanihaku näyttää vapaat huoneet päivän hinnoin.',
+      partner: 'hotels', kicker: 'Ensimmäiset yöt', h2: 'Majoitus näyttöjen ajaksi.', lead: 'Katso asunto paikan päällä ennen allekirjoitusta. Kumppanimme haku näyttää vapaat huoneet päivän hinnoin.',
       chips: [{ label: 'Muonio', destination: 'Muonio', sid: 'rentals_muonio_first_weeks' }, { label: 'Levi', destination: 'Levi', sid: 'rentals_muonio_levi' }],
     },
     sources: [...pickSources('fi', SOURCES), ...omat(OMAT, 'fi')],
@@ -113,7 +113,7 @@ const sivu: HousingCopyMap = {
     modified: '2026-12-24',
     intro: [
       'Muonio has 2,323 residents (Statistics Finland, 31 Dec 2025), ten more than a year earlier. In winter people come to work in tourism and cold-weather car testing, and many of them need a home for a fixed period.',
-      'The municipality says there are many times more applicants than flats to give. In April 2026 there were 25 applicants for state-subsidised flats and not a single empty one (Varke).',
+      'The municipality says there are many times more applicants than flats to offer. In April 2026 there were 25 applicants for state-subsidised flats and not a single empty one (Varke).',
     ],
     sections: [
       {
@@ -179,7 +179,7 @@ const sivu: HousingCopyMap = {
       { q: 'Where can I find a flat in Muonio for the winter?', a: 'Ask your employer first and contact the municipality’s free housing advice. There are many times more applicants than municipal flats, so apply in good time.' },
     ],
     cta: {
-      partner: 'hotels', kicker: 'The first nights', h2: 'A place to stay while you view homes.', lead: 'See the flat in person before you sign. The partner search shows free rooms at today’s prices.',
+      partner: 'hotels', kicker: 'The first nights', h2: 'A place to stay while you view homes.', lead: 'See the flat in person before you sign. The partner search shows available rooms at today’s prices.',
       chips: [{ label: 'Muonio', destination: 'Muonio', sid: 'rentals_muonio_first_weeks' }, { label: 'Levi', destination: 'Levi', sid: 'rentals_muonio_levi' }],
     },
     sources: [...pickSources('en', SOURCES), ...omat(OMAT, 'en')],

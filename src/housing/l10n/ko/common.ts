@@ -28,11 +28,11 @@ const common: HousingCommonCopy = {
     "h2a": "먼저 일자리,",
     "h2b": "집은 그다음입니다.",
     "body": "LaplandWork.com에는 스키 리조트, 호텔, 액티비티 업체, 의료 분야 등 라플란드의 채용 공고가 올라옵니다. 시즌 일자리에는 주거가 딸려 오는 경우가 많으니, 집을 찾기 전에 먼저 채용 공고를 확인하세요.",
-    "stripText": "LaplandWork.com: 라플란드 스키 리조트, 호텔, 의료 분야의 채용 공고.",
+    "stripText": "LaplandWork.com에서 라플란드 스키 리조트, 호텔, 의료 분야의 채용 공고를 확인하세요.",
     "cta": "일자리 보기",
     "image": "/images/housing-yllas-hiihtokeskus.webp",
     "alt": "여름의 윌래스 리조트 스키 대여점과 스키 학교, 차양 아래에 보관된 인공 눈 제조기",
-    "caption": "2026년 7월의 윌래스: 인공 눈 제조기가 시즌을 기다립니다. 사진: LaplandVibes."
+    "caption": "2026년 7월의 윌래스에서 인공 눈 제조기가 시즌을 기다립니다. 사진: LaplandVibes."
   },
   "sourceLabels": {
     "tkVuokrat": "핀란드 통계청: 주택 임대료, 자유시장 임대 주택, ㎡당 평균 월세 2026Q3(표 15fa, 2026년 12월 24일 열람)",
@@ -145,7 +145,7 @@ const common: HousingCommonCopy = {
     },
     "renting": {
       "kicker": "광고 · 세입자용",
-      "title": "월세 외에 챙길 것: 전기와 휴대전화 요금제",
+      "title": "월세 외에 전기와 휴대전화 요금제도 챙기세요",
       "lead": "세입자는 대개 전기 계약을 직접 하며, 이삿날 전에 온라인으로 할 수 있습니다. 핀란드 전화번호가 있으면 은행 업무와 Suomi.fi 서비스를 이용하기가 더 쉬워지고, 번호를 받기 전 첫 며칠은 eSIM으로 해결할 수 있습니다."
     },
     "winter": {
@@ -159,7 +159,7 @@ const common: HousingCommonCopy = {
     "ad": "광고",
     "kicker": "주 단위로 빌리는 캐빈",
     "h2": "사진과 함께 보는 이용 가능한 캐빈.",
-    "lead": "캐빈은 한 주 단위로 임대되며, 여러 주를 연달아 빌릴 수도 있습니다. 상세 정보는 Lomarengas 상품 피드에서 가져오며 매일 갱신됩니다.",
+    "lead": "캐빈은 한 주 단위로 임대되며, 여러 주를 연달아 빌릴 수도 있습니다. 상세 정보는 Lomarengas 상품 데이터에서 가져오며 매일 갱신됩니다.",
     "tabs": {
       "levi": "레비",
       "yllas": "윌래스",
@@ -171,9 +171,9 @@ const common: HousingCommonCopy = {
     "bedrooms": "침실",
     "size": "면적",
     "view": "캐빈 보기",
-    "browseAll": "캐빈 {count}개 전체: {area}",
+    "browseAll": "{area} 캐빈 {count}개 모두 보기",
     "note": "제휴 링크입니다. Lomarengas를 통해 예약하시면 저희에게 소정의 수수료가 지급되며, 고객님이 내시는 가격은 같습니다. 캐빈을 열면 비어 있는 주와 원하는 주의 가격을 볼 수 있습니다. Lomarengas 예약 페이지는 영어로 열립니다(Lomarengas는 핀란드어와 영어로 제공됩니다).",
-    "updated": "피드 갱신"
+    "updated": "정보 갱신"
   }
 };
 

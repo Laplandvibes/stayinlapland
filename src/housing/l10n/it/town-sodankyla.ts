@@ -30,7 +30,7 @@ const copy: HousingPageCopy = {
   checked: 'Verificato il 24 dicembre 2026',
   intro: [
     'Sodankylä aveva 8.095 abitanti alla fine del 2025 (Statistics Finland). Il comune possiede circa 720 appartamenti in affitto, affittati dalla sua controllata Asentopuulaaki Oy (sodankyla.fi). Quasi tutti gli appartamenti dell’elenco della società sono nel villaggio principale; gli altri sono ad Aska, Orajärvi, Riipi, Torvinen e Vaalajärvi.',
-    'Secondo il comune, la carenza di alloggi che per anni ha afflitto Sodankylä si è attenuata: nell’estate 2025 è stato completato Käpyriihi, con 36 nuovi appartamenti, lungo il fiume Jeesiöjoki (Comune di Sodankylä, 2 luglio 2025). La ricerca appartamenti della società elenca di volta in volta gli appartamenti liberi o che si stanno liberando, con il loro affitto e la data in cui si liberano (Asentopuulaaki).',
+    'Secondo il comune, la carenza di alloggi che per anni ha afflitto Sodankylä si è attenuata. Nell’estate 2025 è stato completato Käpyriihi, con 36 nuovi appartamenti, lungo il fiume Jeesiöjoki (Comune di Sodankylä, 2 luglio 2025). La ricerca appartamenti della società elenca di volta in volta gli appartamenti liberi o che si stanno liberando, con il loro affitto e la data in cui si liberano (Asentopuulaaki).',
     'La carenza non è del tutto finita. Nel settembre 2025 il direttore tecnico del comune ha detto a Yle che rende ancora difficile portare lavoratori a Sodankylä, anche se il lavoro c’è (Yle, 11 settembre 2025).',
   ],
   sections: [
@@ -48,11 +48,11 @@ const copy: HousingPageCopy = {
           ['Condomini nel centro, 1968–1970', '10,20'],
           ['Case a schiera nei villaggi periferici', '7,40–10,90'],
         ],
-        foot: 'Calcolato dall’affitto di ogni appartamento dell’elenco immobili di Asentopuulaaki Oy, 15 novembre 2026: 42 edifici, 597 appartamenti. Il deposito è pari a una mensilità, l’acqua si paga in anticipo e l’inquilino paga l’elettricità domestica. Nelle case dei villaggi con riscaldamento elettrico l’inquilino paga anche il riscaldamento, che la società stima in circa 100 € al mese in estate e 200 € in inverno.',
+        foot: 'Calcolato dall’affitto di ogni appartamento dell’elenco immobili di Asentopuulaaki Oy, 15 novembre 2026 (42 edifici, 597 appartamenti). Il deposito è pari a una mensilità, l’acqua si paga in anticipo e l’inquilino paga l’elettricità domestica. Nelle case dei villaggi con riscaldamento elettrico l’inquilino paga anche il riscaldamento, che la società stima in circa 100 € al mese in estate e 200 € in inverno.',
       },
       paras: [
         '<strong>Esempi:</strong> un bilocale di 55 m² in un condominio del centro 632 € al mese; un bilocale di 42 m² a Käpyriihi 756 €; una casa a schiera di 80 m² con tre locali a Kaanaanmaa 800 €.',
-        '<strong>Affitti privati:</strong> i bilocali a libero mercato costavano in media 11,73 € al m² nell’area postale del centro di Sodankylä a ottobre–dicembre 2025 (Statistics Finland, tabella 13eb). Non esiste un dato comunale più recente: Sodankylä non è nell’attuale tabella degli affitti di Statistics Finland.',
+        '<strong>Affitti privati:</strong> i bilocali a libero mercato costavano in media 11,73 € al m² nell’area postale del centro di Sodankylä a ottobre–dicembre 2025 (Statistics Finland, tabella 13eb). Non esiste un dato comunale più recente, perché Sodankylä non è nell’attuale tabella degli affitti di Statistics Finland.',
       ],
     },
     {
@@ -116,7 +116,7 @@ const copy: HousingPageCopy = {
       h2: 'La guarnigione cresce; la miniera chiude nel 2034.',
       bullets: [
         'La Brigata Jaeger (Jääkäriprikaati) dà lavoro a circa 400 persone e addestra circa 2.200 militari di leva all’anno (Esercito finlandese). Nella guarnigione di Sodankylä si sta costruendo una caserma per quasi 700 militari di leva, prevista per l’inizio del 2028 (Yle, 2 aprile 2026).',
-        'La miniera di Kevitsa di Boliden ha annunciato 77 tagli di posti di lavoro a maggio 2026, e la chiusura della miniera è prevista per il 2034 (Yle, 26 maggio 2026).',
+        'La miniera di Kevitsa di Boliden ha annunciato il taglio di 77 posti di lavoro a maggio 2026, e la chiusura della miniera è prevista per il 2034 (Yle, 26 maggio 2026).',
         'La miniera di Sakatti progettata da Anglo American dovrebbe entrare in funzione intorno al 2032, ma il progetto è ancora in fase di autorizzazione, e la sezione della Lapponia dell’Associazione finlandese per la conservazione della natura ha presentato ricorso in tribunale contro la decisione su Sakatti (Anglo American; Yle, 18 giugno 2026).',
         'Il comune cita anche la comunità scientifica di Tähtelä e la stazione sul fjäll di Luosto (sodankyla.fi). Luosto dista 38 km dal villaggio principale (OpenStreetMap).',
       ],
@@ -128,7 +128,7 @@ const copy: HousingPageCopy = {
       bullets: [
         'A Sodankylä la notte polare dura solo quattro giorni, appena prima di Natale (Istituto meteorologico finlandese).',
         'L’aeroporto più vicino è Kittilä, a 93 km, e il centro di Rovaniemi dista 130 km (OpenStreetMap).',
-        'Per gli studenti: REDU ha una residenza studentesca a Sodankylä, e a marzo 2026 il comune ha annunciato una residenza per studenti delle superiori e adulti in grandi appartamenti di Asentopuulaaki (redu.fi; Comune di Sodankylä, 5 marzo 2026).',
+        'Per gli studenti, REDU ha una residenza studentesca a Sodankylä, e a marzo 2026 il comune ha annunciato una residenza per studenti delle superiori e adulti in grandi appartamenti di Asentopuulaaki (redu.fi; Comune di Sodankylä, 5 marzo 2026).',
       ],
     },
     {

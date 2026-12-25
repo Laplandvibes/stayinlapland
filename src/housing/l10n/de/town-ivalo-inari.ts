@@ -18,7 +18,7 @@ const copy: HousingPageCopy = {
     eyebrow: 'Gemeinde Inari, 7.244 Einwohner',
     title: 'Mietwohnungen in Ivalo und Inari.',
     subtitle:
-      'Finnlands nördlichster Mietmarkt: eine kommunale Gesellschaft, ein paar private Vermieter und die Saison in Saariselkä. Wo Sie am besten anfangen.',
+      'Auf Finnlands nördlichstem Mietmarkt gibt es eine kommunale Gesellschaft, ein paar private Vermieter und die Saison in Saariselkä. Hier steht, wo Sie am besten anfangen.',
   },
   authorNote:
     'Inarin Vuokra-asunnot Oy und die privaten Vermieter von der eigenen Wohnungsseite der Gemeinde Inari, Einwohnerzahl von Statistik Finnland, Mieten pro m² von Statistik Finnland (Region Lappland 2026Q3). Geprüft am 24. Dezember 2026.',
@@ -37,13 +37,13 @@ const copy: HousingPageCopy = {
       cards: [
         {
           title: 'Inarin Vuokra-asunnot Oy',
-          body: 'Die kommunale Wohnungsgesellschaft: über 500 Wohnungen in Ivalo, Inari, Saariselkä, Nellim und Sevettijärvi, in bequemer Reichweite der Grundversorgung. Freie Wohnungen und Bewerbung auf der eigenen Seite der Gesellschaft.',
+          body: 'Die kommunale Wohnungsgesellschaft hat über 500 Wohnungen in Ivalo, Inari, Saariselkä, Nellim und Sevettijärvi, nahe an den wichtigsten Diensten. Freie Wohnungen und Bewerbung auf der eigenen Seite der Gesellschaft.',
           href: 'https://inarinvuokra-asunnot.fi/',
           linkLabel: 'inarinvuokra-asunnot.fi',
           event: 'inari_company',
         },
         {
-          title: 'Gemeinde Inari: private Vermieter',
+          title: 'Liste privater Vermieter der Gemeinde Inari',
           body: 'Die Wohnungsseite der Gemeinde führt Bilto Oy, Ivalon vuokra-asunnot, IvaloCenter, Rakennusliike Holmberg Oy und Uni Kodit mit Kontaktdaten auf, dazu die Mietgruppe Sodankylä–Inari–Utsjoki auf Facebook. Weitere Informationen unter inari@inari.fi.',
           href: 'https://www.inari.fi/fi/palvelut/asuminen.html',
           linkLabel: 'inari.fi: Wohnen',
@@ -51,7 +51,7 @@ const copy: HousingPageCopy = {
         },
         {
           title: 'Oikotie und Vuokraovi',
-          body: 'Private Inserate unter der Gemeinde Inari. Wohnungen in Ivalo und Saariselkä sind in derselben Suche. Es gibt nur wenige Inserate, richten Sie also einen Such-Alarm ein.',
+          body: 'Private Inserate unter der Gemeinde Inari. Wohnungen in Ivalo und Saariselkä sind in derselben Suche. Es gibt nur wenige Inserate, speichern Sie also einen Suchauftrag.',
           href: 'https://asunnot.oikotie.fi/vuokra-asunnot/inari',
           linkLabel: 'Oikotie: Mietwohnungen in Inari',
           event: 'oikotie',
@@ -115,7 +115,7 @@ const copy: HousingPageCopy = {
     },
     {
       q: 'Gibt es Mietwohnungen in Saariselkä?',
-      a: 'Die kommunale Gesellschaft hat auch Wohnungen in Saariselkä, und Arbeitgeber bringen Saisonpersonal selbst unter. Auf dem freien Markt sind Wohnungen in Saariselkä meist Ferienhäuser.',
+      a: 'Die kommunale Gesellschaft hat auch Wohnungen in Saariselkä, und Arbeitgeber bringen Saisonpersonal selbst unter. Auf dem freien Markt sind Wohnungen in Saariselkä meist Ferienwohnungen.',
     },
   ],
   cta: {

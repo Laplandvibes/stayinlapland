@@ -25,14 +25,14 @@ const copy: HousingPageCopy = {
   authorNote:
     'Jede Zahl stammt von Statistik Finnland, Kela oder dem Verband der finnischen Kommunen. Die Beispiele sind aus diesen Zahlen berechnet und zeigen ihre Formel. Keine Schätzungen.',
   intro: [
-    'Bei den Kosten gibt es zwei Lapplands. Rovaniemi ist eine Universitätsstadt, in der Studierende und Touristen um die Studios konkurrieren. In den Skigebieten folgt der Preis der Saison. An der Küste und in den kleinen Gemeinden ist das Wohnen am geräumigsten und günstigsten, aber ein Auto ist Pflicht.',
-    'Unten stehen die vier Posten, aus denen ein Monatsbudget wirklich besteht: Miete, Strom, Fortbewegung und Kinder. Für Lebensmittelpreise gibt es keine Statistik speziell für Lappland, deshalb raten wir nicht.',
+    'Bei den Kosten hat Lappland zwei Gesichter. Rovaniemi ist eine Universitätsstadt, in der Studierende und Touristen um die Studios konkurrieren. In den Skigebieten richtet sich der Preis nach der Saison. An der Küste und in den kleinen Gemeinden wohnt man am geräumigsten und günstigsten, aber ohne Auto geht es dort nicht.',
+    'Ein Monatsbudget besteht aus den vier Posten unten, also Miete, Strom, Fortbewegung und Kinder. Für Lebensmittelpreise gibt es keine eigene Statistik für Lappland, deshalb nennen wir keine Schätzung.',
   ],
   sections: [
     {
       id: 'rent',
       kicker: 'Miete',
-      h2: 'Günstiger als der Landesdurchschnitt, außer wenn nicht.',
+      h2: 'Günstiger als der Landesdurchschnitt, mit Ausnahmen.',
       table: {
         caption: 'Durchschnittsmiete in €/m²/Monat, frei finanzierte Mietwohnungen, 2026Q3',
         head: ['', 'Rovaniemi', 'Lappland (Region)', 'Ganz Finnland'],
@@ -46,7 +46,7 @@ const copy: HousingPageCopy = {
       },
       paras: [
         '<strong>Beispiele:</strong> ein Studio von 30 m² in Rovaniemi etwa 560 € im Monat (18,63 × 30), eine Zweizimmerwohnung von 50 m² in Rovaniemi etwa 720 € (14,40 × 50), eine Dreizimmerwohnung von 75 m² zum Durchschnitt der Region Lappland etwa 830 € (11,08 × 75).',
-        'Die Ausnahme ist der Winter in den Skigebieten: Nahe dem Zentrum von Levi kostete eine Wohnung von 80 m² in einem Haus im Alpenstil von Mai bis November 750 € im Monat, in der Hochsaison aber 2.000 € pro Woche (Yle, 25. Mai 2023). Ein ganzjähriger Mietvertrag für dieselbe Wohnung lag bei 1.650 € im Monat. Der Preis im Skigebiet ist nicht der Preis Lapplands.',
+        'Die Ausnahme ist der Winter in den Skigebieten. Nahe dem Zentrum von Levi kostete eine Wohnung von 80 m² in einem Haus im Alpenstil von Mai bis November 750 € im Monat, in der Hochsaison aber 2.000 € pro Woche (Yle, 25. Mai 2023). Ein ganzjähriger Mietvertrag für dieselbe Wohnung lag bei 1.650 € im Monat. Die Preise in den Skigebieten gelten nicht für ganz Lappland.',
       ],
     },
     {
@@ -75,7 +75,7 @@ const copy: HousingPageCopy = {
       h2: 'Dieser Posten ist in Lappland größer.',
       paras: [
         'Benzin 95E10 kostete im Juni 2026 im finnischen Durchschnitt 2,09 € pro Liter und Diesel 2,15 € (Statistik Finnland). Entfernungen aus den Fahrtrouten von LaplandVibes: Kemi–Rovaniemi 118 km, Rovaniemi–Ylläs 175 km, Sodankylä–Saariselkä 130 km.',
-        '<strong>Beispiel:</strong> ein täglicher Arbeitsweg von 40 km, 22 Arbeitstage, 7 l/100 km: 880 km × 0,07 l/km × 2,09 € = etwa 129 € im Monat für Benzin. Im Zentrum von Rovaniemi kommen Sie ohne Auto aus. In einem Fjäll-Dorf gehört das Auto zur Miete, auch wenn der Vertrag es nicht sagt.',
+        '<strong>Beispiel:</strong> ein täglicher Arbeitsweg von 40 km, 22 Arbeitstage, 7 l/100 km: 880 km × 0,07 l/km × 2,09 € = etwa 129 € im Monat für Benzin. Im Zentrum von Rovaniemi kommen Sie ohne Auto aus. In einem Fjäll-Dorf müssen Sie das Auto zur Miete dazurechnen, auch wenn davon nichts im Vertrag steht.',
       ],
     },
     {
@@ -103,7 +103,7 @@ const copy: HousingPageCopy = {
       kicker: 'Kinder',
       h2: 'Kita nach Einkommen, Schule kostenlos.',
       bullets: [
-        'Ab dem 1. August 2026 beträgt die höchste Gebühr der frühkindlichen Bildung 335 € im Monat pro Kind, die niedrigste erhobene 32 €, und das zweite Kind zahlt höchstens 134 € (Verband der finnischen Kommunen). Die Gebühr richtet sich nach dem Familieneinkommen, bei niedrigem Einkommen kann sie also null betragen.',
+        'Ab dem 1. August 2026 beträgt die höchste Gebühr der frühkindlichen Bildung 335 € im Monat pro Kind, die niedrigste erhobene 32 €, und für das zweite Kind zahlen Sie höchstens 134 € (Verband der finnischen Kommunen). Die Gebühr richtet sich nach dem Familieneinkommen, bei niedrigem Einkommen kann sie also null betragen.',
         'Vorschule und Grundbildung sind kostenlos, Lernmaterial und Schulessen eingeschlossen (Grundbildungsgesetz, § 31). Bei einem Schulweg von über fünf Kilometern organisiert die Gemeinde die Beförderung (§ 32).',
       ],
     },
@@ -114,15 +114,15 @@ const copy: HousingPageCopy = {
       band: true,
       cards: [
         {
-          title: 'Günstiger: die Miete',
+          title: 'Die Miete ist günstiger',
           body: 'Lapplands Durchschnittsmiete liegt bei 13,14 € pro m², landesweit bei 15,99 € (Statistik Finnland 2026Q3). Rovaniemi liegt mit 14,63 € dazwischen.',
         },
         {
-          title: 'Teurer: Fortbewegung und Heizung',
+          title: 'Fortbewegung und Heizung sind teurer',
           body: 'Entfernungen von hundert Kilometern und eine lange Heizsaison. Der Preis einer Kilowattstunde und eines Liters ist derselbe wie im Süden, die Menge nicht.',
         },
         {
-          title: 'Gleich: Kita und Schule',
+          title: 'Kita und Schule kosten gleich viel',
           body: 'Die Gebühren der frühkindlichen Bildung und der kostenlose Schulbesuch gelten landesweit. Für eine Familie mit Kindern ist die größte Ersparnis in Lappland die Miete.',
         },
       ],
@@ -131,11 +131,11 @@ const copy: HousingPageCopy = {
   faqs: [
     {
       q: 'Ist Rovaniemi eine teure Stadt zum Leben?',
-      a: 'Nicht bei den Mieten: Die Durchschnittsmiete von 14,63 € pro m² liegt unter den 15,99 € des Landes (Statistik Finnland 2026Q3), und Rovaniemi ist in jeder Wohnungsgröße günstiger als das ganze Land, Studios eingeschlossen (18,63 gegenüber 20,49). Bei Neuvermietungen kostet ein Studio in Rovaniemi 20,14 € pro m²: Ein Studio, das jetzt frei wird, kostet etwa 8 % mehr als ein bereits vermietetes, aber immer noch weniger als ein Studio bei Neuvermietung im Landesschnitt, 21,11 € pro m².',
+      a: 'Nicht bei den Mieten. Die Durchschnittsmiete von 14,63 € pro m² liegt unter den 15,99 € des Landes (Statistik Finnland 2026Q3), und Rovaniemi ist in jeder Wohnungsgröße günstiger als das ganze Land, Studios eingeschlossen (18,63 gegenüber 20,49). Bei Neuvermietungen kostet ein Studio in Rovaniemi 20,14 € pro m². Ein Studio, das jetzt frei wird, kostet also etwa 8 % mehr als ein bereits vermietetes, aber immer noch weniger als ein Studio bei Neuvermietung im Landesschnitt, 21,11 € pro m².',
     },
     {
       q: 'Wie viel braucht eine Einzelperson pro Monat in Rovaniemi?',
-      a: 'Wir rechnen nur mit Zahlen, die eine Quelle haben: ein Studio von 30 m² etwa 560 € im Monat (18,63 × 30) und Strom bei 1.800 kWh im Jahr etwa 42 € im Monat (1.800 × 0,282 / 12). Lebensmittel, Internet, Versicherung und Verkehr kommen je nach Ihren eigenen Gewohnheiten hinzu.',
+      a: 'Wir rechnen nur mit Zahlen, die eine Quelle haben. Ein Studio von 30 m² kostet etwa 560 € im Monat (18,63 × 30) und Strom bei 1.800 kWh im Jahr etwa 42 € im Monat (1.800 × 0,282 / 12). Lebensmittel, Internet, Versicherung und Verkehr kommen je nach Ihren eigenen Gewohnheiten hinzu.',
     },
     {
       q: 'Kann ich in Lappland Wohngeld bekommen?',

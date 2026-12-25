@@ -21,30 +21,30 @@ const copy: HousingPageCopy = {
     eyebrow: 'Seizoenswerk, winter en zomer',
     title: 'Waar wonen seizoenswerkers?',
     subtitle:
-      'Een gedeelde personeelswoning, een vakantieappartement op seizoenshuur of een gemeentelijke huurwoning. De woningnood in de skigebieden is echt, en zo gaan mensen ermee om.',
+      'Een gedeelde personeelswoning, een vakantieappartement op seizoenshuur of een gemeentelijke huurwoning. In de skigebieden is er woningnood, en zo gaan mensen ermee om.',
   },
   authorNote:
-    'Cijfers over het tekort uit het nieuws van Yle en Kesko 2017–2026, zoekkanalen van de eigen pagina’s van de gemeenten. Onze zustersite laplandwork.com behandelt de banen zelf.',
+    'Cijfers over het tekort uit het nieuws van Yle en Kesko 2017–2026, zoekkanalen van de eigen pagina’s van de gemeenten. De vacatures zelf staan op onze zustersite laplandwork.com.',
   intro: [
-    'Het toeristengebied Levi neemt voor het winterseizoen ruim 2.000 seizoenswerkers aan, schatte Kristiina Kukkohovi, directeur van Levin Matkailu Oy, al in 2017, en volgens haar werd de woningnood in elk skigebied van Lapland een groot probleem (Yle, 25 oktober 2017). Het is niet beter geworden: in het voorjaar van 2023 berichtte Yle over werknemers in Levi en Ylläs die in vakantieappartementen wonen waar ze geen adres kunnen laten registreren.',
+    'Het toeristengebied Levi neemt voor het winterseizoen ruim 2.000 seizoenswerkers aan, schatte Kristiina Kukkohovi, directeur van Levin Matkailu Oy, al in 2017, en volgens haar werd de woningnood in elk skigebied van Lapland een groot probleem (Yle, 25 oktober 2017). Het is niet beter geworden. In het voorjaar van 2023 berichtte Yle over werknemers in Levi en Ylläs die in vakantieappartementen wonen waar ze geen adres kunnen laten registreren.',
     'In juni 2026 besloten de eigenaren van K-Market Jounin Kauppa in Äkäslompolo drie rijtjeshuizen te bouwen voor hun eigen personeel, omdat er te weinig woningen zijn en de huren hoog zijn opgelopen (Yle, 16 juni 2026). De winkel heeft ongeveer 20 seizoenswerkers per jaar, en ruwweg de helft van hen heeft een huurwoning nodig (Kesko, 17 juni 2026).',
     'In Rovaniemi bracht het wervingsbureau Career.fi ongeveer 250 werknemers naar Lapland en bracht ze onder op een tiental verschillende plekken; twee Estse werknemers woonden twee winters bij het gezin van de groeidirecteur nadat in hun huurwoning een leidingrenovatie begon. Woonruimte vinden is “elk jaar een hele toestand” (Yle, 9 maart 2026).',
   ],
   sections: [
     {
       id: 'three-ways',
-      kicker: 'Drie manieren om een seizoen te wonen',
-      h2: 'Personeelshuisvesting, een seizoenshuur of een gemeentelijke woning.',
+      kicker: 'Drie manieren om een seizoen lang te wonen',
+      h2: 'Personeelshuisvesting, seizoenshuur of een gemeentelijke woning.',
       cards: [
         {
           title: '1. Personeelshuisvesting',
           body:
-            'Het meest gegeven antwoord in de skigebieden: de werkgever huurt rijtjeshuizen, huisjes en vakantieappartementen voor het personeel voor het hele seizoen en houdt de huur in op uw loon. In Ruka huurde een restaurantgroep in 2017 al vier vakantiewoningen van november tot mei voor haar personeel (Yle, 25 oktober 2017). Het voordeel: u hebt meteen een dak boven uw hoofd als u aankomt. Het risico: met de baan verliest u ook de woning.',
+            'De meest gebruikelijke oplossing in de skigebieden. De werkgever huurt rijtjeshuizen, huisjes en vakantieappartementen voor het personeel voor het hele seizoen en houdt de huur in op uw loon. In Ruka huurde een restaurantgroep in 2017 al vier vakantiewoningen van november tot mei voor haar personeel (Yle, 25 oktober 2017). Het voordeel is dat u meteen een dak boven uw hoofd hebt als u aankomt. Het risico is dat u met de baan ook de woning verliest.',
         },
         {
           title: '2. Een vakantieappartement op seizoenshuur',
           body:
-            'Een appartement van 80 m² in een gebouw in alpenstijl in Levi: € 750 per maand van mei tot november, € 2.000 per week in het hoogseizoen, € 1.650 per maand het hele jaar door (Yle, 25 mei 2023). Goedkoop in de zomer, onbetaalbaar in de winter. Bij een vakantieappartement kunt u bovendien geen officieel adres krijgen (Yle, 25 mei 2023).',
+            'Een appartement van 80 m² in een gebouw in alpenstijl in Levi kostte € 750 per maand van mei tot november, € 2.000 per week in het hoogseizoen en € 1.650 per maand het hele jaar door (Yle, 25 mei 2023). Goedkoop in de zomer, onbetaalbaar in de winter. Bij een vakantieappartement kunt u bovendien geen officieel adres krijgen (Yle, 25 mei 2023).',
         },
         {
           title: '3. Een gemeentelijke huurwoning',
@@ -69,10 +69,10 @@ const copy: HousingPageCopy = {
           event: 'kittila',
         },
         {
-          title: 'Ylläs: Äkäslompolo en Ylläsjärvi',
+          title: 'Ylläs, met Äkäslompolo en Ylläsjärvi',
           image: { src: '/images/housing-seasonal-card-yllas-tunturi.webp', alt: 'Ylläs gezien over het meer bij Äkäslompolo op een septemberochtend' },
           body:
-            'Winkeliers bouwen voor zichzelf: de drie rijtjeshuizen van Jounin Kauppa worden volgens de huidige planning in november–december 2026 opgeleverd, met studio’s, tweeslaapkamerwoningen om te delen en gezinswoningen met drie slaapkamers, elk met een sauna (Kesko, 17 juni 2026). Het eerste modulaire gebouw van het dorp was in oktober 2025 bijna klaar (Yle, 16 juni 2026).',
+            'Winkeliers bouwen zelf. De drie rijtjeshuizen van Jounin Kauppa worden volgens de huidige planning in november–december 2026 opgeleverd, met studio’s, tweeslaapkamerwoningen om te delen en gezinswoningen met drie slaapkamers, elk met een sauna (Kesko, 17 juni 2026). Het eerste modulaire gebouw van het dorp was in oktober 2025 bijna klaar (Yle, 16 juni 2026).',
           href: 'https://www.kesko.fi/media/uutiset-ja-tiedotteet/uutiset/2026/lapin-asuntopulaa-ratkomassa-k-market-jounin-kaupan-kauppiaat-rakennuttavat-kolme-rivitaloa-tyontekijoilleen/',
           linkLabel: 'Kesko, 17 juni 2026',
           event: 'yllas',
@@ -90,7 +90,7 @@ const copy: HousingPageCopy = {
           title: 'Rovaniemi',
           image: { src: '/images/housing-rovaniemi-lappia-card.webp', alt: 'Het Lappia-huis in het centrum van Rovaniemi' },
           body:
-            'Studenten, toeristen en seizoenswerkers strijden tegelijk om dezelfde studio’s: in de zomer van 2026 ontving de studentenhuisvestingsstichting DAS ongeveer 550 spoedaanvragen, 15 procent meer dan een jaar eerder, en bijna 90 procent van de aanvragers wilde een studio (Yle, 27 juli 2026).',
+            'Studenten, toeristen en seizoenswerkers strijden tegelijk om dezelfde studio’s. In de zomer van 2026 ontving de studentenhuisvestingsstichting DAS ongeveer 550 spoedaanvragen, 15 procent meer dan een jaar eerder, en bijna 90 procent van de aanvragers wilde een studio (Yle, 27 juli 2026).',
           href: 'https://yle.fi/a/74-20213937',
           linkLabel: 'Yle, 9 maart 2026: woningnood in Rovaniemi',
           event: 'rovaniemi',
@@ -111,8 +111,8 @@ const copy: HousingPageCopy = {
       kicker: 'Het zomerseizoen',
       h2: 'De zomer is geen stille tijd.',
       paras: [
-        'Zomerwerk in Lapland is een seizoen op zich: het toerisme in Rovaniemi dat het hele jaar doorgaat, de wandelgebieden, de bouwplaatsen en de zomerpiek van de winkels. In de zomer worden vakantieappartementen per maand verhuurd (€ 750 per maand van mei tot november in het voorbeeld van Levi, Yle, 25 mei 2023).',
-        'In Rovaniemi hoopt de groeidirecteur van een wervingsbureau seizoenswerkers in de winter onder één dak te brengen, en bouwvakkers en sportteams in de zomer (Yle, 9 maart 2026). Voor wie in de zomer aankomt is dat goed nieuws: personeelshuisvesting die voor de winter is gebouwd, staat in de zomer leeg.',
+        'Zomerwerk in Lapland is een seizoen op zich, met het toerisme in Rovaniemi dat het hele jaar doorgaat, de wandelgebieden, de bouwplaatsen en de zomerdrukte in de winkels. In de zomer worden vakantieappartementen per maand verhuurd (€ 750 per maand van mei tot november in het voorbeeld van Levi, Yle, 25 mei 2023).',
+        'In Rovaniemi hoopt de groeidirecteur van een wervingsbureau seizoenswerkers in de winter onder één dak te brengen, en bouwvakkers en sportteams in de zomer (Yle, 9 maart 2026). Voor wie in de zomer aankomt is dat goed nieuws, want personeelshuisvesting die voor de winter is gebouwd, staat in de zomer leeg.',
       ],
       image: {
         src: '/images/housing-jouninkauppa.webp',
@@ -132,8 +132,8 @@ const copy: HousingPageCopy = {
         'Wat gebeurt er met het huurcontract als de baan eindigt voordat het seizoen voorbij is, of er langer doorloopt?',
         'Kunt u zich daar laten inschrijven? De adreswijziging bij DVV moet binnen een week na de verhuizing worden doorgegeven, en een vakantieappartement komt daar vaak niet voor in aanmerking.',
         'Wie betaalt de elektriciteit, het water en het internet?',
-        'Hoe komt u zonder auto op uw werk: afstand, bus, skibus?',
-        'Is er een waarborgsom, en wanneer krijgt u die terug? De wet: vanaf 1 oktober 2026 binnen 14 dagen nadat de huur is geëindigd (Rakli).',
+        'Hoe komt u zonder auto op uw werk? Hoe ver is het, en rijdt er een bus of skibus?',
+        'Is er een waarborgsom, en wanneer krijgt u die terug? Volgens de wet moet dat vanaf 1 oktober 2026 binnen 14 dagen nadat de huur is geëindigd (Rakli).',
       ],
     },
   ],
@@ -148,7 +148,7 @@ const copy: HousingPageCopy = {
     },
     {
       q: 'Kan ik het hele seizoen in een vakantieappartement wonen?',
-      a: 'Ja, als de eigenaar een seizoenshuur aanbiedt, maar bij een vakantieappartement kunt u geen officieel adres krijgen (Yle, 25 mei 2023).',
+      a: 'Ja, als de eigenaar een seizoenscontract aanbiedt, maar bij een vakantieappartement kunt u geen officieel adres krijgen (Yle, 25 mei 2023).',
     },
   ],
   cta: {
@@ -156,7 +156,7 @@ const copy: HousingPageCopy = {
     kicker: 'De eerste nachten',
     h2: 'Voordat u de sleutels in handen hebt.',
     lead:
-      'Het seizoen begint vaak voordat de woning vrij is. Onze partnerzoekmachine toont beschikbare kamers en appartementen tegen de prijzen van vandaag.',
+      'Het seizoen begint vaak voordat de woning vrij is. De zoekmachine van onze partner toont beschikbare kamers en appartementen tegen de prijzen van vandaag.',
     chips: [
       { label: 'Levi', destination: 'Levi', sid: 'seasonal_first_nights_levi' },
       { label: 'Ylläs', destination: 'Äkäslompolo', sid: 'seasonal_first_nights_yllas' },

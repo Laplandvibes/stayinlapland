@@ -124,10 +124,10 @@ export const SEASONAL: HousingCopyMap = {
         bullets: [
           'Sisältyykö asunto työsuhteeseen vai vuokraatko sen erikseen? Paljonko palkasta lähtee, ja näkyykö se palkkalaskelmassa?',
           'Saatko oman huoneen vai jaatko sen? Montako ihmistä asunnossa on, ja onko sinulla oma lukko?',
-          'Mitä sopimukselle tapahtuu, jos työsuhde päättyy ennen kautta tai jatkuu sen yli?',
+          'Mitä sopimukselle tapahtuu, jos työsuhde päättyy ennen kauden loppua tai jatkuu sen yli?',
           'Voitko ilmoittaa asunnon osoitteeksesi? Muuttoilmoitus tehdään viimeistään viikon kuluttua muutosta, ja loma-asuntoon se ei usein onnistu.',
           'Kuka maksaa sähkön, veden ja netin?',
-          'Miten pääset töihin ilman autoa? Kysy matka, bussi ja hiihtobussi.',
+          'Miten pääset töihin ilman autoa? Kysy matkan pituus sekä bussin ja hiihtobussin vuorot.',
           'Pitääkö maksaa vakuus, ja milloin saat sen takaisin? Lain mukaan se palautetaan 14 päivässä vuokrasuhteen päättymisestä (Rakli).',
         ],
       },
@@ -151,7 +151,7 @@ export const SEASONAL: HousingCopyMap = {
       kicker: 'Ensimmäiset yöt',
       h2: 'Ennen kuin avaimet ovat kädessä.',
       lead:
-        'Kausi alkaa usein ennen kuin asunto vapautuu. Kumppanihaku näyttää vapaat huoneet ja huoneistot päivän hinnoin.',
+        'Kausi alkaa usein ennen kuin asunto vapautuu. Kumppanimme haku näyttää vapaat huoneet ja huoneistot päivän hinnoin.',
       chips: [
         { label: 'Levi', destination: 'Levi', sid: 'seasonal_first_nights_levi' },
         { label: 'Ylläs', destination: 'Äkäslompolo', sid: 'seasonal_first_nights_yllas' },
@@ -170,14 +170,14 @@ export const SEASONAL: HousingCopyMap = {
       eyebrow: 'Seasonal work, winter and summer',
       title: 'Where do seasonal workers live?',
       subtitle:
-        'A shared staff flat, a holiday apartment on a seasonal lease or a municipal rental. The housing shortage in the ski resorts is real, and this is how people live with it.',
+        'A shared staff flat, a holiday apartment on a seasonal lease or a municipal rental. The ski resorts are short of housing, and this is how people live with it.',
     },
     authorNote:
       'Shortage figures from Yle and Kesko news 2017–2026, search channels from the municipalities’ own pages. Our sister site laplandwork.com handles the jobs themselves.',
     intro: [
-      'The Levi tourist area hires just over 2,000 seasonal workers for the winter season, estimated Kristiina Kukkohovi, managing director of Levin Matkailu Oy, back in 2017, and she said the housing shortage was becoming a big problem in every Lapland resort (Yle, 25 Oct 2017). It has not eased: in spring 2023 Yle reported on Levi and Ylläs workers living in holiday apartments where they cannot register an address.',
+      'Kristiina Kukkohovi, managing director of Levin Matkailu Oy, estimated back in 2017 that the Levi tourist area hires just over 2,000 seasonal workers for the winter season. She said the housing shortage was becoming a big problem in every Lapland resort (Yle, 25 Oct 2017). It has not eased. In spring 2023 Yle reported on Levi and Ylläs workers living in holiday apartments where they cannot register an address.',
       'In June 2026 the owners of K-Market Jounin Kauppa in Äkäslompolo decided to build three row houses for their own staff, because there are too few flats and rents have climbed high (Yle, 16 Jun 2026). The shop employs about 20 seasonal workers a year, and roughly half of them need a rented home (Kesko, 17 Jun 2026).',
-      'In Rovaniemi the recruitment company Career.fi brought about 250 workers to Lapland and housed them in some ten different places; two Estonian workers spent two winters living with the growth director’s family after their rental flat went into pipe renovation. Finding housing is “quite a show every year” (Yle, 9 Mar 2026).',
+      'In Rovaniemi the recruitment company Career.fi brought about 250 workers to Lapland and housed them in some ten different places. Two Estonian workers spent two winters living with the family of the company’s growth director after pipe replacement work began in their rental flat. Finding housing is “quite a show every year” (Yle, 9 Mar 2026).',
     ],
     sections: [
       {
@@ -188,12 +188,12 @@ export const SEASONAL: HousingCopyMap = {
           {
             title: '1. Staff housing',
             body:
-              'The most common answer in the ski resorts: the employer rents row houses, cabins and holiday apartments for staff for the whole season and takes the rent from your pay. At Ruka a restaurant group was already renting four holiday properties from November to May for its staff in 2017 (Yle, 25 Oct 2017). The upside: a roof is ready when you arrive. The risk: the flat ends when the job ends.',
+              'This is the most common answer in the ski resorts. The employer rents row houses, cabins and holiday apartments for staff for the whole season and takes the rent from your pay. At Ruka a restaurant group was already renting four holiday properties from November to May for its staff in 2017 (Yle, 25 Oct 2017). The upside is that a roof is ready when you arrive. The risk is that you lose the flat when the job ends.',
           },
           {
             title: '2. A holiday apartment on a seasonal lease',
             body:
-              'An 80 m² alpine-style flat at Levi: €750 a month from May to November, €2,000 a week in high season, €1,650 a month year-round (Yle, 25 May 2023). Cheap in summer, impossible in winter. You also cannot get an official address at a holiday apartment (Yle, 25 May 2023).',
+              'An 80 m² alpine-style flat at Levi cost €750 a month from May to November, €2,000 a week in high season and €1,650 a month year-round (Yle, 25 May 2023). Cheap in summer, impossible in winter. You also cannot get an official address at a holiday apartment (Yle, 25 May 2023).',
           },
           {
             title: '3. A municipal rental',
@@ -218,10 +218,10 @@ export const SEASONAL: HousingCopyMap = {
             event: 'kittila',
           },
           {
-            title: 'Ylläs: Äkäslompolo and Ylläsjärvi',
+            title: 'Äkäslompolo and Ylläsjärvi at Ylläs',
             image: { src: '/images/housing-seasonal-card-yllas-tunturi.webp', alt: 'Ylläs seen across the lake at Äkäslompolo on a September morning' },
             body:
-              'Shopkeepers are building for themselves: Jounin Kauppa’s three row houses are due in November–December 2026 as things stand, with studios, two-bedroom flats meant for sharing and three-bedroom family flats, each with a sauna (Kesko, 17 Jun 2026). The village’s first modular building was almost finished in October 2025 (Yle, 16 Jun 2026).',
+              'Shopkeepers are building for themselves. Jounin Kauppa’s three row houses are due in November–December 2026 as things stand, with studios, two-bedroom flats meant for sharing and three-bedroom family flats, each with a sauna (Kesko, 17 Jun 2026). The village’s first modular building was almost finished in October 2025 (Yle, 16 Jun 2026).',
             href: 'https://www.kesko.fi/media/uutiset-ja-tiedotteet/uutiset/2026/lapin-asuntopulaa-ratkomassa-k-market-jounin-kaupan-kauppiaat-rakennuttavat-kolme-rivitaloa-tyontekijoilleen/',
             linkLabel: 'Kesko, 17 Jun 2026',
             event: 'yllas',
@@ -239,7 +239,7 @@ export const SEASONAL: HousingCopyMap = {
             title: 'Rovaniemi',
             image: { src: '/images/housing-rovaniemi-lappia-card.webp', alt: 'Lappia House in the centre of Rovaniemi' },
             body:
-              'Students, tourists and seasonal workers compete for the same studios at the same time: in summer 2026 the student housing foundation DAS received about 550 urgent applications, 15 percent more than a year earlier, and nearly 90 percent of applicants wanted a studio (Yle, 27 Jul 2026).',
+              'Students, tourists and seasonal workers compete for the same studios at the same time. In summer 2026 the student housing foundation DAS received about 550 urgent applications, 15 percent more than a year earlier, and nearly 90 percent of applicants wanted a studio (Yle, 27 Jul 2026).',
             href: 'https://yle.fi/a/74-20213937',
             linkLabel: 'Yle, 9 Mar 2026: Rovaniemi housing shortage',
             event: 'rovaniemi',
@@ -260,8 +260,8 @@ export const SEASONAL: HousingCopyMap = {
         kicker: 'The summer season',
         h2: 'Summer is not quiet.',
         paras: [
-          'Summer work in Lapland is a season of its own: Rovaniemi’s year-round tourism, the hiking areas, construction sites and the shops’ summer peak. In summer, holiday apartments are let by the month (€750 a month from May to November in the Levi example, Yle, 25 May 2023).',
-          'In Rovaniemi a recruitment company’s growth director hopes to put seasonal workers under one roof in winter and construction workers and sports teams there in summer (Yle, 9 Mar 2026). For a summer arrival that is good news: staff housing built for winter stands empty in summer.',
+          'Summer work in Lapland is a season of its own. It comes from Rovaniemi’s year-round tourism, the hiking areas, construction sites and the shops’ summer peak. In summer, holiday apartments are let by the month (€750 a month from May to November in the Levi example, Yle, 25 May 2023).',
+          'In Rovaniemi a recruitment company’s growth director hopes to put seasonal workers under one roof in winter and construction workers and sports teams there in summer (Yle, 9 Mar 2026). For a summer arrival that is good news, because staff housing built for winter stands empty in summer.',
         ],
         image: {
           src: '/images/housing-jouninkauppa.webp',
@@ -274,15 +274,15 @@ export const SEASONAL: HousingCopyMap = {
       {
         id: 'ask',
         kicker: 'Before you sign',
-        h2: 'Ask your employer these.',
+        h2: 'Ask your employer these questions.',
         bullets: [
           'Is the flat part of the employment package or a separate lease? How much comes off your pay, and does it show on the payslip?',
           'Your own room or shared? How many people in the flat, and is there a lock on your door?',
           'What happens to the lease if the job ends before the season does, or continues past it?',
           'Can you register your address there? The change-of-address notification to DVV is due within a week of moving, and a holiday apartment often will not qualify.',
           'Who pays for electricity, water and the internet?',
-          'How do you get to work without a car: distance, bus, ski bus?',
-          'Is there a deposit, and when is it returned? The law: from 1 October 2026 within 14 days of the tenancy ending (Rakli).',
+          'How do you get to work without a car? Ask about the distance, the bus and the ski bus.',
+          'Is there a deposit, and when is it returned? By law, from 1 October 2026 it must be returned within 14 days of the tenancy ending (Rakli).',
         ],
       },
     ],

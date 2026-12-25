@@ -18,14 +18,14 @@ const copy: HousingPageCopy = {
     eyebrow: 'Kittilä, 6.973 habitantes',
     title: 'Aluguel em Kittilä e Levi.',
     subtitle:
-      'Um dos municípios que mais crescem na Lapônia e a sua estação de esqui, onde o mesmo apartamento custa um aluguel mensal no verão e uma tarifa semanal no inverno. Onde se candidatar e quando.',
+      'Um dos municípios que mais crescem na Lapônia e a sua estação de esqui, onde o mesmo apartamento é alugado por mês no verão e por semana no inverno. Onde se candidatar e quando.',
   },
   authorNote:
     'População e crescimento da Statistics Finland, Kittilän Vuokratalot Oy nas páginas do município e da própria empresa, preços sazonais de Levi da Yle, 25 de maio de 2023. Verificado em 24 de dezembro de 2026.',
   checked: 'Verificado em 24 de dezembro de 2026',
   intro: [
-    'Kittilä tinha 6.973 habitantes no fim de 2025 e cresceu 2,0 por cento em um ano, o segundo maior crescimento entre os municípios da Lapônia: só Pelkosenniemi cresceu mais, 2,4 por cento (Statistics Finland). O motor é Levi: em 2017, a Levin Matkailu Oy estimou que a área da estação de esqui contrataria pouco mais de 2.000 trabalhadores sazonais para a temporada de inverno (Yle, 25 de outubro de 2017).',
-    'O mercado de aluguel de Levi acompanha a temporada: um apartamento de 80 m² em estilo alpino perto do centro custava 750 € por mês de maio a novembro, 2.000 € por semana na alta temporada e 1.650 € por mês o ano todo (Yle, 25 de maio de 2023). Também é possível que você não consiga um endereço oficial em um apartamento de temporada.',
+    'Kittilä tinha 6.973 habitantes no fim de 2025 e cresceu 2,0 por cento em um ano, o segundo maior crescimento entre os municípios da Lapônia. Só Pelkosenniemi cresceu mais, 2,4 por cento (Statistics Finland). O motor é Levi. Em 2017, a Levin Matkailu Oy estimou que a área da estação de esqui contrataria pouco mais de 2.000 trabalhadores sazonais para a temporada de inverno (Yle, 25 de outubro de 2017).',
+    'O mercado de aluguel de Levi acompanha a temporada. Um apartamento de 80 m² em estilo alpino perto do centro custava 750 € por mês de maio a novembro, 2.000 € por semana na alta temporada e 1.650 € por mês o ano todo (Yle, 25 de maio de 2023). Também é possível que você não consiga um endereço oficial em um apartamento de temporada.',
     'Um aluguel permanente é mais provável no vilarejo de Kittilä do que no centro de Levi. Os apartamentos do município são alugados pela Kittilän Vuokratalot Oy, e a candidatura é feita eletronicamente no site da empresa (kittila.fi, Kittilän Vuokratalot).',
   ],
   sections: [
@@ -44,21 +44,21 @@ const copy: HousingPageCopy = {
         },
         {
           title: 'Oikotie, Vuokraovi e TA-Asunnot',
-          body: 'Anúncios particulares e de imobiliárias do município de Kittilä; as casas de Levi aparecem na mesma busca. A TA-Asunnot tem apartamentos de aluguel próprios vagos em Kittilä.',
+          body: 'Anúncios particulares e de imobiliárias do município de Kittilä; as casas de Levi aparecem na mesma busca. A TA-Asunnot tem apartamentos próprios livres para alugar em Kittilä.',
           href: 'https://asunnot.oikotie.fi/vuokra-asunnot/kittil%C3%A4',
           linkLabel: 'Oikotie: aluguel em Kittilä',
           event: 'oikotie',
         },
         {
           title: 'Moradia de funcionários',
-          body: 'Os empregadores da estação de esqui alugam casas em fileira e apartamentos de temporada para a equipe durante toda a temporada e descontam o aluguel do seu salário. Pergunte por escrito sobre moradia junto com a oferta de emprego. O quadro completo está na página dos trabalhadores sazonais.',
+          body: 'Os empregadores da estação de esqui alugam casas geminadas e apartamentos de temporada para a equipe durante toda a temporada e descontam o aluguel do seu salário. Pergunte por escrito sobre moradia junto com a oferta de emprego. O quadro completo está na página dos trabalhadores sazonais.',
           href: '/seasonal-worker-housing',
           linkLabel: 'Moradia para trabalhadores sazonais',
           event: 'seasonal_page',
         },
         {
           title: 'O grupo de moradia de Levi no Facebook',
-          body: 'O canal mais rápido no vilarejo do monte e onde os trabalhadores sazonais muitas vezes encontram o seu apartamento. Ninguém garante os anúncios: nunca pague uma caução antes de uma visita, e peça o contrato por escrito.',
+          body: 'É o canal mais rápido no vilarejo do monte Levi e é onde os trabalhadores sazonais muitas vezes encontram o seu apartamento. Ninguém garante os anúncios. Nunca pague uma caução antes de uma visita, e peça o contrato por escrito.',
         },
       ],
     },
@@ -78,7 +78,7 @@ const copy: HousingPageCopy = {
         foot: 'Statistics Finland, aluguéis do 3º trimestre de 2026, tabela 15fa. Não há valor separado publicado para Kittilä, e os aluguéis de temporada de Levi não entram nas estatísticas.',
       },
       paras: [
-        '<strong>O exemplo de Levi (Yle, 25 de maio de 2023):</strong> um apartamento de 80 m² em estilo alpino a 750 € por mês de maio a novembro = 9,38 € por m², 2.000 € por semana na alta temporada, 1.650 € por mês o ano todo = 20,63 € por m². O mesmo apartamento é mais barato do que a média regional no verão e mais caro do que o preço nacional de uma quitinete o ano todo.',
+        '<strong>O exemplo de Levi (Yle, 25 de maio de 2023):</strong> um apartamento de 80 m² em estilo alpino a 750 € por mês de maio a novembro = 9,38 € por m², 2.000 € por semana na alta temporada, 1.650 € por mês o ano todo = 20,63 € por m². O mesmo apartamento é mais barato do que a média regional no verão e, no contrato do ano todo, mais caro do que o preço nacional de uma quitinete.',
       ],
     },
     {
@@ -112,7 +112,7 @@ const copy: HousingPageCopy = {
   faqs: [
     {
       q: 'Onde encontro um aluguel de inverno em Levi?',
-      a: 'Muito provavelmente com o seu empregador: as empresas da estação de esqui alugam casas em fileira e apartamentos de temporada para a equipe durante toda a temporada. No mercado livre, os apartamentos de Levi são alugados por semana no inverno (Yle, 25 de maio de 2023), então o aluguel mensal é possível principalmente de maio a novembro. A empresa municipal tem apartamentos tanto no vilarejo de Kittilä quanto em Sirkka, em Levi (Kittilän Vuokratalot).',
+      a: 'Muito provavelmente com o seu empregador. As empresas da estação de esqui alugam casas geminadas e apartamentos de temporada para a equipe durante toda a temporada. No mercado livre, os apartamentos de Levi são alugados por semana no inverno (Yle, 25 de maio de 2023), então o aluguel mensal é possível principalmente de maio a novembro. A empresa municipal tem apartamentos tanto no vilarejo de Kittilä quanto em Sirkka, em Levi (Kittilän Vuokratalot).',
     },
     {
       q: 'Como me candidato a um apartamento municipal em Kittilä?',

@@ -18,7 +18,7 @@ const copy: HousingPageCopy = {
     eyebrow: 'Município de Inari, 7.244 habitantes',
     title: 'Aluguel em Ivalo e Inari.',
     subtitle:
-      'O mercado de aluguel mais ao norte da Finlândia: uma empresa municipal, alguns locadores particulares e a temporada de Saariselkä. Por onde começar.',
+      'O mercado de aluguel mais ao norte da Finlândia tem uma empresa municipal, alguns locadores particulares e a temporada de Saariselkä. Veja por onde começar.',
   },
   authorNote:
     'Inarin Vuokra-asunnot Oy e os locadores particulares da página de moradia do próprio Município de Inari, população da Statistics Finland, aluguéis por m² da Statistics Finland (região da Lapônia, 3º trimestre de 2026). Verificado em 24 de dezembro de 2026.',
@@ -37,13 +37,13 @@ const copy: HousingPageCopy = {
       cards: [
         {
           title: 'Inarin Vuokra-asunnot Oy',
-          body: 'A empresa municipal de habitação: mais de 500 apartamentos em Ivalo, Inari, Saariselkä, Nellim e Sevettijärvi, perto dos serviços básicos. Vagas e candidaturas no site da própria empresa.',
+          body: 'A empresa municipal de habitação tem mais de 500 apartamentos em Ivalo, Inari, Saariselkä, Nellim e Sevettijärvi, perto dos serviços básicos. Apartamentos livres e candidaturas no site da própria empresa.',
           href: 'https://inarinvuokra-asunnot.fi/',
           linkLabel: 'inarinvuokra-asunnot.fi',
           event: 'inari_company',
         },
         {
-          title: 'Município de Inari: locadores particulares',
+          title: 'Locadores particulares no Município de Inari',
           body: 'A página de moradia do município lista a Bilto Oy, a Ivalon vuokra-asunnot, a IvaloCenter, a Rakennusliike Holmberg Oy e a Uni Kodit com os dados de contato, além do grupo de aluguel de Sodankylä–Inari–Utsjoki no Facebook. Mais informações em inari@inari.fi.',
           href: 'https://www.inari.fi/fi/palvelut/asuminen.html',
           linkLabel: 'inari.fi: moradia',

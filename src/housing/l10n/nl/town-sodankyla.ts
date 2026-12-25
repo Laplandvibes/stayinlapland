@@ -26,11 +26,11 @@ const copy: HousingPageCopy = {
       'Een garnizoen, een mijn en een wetenschappelijke gemeenschap in één gemeente, waar de lange woningnood in het hoofddorp is afgenomen door nieuwbouw. Waar u zich aanmeldt en wat het kost.',
   },
   authorNote:
-    'Bevolking van Statistics Finland, het aantal woningen van de pagina van de gemeente, huren, voorwaarden en vrije woningen van de eigen pagina’s van Asentopuulaaki Oy, banen van het Finse leger, Yle en de bedrijven. Gecontroleerd op 24 december 2026.',
+    'Bevolkingscijfers van Statistics Finland, het aantal woningen van de pagina van de gemeente, huren, voorwaarden en vrije woningen van de eigen pagina’s van Asentopuulaaki Oy, gegevens over werk van het Finse leger, Yle en de bedrijven. Gecontroleerd op 24 december 2026.',
   checked: 'Gecontroleerd op 24 december 2026',
   intro: [
     'Sodankylä had eind 2025 8.095 inwoners (Statistics Finland). De gemeente bezit ongeveer 720 huurwoningen, die worden verhuurd door haar dochterbedrijf Asentopuulaaki Oy (sodankyla.fi). Bijna elke woning op de lijst van het bedrijf ligt in het hoofddorp; de rest ligt in Aska, Orajärvi, Riipi, Torvinen en Vaalajärvi.',
-    'Volgens de gemeente is de woningnood die Sodankylä jarenlang plaagde afgenomen: in de zomer van 2025 werd Käpyriihi, met 36 nieuwe woningen, opgeleverd bij de rivier Jeesiöjoki (gemeente Sodankylä, 2 juli 2025). De zoekfunctie van het bedrijf toont de woningen die op dat moment vrij zijn of binnenkort vrijkomen, met hun huur en de datum waarop ze vrijkomen (Asentopuulaaki).',
+    'Volgens de gemeente is de woningnood die Sodankylä jarenlang plaagde afgenomen. In de zomer van 2025 werd Käpyriihi, met 36 nieuwe woningen, opgeleverd bij de rivier Jeesiöjoki (gemeente Sodankylä, 2 juli 2025). De zoekfunctie van het bedrijf toont de woningen die op dat moment vrij zijn of binnenkort vrijkomen, met hun huur en de datum waarop ze vrijkomen (Asentopuulaaki).',
     'De woningnood is nog niet helemaal voorbij. In september 2025 zei de technisch directeur van de gemeente tegen Yle dat die het nog steeds moeilijk maakt om werknemers naar Sodankylä te halen, hoewel er banen zijn (Yle, 11 september 2025).',
   ],
   sections: [
@@ -52,7 +52,7 @@ const copy: HousingPageCopy = {
       },
       paras: [
         '<strong>Voorbeelden:</strong> een tweekamerwoning van 55 m² in een appartementenblok in het centrum € 632 per maand; een tweekamerwoning van 42 m² in Käpyriihi € 756; een driekamerwoning van 80 m² in een rijtjeshuis in Kaanaanmaa € 800.',
-        '<strong>Particuliere huren:</strong> tweekamerwoningen op de vrije markt kostten gemiddeld € 11,73 per m² in het postcodegebied van het centrum van Sodankylä in oktober–december 2025 (Statistics Finland, tabel 13eb). Er is geen nieuwer gemeentelijk cijfer: Sodankylä staat niet in de huidige huurtabel van Statistics Finland.',
+        '<strong>Particuliere huren:</strong> tweekamerwoningen op de vrije markt kostten gemiddeld € 11,73 per m² in het postcodegebied van het centrum van Sodankylä in oktober–december 2025 (Statistics Finland, tabel 13eb). Er is geen nieuwer cijfer voor de gemeente, want Sodankylä staat niet in de huidige huurtabel van Statistics Finland.',
       ],
     },
     {
@@ -89,7 +89,7 @@ const copy: HousingPageCopy = {
       kicker: 'Voor nieuwkomers',
       h2: 'Tot € 5.800 voor pas afgestudeerden.',
       paras: [
-        'Sodankylä, Inari en Utsjoki compenseren de studieleningen van pas afgestudeerden die er komen wonen en minstens 50 procent van een volledige werkweek werken, of als ondernemer. De compensatie bedraagt hoogstens € 5.800, met terugwerkende kracht uitgekeerd over hoogstens drie jaar in perioden van 12 maanden (gemeente Sodankylä).',
+        'Sodankylä, Inari en Utsjoki compenseren de studieleningen van pas afgestudeerden die er komen wonen en minstens 50 procent van een volledige werkweek of als ondernemer werken. De compensatie bedraagt hoogstens € 5.800, met terugwerkende kracht uitgekeerd over hoogstens drie jaar in perioden van 12 maanden (gemeente Sodankylä).',
         'Ze geldt voor studieleningen voor een beroepskwalificatie in het middelbaar onderwijs of een diploma van een hogeschool of universiteit, en u moet in de voorafgaande twee jaar zijn afgestudeerd. Het aanvraagformulier staat op de website van de gemeente, en aanvragen worden voor het eerst in januari 2027 behandeld (gemeente Sodankylä).',
       ],
     },
@@ -118,7 +118,7 @@ const copy: HousingPageCopy = {
         'De Jaeger Brigade geeft werk aan ongeveer 400 mensen en leidt jaarlijks ongeveer 2.200 dienstplichtigen op (Finse landmacht). Op het garnizoen van Sodankylä wordt een kazerne voor bijna 700 dienstplichtigen gebouwd, die begin 2028 klaar moet zijn (Yle, 2 april 2026).',
         'De Kevitsa-mijn van Boliden kondigde in mei 2026 77 ontslagen aan, en de mijn zal in 2034 sluiten (Yle, 26 mei 2026).',
         'De geplande Sakatti-mijn van Anglo American moet rond 2032 in bedrijf komen, maar het project zit nog in de vergunningsfase, en de afdeling Lapland van de Finse natuurbeschermingsvereniging is bij de rechter in beroep gegaan tegen het Sakatti-besluit (Anglo American; Yle, 18 juni 2026).',
-        'De gemeente noemt ook de wetenschappelijke gemeenschap Tähtelä en het fjelldorp Luosto (sodankyla.fi). Luosto ligt 38 km van het hoofddorp (OpenStreetMap).',
+        'De gemeente noemt ook de wetenschappelijke gemeenschap Tähtelä en het fjelddorp Luosto (sodankyla.fi). Luosto ligt 38 km van het hoofddorp (OpenStreetMap).',
       ],
     },
     {
@@ -128,7 +128,7 @@ const copy: HousingPageCopy = {
       bullets: [
         'In Sodankylä duurt de poolnacht maar vier dagen, vlak voor Kerstmis (Fins Meteorologisch Instituut).',
         'De dichtstbijzijnde luchthaven is Kittilä, 93 km verderop, en het centrum van Rovaniemi ligt op 130 km (OpenStreetMap).',
-        'Voor studenten: REDU heeft een studentenhuis in Sodankylä, en in maart 2026 kondigde de gemeente een studentenhuis aan voor leerlingen van het middelbaar onderwijs en volwassen studenten in grote woningen van Asentopuulaaki (redu.fi; gemeente Sodankylä, 5 maart 2026).',
+        'REDU heeft een studentenhuis in Sodankylä, en in maart 2026 kondigde de gemeente een studentenhuis aan voor leerlingen van het middelbaar onderwijs en volwassen studenten in grote woningen van Asentopuulaaki (redu.fi; gemeente Sodankylä, 5 maart 2026).',
       ],
     },
     {
@@ -157,14 +157,14 @@ const copy: HousingPageCopy = {
     },
     {
       q: 'Wie komt in aanmerking voor de compensatie voor studieleningen?',
-      a: 'Een pas afgestudeerde die naar Sodankylä, Inari of Utsjoki verhuist en minstens 50 procent van een volledige werkweek werkt, of als ondernemer. De compensatie bedraagt hoogstens € 5.800 over drie jaar, en aanvragen worden voor het eerst in januari 2027 behandeld (gemeente Sodankylä).',
+      a: 'Een pas afgestudeerde die naar Sodankylä, Inari of Utsjoki verhuist en minstens 50 procent van een volledige werkweek of als ondernemer werkt. De compensatie bedraagt hoogstens € 5.800 over drie jaar, en aanvragen worden voor het eerst in januari 2027 behandeld (gemeente Sodankylä).',
     },
   ],
   cta: {
     partner: 'hotels',
     kicker: 'De eerste nachten',
     h2: 'Bezichtigingen ter plaatse.',
-    lead: 'De partnerzoekmachine toont vrije kamers en appartementen in Sodankylä en Luosto tegen de prijzen van vandaag.',
+    lead: 'De zoekmachine van onze partner toont vrije kamers en appartementen in Sodankylä en Luosto tegen de prijzen van vandaag.',
     chips: [
       { label: 'Sodankylä', destination: 'Sodankylä', sid: 'rentals_sodankyla_first_weeks' },
       { label: 'Luosto', destination: 'Luosto', sid: 'rentals_luosto_first_weeks' },

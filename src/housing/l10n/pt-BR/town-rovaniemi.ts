@@ -24,9 +24,9 @@ const copy: HousingPageCopy = {
     'Aluguéis por m² da Statistics Finland (julho a setembro de 2026), locadores da página de moradia da própria Cidade de Rovaniemi, números sobre a falta de moradia da Yle. Verificado em 24 de dezembro de 2026.',
   checked: 'Verificado em 24 de dezembro de 2026',
   intro: [
-    'Rovaniemi tem 66.191 habitantes (Statistics Finland, 31 de dezembro de 2025) e uma concorrência acirrada por quitinetes: a fundação de moradia estudantil DAS recebeu cerca de 550 candidaturas urgentes no verão de 2026, 15 por cento mais do que um ano antes, e quase 90 por cento dos candidatos queriam uma quitinete. Além disso, as quitinetes da cidade são alugadas por temporada a turistas durante o inverno (Yle, 27 de julho de 2026). Segundo o diretor-geral da DAS, a fundação não consegue oferecer um apartamento a todos os candidatos em agosto e setembro.',
-    'Uma empresa de recrutamento que levou cerca de 250 trabalhadores para a Lapônia os alojou em umas dez localidades diferentes de Rovaniemi (Yle, 9 de março de 2026). Trabalhadores sazonais, estudantes e turistas disputam os mesmos apartamentos pequenos.',
-    'A boa notícia é o preço: o aluguel médio de Rovaniemi, de 14,63 € por m², fica abaixo da média nacional de 15,99 € (Statistics Finland, 3º trimestre de 2026). Abaixo, os valores por tamanho de apartamento e os canais para se candidatar.',
+    'Rovaniemi tem 66.191 habitantes (Statistics Finland, 31 de dezembro de 2025) e uma concorrência acirrada por quitinetes. A fundação de moradia estudantil DAS recebeu cerca de 550 candidaturas urgentes no verão de 2026, 15 por cento mais do que um ano antes, e quase 90 por cento dos candidatos queriam uma quitinete. Além disso, as quitinetes da cidade são alugadas por temporada a turistas durante o inverno (Yle, 27 de julho de 2026). Segundo o diretor-geral da DAS, a fundação não consegue oferecer um apartamento a todos os candidatos em agosto e setembro.',
+    'Uma empresa de recrutamento que levou cerca de 250 trabalhadores para a Lapônia os alojou em uns dez lugares diferentes de Rovaniemi (Yle, 9 de março de 2026). Trabalhadores sazonais, estudantes e turistas disputam os mesmos apartamentos pequenos.',
+    'A boa notícia é o preço. O aluguel médio de Rovaniemi, de 14,63 € por m², fica abaixo da média nacional de 15,99 € (Statistics Finland, 3º trimestre de 2026). A seguir, os valores por tamanho de apartamento e os canais para se candidatar.',
   ],
   sections: [
     {
@@ -46,7 +46,7 @@ const copy: HousingPageCopy = {
       },
       paras: [
         '<strong>Exemplos:</strong> uma quitinete de 30 m², cerca de 560 € por mês (18,63 × 30), em um novo contrato cerca de 600 € (20,14 × 30); um apartamento de dois cômodos de 50 m², cerca de 720 € (14,40 × 50); um apartamento de três cômodos de 75 m², cerca de 920 € (12,29 × 75). Água e eletricidade geralmente são cobradas à parte.',
-        'O preço de 20,14 € por m² de uma quitinete em novo contrato é 1,51 € (8 %) acima da média de todas as quitinetes de Rovaniemi, 18,63 €: uma quitinete que fica livre agora custa mais do que uma já alugada. Em relação à média nacional, Rovaniemi é mais barata em todos os tamanhos de apartamento.',
+        'O preço de 20,14 € por m² de uma quitinete em novo contrato é 1,51 € (8 %) acima da média de todas as quitinetes de Rovaniemi, 18,63 €. Uma quitinete que fica livre agora custa mais do que uma já alugada. Em relação à média nacional, Rovaniemi é mais barata em todos os tamanhos de apartamento.',
       ],
     },
     {
@@ -76,14 +76,14 @@ const copy: HousingPageCopy = {
       band: true,
       cards: [
         {
-          title: 'Cidade de Rovaniemi: locadores',
+          title: 'Locadores listados pela Cidade de Rovaniemi',
           body: 'A página da cidade indica os locadores corporativos KAS asunnot, M2-Kodit, Tarveasunnot, Avara e Lumo, e os serviços de busca Oikotie, Vuokraovi e Qasa. Cada locador tem a sua própria candidatura on-line; candidate-se a vários ao mesmo tempo.',
           href: 'https://www.rovaniemi.fi/Asuminen-ja-ymparisto/Asuminen',
           linkLabel: 'rovaniemi.fi: moradia',
           event: 'rovaniemi_city',
         },
         {
-          title: 'DAS: para estudantes',
+          title: 'DAS para estudantes',
           body: 'A Fundação Domus Arctica tem cerca de 1.700 apartamentos, 700 deles quitinetes e 460 de dois cômodos, com aluguel médio de 12,50 € por m² (Yle, 27 de julho de 2026). As candidaturas são contínuas, valem por três meses, e os novos estudantes têm prioridade em agosto e setembro. Você pode se candidatar se estuda em Rovaniemi em uma instituição de nível pós-fundamental.',
           href: 'https://www.das.fi/en/apply/applying-info',
           linkLabel: 'das.fi: informações sobre candidatura',
@@ -111,7 +111,7 @@ const copy: HousingPageCopy = {
           event: 'oikotie',
         },
         {
-          title: 'NAL Rovaniemi: menores de 30 anos',
+          title: 'NAL Rovaniemi para menores de 30 anos',
           body: 'A filial de Rovaniemi da Associação Finlandesa de Moradia para Jovens oferece moradia para jovens menores de 30 anos (lista da cidade). Uma opção quando a DAS não é possível e você não é estudante.',
           href: 'https://www.rovaniemi.fi/Asuminen-ja-ymparisto/Asuminen',
           linkLabel: 'rovaniemi.fi: moradia para jovens',
@@ -124,8 +124,8 @@ const copy: HousingPageCopy = {
       kicker: 'Quando se candidatar',
       h2: 'Dois picos de procura por ano.',
       bullets: [
-        '<strong>Agosto–setembro</strong> é o período mais apertado: a DAS não consegue abrigar todos os candidatos, e as quitinetes no mercado livre são escassas (Yle, 27 de julho de 2026).',
-        '<strong>Novembro–dezembro:</strong> algumas quitinetes são alugadas por temporada a turistas durante o inverno. Os contratos por prazo determinado costumam terminar no fim de outubro (Yle, 27 de julho de 2026).',
+        '<strong>Agosto–setembro</strong> é o período mais apertado. A DAS não consegue abrigar todos os candidatos, e as quitinetes no mercado livre são escassas (Yle, 27 de julho de 2026).',
+        '<strong>Em novembro e dezembro</strong>, algumas quitinetes são alugadas por temporada a turistas durante o inverno. Os contratos por prazo determinado costumam terminar no fim de outubro (Yle, 27 de julho de 2026).',
         '<strong>Na primavera</strong>, as quitinetes alugadas durante a temporada de inverno voltam ao mercado.',
         '<strong>A caução</strong> é de no máximo três meses de aluguel (Lei de Locação Residencial, artigo 8) e, a partir de 1º de outubro de 2026, deve ser devolvida em até 14 dias após o fim da locação (Rakli).',
       ],
@@ -138,7 +138,7 @@ const copy: HousingPageCopy = {
     },
     {
       q: 'É difícil encontrar um aluguel em Rovaniemi?',
-      a: 'As quitinetes são difíceis de conseguir em agosto–setembro: a DAS não consegue abrigar todos os candidatos (Yle, 27 de julho de 2026), e as quitinetes no mercado livre são escassas. Os apartamentos de dois e três cômodos são mais fáceis.',
+      a: 'As quitinetes são difíceis de conseguir em agosto e setembro. A DAS não consegue abrigar todos os candidatos (Yle, 27 de julho de 2026), e as quitinetes no mercado livre são escassas. Os apartamentos de dois e três cômodos são mais fáceis.',
     },
     {
       q: 'Posso me candidatar sem visitar Rovaniemi?',

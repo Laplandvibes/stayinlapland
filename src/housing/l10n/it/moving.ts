@@ -18,15 +18,15 @@ const copy: HousingPageCopy = {
     'Cambio di indirizzo, pneumatici invernali, rette dell’asilo, elettricità e notte polare: che cosa sistemare nel primo mese nella Lapponia finlandese.',
   breadcrumb: 'Trasferirsi in Lapponia',
   hero: {
-    eyebrow: 'Trasferirsi in Lapponia: i primi 30 giorni',
+    eyebrow: 'I primi 30 giorni in Lapponia',
     title: 'Trasferirsi in Lapponia.',
     subtitle:
-      'Cambio di indirizzo, pneumatici invernali, asilo, contratto di elettricità e notte polare: che cosa sistemare nel primo mese, e in quale ordine.',
+      'Cambio di indirizzo, pneumatici invernali, asilo, contratto di elettricità e notte polare. Ecco che cosa sistemare nel primo mese, e in quale ordine.',
   },
   authorNote:
     'Scadenze di DVV, Traficom e dell’Associazione dei comuni finlandesi, durata della notte polare dell’Istituto meteorologico finlandese, distanze dai percorsi in auto di LaplandVibes. Verificato il 15 novembre 2026.',
   intro: [
-    'Le pratiche per trasferirsi in Lapponia sono le stesse di qualsiasi altro posto in Finlandia, ma tre cose pesano più qui che al sud: l’inverno dura metà dell’anno, le distanze si misurano in centinaia di chilometri e nei piccoli comuni i servizi sono concentrati in un solo posto. Questa pagina è una lista di controllo nell’ordine in cui le cose vanno fatte.',
+    'Le pratiche per trasferirsi in Lapponia sono le stesse di qualsiasi altro posto in Finlandia, ma tre cose pesano più qui che al sud. L’inverno dura metà dell’anno, le distanze si misurano in centinaia di chilometri e nei piccoli comuni i servizi sono concentrati in un solo posto. Questa pagina è una lista di controllo nell’ordine in cui le cose vanno fatte.',
     'Se si trasferisce in Finlandia dall’estero, permessi di soggiorno, codice personale di identità, tessera fiscale e conto bancario sono trattati sul nostro sito gemello <a href="https://laplandwork.com/it/moving-to-finland/" target="_blank" rel="noopener">laplandwork.com</a>. Questa pagina comincia quando ha le chiavi in mano.',
   ],
   sections: [
@@ -35,7 +35,7 @@ const copy: HousingPageCopy = {
       kicker: 'La prima settimana',
       h2: 'Quattro comunicazioni, una scadenza.',
       bullets: [
-        '<strong>Comunicazione del cambio di indirizzo al DVV</strong>: al più presto un mese prima del giorno del trasloco e al più tardi una settimana dopo il trasloco (DVV). La stessa comunicazione arriva a Posti. I servizi comunali (asilo, scuola, centro sanitario) seguono il comune di residenza registrato, quindi la presenti subito.',
+        '<strong>Comunicazione del cambio di indirizzo al DVV</strong>: al più presto un mese prima del giorno del trasloco e al più tardi una settimana dopo il trasloco (DVV). La stessa comunicazione arriva anche alle poste finlandesi (Posti). I servizi comunali (asilo, scuola, centro sanitario) seguono il comune di residenza registrato, quindi la presenti subito.',
         '<strong>Contratto di elettricità.</strong> Il prezzo totale dell’elettricità per una famiglia che consuma 2.500–4.999 kWh all’anno era in media di 23,7 centesimi per kWh in tutta la Finlandia a giugno 2026, e di 14,9 centesimi nella fascia oltre i 15.000 kWh, a cui appartiene una casa con riscaldamento elettrico (Statistics Finland). La stagione di riscaldamento in Lapponia è lunga, quindi stimi il consumo per eccesso.',
         '<strong>L’assistenza sanitaria</strong> è gestita dalla contea del benessere della Lapponia (Lapha). Le cure non urgenti passano dal centro sanitario locale; trovi quello più vicino sul sito della contea e si registri su Omakanta.',
         '<strong>Internet.</strong> Prima di firmare, chieda alla società condominiale o al locatore se c’è la fibra. Nelle zone poco popolate un router mobile è spesso l’unica opzione, e chi lavora da remoto dovrebbe prima provare la connessione nell’appartamento.',
@@ -58,7 +58,7 @@ const copy: HousingPageCopy = {
       kicker: 'Bambini',
       h2: 'L’asilo si paga in base al reddito, la scuola è gratuita.',
       bullets: [
-        '<strong>Le rette dell’educazione della prima infanzia</strong> seguono il reddito familiare: dal 1° agosto 2026 la retta massima è di 335 € al mese per bambino e la minima applicata è di 32 €. Il secondo figlio paga al massimo il 40% della retta del figlio più piccolo, quindi al massimo 134 € (Associazione dei comuni finlandesi).',
+        '<strong>Le rette dell’educazione della prima infanzia</strong> seguono il reddito familiare. Dal 1° agosto 2026 la retta massima è di 335 € al mese per bambino e la minima applicata è di 32 €. Il secondo figlio paga al massimo il 40% della retta del figlio più piccolo, quindi al massimo 134 € (Associazione dei comuni finlandesi).',
         '<strong>L’educazione prescolare e l’istruzione di base</strong> sono gratuite, materiali didattici e pasti scolastici compresi (Legge sull’istruzione di base, art. 31). Il trasporto scolastico è organizzato quando il tragitto supera i cinque chilometri (art. 32), e nei piccoli comuni fa parte della vita quotidiana.',
         'Il posto all’asilo si richiede al comune, e il comune è determinato dall’indirizzo registrato presso il DVV. Per questo la comunicazione dell’indirizzo viene per prima, non per ultima.',
       ],
@@ -68,7 +68,7 @@ const copy: HousingPageCopy = {
       kicker: 'Luce e buio',
       h2: 'La notte polare è più breve di quanto si pensi. Tranne a Utsjoki.',
       paras: [
-        'Il kaamos, la notte polare, significa che il sole non sale sopra l’orizzonte. Secondo l’Istituto meteorologico finlandese dura quasi due mesi a Nuorgam, Utsjoki, dal 25 novembre al 17 gennaio, e solo quattro giorni appena prima di Natale a Sodankylä. La linea della notte polare passa un po’ a nord del Circolo polare artico, quindi Rovaniemi non ha una vera notte polare (Foreca): in inverno il sole resta basso, ma sorge.',
+        'Il kaamos, la notte polare, significa che il sole non sale sopra l’orizzonte. Secondo l’Istituto meteorologico finlandese dura quasi due mesi a Nuorgam, Utsjoki, dal 25 novembre al 17 gennaio, e solo quattro giorni appena prima di Natale a Sodankylä. La linea della notte polare passa un po’ a nord del Circolo polare artico, quindi Rovaniemi non ha una vera notte polare (Foreca). In inverno il sole resta basso, ma sorge.',
         'L’estate ribalta le cose. La linea del sole di mezzanotte si raggiunge al Circolo polare artico a Rovaniemi, e a Nuorgam il sole non tramonta dal 16 maggio al 29 luglio (Istituto meteorologico finlandese). Le tende oscuranti sono l’acquisto chiave dell’estate, una lampada a luce diurna quello dell’inverno.',
       ],
     },
@@ -77,17 +77,17 @@ const copy: HousingPageCopy = {
       kicker: 'Prima di firmare',
       h2: 'Chieda questo al locatore.',
       bullets: [
-        'Tipo di riscaldamento e chi lo paga: il teleriscaldamento di solito è compreso nell’affitto, il riscaldamento elettrico finisce nella Sua bolletta.',
-        'Un posto auto con colonnina di riscaldamento e un deposito per l’attrezzatura invernale: sci, slittino, pneumatici invernali.',
+        'Tipo di riscaldamento e chi lo paga. Il teleriscaldamento di solito è compreso nell’affitto, mentre il riscaldamento elettrico finisce nella Sua bolletta.',
+        'Un posto auto con colonnina di riscaldamento e un deposito per l’attrezzatura invernale, come sci, slittino e pneumatici.',
         'Distanza dal negozio, dal centro sanitario e dalla scuola più vicini, e se in inverno c’è un autobus che ci arriva.',
-        'Deposito e sua restituzione: al massimo tre mensilità (Legge sugli affitti abitativi, art. 8), e dal 1° ottobre 2026 la restituzione entro 14 giorni dalla fine del contratto (Rakli).',
+        'Deposito e sua restituzione. Al massimo tre mensilità (Legge sugli affitti abitativi, art. 8), e dal 1° ottobre 2026 la restituzione entro 14 giorni dalla fine del contratto (Rakli).',
       ],
     },
   ],
   faqs: [
     {
       q: 'Entro quando devo comunicare il cambio di indirizzo?',
-      a: 'Al più presto un mese prima del giorno del trasloco e al più tardi una settimana dopo il trasloco (DVV). Una sola comunicazione vale sia per l’Agenzia per i servizi digitali e i dati sulla popolazione sia per Posti.',
+      a: 'Al più presto un mese prima del giorno del trasloco e al più tardi una settimana dopo il trasloco (DVV). Una sola comunicazione vale sia per l’Agenzia per i servizi digitali e i dati sulla popolazione sia per le poste finlandesi (Posti).',
     },
     {
       q: 'Quando sono obbligatori gli pneumatici invernali in Lapponia?',
@@ -95,7 +95,7 @@ const copy: HousingPageCopy = {
     },
     {
       q: 'Rovaniemi ha una notte polare?',
-      a: 'Non una vera: la linea della notte polare passa un po’ a nord del Circolo polare artico (Foreca). A Sodankylä il sole resta sotto l’orizzonte per quattro giorni prima di Natale e a Nuorgam per quasi due mesi (Istituto meteorologico finlandese).',
+      a: 'Non una vera notte polare, perché la linea della notte polare passa un po’ a nord del Circolo polare artico (Foreca). A Sodankylä il sole resta sotto l’orizzonte per quattro giorni prima di Natale e a Nuorgam per quasi due mesi (Istituto meteorologico finlandese).',
     },
   ],
   cta: {

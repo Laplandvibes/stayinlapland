@@ -6,7 +6,7 @@ import { PORTAALIT, kelaMuut, omat, type LisaLahde } from '../sivuapu';
 /** Mitattu kysyntä: OpenSEO 23.12.2026, fi/2246: "vuokra-asunnot simo" 140/kk. */
 const SOURCES = ['tkVaesto', 'tkVuokrat', 'kela', 'ahvl', 'rakli'] as const;
 const OMAT: readonly LisaLahde[] = [
-  ['simoVuokra', 'Simon kunta: Vuokra-asunnot, vapaat asunnot ja neliövuokrat (luettu 23.12.2026)', 'Municipality of Simo: Rental flats, free flats and rents per m² (read 23 Dec 2026)', 'https://www.simo.fi/tekniset-palvelut/asuminen/vuokra-asunnot/'],
+  ['simoVuokra', 'Simon kunta: Vuokra-asunnot, vapaat asunnot ja neliövuokrat (luettu 23.12.2026)', 'Municipality of Simo: Rental flats, available flats and rents per m² (read 23 Dec 2026)', 'https://www.simo.fi/tekniset-palvelut/asuminen/vuokra-asunnot/'],
   ['simoTp', 'Simon kunnan tilinpäätös 2025', 'Municipality of Simo: Financial statements 2025', 'https://simo.oncloudos.com/kokous/2026368-5-14238.PDF'],
   ['simoVauva', 'Simon kunta: Vauvaraha (luettu 23.12.2026)', 'Municipality of Simo: Baby bonus (read 23 Dec 2026)', 'https://www.simo.fi/kunta-ja-hallinto/vauvaraha/'],
   ['simoLeua', 'Simon kunta: Leuannokan tontit (tilanne 21.12.2026)', 'Municipality of Simo: Plots in Leuannokka (as of 21 Dec 2026)', 'https://www.simo.fi/tekniset-palvelut/leuannokka/'],
@@ -99,7 +99,7 @@ const sivu: HousingCopyMap = {
       { q: 'Miten Simon kunnan vuokra-asuntoa haetaan?', a: 'Hakulomakkeella, joka toimitetaan kunnan tekniseen toimistoon. Luottotiedot tarkistetaan, ja vakuus on yhden kuukauden vuokra.' },
     ],
     cta: {
-      partner: 'hotels', kicker: 'Ensimmäiset yöt', h2: 'Hotelli näyttöjen ajaksi.', lead: 'Katso asunto paikan päällä ennen allekirjoitusta. Kumppanihaku näyttää vapaat huoneet päivän hinnoin.',
+      partner: 'hotels', kicker: 'Ensimmäiset yöt', h2: 'Hotelli näyttöjen ajaksi.', lead: 'Katso asunto paikan päällä ennen allekirjoitusta. Kumppanimme haku näyttää vapaat huoneet päivän hinnoin.',
       chips: [{ label: 'Kemi', destination: 'Kemi', sid: 'rentals_simo_kemi' }, { label: 'Tornio', destination: 'Tornio', sid: 'rentals_simo_tornio' }],
     },
     sources: [...pickSources('fi', SOURCES), ...omat(OMAT, 'fi')],
@@ -108,19 +108,19 @@ const sivu: HousingCopyMap = {
     metaTitle: 'Rentals in Simo: Free Flats and What They Cost',
     metaDescription: 'Simo has 20 free municipal rental flats, and two rooms start at €401 a month. See rents, how to apply, seaside plots, the baby bonus and local services.',
     breadcrumb: 'Simo',
-    hero: { eyebrow: 'Simo, 2,701 residents', title: 'Rentals in Simo.', subtitle: 'On the Bothnian Bay, next to Kemi. The municipality lists 20 free flats, and two rooms cost about €400 a month.' },
-    authorNote: 'Free flats, rents and application advice from the Municipality of Simo on 23 December 2026, the number of flats from its financial statements 2025, other figures from Varke and Statistics Finland.',
+    hero: { eyebrow: 'Simo, 2,701 residents', title: 'Rentals in Simo.', subtitle: 'On the Bothnian Bay, next to Kemi. The municipality lists 20 available flats, and two rooms cost about €400 a month.' },
+    authorNote: 'Available flats, rents and application advice from the Municipality of Simo on 23 December 2026, the number of flats from its financial statements 2025, other figures from Varke and Statistics Finland.',
     checked: 'Checked 23 December 2026',
     modified: '2026-12-24',
     intro: [
       'Simo has 2,701 residents (Statistics Finland, 31 Dec 2025). It lies by the sea on highway 4. Kemi is just over 25 kilometres away and Oulu just over 85.',
-      'There are plenty of free flats. Of the municipal company’s 103 flats, 36 were empty at the end of 2025, so you have a choice.',
+      'There are plenty of flats available. Of the municipal company’s 103 flats, 36 were empty at the end of 2025, so you have a choice.',
     ],
     sections: [
       {
         id: 'channels', kicker: 'Who to apply to', h2: 'The municipality, the portals and a plot by the sea.',
         cards: [
-          { title: 'Municipality of Simo and Simon Vuokratalot Oy', body: 'There are flats in Asemakylä, Simoniemi, Maksniemi, Simonkylä, Alaniemi and Ylikärppä. You take a paper application to the municipal technical office. Credit records are checked, and the deposit is one month’s rent.', href: 'https://www.simo.fi/tekniset-palvelut/asuminen/vuokra-asunnot/', linkLabel: 'Free flats and form (in Finnish)', event: 'simo_muni' },
+          { title: 'Municipality of Simo and Simon Vuokratalot Oy', body: 'There are flats in Asemakylä, Simoniemi, Maksniemi, Simonkylä, Alaniemi and Ylikärppä. You take a paper application to the municipal technical office. Credit records are checked, and the deposit is one month’s rent.', href: 'https://www.simo.fi/tekniset-palvelut/asuminen/vuokra-asunnot/', linkLabel: 'Available flats and form (in Finnish)', event: 'simo_muni' },
           { title: 'Oikotie and Vuokraovi', body: 'Listings by private landlords and agencies. Search in Kemi and Keminmaa too if you work there.', href: PORTAALIT('Simo'), linkLabel: 'Oikotie, Simo', event: 'oikotie' },
           { title: 'A plot in Leuannokka', body: 'The new housing area in Maksniemi has 33 plots, all with a view of the sea. A shore plot costs €45,000 and the others €30,000.', href: 'https://www.simo.fi/tekniset-palvelut/leuannokka/', linkLabel: 'Plots in Leuannokka (in Finnish)', event: 'simo_plots' },
         ],
@@ -128,9 +128,9 @@ const sivu: HousingCopyMap = {
       {
         id: 'prices', kicker: 'What rent costs', h2: 'Two rooms from €401 a month.',
         table: {
-          caption: 'Free flats on 23 December 2026, €/month', head: ['Flat', 'Size', 'Rent'],
+          caption: 'Available flats on 23 December 2026, €/month', head: ['Flat', 'Size', 'Rent'],
           rows: [['Studio, Varkkermontie', '36 m²', '383'], ['Two rooms, Elotie', '47.5 m²', '401'], ['Two rooms, Varkkermontie', '58 m²', '569'], ['Two rooms, Alaniemi', '63 m²', '571'], ['Three rooms, Ilvestie', '73 m²', '581']],
-          foot: 'Municipality of Simo, free rental flats, read 23 December 2026. Water costs €20 per person a month and a parking space €10.',
+          foot: 'Municipality of Simo, available rental flats, read 23 December 2026. Water costs €20 per person a month and a parking space €10.',
         },
         paras: [
           'The price depends on the building. A square metre costs €4.38 in Ylikärppä and €10.38 on Vaajatie in Maksniemi.',
@@ -177,11 +177,11 @@ const sivu: HousingCopyMap = {
     },
     faqs: [
       { q: 'How many people live in Simo?', a: 'Simo had 2,701 residents at the end of 2025 (Statistics Finland).' },
-      { q: 'Are there free rental flats in Simo?', a: 'Yes. The municipality listed 20 free flats on 23 December 2026. A studio cost €383 and the cheapest two-room flat €401 a month.' },
+      { q: 'Are there vacant rental flats in Simo?', a: 'Yes. The municipality listed 20 available flats on 23 December 2026. A studio cost €383 and the cheapest two-room flat €401 a month.' },
       { q: 'How do I apply for a municipal flat in Simo?', a: 'With a form that you take to the municipal technical office. Credit records are checked, and the deposit is one month’s rent.' },
     ],
     cta: {
-      partner: 'hotels', kicker: 'The first nights', h2: 'A hotel while you view homes.', lead: 'See the flat in person before you sign. The partner search shows free rooms at today’s prices.',
+      partner: 'hotels', kicker: 'The first nights', h2: 'A hotel while you view homes.', lead: 'See the flat in person before you sign. The partner search shows available rooms at today’s prices.',
       chips: [{ label: 'Kemi', destination: 'Kemi', sid: 'rentals_simo_kemi' }, { label: 'Tornio', destination: 'Tornio', sid: 'rentals_simo_tornio' }],
     },
     sources: [...pickSources('en', SOURCES), ...omat(OMAT, 'en')],

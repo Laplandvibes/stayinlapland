@@ -12,7 +12,7 @@ export const copyFR: SectionCopy = {
     longStays: 'Séjours longue durée',
     hotels: 'Hôtels',
     glassIgloos: 'Igloos de verre',
-    wilderness: 'Cabanes en pleine nature',
+    wilderness: 'Lodges en pleine nature',
     whenToGo: 'Quand venir',
     bookingGuide: 'Guide de réservation',
     browseStays: 'Parcourir les hébergements',
@@ -38,7 +38,7 @@ export const copyFR: SectionCopy = {
     placeholder: 'Votre adresse e-mail',
     subscribe: 'S’abonner',
     subscribing: 'Inscription…',
-    success: 'Presque fini : confirmez votre inscription depuis l\'e-mail que nous venons de vous envoyer.',
+    success: 'Presque fini. Confirmez votre inscription depuis l\'e-mail que nous venons de vous envoyer.',
     errorPrefix: 'Inscription impossible, ',
     pleaseTryAgain: 'merci de réessayer',
     footnote: 'Pas de spam. Désinscription en un clic.',
@@ -415,18 +415,18 @@ export const copyFR: SectionCopy = {
       'Guide pratique de réservation pour la Laponie, quand venir pour la meilleure aurore, comment s’y rendre, quoi emporter, le coût réel et les conseils d’initiés.',
     breadcrumb: 'Guide de réservation',
     pageHero: {
-      eyebrow: 'Préparer un vrai voyage',
+      eyebrow: 'Préparer votre voyage',
       title: 'Le guide de réservation Laponie.',
       subtitle:
-        'Des conseils pratiques et assumés. Quand venir, comment s’y rendre, quoi emporter, ce que ça coûte vraiment.',
+        'Des conseils pratiques et des avis tranchés. Quand venir, comment s’y rendre, quoi emporter et ce que ça coûte.',
     },
     sections: [
       {
         title: 'Quand venir',
         body: [
-          'La saison des aurores court de fin août à début avril. Les fenêtres les plus fortes sont septembre-octobre et février-mars, quand les longues nuits noires recoupent une météo solaire active.',
-          'Évitez de fin novembre à mi-décembre : sombre, mais la neige est souvent irrégulière et beaucoup d’activités n’ont pas commencé.',
-          'Noël et le Nouvel An affichent complet 9 mois à l’avance et les prix triplent. Le choix des locaux : la seconde quinzaine de janvier, plus calme, plus froid, meilleure aurore.',
+          'La saison des aurores boréales court de fin août à début avril. Les meilleures périodes sont septembre-octobre et février-mars, quand les nuits sont longues et noires et que l’activité solaire est forte.',
+          'Fin novembre et début décembre, il fait sombre, mais la neige peut encore être mince et toutes les activités n’ont pas commencé. Vérifiez la saison de l’hébergement avant de réserver.',
+          'Noël et le Nouvel An se remplissent en premier, et les prix sont alors les plus élevés de l’année. La seconde quinzaine de janvier est plus calme et plus froide, et le ciel est encore assez sombre pour les aurores boréales.',
         ],
       },
       {
@@ -434,7 +434,7 @@ export const copyFR: SectionCopy = {
         body: [
           'Trois aéroports de Laponie couvrent l’essentiel de ce que vous réserverez. Rovaniemi (RVN) pour le village du Père Noël et le sud, Kittilä (KTT) pour Levi et Ylläs, Ivalo (IVL) pour Saariselkä, Inari et le nord.',
           'Helsinki (HEL) → Laponie, c’est un vol intérieur de 90 minutes. Des vols directs depuis Londres, Berlin et Paris existent aussi de décembre à mars.',
-          'Trains : le train de nuit Helsinki–Rovaniemi est lent, mais la remontée de la côte du golfe de Botnie par Kemi est franchement belle et la voiture est pleine de locaux qui font le même trajet.',
+          'Le train de nuit Helsinki–Rovaniemi est lent, mais la remontée de la côte du golfe de Botnie par Kemi est très belle et la voiture est pleine de gens du pays qui font le même trajet.',
         ],
       },
       {
@@ -442,11 +442,11 @@ export const copyFR: SectionCopy = {
         body: [
           'La plupart des adresses fournissent l’équipement arctique (combinaisons −30 °C, bottes, gants, bonnets) inclus ou contre un petit supplément journalier. Confirmez avant de partir avec une valise pleine de matériel de ski en soute.',
           'Les couches comptent plus que l’épaisseur, sous-vêtement mérinos + polaire + coupe-vent. Le coton est à proscrire.',
-          'Appareils photo : emportez des batteries de rechange contre vous, à l’intérieur de la veste. Le froid les vide vite.',
+          'Pour l’appareil photo, emportez des batteries de rechange contre vous, à l’intérieur de la veste. Le froid les vide vite.',
         ],
       },
       {
-        title: 'Budget, le point honnête',
+        title: 'Le budget en chiffres',
         body: [
           'Chalet à la semaine : 800–1\u00a0700 €, pour 4 à 6 personnes en janvier.',
           'Hôtel à Rovaniemi : 240–400 €, la nuit pour deux en janvier.',
@@ -462,15 +462,15 @@ export const copyFR: SectionCopy = {
         body: [
           'La plupart des adresses de Laponie sont passées à des tarifs non remboursables pour les semaines de pointe. Lisez les petites lignes avant de cliquer sur « réserver ».',
           'Pour un voyage coûteux, prenez une assurance voyage qui couvre l’annulation. Vérifiez dans les conditions quels motifs elle prend en charge.',
-          'Nos partenaires de réservation respectent les conditions d’annulation affichées au moment de la réservation, réservez via la redirection de ce site pour garder un tarif visible et cohérent.',
+          'Nos partenaires de réservation respectent les conditions d’annulation affichées au moment de la réservation. Réservez par les liens de ce site pour garder le tarif affiché.',
         ],
       },
       {
         title: 'Conseils d’initiés',
         body: [
-          'Saariselkä et Inari sont plus froids, plus sombres et offrent une aurore plus forte que Rovaniemi, mais Rovaniemi a l’aéroport, les activités, le village du Père Noël. Combinez vos bases.',
-          'Si vous n’avez que 3 nuits, faites-les au même endroit. La Laponie est plus grande qu’on ne le pense et les transferts grignotent les journées.',
-          'Les prévisions d’aurore (NOAA, Aurora Service Europe) sont fiables à 30–90 minutes, pas à plusieurs jours. Restez souple.',
+          'Saariselkä et Inari sont plus froids et plus sombres que Rovaniemi, et les aurores boréales y sont plus fortes, mais Rovaniemi a l’aéroport, les activités et le village du Père Noël. Combinez les deux.',
+          'Si vous n’avez que 3 nuits, passez-les au même endroit. La Laponie est plus grande qu’on ne le pense et les transferts grignotent les journées.',
+          'Les prévisions d’aurores boréales (NOAA, Aurora Service Europe) sont fiables à 30–90 minutes, pas à plusieurs jours. Restez souple.',
         ],
       },
     ],
@@ -701,9 +701,9 @@ export const copyFR: SectionCopy = {
     },
   ],
   allCategoriesSummary: [
-    { slug: 'long-stays', description: 'Locations à la semaine et au mois, villas, chalets design, appartements de ski.' },
+    { slug: 'long-stays', description: 'Locations à la semaine et au mois, villas, chalets design, appartements en station de ski.' },
     { slug: 'hotels', description: 'Hôtels boutique, design et grands classiques de Laponie pour des séjours courts.' },
-    { slug: 'glass-igloos', description: 'La forme emblématique de la Laponie, quatre adresses qui méritent ce nom.' },
-    { slug: 'wilderness', description: 'Au-delà de la dernière route, deux retraites pour voyageurs avertis.' },
+    { slug: 'glass-igloos', description: 'Dormir sous un toit de verre, quatre adresses en Laponie.' },
+    { slug: 'wilderness', description: 'Loin de tout, deux adresses en pleine nature.' },
   ],
 };

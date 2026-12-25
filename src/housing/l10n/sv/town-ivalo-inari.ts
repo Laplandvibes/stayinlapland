@@ -18,7 +18,7 @@ const copy: HousingPageCopy = {
     eyebrow: 'Enare kommun, 7 244 invånare',
     title: 'Hyra bostad i Ivalo och Inari.',
     subtitle:
-      'Finlands nordligaste hyresmarknad: ett kommunalt bolag, några privata hyresvärdar och Saariselkäs säsong. Var du ska börja.',
+      'Finlands nordligaste hyresmarknad har ett kommunalt bolag, några privata hyresvärdar och Saariselkäs säsong. Här ser du var du ska börja.',
   },
   authorNote:
     'Inarin Vuokra-asunnot Oy och de privata hyresvärdarna från Enare kommuns egen bostadssida, folkmängd från Statistikcentralen, hyror per m² från Statistikcentralen (landskapet Lappland 2026Q3). Kontrollerat den 24 december 2026.',
@@ -37,13 +37,13 @@ const copy: HousingPageCopy = {
       cards: [
         {
           title: 'Inarin Vuokra-asunnot Oy',
-          body: 'Det kommunala bostadsbolaget: över 500 bostäder i Ivalo, Inari, Saariselkä, Nellim och Sevettijärvi, nära grundläggande service. Lediga bostäder och ansökningar på bolagets egen webbplats.',
+          body: 'Det kommunala bostadsbolaget har över 500 bostäder i Ivalo, Inari, Saariselkä, Nellim och Sevettijärvi, nära grundläggande service. Lediga bostäder och ansökningar finns på bolagets egen webbplats.',
           href: 'https://inarinvuokra-asunnot.fi/',
           linkLabel: 'inarinvuokra-asunnot.fi',
           event: 'inari_company',
         },
         {
-          title: 'Enare kommun: privata hyresvärdar',
+          title: 'Privata hyresvärdar på Enare kommuns lista',
           body: 'Kommunens bostadssida listar Bilto Oy, Ivalon vuokra-asunnot, IvaloCenter, Rakennusliike Holmberg Oy och Uni Kodit med kontaktuppgifter, plus hyresgruppen Sodankylä–Inari–Utsjoki på Facebook. Mer information från inari@inari.fi.',
           href: 'https://www.inari.fi/fi/palvelut/asuminen.html',
           linkLabel: 'inari.fi: Boende',

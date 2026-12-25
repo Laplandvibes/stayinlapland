@@ -28,7 +28,7 @@ const copy: HousingPageCopy = {
     'Affitti al m²: statistiche sugli affitti di Statistics Finland, appartamenti in affitto a libero mercato, luglio–settembre 2026. Le società comunali di alloggi sono state verificate sui siti dei comuni e delle società stesse il 24 dicembre 2026.',
   checked: 'Verificato il 24 dicembre 2026',
   intro: [
-    'In Lapponia un appartamento in affitto proviene da una di queste tre fonti: la società di alloggi del comune, i portali nazionali o i gruppi locali. Cominci dal comune. Le società comunali possiedono centinaia di appartamenti, per esempio circa 300 a Keminmaa, circa 720 a Sodankylä, 560 a Kemijärvi e oltre 500 a Inari, e si può presentare domanda anche quando al momento non c’è nulla di libero.',
+    'In Lapponia un appartamento in affitto proviene da una di tre fonti, cioè la società di alloggi del comune, i portali nazionali o i gruppi locali. Cominci dal comune. Le società comunali possiedono centinaia di appartamenti, per esempio circa 300 a Keminmaa, circa 720 a Sodankylä, 560 a Kemijärvi e oltre 500 a Inari, e si può presentare domanda anche quando al momento non c’è nulla di libero.',
     'Il prezzo dipende da dove ci si trasferisce. A Rovaniemi un monolocale di 30 m² costa in media circa 560 € al mese, nel resto della Lapponia meno. Nei villaggi ai piedi dei fjäll l’affitto segue la stagione, quindi per l’inverno chieda prima al datore di lavoro dell’alloggio per il personale.',
   ],
   sections: [
@@ -36,7 +36,7 @@ const copy: HousingPageCopy = {
       id: 'towns',
       kicker: 'Dove sono gli appartamenti',
       h2: 'Città per città.',
-      lead: 'Ogni città ha la sua pagina: la società comunale di alloggi e come fare domanda, il livello degli affitti e il massimale di Kela. L’alloggio per il personale a Ylläs è trattato nella pagina dei lavoratori stagionali.',
+      lead: 'Ogni comune ha la sua pagina con i proprietari, come fare domanda, gli affitti e la vita quotidiana. Gli altri comuni sono nell’elenco sotto le schede. L’alloggio per il personale a Ylläs è trattato nella pagina dei lavoratori stagionali.',
       band: true,
       cards: [
         {
@@ -126,7 +126,7 @@ const copy: HousingPageCopy = {
       note: {
         label: 'Ciò che le statistiche non vedono',
         body:
-          'Gli affitti stagionali nelle stazioni sciistiche e gli affitti brevi ammobiliati non rientrano in questi dati. Vicino al centro di Levi un appartamento di 80 m² in stile alpino costava 750 € al mese da maggio a novembre, 2.000 € a settimana in alta stagione e 1.650 € al mese tutto l’anno (Yle, 25 maggio 2023): lo stesso appartamento a tre prezzi.',
+          'Gli affitti stagionali nelle stazioni sciistiche e gli affitti brevi ammobiliati non rientrano in questi dati. Vicino al centro di Levi un appartamento di 80 m² in stile alpino costava 750 € al mese da maggio a novembre, 2.000 € a settimana in alta stagione e 1.650 € al mese tutto l’anno (Yle, 25 maggio 2023). Lo stesso appartamento, tre prezzi.',
       },
     },
     {
@@ -134,7 +134,7 @@ const copy: HousingPageCopy = {
       kicker: 'Sussidio abitativo Kela',
       h2: 'Il massimale dipende dal comune.',
       lead:
-        'Il sussidio abitativo generale copre al massimo il 70% delle spese abitative riconosciute, e le spese riconosciute hanno un massimale che dipende dal comune e dalla dimensione del nucleo familiare. Kela divide i comuni in tre gruppi: Rovaniemi rientra nel gruppo dei 24 comuni maggiori, e ogni altro comune della Lapponia ricade negli «altri comuni», con un massimale più basso.',
+        'Il sussidio abitativo generale copre al massimo il 70% delle spese abitative riconosciute, e le spese riconosciute hanno un massimale che dipende dal comune e dalla dimensione del nucleo familiare. Kela divide i comuni in tre gruppi. Rovaniemi rientra nel gruppo dei 24 comuni maggiori, e ogni altro comune della Lapponia ricade negli «altri comuni», con un massimale più basso.',
       table: {
         caption: 'Spese abitative massime 2026, €/mese',
         head: ['Dimensione del nucleo', 'Rovaniemi', 'Altri comuni della Lapponia'],
@@ -159,7 +159,7 @@ const copy: HousingPageCopy = {
         '<strong>Il deposito cauzionale è al massimo di tre mensilità</strong> (Legge sugli affitti abitativi, art. 8). Una o due mensilità sono la norma.',
         '<strong>Dal 1° ottobre 2026 il deposito deve essere restituito</strong>, o la sua trattenuta motivata per iscritto, entro 14 giorni dalla fine del contratto o dalla riconsegna dell’appartamento (riforma in vigore dal 1° ottobre 2026, Rakli).',
         '<strong>Il preavviso dell’inquilino è di un mese.</strong> Per i contratti stipulati dal 1° ottobre 2026 il preavviso del locatore è di tre mesi, e di quattro mesi se il contratto dura ininterrottamente da almeno due anni (Rakli). I contratti stipulati prima del 1° ottobre 2026 mantengono i vecchi termini di preavviso (Kuluttajaliitto).',
-        '<strong>Un contratto a tempo determinato vincola entrambe le parti fino alla scadenza.</strong> Nel lavoro stagionale l’appartamento del datore di lavoro è spesso legato all’impiego: legga che cosa succede se il lavoro finisce prima della stagione.',
+        '<strong>Un contratto a tempo determinato vincola entrambe le parti fino alla scadenza.</strong> Nel lavoro stagionale l’appartamento del datore di lavoro è spesso legato all’impiego, quindi legga che cosa succede se il lavoro finisce prima della stagione.',
         '<strong>La solvibilità (luottotiedot) viene quasi sempre controllata.</strong> Una segnalazione di insolvenza non esclude l’affitto, ma in quel caso è più facile trovare casa presso una società comunale di alloggi o un locatore privato che presso le grandi catene.',
       ],
     },
@@ -170,7 +170,7 @@ const copy: HousingPageCopy = {
       bullets: [
         'Non versi mai un deposito prima di una visita o di una visita in video in cui si vedano nella stessa inquadratura l’appartamento e le chiavi.',
         'Contratto scritto, con il nome del locatore e il suo codice aziendale (Y-tunnus) o codice personale di identità. Una società comunale di alloggi è il punto di partenza più sicuro se non si conosce il mercato.',
-        'Un affitto breve ammobiliato non è un contratto d’affitto: in un appartamento vacanza potrebbe non riuscire a ottenere un indirizzo ufficiale, e senza indirizzo le pratiche quotidiane, come i controlli di solvibilità, si complicano (Yle, 25 maggio 2023).',
+        'Un affitto breve ammobiliato non è un contratto d’affitto. In un appartamento vacanza potrebbe non riuscire a ottenere un indirizzo ufficiale, e senza indirizzo le pratiche quotidiane, come i controlli di solvibilità, si complicano (Yle, 25 maggio 2023).',
       ],
     },
   ],

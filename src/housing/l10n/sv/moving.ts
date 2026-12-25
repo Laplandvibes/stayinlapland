@@ -18,15 +18,15 @@ const copy: HousingPageCopy = {
     'Flyttanmälan, vinterdäck, barnomsorgsavgifter, el och polarnatten: vad du bör ordna under din första månad i finska Lappland.',
   breadcrumb: 'Flytta till Lappland',
   hero: {
-    eyebrow: 'Flytta till finska Lappland: de första 30 dagarna',
+    eyebrow: 'De första 30 dagarna i finska Lappland',
     title: 'Flytta till finska Lappland.',
     subtitle:
-      'Flyttanmälan, vinterdäck, barnomsorg, elavtalet och polarnatten: vad du bör ordna under den första månaden, och i vilken ordning.',
+      'Flyttanmälan, vinterdäck, barnomsorg, elavtalet och polarnatten. Det här bör du ordna under den första månaden, och i den här ordningen.',
   },
   authorNote:
     'Tidsfrister från DVV, Traficom och Finlands Kommunförbund, polarnattens längd från Meteorologiska institutet, avstånd från LaplandVibes körrutter. Kontrollerat den 15 november 2026.',
   intro: [
-    'Pappersarbetet vid en flytt till Lappland är detsamma som var som helst i Finland, men tre saker väger tyngre här än i söder: vintern varar halva året, avstånden mäts i hundratals kilometer, och i små kommuner finns tjänsterna på ett och samma ställe. Den här sidan är en checklista i den ordning sakerna behöver göras.',
+    'Pappersarbetet vid en flytt till Lappland är detsamma som var som helst i Finland, men tre saker väger tyngre här än i söder. Vintern varar halva året, avstånden mäts i hundratals kilometer, och i små kommuner finns tjänsterna på ett och samma ställe. Den här sidan är en checklista i den ordning sakerna behöver göras.',
     'Om du flyttar till Finland från utlandet behandlas uppehållstillstånd, personbeteckning, skattekort och bankkonto på vår systersajt <a href="https://laplandwork.com/sv/moving-to-finland/" target="_blank" rel="noopener">laplandwork.com</a>. Den här sidan börjar när du har fått nycklarna.',
   ],
   sections: [
@@ -49,7 +49,7 @@ const copy: HousingPageCopy = {
         '<strong>Vinterdäck:</strong> i Finland ska vinterdäck användas från 1 november till 31 mars om väder eller väglag kräver det. Dubbdäck är tillåtna under samma period och vid andra tider när förhållandena kräver det. Vinterdäckets huvudspår ska vara minst 3,0 mm djupa (Traficom).',
         '<strong>Bränsle:</strong> bensin 95E10 kostade i genomsnitt 2,09 € per liter i hela Finland i juni 2026 och diesel 2,15 € (Statistikcentralen). De långa avstånden gör det till en större post i Lappland än i söder.',
         '<strong>Avstånd</strong> enligt LaplandVibes körrutter: Uleåborg–Kemi 105 km, Kemi–Rovaniemi 118 km, Rovaniemi–Ylläs (Äkäslompolo) 175 km, Sodankylä–Saariselkä 130 km, Levi–Kilpisjärvi 258 km. Lappland är större än det ser ut på kartan.',
-        '<strong>Motorvärmare och kupévärmare.</strong> Vid hård kyla värms bilen innan du åker; ett värmeuttag på parkeringen är standardutrustning i Lappland. Se till att en parkeringsplats med uttag skrivs in i hyresavtalet.',
+        '<strong>Motorvärmare och kupévärmare.</strong> Vid hård kyla värms bilen innan du åker; ett motorvärmaruttag på parkeringen är standardutrustning i Lappland. Se till att en parkeringsplats med uttag skrivs in i hyresavtalet.',
       ],
       image: { src: '/images/housing-talvitie-kaarre.webp', alt: 'En snöig väg som svänger genom frostig skog' },
     },
@@ -58,7 +58,7 @@ const copy: HousingPageCopy = {
       kicker: 'Barn',
       h2: 'Barnomsorgen prissätts efter inkomst, skolan kostar ingenting.',
       bullets: [
-        '<strong>Avgifterna för småbarnspedagogik</strong> följer familjens inkomster: från och med 1 augusti 2026 är den högsta avgiften 335 € i månaden per barn och den lägsta som tas ut 32 €. Det andra barnet betalar högst 40 % av det yngsta barnets avgift, alltså högst 134 € (Finlands Kommunförbund).',
+        '<strong>Avgifterna för småbarnspedagogik</strong> följer familjens inkomster. Från och med 1 augusti 2026 är den högsta avgiften 335 € i månaden per barn och den lägsta som tas ut 32 €. Det andra barnet betalar högst 40 % av det yngsta barnets avgift, alltså högst 134 € (Finlands Kommunförbund).',
         '<strong>Förskola och grundläggande utbildning</strong> är avgiftsfria, läromedel och skolmåltider inberäknade (lagen om grundläggande utbildning, 31 §). Skolskjuts ordnas när skolvägen överstiger fem kilometer (32 §), och i små kommuner hör den till vardagen.',
         'Du ansöker om barnomsorgsplats hos kommunen, och kommunen avgörs av den adress som är registrerad hos DVV. Därför kommer flyttanmälan först, inte sist.',
       ],
@@ -68,7 +68,7 @@ const copy: HousingPageCopy = {
       kicker: 'Ljus och mörker',
       h2: 'Polarnatten är kortare än du tror. Utom i Utsjoki.',
       paras: [
-        'Kaamos, polarnatten, innebär att solen inte går upp över horisonten. Enligt Meteorologiska institutet varar den nästan två månader i Nuorgam i Utsjoki, från 25 november till 17 januari, och bara fyra dagar strax före jul i Sodankylä. Polarnattens gräns går något norr om polcirkeln, så Rovaniemi har ingen egentlig polarnatt (Foreca): på vintern står solen lågt, men den går upp.',
+        'Kaamos, polarnatten, innebär att solen inte går upp över horisonten. Enligt Meteorologiska institutet varar den nästan två månader i Nuorgam i Utsjoki, från 25 november till 17 januari, och bara fyra dagar strax före jul i Sodankylä. Polarnattens gräns går något norr om polcirkeln, så Rovaniemi har ingen egentlig polarnatt (Foreca). På vintern står solen lågt, men den går upp.',
         'På sommaren är det tvärtom. Midnattssolens gräns nås vid polcirkeln i Rovaniemi, och i Nuorgam går solen inte ned från 16 maj till 29 juli (Meteorologiska institutet). Mörkläggningsgardiner är det viktigaste sommarinköpet, en dagsljuslampa det viktigaste vinterinköpet.',
       ],
     },
@@ -77,10 +77,10 @@ const copy: HousingPageCopy = {
       kicker: 'Innan du skriver under',
       h2: 'Fråga hyresvärden om det här.',
       bullets: [
-        'Uppvärmningssätt och vem som betalar det: fjärrvärme ingår oftast i hyran, eluppvärmning hamnar på din egen räkning.',
-        'En parkeringsplats med värmeuttag och förvaring för vinterutrustning: skidor, pulka, vinterdäck.',
+        'Uppvärmningssätt och vem som betalar. Fjärrvärme ingår oftast i hyran, medan eluppvärmning hamnar på din egen räkning.',
+        'En parkeringsplats med motorvärmaruttag och förvaring för vinterutrustning som skidor, pulka och vinterdäck.',
         'Avstånd till närmaste butik, hälsocentral och skola, och om en buss går dit på vintern.',
-        'Deposition och återbetalning av den: högst tre månadshyror (lagen om hyra av bostadslägenhet, 8 §), och från och med 1 oktober 2026 återbetalning inom 14 dagar efter att hyresförhållandet upphört (Rakli).',
+        'Deposition och återbetalning. Depositionen är högst tre månadshyror (lagen om hyra av bostadslägenhet, 8 §), och från och med 1 oktober 2026 ska den betalas tillbaka inom 14 dagar efter att hyresförhållandet upphört (Rakli).',
       ],
     },
   ],
@@ -95,7 +95,7 @@ const copy: HousingPageCopy = {
     },
     {
       q: 'Har Rovaniemi polarnatt?',
-      a: 'Ingen egentlig: polarnattens gräns går något norr om polcirkeln (Foreca). I Sodankylä är solen nere i fyra dagar före jul och i Nuorgam i nästan två månader (Meteorologiska institutet).',
+      a: 'Nej, ingen egentlig polarnatt. Polarnattens gräns går något norr om polcirkeln (Foreca). I Sodankylä är solen nere i fyra dagar före jul och i Nuorgam i nästan två månader (Meteorologiska institutet).',
     },
   ],
   cta: {

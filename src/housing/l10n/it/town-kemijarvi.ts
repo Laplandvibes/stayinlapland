@@ -29,7 +29,7 @@ const copy: HousingPageCopy = {
   intro: [
     'Kemijärvi aveva 6.919 abitanti alla fine del 2025, 35 in meno di un anno prima (Statistics Finland). La città si definisce la più settentrionale della Finlandia e dice che i servizi del centro sono raggiungibili a piedi (kemijarvi.fi).',
     'Le due società immobiliari della città, Kemijärven Vuokratalot e Kemijärven Töveli, possiedono 560 appartamenti in affitto (kemijarvi.fi). Il bilancio comunale considera realistico un obiettivo dell’80–85 percento di quegli appartamenti dati in locazione, quindi appartamenti vuoti ce ne sono.',
-    'Gli affitti salgono: Kemijärven Vuokratalot ha aumentato gli affitti del 4,5 percento il 1° febbraio 2026 e Töveli del 5 percento il 1° luglio 2026. Gli stessi aumenti sono previsti nel piano per il 2027 e il 2028 (bilancio 2026).',
+    'Gli affitti salgono. Kemijärven Vuokratalot ha aumentato gli affitti del 4,5 percento il 1° febbraio 2026 e Töveli del 5 percento il 1° luglio 2026. Gli stessi aumenti sono previsti nel piano per il 2027 e il 2028 (bilancio 2026).',
   ],
   sections: [
     {
@@ -74,11 +74,11 @@ const copy: HousingPageCopy = {
           ['Trilocali e più grandi', '11,08', '13,98'],
           ['Tutti gli appartamenti', '13,14', '15,99'],
         ],
-        foot: 'Statistics Finland, affitti 2026T3, tabella 15fa. Per Kemijärvi non viene pubblicato un dato separato, e il dato regionale include la più cara Rovaniemi.',
+        foot: 'Statistics Finland, affitti 2026T3, tabella 15fa. Per Kemijärvi non viene pubblicato un dato separato, e il dato regionale include Rovaniemi, che è più cara.',
       },
       paras: [
-        '<strong>Il dato proprio di Kemijärvi risale al 2022.</strong> Nell’area postale del centro, 98100, i monolocali a libero mercato costavano in media 12,15 € al m² e i bilocali 9,10 € al m² a gennaio–marzo 2022. Da allora i dati di tutti i trimestri sono stati oscurati: Statistics Finland non pubblica il dato di un’area postale quando le osservazioni sono troppo poche (tabella 13eb).',
-        'Gli affitti delle società della città non sono online. Chieda l’affitto al segretario degli alloggi prima di accettare un’offerta, e ricordi che nel 2026 gli affitti sono saliti: del 4,5 percento a Vuokratalot e del 5 percento a Töveli.',
+        '<strong>Il dato proprio di Kemijärvi risale al 2022.</strong> Nell’area postale del centro, 98100, i monolocali a libero mercato costavano in media 12,15 € al m² e i bilocali 9,10 € al m² a gennaio–marzo 2022. Da allora i dati di tutti i trimestri sono stati oscurati, perché Statistics Finland non pubblica il dato di un’area postale quando le osservazioni sono troppo poche (tabella 13eb).',
+        'Gli affitti delle società della città non sono online. Chieda l’affitto al segretario degli alloggi prima di accettare un’offerta, e ricordi che nel 2026 gli affitti sono saliti del 4,5 percento a Vuokratalot e del 5 percento a Töveli.',
       ],
     },
     {
@@ -130,10 +130,10 @@ const copy: HousingPageCopy = {
     },
     {
       q: 'Quanto costa un appartamento in affitto a Kemijärvi?',
-      a: 'Non viene pubblicata una media attuale. L’ultimo dato per l’area postale del centro risale all’inizio del 2022: monolocali 12,15 € al m² e bilocali 9,10 € al m². La media della Lapponia era di 13,14 € al m² a luglio–settembre 2026, e include la più cara Rovaniemi (Statistics Finland).',
+      a: 'Non viene pubblicata una media attuale. L’ultimo dato per l’area postale del centro risale all’inizio del 2022, con 12,15 € al m² per i monolocali e 9,10 € al m² per i bilocali. La media della Lapponia era di 13,14 € al m² a luglio–settembre 2026, e include Rovaniemi, che è più cara (Statistics Finland).',
     },
     {
-      q: 'C’è un alloggio per studenti a Kemijärvi?',
+      q: 'Ci sono alloggi per studenti a Kemijärvi?',
       a: 'Il Centro di formazione della Lapponia REDU ha una residenza studentesca a Kemijärvi. L’alloggio è gratuito per gli studenti ancora soggetti all’obbligo scolastico, e i posti liberi vengono affittati ad altri studenti al prezzo indicato (redu.fi).',
     },
   ],

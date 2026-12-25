@@ -18,23 +18,23 @@ const copy: HousingPageCopy = {
     eyebrow: 'De un mes a un invierno',
     title: 'Un mes en Laponia.',
     subtitle:
-      'Un apartamento de alquiler amueblado, una cabaña por semanas o la vivienda de su empleador: tres formas de vivir en Laponia desde un mes hasta un invierno entero, y qué le exige cada contrato.',
+      'Un apartamento de alquiler amueblado, una cabaña por semanas o la vivienda de su empleador. Son tres formas de vivir en Laponia desde un mes hasta un invierno entero, y cada contrato le exige cosas distintas.',
   },
   authorNote:
     'Legislación de Finlex (Ley de arrendamientos de vivienda 481/1995, modificación 531/2026), notificación de domicilio de la Agencia de Servicios de Datos Digitales y de Población, datos de las cabañas del catálogo de productos de Lomarengas. Comprobado el 15 de noviembre de 2026.',
   intro: [
-    'Un mes de teletrabajo en Levi, un invierno en Rovaniemi o una temporada en una estación de esquí: una estancia larga en Laponia suele reducirse a una de tres opciones. Se diferencian en el precio, pero más aún en el tipo de contrato que acaba firmando y en lo que la ley protege entonces.',
+    'Ya sea un mes de teletrabajo en Levi, un invierno en Rovaniemi o una temporada en una estación de esquí, una estancia larga en Laponia suele reducirse a una de tres opciones. Se diferencian en el precio, pero más aún en el tipo de contrato que acaba firmando y en lo que la ley protege entonces.',
     'Si viene de vacaciones y no a vivir, los hoteles y las cabañas están en nuestro sitio hermano <a href="https://laplandstays.com/es/" target="_blank" rel="noopener">laplandstays.com</a> y las villas en <a href="https://laplandluxuryvillas.com/es/" target="_blank" rel="noopener">laplandluxuryvillas.com</a>.',
   ],
   sections: [
     {
       id: 'three-ways',
       kicker: 'Tres formas',
-      h2: 'Un apartamento, una cabaña o alojamiento laboral.',
+      h2: 'Un apartamento, una cabaña o alojamiento para el personal.',
       cards: [
         {
           title: 'Apartamento de alquiler amueblado',
-          body: 'Un <strong>contrato de arrendamiento de vivienda</strong>, para una estancia larga normalmente de duración determinada. La ley de arrendamientos le protege: la fianza es como máximo de tres meses de alquiler y, desde el 1 de octubre de 2026, debe devolverse en un plazo de 14 días.',
+          body: 'Un <strong>contrato de arrendamiento de vivienda</strong>, para una estancia larga normalmente de duración determinada. La ley de arrendamientos le protege. La fianza es como máximo de tres meses de alquiler y, desde el 1 de octubre de 2026, debe devolverse en un plazo de 14 días.',
           href: '/rentals',
           linkLabel: 'Alquiler localidad por localidad',
         },
@@ -43,7 +43,7 @@ const copy: HousingPageCopy = {
           body: 'Las cabañas vacacionales se alquilan por semanas a través de una agencia, y las condiciones suelen ser las de reserva y cancelación de la agencia. La ley de arrendamientos cubre una vivienda alquilada para residir en ella, no la actividad de las empresas de alojamiento. Más abajo, las cabañas disponibles con fotos.',
         },
         {
-          title: 'Alojamiento laboral',
+          title: 'Alojamiento para el personal',
           body: 'En el trabajo de temporada la vivienda suele ir con el empleo. Antes de firmar, pregunte si el apartamento forma parte del contrato de trabajo y qué pasa con él si el empleo termina a mitad de temporada.',
           href: '/seasonal-worker-housing',
           linkLabel: 'Vivienda para trabajadores de temporada',
@@ -65,7 +65,7 @@ const copy: HousingPageCopy = {
     {
       id: 'address',
       kicker: 'Notificación de domicilio',
-      h2: 'Tres meses o más: notifique su domicilio.',
+      h2: 'Si se queda tres meses o más, notifique su domicilio.',
       paras: [
         'Según la Agencia de Servicios de Datos Digitales y de Población, hay que notificar una mudanza siempre que cambie su domicilio de residencia y la estancia dure al menos tres meses. Si vuelve al mismo domicilio permanente en el plazo de un año, la mudanza es temporal y su domicilio permanente sigue vigente.',
         'La notificación se hace como pronto un mes antes del día de la mudanza y como tarde una semana después. Para una mudanza permanente, el resto, como los neumáticos de invierno, el contrato de electricidad y su centro de salud, está en la <a href="/moving-to-lapland/">lista de comprobación de la mudanza</a>.',
@@ -74,7 +74,7 @@ const copy: HousingPageCopy = {
   ],
   faqs: [
     {
-      q: '¿Puedo alquilar un apartamento en Laponia por un mes?',
+      q: '¿Puedo alquilar un apartamento en Laponia durante un mes?',
       a: 'Sí. Un contrato de duración determinada también puede ser corto, y las cabañas vacacionales se alquilan por semanas. Busque en los portales de alquiler la palabra «kalustettu» (amueblado). Antes de firmar, pregunte si es un contrato de arrendamiento de vivienda o un alojamiento, porque la ley de arrendamientos solo protege el primero.',
     },
     {
@@ -82,7 +82,7 @@ const copy: HousingPageCopy = {
       a: 'Sí, si la estancia dura al menos tres meses. Si vuelve al mismo domicilio permanente en el plazo de un año, la mudanza es temporal y su domicilio permanente sigue vigente (Agencia de Servicios de Datos Digitales y de Población).',
     },
     {
-      q: '¿Puedo terminar un contrato de duración determinada si se acaba mi empleo?',
+      q: '¿Puedo rescindir un contrato de duración determinada si se acaba mi empleo?',
       a: 'Normalmente no. Un contrato de duración determinada dura hasta la fecha que figura en él. Acuerde con el arrendador una terminación anticipada, o elija desde el principio un contrato de duración indefinida, que el inquilino puede rescindir con preaviso.',
     },
   ],

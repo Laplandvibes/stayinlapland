@@ -28,7 +28,7 @@ const copy: HousingPageCopy = {
   checked: '2026年12月24日確認',
   intro: [
     'ケミヤルヴィの住民は2025年末に6,919人で、前年より35人減りました（フィンランド統計局）。市は自らをフィンランド最北の市と呼び、中心部のサービスは徒歩圏内にあるとしています（kemijarvi.fi）。',
-    '市の二つの不動産会社、Kemijärven VuokratalotとKemijärven Töveliは、賃貸住宅560戸を所有しています（kemijarvi.fi）。市の予算は、それらの住戸の80〜85%が貸されている状態を現実的な目標としているため、空き住戸は実際にあります。',
+    '市の二つの不動産会社、Kemijärven VuokratalotとKemijärven Töveliは、賃貸住宅560戸を所有しています（kemijarvi.fi）。市の予算は、それらの住戸の80〜85%が貸されている状態を現実的な目標としているため、空き住戸があります。',
     '家賃は上がっています。Kemijärven Vuokratalotは2026年2月1日に家賃を4.5%、Töveliは2026年7月1日に5%引き上げました。同じ引き上げは、2027年と2028年の計画にも書き込まれています（2026年度予算）。',
   ],
   sections: [
@@ -47,7 +47,7 @@ const copy: HousingPageCopy = {
         },
         {
           title: 'Vuostimo、ピュハから14km',
-          body: 'Vuostimoにある1987年築の市営の長屋で、中心部から北へ約35キロメートルの場所です。ピュハトゥントゥリのスキーリゾートまでは14キロメートルで、市の賃貸住宅のなかでピュハに最も近い物件です。',
+          body: 'Vuostimoにある1987年築の市営のテラスハウスで、中心部から北へ約35キロメートルの場所です。ピュハトゥントゥリのスキーリゾートまでは14キロメートルで、市の賃貸住宅のなかでピュハに最も近い物件です。',
           href: 'https://kemijarvi.fi/asuminen-ja-ymparisto/asuminen/kemijarven-kaupungin-vuokratalot/vuokratalokohteet/vuostimo/',
           linkLabel: 'kemijarvi.fi：Vuostimo',
           event: 'kemijarvi_vuostimo',

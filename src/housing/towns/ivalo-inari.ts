@@ -107,7 +107,7 @@ export const TOWN_IVALO_INARI: HousingCopyMap = {
       partner: 'hotels',
       kicker: 'Ensimmäiset yöt',
       h2: 'Ennen avaimia.',
-      lead: 'Kumppanihaku näyttää Ivalon ja Saariselän vapaat huoneet päivän hinnoin.',
+      lead: 'Kumppanimme haku näyttää Ivalon ja Saariselän vapaat huoneet päivän hinnoin.',
       chips: [
         { label: 'Ivalo', destination: 'Ivalo', sid: 'rentals_ivalo_first_weeks' },
         { label: 'Saariselkä', destination: 'Saariselkä', sid: 'rentals_saariselka_first_weeks' },
@@ -124,7 +124,7 @@ export const TOWN_IVALO_INARI: HousingCopyMap = {
       eyebrow: 'Municipality of Inari, 7,244 residents',
       title: 'Rentals in Ivalo and Inari.',
       subtitle:
-        'Finland’s northernmost rental market: one municipal company, a few private landlords and the Saariselkä season. Where to start.',
+        'Finland’s northernmost rental market has one municipal company, a few private landlords and the Saariselkä season. This is where to start.',
     },
     authorNote:
       'Inarin Vuokra-asunnot Oy and the private landlords from the Municipality of Inari’s own housing page, population from Statistics Finland, rents per m² from Statistics Finland (Lapland region 2026Q3). Checked 24 December 2026.',
@@ -143,13 +143,13 @@ export const TOWN_IVALO_INARI: HousingCopyMap = {
         cards: [
           {
             title: 'Inarin Vuokra-asunnot Oy',
-            body: 'The municipal housing company: over 500 flats in Ivalo, Inari, Saariselkä, Nellim and Sevettijärvi, within easy reach of basic services. Vacancies and applications on the company’s own site.',
+            body: 'The municipal housing company has over 500 flats in Ivalo, Inari, Saariselkä, Nellim and Sevettijärvi, within easy reach of basic services. Vacancies and applications are on the company’s own site.',
             href: 'https://inarinvuokra-asunnot.fi/',
             linkLabel: 'inarinvuokra-asunnot.fi',
             event: 'inari_company',
           },
           {
-            title: 'Municipality of Inari: private landlords',
+            title: 'Private landlords listed by the municipality',
             body: 'The municipality’s housing page lists Bilto Oy, Ivalon vuokra-asunnot, IvaloCenter, Rakennusliike Holmberg Oy and Uni Kodit with contact details, plus the Sodankylä–Inari–Utsjoki rental group on Facebook. More information from inari@inari.fi.',
             href: 'https://www.inari.fi/fi/palvelut/asuminen.html',
             linkLabel: 'inari.fi: Housing',
@@ -159,7 +159,7 @@ export const TOWN_IVALO_INARI: HousingCopyMap = {
             title: 'Oikotie and Vuokraovi',
             body: 'Private listings under the municipality Inari; Ivalo and Saariselkä homes are in the same search. Listings are few, so set up a search alert.',
             href: 'https://asunnot.oikotie.fi/vuokra-asunnot/inari',
-            linkLabel: 'Oikotie: rentals in Inari',
+            linkLabel: 'Rentals in Inari on Oikotie',
             event: 'oikotie',
           },
           {
@@ -181,7 +181,7 @@ export const TOWN_IVALO_INARI: HousingCopyMap = {
           rows: [
             ['Studios', '17.25', '20.49'],
             ['Two-room flats', '12.87', '15.07'],
-            ['Three rooms and larger', '11.08', '13.98'],
+            ['Three rooms or more', '11.08', '13.98'],
             ['All flats', '13.14', '15.99'],
           ],
           foot: 'Statistics Finland, rents 2026Q3, table 15fa. No separate figure is published for Inari.',
@@ -201,7 +201,7 @@ export const TOWN_IVALO_INARI: HousingCopyMap = {
             ['4 persons', '875'],
             ['Each additional person', '+129'],
           ],
-          foot: 'Kela, general housing allowance 2026. The allowance is at most 70 % of accepted housing costs; an allowance below €15 is not paid.',
+          foot: 'Kela, general housing allowance 2026. The allowance is at most 70% of accepted housing costs; an allowance below €15 is not paid.',
         },
       },
       {
@@ -227,8 +227,8 @@ export const TOWN_IVALO_INARI: HousingCopyMap = {
     cta: {
       partner: 'hotels',
       kicker: 'The first nights',
-      h2: 'Before the keys.',
-      lead: 'The partner search shows free rooms in Ivalo and Saariselkä at today’s prices.',
+      h2: 'Before you get the keys.',
+      lead: 'The partner search shows available rooms in Ivalo and Saariselkä at today’s prices.',
       chips: [
         { label: 'Ivalo', destination: 'Ivalo', sid: 'rentals_ivalo_first_weeks' },
         { label: 'Saariselkä', destination: 'Saariselkä', sid: 'rentals_saariselka_first_weeks' },

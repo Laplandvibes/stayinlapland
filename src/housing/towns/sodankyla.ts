@@ -99,7 +99,7 @@ export const TOWN_SODANKYLA: HousingCopyMap = {
       {
         id: 'tyo',
         kicker: 'Työ',
-        h2: 'Varuskunta kasvaa, kaivos sulkeutuu 2034.',
+        h2: 'Varuskunta kasvaa, kaivos suljetaan.',
         bullets: [
           'Jääkäriprikaatissa työskentelee noin 400 henkilöä, ja se kouluttaa vuosittain noin 2 200 varusmiestä (Maavoimat). Sodankylän varuskuntaan rakennetaan lähes 700 varusmiehen kasarmi, joka valmistuu vuoden 2028 alkuun mennessä (Yle 2.4.2026).',
           'Bolidenin Kevitsan kaivos ilmoitti toukokuussa 2026 vähentävänsä 77 työpaikkaa, ja kaivos on päätetty sulkea vuonna 2034 (Yle 26.5.2026).',
@@ -150,7 +150,7 @@ export const TOWN_SODANKYLA: HousingCopyMap = {
       partner: 'hotels',
       kicker: 'Ensimmäiset yöt',
       h2: 'Näytöt paikan päällä.',
-      lead: 'Kumppanihaku näyttää Sodankylän ja Luoston vapaat huoneet ja huoneistot päivän hinnoin.',
+      lead: 'Kumppanimme haku näyttää Sodankylän ja Luoston vapaat huoneet ja huoneistot päivän hinnoin.',
       chips: [
         { label: 'Sodankylä', destination: 'Sodankylä', sid: 'rentals_sodankyla_first_weeks' },
         { label: 'Luosto', destination: 'Luosto', sid: 'rentals_luosto_first_weeks' },
@@ -170,11 +170,11 @@ export const TOWN_SODANKYLA: HousingCopyMap = {
         'A garrison, a mine and a science community in one municipality, where the main village’s long housing shortage has eased as new buildings went up. Where to apply and what it costs.',
     },
     authorNote:
-      'Population from Statistics Finland, the flat count from the municipality’s page, rents, terms and free flats from Asentopuulaaki Oy’s own pages, jobs from the Finnish Army, Yle and the companies. Checked 24 December 2026.',
+      'Population from Statistics Finland, the flat count from the municipality’s page, rents, terms and available flats from Asentopuulaaki Oy’s own pages, jobs from the Finnish Army, Yle and the companies. Checked 24 December 2026.',
     checked: 'Checked 24 December 2026',
     intro: [
       'Sodankylä had 8,095 residents at the end of 2025 (Statistics Finland). The municipality owns roughly 720 rental flats, let by its subsidiary Asentopuulaaki Oy (sodankyla.fi). Almost every flat on the company’s list is in the main village; the rest are in Aska, Orajärvi, Riipi, Torvinen and Vaalajärvi.',
-      'According to the municipality, the housing shortage that dogged Sodankylä for years has eased: in summer 2025 Käpyriihi, with 36 new flats, was completed by the Jeesiöjoki river (Municipality of Sodankylä, 2 Jul 2025). The company’s flat search lists the flats that are free or coming free at any given time, with the rent and the date each one becomes available (Asentopuulaaki).',
+      'According to the municipality, the housing shortage that dogged Sodankylä for years has eased. In summer 2025 Käpyriihi, with 36 new flats, was completed by the Jeesiöjoki river (Municipality of Sodankylä, 2 Jul 2025). The company’s flat search lists the flats that are free or coming free at any given time, with the rent and the date each one becomes available (Asentopuulaaki).',
       'The shortage is not entirely over. In September 2025 the municipality’s technical director told Yle that it still makes it hard to bring workers to Sodankylä, even though there are jobs (Yle, 11 Sep 2025).',
     ],
     sections: [
@@ -192,11 +192,11 @@ export const TOWN_SODANKYLA: HousingCopyMap = {
             ['Apartment blocks in the centre, 1968–1970', '10.20'],
             ['Row houses in the outlying villages', '7.40–10.90'],
           ],
-          foot: 'Calculated from the rent of every flat on Asentopuulaaki Oy’s property list, 15 Nov 2026: 42 buildings, 597 flats. The deposit is one month’s rent, water is charged in advance and the tenant pays for household electricity. In the electrically heated village houses the tenant also pays for heating, which the company puts at about €100 a month in summer and €200 in winter.',
+          foot: 'Calculated from the rent of every flat on Asentopuulaaki Oy’s property list of 15 Nov 2026, which covers 42 buildings and 597 flats. The deposit is one month’s rent, water is charged in advance and the tenant pays for household electricity. In the electrically heated village houses the tenant also pays for heating, which the company puts at about €100 a month in summer and €200 in winter.',
         },
         paras: [
-          '<strong>Examples:</strong> a 55 m² two-room flat in a central apartment block €632 a month; a 42 m² two-room flat at Käpyriihi €756; an 80 m² three-room row house in Kaanaanmaa €800.',
-          '<strong>Private rents:</strong> free-market two-room flats averaged €11.73 per m² in the Sodankylä centre postal area in October–December 2025 (Statistics Finland, table 13eb). There is no newer municipal figure: Sodankylä is not in Statistics Finland’s current rent table.',
+          '<strong>Examples.</strong> A 55 m² two-room flat in a central apartment block costs €632 a month, a 42 m² two-room flat at Käpyriihi €756 and an 80 m² three-room row house in Kaanaanmaa €800.',
+          '<strong>Private rents.</strong> Free-market two-room flats averaged €11.73 per m² in the Sodankylä centre postal area in October–December 2025 (Statistics Finland, table 13eb). There is no newer municipal figure, because Sodankylä is not in Statistics Finland’s current rent table.',
         ],
       },
       {
@@ -213,8 +213,8 @@ export const TOWN_SODANKYLA: HousingCopyMap = {
             event: 'asentopuulaaki',
           },
           {
-            title: 'Free flats',
-            body: 'The company’s flat search shows free and soon-free flats with their rent and the date they come free. The list is updated on the company’s own site, so check it before you apply.',
+            title: 'Available flats',
+            body: 'The company’s flat search shows the flats that are available now or soon, with their rent and the date they come free. The list is updated on the company’s own site, so check it before you apply.',
             href: 'https://www.asentopuulaaki.fi/asuntohaku/',
             linkLabel: 'asentopuulaaki.fi: Flat search',
             event: 'asentopuulaaki_vapaat',
@@ -223,7 +223,7 @@ export const TOWN_SODANKYLA: HousingCopyMap = {
             title: 'Oikotie and Vuokraovi',
             body: 'Private listings under the municipality Sodankylä. The municipality’s housing page names no landlord other than its own company, so private flats are found on the portals.',
             href: 'https://asunnot.oikotie.fi/vuokra-asunnot/sodankyl%C3%A4',
-            linkLabel: 'Oikotie: rentals in Sodankylä',
+            linkLabel: 'Rentals in Sodankylä on Oikotie',
             event: 'oikotie',
           },
         ],
@@ -233,7 +233,7 @@ export const TOWN_SODANKYLA: HousingCopyMap = {
         kicker: 'For newcomers',
         h2: 'Up to €5,800 for recent graduates.',
         paras: [
-          'Sodankylä, Inari and Utsjoki compensate the student loans of recent graduates who move there and work at least 50 percent of full time or as an entrepreneur. The compensation is at most €5,800, paid retroactively over at most three years in 12-month periods (Municipality of Sodankylä).',
+          'Sodankylä, Inari and Utsjoki compensate the student loans of recent graduates who move there and work at least 50 percent of full-time hours or as an entrepreneur. The compensation is at most €5,800, paid retroactively over at most three years in 12-month periods (Municipality of Sodankylä).',
           'It covers student loans for a vocational upper secondary qualification or a university of applied sciences or university degree, and you must have graduated within the previous two years. The application form is on the municipality’s website, and applications are first processed in January 2027 (Municipality of Sodankylä).',
         ],
       },
@@ -251,7 +251,7 @@ export const TOWN_SODANKYLA: HousingCopyMap = {
             ['4 persons', '875'],
             ['Each additional person', '+129'],
           ],
-          foot: 'Kela, general housing allowance 2026. The allowance is at most 70 % of accepted housing costs; an allowance below €15 is not paid.',
+          foot: 'Kela, general housing allowance 2026. The allowance is at most 70% of accepted housing costs; an allowance below €15 is not paid.',
         },
       },
       {
@@ -272,7 +272,7 @@ export const TOWN_SODANKYLA: HousingCopyMap = {
         bullets: [
           'In Sodankylä the polar night lasts only four days, just before Christmas (Finnish Meteorological Institute).',
           'The nearest airport is Kittilä, 93 km away, and Rovaniemi centre is 130 km (OpenStreetMap).',
-          'For students: REDU has a student dormitory in Sodankylä, and in March 2026 the municipality announced a dormitory for upper secondary and adult students in large Asentopuulaaki flats (redu.fi; Municipality of Sodankylä, 5 Mar 2026).',
+          'For students, REDU has a student dormitory in Sodankylä, and in March 2026 the municipality announced a dormitory for upper secondary and adult students in large Asentopuulaaki flats (redu.fi; Municipality of Sodankylä, 5 Mar 2026).',
         ],
       },
       {
@@ -297,18 +297,18 @@ export const TOWN_SODANKYLA: HousingCopyMap = {
       },
       {
         q: 'Is there a housing shortage in Sodankylä?',
-        a: 'There was for years. According to the municipality it has eased as new buildings were completed (2 Jul 2025), and the municipal company’s flat search lists free and soon-free flats (Asentopuulaaki).',
+        a: 'There was for years. According to the municipality it has eased as new buildings were completed (2 Jul 2025), and the municipal company’s flat search lists the flats that are available now or soon (Asentopuulaaki).',
       },
       {
         q: 'Who can get the student loan compensation?',
-        a: 'A recent graduate who moves to Sodankylä, Inari or Utsjoki and works at least 50 percent of full time or as an entrepreneur. The compensation is at most €5,800 over three years, and applications are first processed in January 2027 (Municipality of Sodankylä).',
+        a: 'A recent graduate who moves to Sodankylä, Inari or Utsjoki and works at least 50 percent of full-time hours or as an entrepreneur. The compensation is at most €5,800 over three years, and applications are first processed in January 2027 (Municipality of Sodankylä).',
       },
     ],
     cta: {
       partner: 'hotels',
       kicker: 'The first nights',
       h2: 'Viewings in person.',
-      lead: 'The partner search shows free rooms and apartments in Sodankylä and at Luosto at today’s prices.',
+      lead: 'The partner search shows available rooms and apartments in Sodankylä and at Luosto at today’s prices.',
       chips: [
         { label: 'Sodankylä', destination: 'Sodankylä', sid: 'rentals_sodankyla_first_weeks' },
         { label: 'Luosto', destination: 'Luosto', sid: 'rentals_luosto_first_weeks' },

@@ -11,7 +11,7 @@ export const copyIT: SectionCopy = {
     h1Line1: 'La Lapponia è più',
     h1Line2: 'di una settimana di vacanza.',
     lead:
-      'Baite a settimana, design hotel a Rovaniemi, igloo di vetro per le notti da non perdere, e i lodge nella natura selvaggia oltre l’ultima strada.',
+      'Baite a settimana, design hotel a Rovaniemi, igloo di vetro per le notti da non perdere e lodge nella natura selvaggia, lontano da tutto.',
     liveLabel: 'Disponibilità in tempo reale · Ricerca Trip.com',
     browseLongStays: 'Sfogli i soggiorni lunghi',
     seeHotels: 'Veda gli hotel',
@@ -26,7 +26,7 @@ export const copyIT: SectionCopy = {
     subscribe: 'Si iscriva',
     subscribing: 'Iscrizione in corso…',
     success:
-      'Ci siamo quasi: confermi l\'iscrizione dall\'e-mail che Le abbiamo appena inviato.',
+      'Ci siamo quasi. Confermi l\'iscrizione dall\'e-mail che Le abbiamo appena inviato.',
     errorPrefix: 'Iscrizione non riuscita, ',
     pleaseTryAgain: 'riprovi',
     footnote: 'Niente spam. Disiscrizione con un clic.',
@@ -42,21 +42,21 @@ export const copyIT: SectionCopy = {
     ...copyEN.workInLaplandPromo,
     inlineEyebrow: 'Viene in Lapponia per lavoro?',
     inlineBodyPrefix:
-      'Lavori stagionali, basi per remote working e posizioni nelle stazioni sciistiche sono sul nostro sito gemello ',
+      'Lavori stagionali, soluzioni per lavorare da remoto e posti nelle stazioni sciistiche sono sul nostro sito gemello ',
     inlineCta: 'Sfogli le offerte',
     fullEyebrow: 'Sito gemello · laplandwork.com',
     fullH2A: 'Viene in Lapponia',
     fullH2B: 'per lavoro?',
     fullP1:
-      'Molti dei soggiorni lunghi su questo sito vengono prenotati da chi è arrivato per una stagione sciistica, un contratto di ingegneria artica o un mese di remote work, e si è innamorato del posto. Se è questo il Suo caso, c’è un sito dedicato al lavoro.',
+      'Molti dei soggiorni lunghi su questo sito vengono prenotati da chi è arrivato per una stagione sciistica, un contratto di ingegneria artica o un mese di lavoro da remoto, e si è innamorato del posto. Se è questo il Suo caso, c’è un sito dedicato al lavoro.',
     fullP2B:
-      ' è l’hub centralizzato per il lavoro nella Lapponia finlandese, ospitalità stagionale, ruoli nelle stazioni sciistiche, posizioni nei canili di husky, lavori in ospedale e ingegneria a Rovaniemi, Levi, Saariselkä e Inari. Gratuito per chi cerca lavoro, tre fasce di prezzo per i datori di lavoro.',
-    fullCta: 'Vedi i lavori in Lapponia',
+      ' raccoglie in un solo posto le offerte di lavoro della Lapponia finlandese, dai lavori stagionali in hotel e ristoranti ai posti nelle stazioni sciistiche, negli allevamenti di husky, negli ospedali e nell’ingegneria a Rovaniemi, Levi, Saariselkä e Inari. Gratuito per chi cerca lavoro, tre fasce di prezzo per i datori di lavoro.',
+    fullCta: 'Veda le offerte di lavoro in Lapponia',
     blocks: [
-      { label: 'Ospitalità stagionale', tag: 'Levi · Ylläs · Saariselkä' },
-      { label: 'Canili di husky', tag: 'Stagionale nov–apr' },
-      { label: 'Basi remote-work', tag: 'Tutto l’anno, fibra' },
-      { label: 'Sanità + tech', tag: 'Posizioni permanenti' },
+      { label: 'Stagione in hotel e ristoranti', tag: 'Levi · Ylläs · Saariselkä' },
+      { label: 'Allevamenti di husky', tag: 'Stagionale nov–apr' },
+      { label: 'Lavoro da remoto', tag: 'Tutto l’anno, fibra' },
+      { label: 'Sanità + tech', tag: 'Posti a tempo indeterminato' },
     ],
   },
   longTermRentals: {
@@ -96,18 +96,18 @@ export const copyIT: SectionCopy = {
         forWho: 'Primo viaggio · 4–6 notti · con bambini',
         recommendation: 'Hotel boutique a Rovaniemi',
         rationale:
-          'Un design hotel come Arctic Light o Arctic TreeHouse offre comodità dall’aeroporto, una vera scena gastronomica e la logistica per il Villaggio di Babbo Natale, senza costringere la famiglia in una baita remota dove il riscaldamento diventa un progetto serale.',
+          'Un design hotel come Arctic Light o Arctic TreeHouse è comodo per l’aeroporto, i ristoranti e il Villaggio di Babbo Natale, senza costringere la famiglia in una baita isolata dove ogni sera bisogna pensare al riscaldamento.',
         ctaLabel: 'Veda gli hotel',
       },
       {
         forWho: 'Visitatore di ritorno · 7–14 notti · base in un solo posto',
-        recommendation: 'Baita a soggiorno lungo a Levi o Saariselkä',
+        recommendation: 'Baita per un soggiorno lungo a Levi o Saariselkä',
         rationale:
-          'Si fermi per una settimana. Un appartamento con due camere a Levi Spirit o una baita in collina vicino a Saariselkä offre tariffe settimanali, sauna privata e tempo sufficiente per stabilirsi davvero in Lapponia, invece di correre tra notti da bucket list.',
+          'Si fermi per una settimana. Un appartamento con due camere a Levi Spirit o una baita in collina vicino a Saariselkä offre tariffe settimanali, sauna privata e tempo sufficiente per ambientarsi in Lapponia, invece di correre da un’esperienza all’altra.',
         ctaLabel: 'Veda i soggiorni lunghi',
       },
       {
-        forWho: 'Anniversario · pensione · gruppo in esclusiva',
+        forWho: 'Anniversario · pensionamento · gruppo in esclusiva',
         recommendation: 'Un lodge nella natura',
         rationale:
           'Un lodge nella natura è il modo più esclusivo di celebrare l’occasione. Una Iso-Syöte Eagle View Suite offre isolamento sopra la linea degli alberi, e una villa al Wilderness Hotel Nangu aggiunge attività guidate dai Sami sul Lago Inari, entrambe abbastanza private da far sembrare l’intero paesaggio Suo, senza il prezzo di un’esclusiva totale.',
@@ -125,16 +125,16 @@ export const copyIT: SectionCopy = {
     stats: { stays: 'Strutture scelte', bases: 'Basi in Lapponia', categories: 'Modi di soggiornare', months: 'Mesi valutati' },
     intro: {
       p1: 'Un buon viaggio in Lapponia combina spesso più di un tipo di alloggio. Questa guida La aiuta a scegliere quello giusto per ogni parte del viaggio.',
-      p2: 'L’alloggio in Lapponia si divide in quattro categorie: affitti a soggiorno lungo, hotel, igloo di vetro e lodge nella natura, e le sedici strutture che meritano il loro posto sono elencate qui sotto. Tra esse può costruire un viaggio che inizia con una settimana in una baita base vicino a Levi, prosegue con due notti in un design hotel a Rovaniemi e finisce con una notte in igloo di vetro prima del volo di ritorno. Così la Lapponia premia davvero un soggiorno più lungo.',
-      p3: 'Tre cose che questa guida non fa: aggregare prezzi, riciclare recensioni, o fingere di coprire luoghi dove nessun partner della rete ha mai trascorso una vera notte.',
+      p2: 'L’alloggio in Lapponia si divide in quattro categorie, cioè affitti per soggiorni lunghi, hotel, igloo di vetro e lodge nella natura. Le sedici strutture selezionate sono elencate qui sotto. Può combinarle in un viaggio che inizia con una settimana in una baita vicino a Levi, prosegue con due notti in un design hotel a Rovaniemi e finisce con una notte in igloo di vetro prima del volo di ritorno. Così la Lapponia ripaga chi resta più a lungo.',
+      p3: 'Ci sono tre cose che questa guida non fa. Non aggrega prezzi, non ricicla recensioni e non finge di coprire luoghi dove nessun partner della rete ha mai trascorso una notte.',
     },
     authorNote: 'Una breve lista curata, scritta e verificata con partner locali in tutta la Lapponia finlandese.',
     fourWays: {
       kicker: 'Quattro modi di alloggiare',
-      h2A: 'Si stabilisca in uno.',
+      h2A: 'Ne scelga uno.',
       h2B: 'O ne combini due.',
       lead:
-        'Scelga la categoria che corrisponde al viaggio che vuole davvero. Poi scelga una destinazione. I lettori di soggiorni lunghi spesso ne combinano due, una settimana di base in baita, due notti di contrasto.',
+        'Scelga la categoria adatta al viaggio che vuole fare. Poi scelga una destinazione. Chi resta a lungo ne combina spesso due, una settimana in baita e due notti in un posto diverso.',
     },
     propertyWord: 'struttura',
     propertiesWord: 'strutture',
@@ -145,7 +145,7 @@ export const copyIT: SectionCopy = {
       attr: 'Rapporto alloggi Lapponia · Lapin Liitto, 2024',
     },
     tripKicker: 'Ha già un’idea di cosa vuole?',
-    tripH2: 'Le scorciatoie dei locali.',
+    tripH2: 'Le scorciatoie di chi vive qui.',
     destKicker: 'Cinque basi in Lapponia',
     readGuide: 'Legga la',
     faqKicker: 'Domande vere, risposte vere',
@@ -153,15 +153,15 @@ export const copyIT: SectionCopy = {
     faqs: [
       {
         q: 'Quanto dura un "soggiorno lungo" su questo sito?',
-        a: 'Tutto a partire da quattro notti conta come soggiorno lungo, è la soglia alla quale la maggior parte delle strutture in Lapponia offre tariffe settimanali e una vera cucina inizia ad avere importanza. Le strutture proposte per soggiorni lunghi hanno minimi da 3 fino a 7 notti a seconda dell’unità; ogni scheda indica il minimo.',
+        a: 'Da quattro notti in su un soggiorno conta come lungo. È la soglia da cui la maggior parte delle strutture in Lapponia offre tariffe settimanali e una cucina attrezzata comincia a contare. Le strutture proposte per soggiorni lunghi hanno minimi da 3 fino a 7 notti a seconda dell’unità; ogni scheda indica il minimo.',
       },
       {
-        q: 'Perché la home è focalizzata sui soggiorni lunghi e non sugli igloo di vetro?',
-        a: 'Gli igloo di vetro sono il formato iconico della Lapponia e hanno una pagina dedicata. Ma i viaggi in Lapponia più amati a lungo termine non sono soggiorni di tre notti in una cupola di vetro, sono settimane base-camp in una baita o in un design hotel, con una o due notti altrove. Il sito riflette come la Lapponia premia davvero chi torna.',
+        q: 'Perché la pagina iniziale parla soprattutto di soggiorni lunghi e non di igloo di vetro?',
+        a: 'Gli igloo di vetro sono un alloggio tipico della Lapponia e hanno una pagina dedicata. I viaggi più amati, però, non sono tre notti in una cupola di vetro, ma settimane in una baita o in un design hotel, con una o due notti altrove. Il sito riflette come la Lapponia ripaga chi torna.',
       },
       {
-        q: 'Kakslauttanen vale davvero il prezzo da copertina?',
-        a: 'Sì, ma solo gli igloo Kelo-Glass, non i classici Glass Igloos. I Kelo-Glass combinano il tetto panoramico di vetro con una struttura in tronchi riscaldata, un angolo cottura e un caminetto privato. Un minimo di due notti permette di sfruttarli al meglio. Migliori finestre per l’aurora boreale: inizio febbraio e fine marzo.',
+        q: 'Kakslauttanen vale il prezzo che chiede?',
+        a: 'Sì, ma solo gli igloo Kelo-Glass, non i classici Glass Igloos. I Kelo-Glass combinano il tetto panoramico di vetro con una struttura in tronchi riscaldata, un angolo cottura e un caminetto privato. Un minimo di due notti permette di sfruttarli al meglio. I periodi migliori per l’aurora boreale sono inizio febbraio e fine marzo.',
       },
       {
         q: 'Dove dovrei stabilirmi se il mio soggiorno lungo prevede lo smart working?',
@@ -170,10 +170,10 @@ export const copyIT: SectionCopy = {
     ],
     fullGuideCta: 'Legga la guida completa alle prenotazioni',
     categoryDescriptions: {
-      longStays: 'Affitti settimanali + mensili, ville, baite design, appartamenti sci.',
+      longStays: 'Affitti settimanali e mensili, ville, baite di design, appartamenti per sciatori.',
       hotels: 'Hotel boutique, design e classici della Lapponia per soggiorni brevi.',
-      glassIgloos: 'Il formato iconico della Lapponia, quattro resort che meritano il nome.',
-      wilderness: 'Oltre l’ultima strada, due rifugi per viaggiatori seri.',
+      glassIgloos: 'Gli igloo di vetro della Lapponia, in quattro resort.',
+      wilderness: 'Lontano da tutto, due lodge nella natura.',
     },
     categoryNames: {
       longStays: 'Soggiorni lunghi',
@@ -395,44 +395,44 @@ export const copyIT: SectionCopy = {
       'Guida pratica alle prenotazioni in Lapponia, quando venire per la migliore aurora, come arrivare, cosa portare, quanto costa e i suggerimenti dei locali.',
     pageHero: {
       ...copyEN.bookingGuide.pageHero,
-      eyebrow: 'Pianifichi un viaggio vero',
+      eyebrow: 'Pianifichi il Suo viaggio',
       title: 'La guida alle prenotazioni in Lapponia.',
-      subtitle: 'Consigli pratici e schietti. Quando venire, come arrivare, cosa mettere in valigia, quanto costa davvero.',
+      subtitle: 'Consigli pratici e diretti. Quando venire, come arrivare, cosa mettere in valigia, quanto costa.',
     },
     sections: [
       {
         title: 'Quando venire',
         body: [
-          'La stagione dell’aurora va da fine agosto a inizio aprile. Le finestre più forti sono settembre-ottobre e febbraio-marzo, quando le lunghe notti buie coincidono con un clima solare attivo.',
-          'Eviti da fine novembre a metà dicembre: buio, ma la neve è spesso a chiazze e molte attività non sono ancora partite.',
-          'Natale e Capodanno si esauriscono con 9 mesi di anticipo e i prezzi triplicano. La scelta dei locali è la seconda metà di gennaio, più tranquilla, più fredda, aurora migliore.',
+          'La stagione dell’aurora boreale va da fine agosto a inizio aprile. I periodi migliori sono settembre-ottobre e febbraio-marzo, quando le lunghe notti buie coincidono con una forte attività solare.',
+          'A fine novembre e a inizio dicembre è buio, ma la neve può essere ancora poca e non tutte le attività sono iniziate. Controlli il periodo di apertura della struttura prima di prenotare.',
+          'Natale e Capodanno si riempiono per primi, e i prezzi sono allora i più alti dell’anno. La seconda metà di gennaio è più tranquilla e più fredda, e il cielo è ancora abbastanza buio per l’aurora boreale.',
         ],
       },
       {
         title: 'Come arrivare',
         body: [
           'Tre aeroporti in Lapponia coprono la maggior parte di ciò che si prenota. Rovaniemi (RVN) per il Villaggio di Babbo Natale e il sud, Kittilä (KTT) per Levi e Ylläs, Ivalo (IVL) per Saariselkä, Inari e il nord.',
-          'Helsinki (HEL) → Lapponia è un volo domestico di 90 minuti. Esistono anche voli diretti da Londra, Berlino e Parigi tra dicembre e marzo.',
-          'Treni: il notturno Helsinki–Rovaniemi è lento ma il tratto lungo la costa del golfo di Botnia passando per Kemi è genuinamente bello e la carrozza è piena di locali che fanno lo stesso viaggio.',
+          'Da Helsinki (HEL) alla Lapponia il volo interno dura 90 minuti. Esistono anche voli diretti da Londra, Berlino e Parigi tra dicembre e marzo.',
+          'Il treno notturno Helsinki–Rovaniemi è lento, ma il tratto lungo la costa del golfo di Botnia passando per Kemi è bello e la carrozza è piena di gente del posto che fa lo stesso viaggio.',
         ],
       },
       {
         title: 'Cosa mettere in valigia',
         body: [
-          'La maggior parte delle strutture fornisce l’abbigliamento artico (tute -30°C, stivali, guanti, cappelli) incluso o a una piccola tariffa giornaliera. Confermi prima di volare con un bagaglio pieno di attrezzatura da sci.',
+          'La maggior parte delle strutture fornisce l’abbigliamento artico (tute da -30°C, stivali, guanti, cappelli) incluso nel prezzo o con un piccolo supplemento giornaliero. Chieda conferma prima di partire con un bagaglio pieno di attrezzatura da sci.',
           'Gli strati contano più dello spessore, base in merino + pile intermedio + guscio antivento. Il cotone è da evitare.',
-          'Fotocamere: porti batterie di scorta a contatto con il corpo, dentro la giacca. Il freddo le scarica in fretta.',
+          'Per la fotocamera porti batterie di scorta a contatto con il corpo, dentro la giacca. Il freddo le scarica in fretta.',
         ],
       },
       {
-        title: 'Verifica del budget',
+        title: 'Quanto costa',
         body: [
           'Baita a settimana: 800–1\u00a0700 €, per 4–6 persone a gennaio.',
           'Hotel a Rovaniemi: 240–400 €, a notte per due a gennaio.',
           'Igloo di vetro: 765–1\u00a0850 €, a notte per due in inverno.',
           'Hotel nella natura: 480–1\u00a0450 €, a notte per due a gennaio.',
           'A Levi e Ylläs una baita simile costa 1\u00a0600–3\u00a0300 € durante le vacanze finlandesi sulla neve, a inizio marzo. La colazione è inclusa nel prezzo dell’igloo di vetro e dell’hotel nella natura.',
-          'Le escursioni si pagano a parte. Un’uscita per l’aurora costa 119–159 € per adulto, un safari con gli husky circa 170 € e un safari in motoslitta di un’intera giornata 259 €.',
+          'Le escursioni si pagano a parte. Un’uscita per l’aurora boreale costa 119–159 € per adulto, un safari con gli husky circa 170 € e un safari in motoslitta di un’intera giornata 259 €.',
           'Abbiamo letto questi prezzi il 24 dicembre 2026 sui siti di Lomarengas, Sembo, Ranua Resort e degli organizzatori. Cambiano ogni giorno, quindi controlli le Sue date prima di prenotare.',
         ],
       },
@@ -441,15 +441,15 @@ export const copyIT: SectionCopy = {
         body: [
           'La maggior parte delle strutture in Lapponia è passata a tariffe non rimborsabili per le settimane di picco. Legga le clausole prima di cliccare "prenota".',
           'Per un viaggio costoso conviene un’assicurazione di viaggio che copra l’annullamento. Controlli nelle condizioni quali motivi sono coperti.',
-          'I nostri partner di prenotazione rispettano le condizioni di cancellazione mostrate al momento della prenotazione, prenoti tramite il reindirizzamento di questo sito per mantenere visibili e coerenti le tariffe.',
+          'I nostri partner di prenotazione rispettano le condizioni di cancellazione mostrate al momento della prenotazione. Prenoti tramite i link di questo sito, così la tariffa resta visibile e uguale.',
         ],
       },
       {
-        title: 'Suggerimenti dei locali',
+        title: 'Consigli di chi vive qui',
         body: [
-          'Saariselkä e Inari sono più fredde, più scure e hanno aurora più forte di Rovaniemi, ma Rovaniemi ha l’aeroporto, le attività, il Villaggio di Babbo Natale. Combini le basi.',
-          'Se ha solo 3 notti, le faccia in un solo luogo. La Lapponia è più grande di quanto la gente si aspetti e i trasferimenti consumano giorni interi.',
-          'Le previsioni dell’aurora boreale (NOAA, Aurora Service Europe) sono accurate da 30 a 90 minuti in anticipo, non giorni. Mantenga flessibilità.',
+          'Saariselkä e Inari sono più fredde e più buie di Rovaniemi, e l’aurora boreale è più forte. Rovaniemi però ha l’aeroporto, le attività e il Villaggio di Babbo Natale. Combini più basi.',
+          'Se ha solo 3 notti, le passi in un solo luogo. La Lapponia è più grande di quanto la gente si aspetti e i trasferimenti consumano giorni interi.',
+          'Le previsioni dell’aurora boreale (NOAA, Aurora Service Europe) sono affidabili con un anticipo da 30 a 90 minuti, non di giorni. Resti flessibile.',
         ],
       },
     ],
@@ -716,9 +716,9 @@ export const copyIT: SectionCopy = {
     },
   ],
   allCategoriesSummary: [
-    { slug: 'long-stays', description: 'Affitti settimanali + mensili, ville, baite design, appartamenti sci.' },
+    { slug: 'long-stays', description: 'Affitti settimanali e mensili, ville, baite di design, appartamenti per sciatori.' },
     { slug: 'hotels', description: 'Hotel boutique, design e classici della Lapponia per soggiorni brevi.' },
-    { slug: 'glass-igloos', description: 'Il formato iconico della Lapponia, quattro resort che meritano il nome.' },
-    { slug: 'wilderness', description: 'Oltre l’ultima strada, due rifugi per viaggiatori seri.' },
+    { slug: 'glass-igloos', description: 'Gli igloo di vetro della Lapponia, in quattro resort.' },
+    { slug: 'wilderness', description: 'Lontano da tutto, due lodge nella natura.' },
   ],
 };

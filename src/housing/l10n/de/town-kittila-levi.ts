@@ -24,8 +24,8 @@ const copy: HousingPageCopy = {
     'Einwohnerzahl und Wachstum von Statistik Finnland, Kittilän Vuokratalot Oy von den eigenen Seiten der Gemeinde und der Gesellschaft, Saisonpreise in Levi von Yle, 25. Mai 2023. Geprüft am 24. Dezember 2026.',
   checked: 'Geprüft am 24. Dezember 2026',
   intro: [
-    'Kittilä hatte Ende 2025 6.973 Einwohner und wuchs binnen eines Jahres um 2,0 Prozent, die zweitschnellste Entwicklung unter den Gemeinden Lapplands: Nur Pelkosenniemi wuchs schneller, mit 2,4 Prozent (Statistik Finnland). Der Motor ist Levi: 2017 schätzte Levin Matkailu Oy, dass das Skigebiet für die Wintersaison gut 2.000 Saisonkräfte einstellen würde (Yle, 25. Oktober 2017).',
-    'Levis Mietmarkt folgt der Saison: Eine Wohnung von 80 m² in einem Haus im Alpenstil nahe dem Zentrum kostete von Mai bis November 750 € im Monat, in der Hochsaison 2.000 € pro Woche und ganzjährig 1.650 € im Monat (Yle, 25. Mai 2023). Außerdem können Sie in einer Ferienwohnung womöglich keine amtliche Adresse anmelden.',
+    'Kittilä hatte Ende 2025 6.973 Einwohner und wuchs binnen eines Jahres um 2,0 Prozent, die zweitschnellste Entwicklung unter den Gemeinden Lapplands. Nur Pelkosenniemi wuchs schneller, mit 2,4 Prozent (Statistik Finnland). Der Motor ist Levi. 2017 schätzte Levin Matkailu Oy, dass das Skigebiet für die Wintersaison gut 2.000 Saisonkräfte einstellen würde (Yle, 25. Oktober 2017).',
+    'Levis Mietmarkt folgt der Saison. Eine Wohnung von 80 m² in einem Haus im Alpenstil nahe dem Zentrum kostete von Mai bis November 750 € im Monat, in der Hochsaison 2.000 € pro Woche und ganzjährig 1.650 € im Monat (Yle, 25. Mai 2023). Außerdem können Sie in einer Ferienwohnung womöglich keine amtliche Adresse anmelden.',
     'Eine dauerhafte Mietwohnung findet man eher im Dorf Kittilä als im Zentrum von Levi. Die Wohnungen der Gemeinde vermietet Kittilän Vuokratalot Oy, und Sie bewerben sich online über die Seite der Gesellschaft (kittila.fi, Kittilän Vuokratalot).',
   ],
   sections: [
@@ -44,7 +44,7 @@ const copy: HousingPageCopy = {
         },
         {
           title: 'Oikotie, Vuokraovi und TA-Asunnot',
-          body: 'Private und Agentur-Inserate unter der Gemeinde Kittilä. Wohnungen in Levi sind in derselben Suche. TA-Asunnot hat in Kittilä eigene freie Mietwohnungen.',
+          body: 'Inserate von Privatleuten und Maklern unter der Gemeinde Kittilä. Wohnungen in Levi sind in derselben Suche. TA-Asunnot hat in Kittilä eigene freie Mietwohnungen.',
           href: 'https://asunnot.oikotie.fi/vuokra-asunnot/kittil%C3%A4',
           linkLabel: 'Oikotie: Mietwohnungen in Kittilä',
           event: 'oikotie',
@@ -58,7 +58,7 @@ const copy: HousingPageCopy = {
         },
         {
           title: 'Die Levi-Wohnungsgruppe auf Facebook',
-          body: 'Der schnellste Kanal im Fjäll-Dorf, und dort finden Saisonkräfte oft ihre Wohnung. Niemand bürgt dafür: Zahlen Sie nie eine Kaution vor einer Besichtigung und lassen Sie sich den Vertrag schriftlich geben.',
+          body: 'Der schnellste Kanal im Fjäll-Dorf, und dort finden Saisonkräfte oft ihre Wohnung. Niemand bürgt für die Angebote. Zahlen Sie nie eine Kaution vor einer Besichtigung und lassen Sie sich den Vertrag schriftlich geben.',
         },
       ],
     },
@@ -112,7 +112,7 @@ const copy: HousingPageCopy = {
   faqs: [
     {
       q: 'Wo finde ich eine Winterwohnung in Levi?',
-      a: 'Höchstwahrscheinlich über Ihren Arbeitgeber: Unternehmen im Skigebiet mieten Reihenhäuser und Ferienwohnungen für das Personal für die ganze Saison. Auf dem freien Markt werden Wohnungen in Levi im Winter wochenweise vermietet (Yle, 25. Mai 2023), eine Monatsmiete ist also hauptsächlich von Mai bis November möglich. Die kommunale Gesellschaft hat Wohnungen sowohl im Dorf Kittilä als auch in Sirkka bei Levi (Kittilän Vuokratalot).',
+      a: 'Höchstwahrscheinlich über Ihren Arbeitgeber. Unternehmen im Skigebiet mieten Reihenhäuser und Ferienwohnungen für das Personal für die ganze Saison. Auf dem freien Markt werden Wohnungen in Levi im Winter wochenweise vermietet (Yle, 25. Mai 2023), eine Monatsmiete ist also hauptsächlich von Mai bis November möglich. Die kommunale Gesellschaft hat Wohnungen sowohl im Dorf Kittilä als auch in Sirkka bei Levi (Kittilän Vuokratalot).',
     },
     {
       q: 'Wie bewerbe ich mich um eine kommunale Wohnung in Kittilä?',

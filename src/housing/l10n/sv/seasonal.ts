@@ -21,14 +21,14 @@ const copy: HousingPageCopy = {
     eyebrow: 'Säsongsarbete, vinter och sommar',
     title: 'Var bor säsongsarbetarna?',
     subtitle:
-      'En delad personalbostad, en semesterlägenhet på säsongshyra eller en kommunal hyresbostad. Bostadsbristen i skidorterna är verklig, och så här lever man med den.',
+      'En delad personalbostad, en semesterlägenhet på säsongshyra eller en kommunal hyresbostad. Det råder bostadsbrist på skidorterna, och så här lever man med den.',
   },
   authorNote:
     'Siffror om bristen från Yle och Keskos nyheter 2017–2026, sökkanaler från kommunernas egna sidor. Vår systersajt laplandwork.com tar hand om själva jobben.',
   intro: [
-    'Turistområdet Levi anställer drygt 2 000 säsongsarbetare för vintersäsongen, uppskattade Kristiina Kukkohovi, verkställande direktör för Levin Matkailu Oy, redan 2017, och hon sade att bostadsbristen höll på att bli ett stort problem i alla skidorter i finska Lappland (Yle, 25 oktober 2017). Det har inte blivit bättre: våren 2023 rapporterade Yle om arbetare i Levi och Ylläs som bor i semesterlägenheter där de inte kan folkbokföra sig på adressen.',
-    'I juni 2026 beslöt ägarna till K-Market Jounin Kauppa i Äkäslompolo att bygga tre radhus åt sin egen personal, eftersom det finns för få bostäder och hyrorna har stigit högt (Yle, 16 juni 2026). Butiken har omkring 20 säsongsarbetare per år, och ungefär hälften av dem behöver en hyresbostad (Kesko, 17 juni 2026).',
-    'I Rovaniemi hämtade rekryteringsföretaget Career.fi omkring 250 arbetare till Lappland och inkvarterade dem på ett tiotal olika ställen; två estniska arbetare bodde två vintrar hos tillväxtchefens familj efter att det blev stambyte i deras hyresbostad. Att hitta boende är ”varje år ett riktigt spektakel” (Yle, 9 mars 2026).',
+    'Turistområdet Levi anställer drygt 2 000 säsongsarbetare för vintersäsongen, uppskattade Kristiina Kukkohovi, verkställande direktör för Levin Matkailu Oy, redan 2017, och hon sade att bostadsbristen höll på att bli ett stort problem i alla skidorter i finska Lappland (Yle, 25 oktober 2017). Det har inte blivit bättre. Våren 2023 rapporterade Yle om arbetare i Levi och Ylläs som bor i semesterlägenheter där de inte kan folkbokföra sig på adressen.',
+    'I juni 2026 beslöt ägarna till K-Market Jounin Kauppa i Äkäslompolo att bygga tre radhus åt sin egen personal, eftersom det finns för få bostäder och hyrorna har stigit kraftigt (Yle, 16 juni 2026). Butiken har omkring 20 säsongsarbetare per år, och ungefär hälften av dem behöver en hyresbostad (Kesko, 17 juni 2026).',
+    'Rekryteringsföretaget Career.fi i Rovaniemi tog omkring 250 arbetare till Lappland och inkvarterade dem på ett tiotal olika ställen; två estniska arbetare bodde två vintrar hos tillväxtchefens familj efter att det blev stambyte i deras hyresbostad. Att hitta boende är ”varje år ett riktigt spektakel” (Yle, 9 mars 2026).',
   ],
   sections: [
     {
@@ -39,12 +39,12 @@ const copy: HousingPageCopy = {
         {
           title: '1. Personalbostad',
           body:
-            'Det vanligaste svaret i skidorterna: arbetsgivaren hyr radhus, stugor och semesterlägenheter åt personalen för hela säsongen och drar hyran från lönen. I Ruka hyrde en restaurangkoncern redan 2017 fyra semesterfastigheter från november till maj åt sin personal (Yle, 25 oktober 2017). Fördelen: ett tak över huvudet väntar när du kommer. Risken: när jobbet tar slut försvinner också bostaden.',
+            'Den vanligaste lösningen på skidorterna är att arbetsgivaren hyr radhus, stugor och semesterlägenheter åt personalen för hela säsongen och drar hyran från lönen. I Ruka hyrde en restaurangkoncern redan 2017 fyra semesterfastigheter från november till maj åt sin personal (Yle, 25 oktober 2017). Fördelen är att ett tak över huvudet väntar när du kommer. Risken är att bostaden försvinner när jobbet tar slut.',
         },
         {
           title: '2. En semesterlägenhet på säsongshyra',
           body:
-            'En lägenhet på 80 m² i ett fjällhus i Levi: 750 € i månaden från maj till november, 2 000 € i veckan under högsäsong, 1 650 € i månaden året runt (Yle, 25 maj 2023). Billigt på sommaren, omöjligt på vintern. Du kan inte heller få en officiell adress i en semesterlägenhet (Yle, 25 maj 2023).',
+            'En lägenhet på 80 m² i ett fjällhus i Levi kostade 750 € i månaden från maj till november, 2 000 € i veckan under högsäsong och 1 650 € i månaden året runt (Yle, 25 maj 2023). Billigt på sommaren, omöjligt på vintern. Du kan inte heller få en officiell adress i en semesterlägenhet (Yle, 25 maj 2023).',
         },
         {
           title: '3. En kommunal hyresbostad',
@@ -69,10 +69,10 @@ const copy: HousingPageCopy = {
           event: 'kittila',
         },
         {
-          title: 'Ylläs: Äkäslompolo och Ylläsjärvi',
+          title: 'Ylläs med Äkäslompolo och Ylläsjärvi',
           image: { src: '/images/housing-seasonal-card-yllas-tunturi.webp', alt: 'Ylläs sett över sjön i Äkäslompolo en septembermorgon' },
           body:
-            'Handlarna bygger åt sig själva: Jounin Kauppas tre radhus ska enligt nuvarande plan vara klara i november–december 2026, med ettor, treor med två sovrum avsedda för delat boende och familjebostäder med tre sovrum, alla med bastu (Kesko, 17 juni 2026). Byns första modulbyggnad var nästan klar i oktober 2025 (Yle, 16 juni 2026).',
+            'Handlarna bygger åt sig själva. Jounin Kauppas tre radhus ska enligt nuvarande plan vara klara i november–december 2026, med ettor, treor med två sovrum avsedda för delat boende och familjebostäder med tre sovrum, alla med bastu (Kesko, 17 juni 2026). Byns första modulbyggnad var nästan klar i oktober 2025 (Yle, 16 juni 2026).',
           href: 'https://www.kesko.fi/media/uutiset-ja-tiedotteet/uutiset/2026/lapin-asuntopulaa-ratkomassa-k-market-jounin-kaupan-kauppiaat-rakennuttavat-kolme-rivitaloa-tyontekijoilleen/',
           linkLabel: 'Kesko, 17 juni 2026',
           event: 'yllas',
@@ -90,7 +90,7 @@ const copy: HousingPageCopy = {
           title: 'Rovaniemi',
           image: { src: '/images/housing-rovaniemi-lappia-card.webp', alt: 'Lappia-huset i centrala Rovaniemi' },
           body:
-            'Studerande, turister och säsongsarbetare konkurrerar om samma ettor samtidigt: sommaren 2026 fick studentbostadsstiftelsen DAS omkring 550 brådskande ansökningar, 15 procent fler än ett år tidigare, och nästan 90 procent av de sökande ville ha en etta (Yle, 27 juli 2026).',
+            'Studerande, turister och säsongsarbetare konkurrerar om samma ettor samtidigt. Sommaren 2026 fick studentbostadsstiftelsen DAS omkring 550 brådskande ansökningar, 15 procent fler än ett år tidigare, och nästan 90 procent av de sökande ville ha en etta (Yle, 27 juli 2026).',
           href: 'https://yle.fi/a/74-20213937',
           linkLabel: 'Yle, 9 mars 2026: bostadsbristen i Rovaniemi',
           event: 'rovaniemi',
@@ -111,8 +111,8 @@ const copy: HousingPageCopy = {
       kicker: 'Sommarsäsongen',
       h2: 'Sommaren är inte lugn.',
       paras: [
-        'Sommararbete i Lappland är en egen säsong: Rovaniemis turism året runt, vandringsområdena, byggarbetsplatserna och butikernas sommartopp. På sommaren hyrs semesterlägenheter ut per månad (750 € i månaden från maj till november i Levi-exemplet, Yle, 25 maj 2023).',
-        'I Rovaniemi hoppas ett rekryteringsföretags tillväxtchef kunna samla säsongsarbetare under ett och samma tak på vintern och byggarbetare och idrottslag där på sommaren (Yle, 9 mars 2026). För den som kommer på sommaren är det goda nyheter: personalbostäder som byggts för vintern står tomma på sommaren.',
+        'Sommararbetet i Lappland är en säsong för sig, med Rovaniemis turism året runt, vandringsområdena, byggarbetsplatserna och butikernas sommartopp. På sommaren hyrs semesterlägenheter ut per månad (750 € i månaden från maj till november i Levi-exemplet, Yle, 25 maj 2023).',
+        'I Rovaniemi hoppas ett rekryteringsföretags tillväxtchef kunna samla säsongsarbetare under ett och samma tak på vintern och byggarbetare och idrottslag där på sommaren (Yle, 9 mars 2026). För den som kommer på sommaren är det goda nyheter, eftersom personalbostäder som byggts för vintern står tomma på sommaren.',
       ],
       image: {
         src: '/images/housing-jouninkauppa.webp',
@@ -132,8 +132,8 @@ const copy: HousingPageCopy = {
         'Vad händer med hyresavtalet om jobbet tar slut före säsongen, eller fortsätter efter den?',
         'Kan du folkbokföra dig på adressen? Flyttanmälan till DVV ska göras inom en vecka efter flytten, och en semesterlägenhet godkänns ofta inte.',
         'Vem betalar el, vatten och internet?',
-        'Hur tar du dig till jobbet utan bil: avstånd, buss, skidbuss?',
-        'Finns det en deposition, och när betalas den tillbaka? Lagen: från och med den 1 oktober 2026 inom 14 dagar efter att hyresförhållandet upphört (Rakli).',
+        'Hur tar du dig till jobbet utan bil? Fråga om avstånd, buss och skidbuss.',
+        'Finns det en deposition, och när betalas den tillbaka? Enligt lagen ska den från och med den 1 oktober 2026 betalas tillbaka inom 14 dagar efter att hyresförhållandet upphört (Rakli).',
       ],
     },
   ],

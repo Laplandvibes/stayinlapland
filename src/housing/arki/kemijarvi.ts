@@ -62,7 +62,7 @@ const arki: TownArkiMap = {
       ], ['https://kemijarvi.fi/kasvatus-ja-koulutus/varhaiskasvatus-ja-esiopetus/paivakodit/daycare-information-in-english-ukrainian/', 'Daycare information in English', 'kemijarvi_daycare']),
       kortti('en', 'terveys', [
         ['Health centre', 'The wellbeing centre Lapponia, Sairaalakatu 9. Appointments on 040 121 6501.'],
-        ['Emergencies', 'A doctor is on call at Lapponia also on weekends from 10 to 16, phone 020 690 870. At other times call 116117.'],
+        ['Emergencies', 'A doctor is also on call at Lapponia on weekends from 10 to 16, phone 020 690 870. At other times call 116117.'],
         ['Shops', 'S-market Uitto, K-Supermarket Kauppapaikka, Lidl and the pharmacy are in the centre.'],
         ['Swimming hall', 'The Poukama spa and swimming hall reopened after renovation in December 2026.'],
       ], ['https://lapha.fi/kemijarven-yhteystiedot', 'Health services in Kemijärvi', 'lapha_kemijarvi']),

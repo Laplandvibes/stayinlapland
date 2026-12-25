@@ -24,9 +24,9 @@ const copy: HousingPageCopy = {
     'Mieten pro m² von Statistik Finnland (Juli–September 2026), Vermieter von der Wohnungsseite der Stadt Rovaniemi, Zahlen zum Wohnungsmangel von Yle. Geprüft am 24. Dezember 2026.',
   checked: 'Geprüft am 24. Dezember 2026',
   intro: [
-    'Rovaniemi hat 66.191 Einwohner (Statistik Finnland, 31. Dezember 2025) und einen harten Wettbewerb um Studios: Die Studierendenwohnstiftung DAS erhielt im Sommer 2026 rund 550 dringende Bewerbungen, 15 Prozent mehr als ein Jahr zuvor, fast 90 Prozent der Bewerber wollten ein Studio, und die Studios der Stadt werden für die Wintersaison kurzzeitig an Touristen vermietet (Yle, 27. Juli 2026). Laut dem Geschäftsführer von DAS kann die Stiftung im August und September nicht jedem Bewerber eine Wohnung anbieten.',
+    'Rovaniemi hat 66.191 Einwohner (Statistik Finnland, 31. Dezember 2025) und einen harten Wettbewerb um Studios. Die Studierendenwohnstiftung DAS erhielt im Sommer 2026 rund 550 dringende Bewerbungen, 15 Prozent mehr als ein Jahr zuvor, und fast 90 Prozent der Bewerber wollten ein Studio. Außerdem werden Studios in der Stadt für die Wintersaison kurzzeitig an Touristen vermietet (Yle, 27. Juli 2026). Laut dem Geschäftsführer von DAS kann die Stiftung im August und September nicht jedem Bewerber eine Wohnung anbieten.',
     'Ein Personalvermittler, der rund 250 Arbeitskräfte nach Lappland holte, brachte sie in Rovaniemi an etwa zehn verschiedenen Orten unter (Yle, 9. März 2026). Saisonkräfte, Studierende und Touristen suchen alle dieselben kleinen Wohnungen.',
-    'Die gute Nachricht ist der Preis: Rovaniemis Durchschnittsmiete von 14,63 € pro m² liegt unter dem Landesdurchschnitt von 15,99 € (Statistik Finnland 2026Q3). Unten stehen die Zahlen nach Wohnungsgröße und die Kanäle für die Bewerbung.',
+    'Die gute Nachricht ist der Preis. Rovaniemis Durchschnittsmiete von 14,63 € pro m² liegt unter dem Landesdurchschnitt von 15,99 € (Statistik Finnland 2026Q3). Unten stehen die Zahlen nach Wohnungsgröße und die Kanäle für die Bewerbung.',
   ],
   sections: [
     {
@@ -46,7 +46,7 @@ const copy: HousingPageCopy = {
       },
       paras: [
         '<strong>Beispiele:</strong> ein Studio von 30 m² etwa 560 € im Monat (18,63 × 30), bei einer Neuvermietung etwa 600 € (20,14 × 30), eine Zweizimmerwohnung von 50 m² etwa 720 € (14,40 × 50), eine Dreizimmerwohnung von 75 m² etwa 920 € (12,29 × 75). Wasser und Strom kommen meist hinzu.',
-        'Der Preis für Studios bei Neuvermietung von 20,14 € pro m² liegt 1,51 € (8 %) über dem Durchschnitt aller Studios in Rovaniemi von 18,63 €: Ein Studio, das gerade frei wird, kostet mehr als ein bereits vermietetes. Gegenüber dem Landesdurchschnitt ist Rovaniemi in jeder Wohnungsgröße günstiger.',
+        'Der Preis für Studios bei Neuvermietung von 20,14 € pro m² liegt 1,51 € (8 %) über dem Durchschnitt aller Studios in Rovaniemi von 18,63 €. Ein Studio, das gerade frei wird, kostet mehr als ein bereits vermietetes. Gegenüber dem Landesdurchschnitt ist Rovaniemi in jeder Wohnungsgröße günstiger.',
       ],
     },
     {
@@ -76,14 +76,14 @@ const copy: HousingPageCopy = {
       band: true,
       cards: [
         {
-          title: 'Stadt Rovaniemi: Vermieter',
+          title: 'Vermieter laut Stadt Rovaniemi',
           body: 'Die Seite der Stadt verweist auf die gewerblichen Vermieter KAS asunnot, M2-Kodit, Tarveasunnot, Avara und Lumo sowie auf die Suchdienste Oikotie, Vuokraovi und Qasa. Jeder Vermieter hat seine eigene Online-Bewerbung. Bewerben Sie sich bei mehreren gleichzeitig.',
           href: 'https://www.rovaniemi.fi/Asuminen-ja-ymparisto/Asuminen',
           linkLabel: 'rovaniemi.fi: Wohnen',
           event: 'rovaniemi_city',
         },
         {
-          title: 'DAS: für Studierende',
+          title: 'DAS für Studierende',
           body: 'Die Stiftung Domus Arctica hat etwa 1.700 Wohnungen, davon 700 Studios und 460 Zweizimmerwohnungen, bei einer Durchschnittsmiete von 12,50 € pro m² (Yle, 27. Juli 2026). Bewerbungen sind laufend möglich und drei Monate gültig, und neue Studierende haben im August und September Vorrang. Bewerben können Sie sich, wenn Sie in Rovaniemi nach der Gesamtschule an einer Schule oder Hochschule studieren.',
           href: 'https://www.das.fi/en/apply/applying-info',
           linkLabel: 'das.fi: Hinweise zur Bewerbung',
@@ -105,13 +105,13 @@ const copy: HousingPageCopy = {
         },
         {
           title: 'Oikotie und Vuokraovi',
-          body: 'Die landesweiten Portale führen die meisten privaten und Agentur-Inserate. Filtern Sie nach der Gemeinde Rovaniemi, nicht nach Stadtteil, damit auch Ounasvaara, Saarenkylä und Wohnungen außerhalb des Zentrums erscheinen.',
+          body: 'Die landesweiten Portale führen die meisten Inserate von Privatleuten und Maklern. Filtern Sie nach der Gemeinde Rovaniemi, nicht nach Stadtteil, damit auch Ounasvaara, Saarenkylä und Wohnungen außerhalb des Zentrums erscheinen.',
           href: 'https://asunnot.oikotie.fi/vuokra-asunnot/rovaniemi',
           linkLabel: 'Oikotie: Mietwohnungen in Rovaniemi',
           event: 'oikotie',
         },
         {
-          title: 'NAL Rovaniemi: unter 30',
+          title: 'NAL Rovaniemi für Unter-30-Jährige',
           body: 'Die Regionalstelle Rovaniemi des Finnischen Jugendwohnungsverbands bietet Jugendwohnungen für Unter-30-Jährige an (Verzeichnis der Stadt). Eine Möglichkeit, wenn DAS nicht infrage kommt und Sie nicht studieren.',
           href: 'https://www.rovaniemi.fi/Asuminen-ja-ymparisto/Asuminen',
           linkLabel: 'rovaniemi.fi: Jugendwohnungen',
@@ -124,8 +124,8 @@ const copy: HousingPageCopy = {
       kicker: 'Wann Sie sich bewerben',
       h2: 'Zweimal im Jahr wird es eng.',
       bullets: [
-        '<strong>August–September</strong> ist die knappste Zeit: DAS kann nicht jeden Bewerber unterbringen, und frei finanzierte Studios sind rar (Yle, 27. Juli 2026).',
-        '<strong>November–Dezember:</strong> Manche Studios werden für die Wintersaison kurzzeitig an Touristen vermietet. Befristete Verträge enden oft Ende Oktober (Yle, 27. Juli 2026).',
+        '<strong>Im August und September</strong> ist es am engsten. DAS kann nicht jeden Bewerber unterbringen, und frei finanzierte Studios sind rar (Yle, 27. Juli 2026).',
+        '<strong>Im November und Dezember</strong> werden manche Studios für die Wintersaison kurzzeitig an Touristen vermietet. Befristete Verträge enden oft Ende Oktober (Yle, 27. Juli 2026).',
         '<strong>Im Frühjahr</strong> kommen die für die Wintersaison vermieteten Studios wieder auf den Markt.',
         '<strong>Die Kaution</strong> beträgt höchstens drei Monatsmieten (Wohnraummietgesetz, § 8), und ab dem 1. Oktober 2026 muss sie binnen 14 Tagen nach Ende des Mietverhältnisses zurückgezahlt werden (Rakli).',
       ],
@@ -138,7 +138,7 @@ const copy: HousingPageCopy = {
     },
     {
       q: 'Ist es schwer, in Rovaniemi eine Mietwohnung zu finden?',
-      a: 'Studios sind im August und September schwer zu bekommen: DAS kann nicht jeden Bewerber unterbringen (Yle, 27. Juli 2026), und frei finanzierte Studios sind rar. Zwei- und Dreizimmerwohnungen sind leichter zu finden.',
+      a: 'Studios sind im August und September schwer zu bekommen, denn DAS kann nicht jeden Bewerber unterbringen (Yle, 27. Juli 2026), und frei finanzierte Studios sind rar. Zwei- und Dreizimmerwohnungen sind leichter zu finden.',
     },
     {
       q: 'Kann ich mich bewerben, ohne nach Rovaniemi zu reisen?',

@@ -72,8 +72,8 @@ const copy: HousingPageCopy = {
       band: true,
       cards: [
         {
-          title: 'ケミ：Kiinteistö Oy Itätuuli',
-          body: '市の賃貸住宅です。Itätuuliはケミ最大の賃貸住宅事業者で、住戸は中心部から五キロメートル以内にあります。独自のオンライン申込みの有効期間は四か月で、敷金はかかりません。Visit Kemiの事業者向け情報ページには、民間の仲介会社も載っています：Forenom、Habita Kemi、HVC Group、Kiinteistömaailma、KVP Group、OP Koti Kemi、Pihlajaniemi & Co、Solecco、AJK Asunnot。',
+          title: 'ケミのKiinteistö Oy Itätuuli',
+          body: '市の賃貸住宅です。Itätuuliはケミ最大の賃貸住宅事業者で、住戸は中心部から五キロメートル以内にあります。独自のオンライン申込みの有効期間は四か月で、敷金はかかりません。Visit Kemiの事業者向け情報ページには、民間の仲介会社としてForenom、Habita Kemi、HVC Group、Kiinteistömaailma、KVP Group、OP Koti Kemi、Pihlajaniemi & Co、Solecco、AJK Asunnotも載っています。',
           href: 'https://www.kemi.fi/asuminen-ja-ymparisto/asuminen/vuokra-asunnot/',
           linkLabel: 'kemi.fi：賃貸住宅',
           event: 'kemi_city',
@@ -86,7 +86,7 @@ const copy: HousingPageCopy = {
           event: 'keminmaa',
         },
         {
-          title: 'トルニオ：Tornion Krunni Oy',
+          title: 'トルニオのTornion Krunni Oy',
           body: 'Tornion Vuokra-asunnot Oy、Tornion Oppilasasuntola Oy、Tornion Palveluasunnot Oyを管理しています。市が直接所有する住戸は、市の施設部門も扱います。住まいに関する問合せは電話で受け付けており、市のページでは民間の貸主や仲介会社も紹介されています。',
           href: 'https://www.tornio.fi/asuminen-ja-ymparisto/asuminen/vuokra-asunnot/',
           linkLabel: 'tornio.fi：賃貸住宅',

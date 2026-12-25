@@ -30,7 +30,7 @@ const copy: HousingPageCopy = {
   checked: 'Vérifié le 24 décembre 2026',
   intro: [
     'Sodankylä comptait 8 095 habitants fin 2025 (Statistics Finland). La commune possède environ 720 logements locatifs, loués par sa filiale Asentopuulaaki Oy (sodankyla.fi). Presque tous les logements de la liste de la société sont dans le bourg principal ; les autres sont à Aska, Orajärvi, Riipi, Torvinen et Vaalajärvi.',
-    'Selon la commune, la pénurie de logements qui a longtemps pesé sur Sodankylä s’est atténuée : à l’été 2025, Käpyriihi, avec 36 logements neufs, a été achevé au bord de la rivière Jeesiöjoki (commune de Sodankylä, 2 juillet 2025). La recherche de logements de la société tient à jour la liste des logements libres ou sur le point de l’être, avec leur loyer et la date de disponibilité (Asentopuulaaki).',
+    'Selon la commune, la pénurie de logements qui a longtemps pesé sur Sodankylä s’est atténuée. À l’été 2025, Käpyriihi, avec 36 logements neufs, a été achevé au bord de la rivière Jeesiöjoki (commune de Sodankylä, 2 juillet 2025). La recherche de logements de la société tient à jour la liste des logements libres ou sur le point de l’être, avec leur loyer et la date de disponibilité (Asentopuulaaki).',
     'La pénurie n’a pas entièrement disparu. En septembre 2025, le directeur technique de la commune a déclaré à Yle qu’elle complique encore l’arrivée de travailleurs à Sodankylä, bien qu’il y ait des emplois (Yle, 11 septembre 2025).',
   ],
   sections: [
@@ -48,11 +48,11 @@ const copy: HousingPageCopy = {
           ['Immeubles du centre, 1968–1970', '10,20'],
           ['Maisons mitoyennes des villages périphériques', '7,40–10,90'],
         ],
-        foot: 'Calculé à partir du loyer de chaque logement de la liste des biens d’Asentopuulaaki Oy au 15 novembre 2026 : 42 immeubles, 597 logements. Le dépôt de garantie est d’un mois de loyer, l’eau est facturée d’avance et le locataire paie l’électricité domestique. Dans les maisons de village chauffées à l’électricité, le locataire paie aussi le chauffage, que la société estime à environ 100 € par mois en été et 200 € en hiver.',
+        foot: 'Calculé à partir du loyer de chaque logement de la liste des biens d’Asentopuulaaki Oy au 15 novembre 2026, soit 42 immeubles et 597 logements. Le dépôt de garantie est d’un mois de loyer, l’eau est facturée d’avance et le locataire paie l’électricité domestique. Dans les maisons de village chauffées à l’électricité, le locataire paie aussi le chauffage, que la société estime à environ 100 € par mois en été et 200 € en hiver.',
       },
       paras: [
         '<strong>Exemples :</strong> un deux-pièces de 55 m² dans un immeuble du centre, 632 € par mois ; un deux-pièces de 42 m² à Käpyriihi, 756 € ; une maison mitoyenne de trois pièces de 80 m² à Kaanaanmaa, 800 €.',
-        '<strong>Loyers privés :</strong> les deux-pièces du parc privé coûtaient en moyenne 11,73 € par m² dans la zone postale du centre de Sodankylä en octobre–décembre 2025 (Statistics Finland, tableau 13eb). Il n’existe pas de chiffre communal plus récent : Sodankylä ne figure pas dans le tableau actuel des loyers de Statistics Finland.',
+        '<strong>Loyers privés.</strong> Les deux-pièces du parc privé coûtaient en moyenne 11,73 € par m² dans la zone postale du centre de Sodankylä en octobre–décembre 2025 (Statistics Finland, tableau 13eb). Il n’existe pas de chiffre communal plus récent, car Sodankylä ne figure pas dans le tableau actuel des loyers de Statistics Finland.',
       ],
     },
     {
@@ -70,14 +70,14 @@ const copy: HousingPageCopy = {
         },
         {
           title: 'Logements libres',
-          body: 'La recherche de logements de la société indique les logements libres ou sur le point de l’être, avec leur loyer et la date de disponibilité. La liste est mise à jour sur le site de la société : consultez-la donc avant de déposer votre demande.',
+          body: 'La recherche de logements de la société indique les logements libres ou sur le point de l’être, avec leur loyer et la date de disponibilité. La liste est mise à jour sur le site de la société, alors consultez-la avant de déposer votre demande.',
           href: 'https://www.asentopuulaaki.fi/asuntohaku/',
           linkLabel: 'asentopuulaaki.fi : recherche de logements',
           event: 'asentopuulaaki_vapaat',
         },
         {
           title: 'Oikotie et Vuokraovi',
-          body: 'Annonces de particuliers pour la commune de Sodankylä. La page logement de la commune ne nomme aucun bailleur autre que sa propre société : les logements privés se trouvent donc sur les portails.',
+          body: 'Annonces de particuliers pour la commune de Sodankylä. La page logement de la commune ne nomme aucun bailleur autre que sa propre société, et les logements privés se trouvent donc sur les portails.',
           href: 'https://asunnot.oikotie.fi/vuokra-asunnot/sodankyl%C3%A4',
           linkLabel: 'Oikotie : locations à Sodankylä',
           event: 'oikotie',
@@ -128,7 +128,7 @@ const copy: HousingPageCopy = {
       bullets: [
         'À Sodankylä, la nuit polaire ne dure que quatre jours, juste avant Noël (Institut météorologique finlandais).',
         'L’aéroport le plus proche est celui de Kittilä, à 93 km, et le centre de Rovaniemi est à 130 km (OpenStreetMap).',
-        'Pour les étudiants : REDU a un foyer d’étudiants à Sodankylä, et en mars 2026, la commune a annoncé un foyer pour les élèves de lycée et les étudiants adultes dans de grands logements d’Asentopuulaaki (redu.fi ; commune de Sodankylä, 5 mars 2026).',
+        'Pour les étudiants, REDU a un foyer à Sodankylä, et en mars 2026, la commune a annoncé un foyer pour les élèves de lycée et les étudiants adultes dans de grands logements d’Asentopuulaaki (redu.fi ; commune de Sodankylä, 5 mars 2026).',
       ],
     },
     {

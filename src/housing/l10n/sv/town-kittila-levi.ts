@@ -18,14 +18,14 @@ const copy: HousingPageCopy = {
     eyebrow: 'Kittilä, 6 973 invånare',
     title: 'Hyra bostad i Kittilä och Levi.',
     subtitle:
-      'En av Lapplands snabbast växande kommuner och dess skidort, där samma lägenhet kostar månadshyra på sommaren och veckopris på vintern. Var du ansöker och när.',
+      'En av Lapplands snabbast växande kommuner och dess skidort, där samma lägenhet hyrs ut per månad på sommaren och per vecka på vintern. Var du ansöker och när.',
   },
   authorNote:
     'Folkmängd och tillväxt från Statistikcentralen, Kittilän Vuokratalot Oy från kommunens och bolagets egna sidor, Levis säsongspriser från Yle, 25 maj 2023. Kontrollerat den 24 december 2026.',
   checked: 'Kontrollerat 24 december 2026',
   intro: [
-    'Kittilä hade 6 973 invånare i slutet av 2025 och växte med 2,0 procent på ett år, näst snabbast av Lapplands kommuner: bara Pelkosenniemi växte snabbare, med 2,4 procent (Statistikcentralen). Motorn är Levi: 2017 uppskattade Levin Matkailu Oy att skidortsområdet skulle anställa drygt 2 000 säsongsarbetare för vintersäsongen (Yle, 25 oktober 2017).',
-    'Levis hyresmarknad följer säsongen: en lägenhet på 80 m² i ett fjällhus nära centrum kostade 750 € i månaden från maj till november, 2 000 € i veckan under högsäsong och 1 650 € i månaden året runt (Yle, 25 maj 2023). Dessutom kan det hända att du inte kan få en officiell adress i en semesterlägenhet.',
+    'Kittilä hade 6 973 invånare i slutet av 2025 och växte med 2,0 procent på ett år, näst snabbast av Lapplands kommuner. Bara Pelkosenniemi växte snabbare, med 2,4 procent (Statistikcentralen). Motorn är Levi. År 2017 uppskattade Levin Matkailu Oy att skidortsområdet skulle anställa drygt 2 000 säsongsarbetare för vintersäsongen (Yle, 25 oktober 2017).',
+    'Levis hyresmarknad följer säsongen. En lägenhet på 80 m² i ett fjällhus nära centrum kostade 750 € i månaden från maj till november, 2 000 € i veckan under högsäsong och 1 650 € i månaden året runt (Yle, 25 maj 2023). Dessutom kan det hända att du inte kan få en officiell adress i en semesterlägenhet.',
     'En permanent hyresbostad är lättare att hitta i byn Kittilä än i Levi centrum. Kommunens bostäder hyrs ut av Kittilän Vuokratalot Oy, och du ansöker på nätet via bolagets webbplats (kittila.fi, Kittilän Vuokratalot).',
   ],
   sections: [
@@ -51,14 +51,14 @@ const copy: HousingPageCopy = {
         },
         {
           title: 'Personalbostäder',
-          body: 'Arbetsgivare i skidorten hyr radhus och semesterlägenheter åt personalen för hela säsongen och drar hyran från lönen. Fråga om boende skriftligt tillsammans med jobberbjudandet. Hela bilden finns på sidan för säsongsarbetare.',
+          body: 'Arbetsgivare på skidorten hyr radhus och semesterlägenheter åt personalen för hela säsongen och drar hyran från lönen. Fråga om boende skriftligt tillsammans med jobberbjudandet. Mer om det finns på sidan för säsongsarbetare.',
           href: '/seasonal-worker-housing',
           linkLabel: 'Boende för säsongsarbetare',
           event: 'seasonal_page',
         },
         {
           title: 'Levis bostadsgrupp på Facebook',
-          body: 'Den snabbaste kanalen i fjällbyn och där säsongsarbetare ofta hittar sin bostad. Ingen står för att annonserna stämmer: betala aldrig deposition före en visning, och se till att avtalet är skriftligt.',
+          body: 'Den snabbaste kanalen i fjällbyn, där säsongsarbetare ofta hittar sin bostad. Ingen står för att annonserna stämmer. Betala aldrig deposition före en visning, och se till att avtalet är skriftligt.',
         },
       ],
     },
@@ -112,7 +112,7 @@ const copy: HousingPageCopy = {
   faqs: [
     {
       q: 'Var hittar jag en vinterbostad i Levi?',
-      a: 'Mest sannolikt hos din arbetsgivare: skidortens företag hyr radhus och semesterlägenheter åt personalen för hela säsongen. På den öppna marknaden hyrs Levis lägenheter ut per vecka på vintern (Yle, 25 maj 2023), så månadshyra är i första hand möjlig från maj till november. Det kommunala bolaget har bostäder både i byn Kittilä och i Sirkka vid Levi (Kittilän Vuokratalot).',
+      a: 'Mest sannolikt hos din arbetsgivare. Skidortens företag hyr radhus och semesterlägenheter åt personalen för hela säsongen. På den öppna marknaden hyrs Levis lägenheter ut per vecka på vintern (Yle, 25 maj 2023), så månadshyra är i första hand möjlig från maj till november. Det kommunala bolaget har bostäder både i byn Kittilä och i Sirkka vid Levi (Kittilän Vuokratalot).',
     },
     {
       q: 'Hur ansöker jag om en kommunal bostad i Kittilä?',

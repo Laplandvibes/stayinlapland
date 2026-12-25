@@ -26,9 +26,9 @@ const copy: HousingPageCopy = {
   authorNote:
     'Chiffres de la pénurie tirés des articles de Yle et de Kesko, 2017–2026 ; canaux de recherche tirés des pages des communes elles-mêmes. Notre site jumeau laplandwork.com traite les emplois eux-mêmes.',
   intro: [
-    'La zone touristique de Levi embauche un peu plus de 2 000 saisonniers pour la saison d’hiver, estimait dès 2017 Kristiina Kukkohovi, directrice générale de Levin Matkailu Oy, qui jugeait que la pénurie de logements devenait un gros problème dans toutes les stations de Laponie (Yle, 25 octobre 2017). Elle ne s’est pas résorbée : au printemps 2023, Yle racontait que des travailleurs de Levi et d’Ylläs vivaient dans des appartements de vacances où ils ne pouvaient pas déclarer leur adresse.',
+    'La zone touristique de Levi embauche un peu plus de 2 000 saisonniers pour la saison d’hiver, estimait dès 2017 Kristiina Kukkohovi, directrice générale de Levin Matkailu Oy, qui jugeait que la pénurie de logements devenait un gros problème dans toutes les stations de Laponie (Yle, 25 octobre 2017). Elle ne s’est pas résorbée. Au printemps 2023, Yle racontait que des travailleurs de Levi et d’Ylläs vivaient dans des appartements de vacances où ils ne pouvaient pas déclarer leur adresse.',
     'En juin 2026, les propriétaires du K-Market Jounin Kauppa à Äkäslompolo ont décidé de construire trois maisons mitoyennes pour leur propre personnel, car les logements sont trop peu nombreux et les loyers ont beaucoup grimpé (Yle, 16 juin 2026). Le magasin emploie environ 20 saisonniers par an, et environ la moitié d’entre eux ont besoin d’un logement en location (Kesko, 17 juin 2026).',
-    'À Rovaniemi, l’entreprise de recrutement Career.fi a fait venir environ 250 travailleurs en Laponie et les a logés dans une dizaine d’endroits différents ; deux travailleurs estoniens ont passé deux hivers dans la famille du directeur du développement après que leur appartement locatif est passé en rénovation des canalisations. Trouver un logement, c’est « tout un cirque chaque année » (Yle, 9 mars 2026).',
+    'À Rovaniemi, l’entreprise de recrutement Career.fi a fait venir environ 250 travailleurs en Laponie et les a logés dans une dizaine d’endroits différents ; deux travailleurs estoniens ont passé deux hivers dans la famille du directeur du développement, car les canalisations de leur appartement étaient en rénovation. Trouver un logement, c’est « tout un cirque chaque année » (Yle, 9 mars 2026).',
   ],
   sections: [
     {
@@ -39,12 +39,12 @@ const copy: HousingPageCopy = {
         {
           title: '1. Le logement de l’employeur',
           body:
-            'La réponse la plus courante dans les stations de ski : l’employeur loue des maisons mitoyennes, des chalets et des appartements de vacances pour le personnel pendant toute la saison et retient le loyer sur votre salaire. À Ruka, un groupe de restaurants louait déjà en 2017 quatre biens de vacances de novembre à mai pour son personnel (Yle, 25 octobre 2017). L’avantage : un toit vous attend à l’arrivée. Le risque : le logement s’arrête avec l’emploi.',
+            'C’est la réponse la plus courante dans les stations de ski. L’employeur loue des maisons mitoyennes, des chalets et des appartements de vacances pour le personnel pendant toute la saison et retient le loyer sur votre salaire. À Ruka, un groupe de restaurants louait déjà en 2017 quatre logements de vacances de novembre à mai pour son personnel (Yle, 25 octobre 2017). L’avantage, c’est qu’un toit vous attend à l’arrivée. Le risque, c’est que le logement s’arrête avec l’emploi.',
         },
         {
           title: '2. Un appartement de vacances en bail saisonnier',
           body:
-            'Un appartement de 80 m² de style alpin à Levi : 750 € par mois de mai à novembre, 2 000 € par semaine en haute saison, 1 650 € par mois à l’année (Yle, 25 mai 2023). Bon marché l’été, hors de portée l’hiver. De plus, on ne peut pas obtenir d’adresse officielle dans un appartement de vacances (Yle, 25 mai 2023).',
+            'Un appartement de 80 m² de style alpin à Levi coûtait 750 € par mois de mai à novembre, 2 000 € par semaine en haute saison et 1 650 € par mois à l’année (Yle, 25 mai 2023). Bon marché l’été, hors de portée l’hiver. De plus, on ne peut pas obtenir d’adresse officielle dans un appartement de vacances (Yle, 25 mai 2023).',
         },
         {
           title: '3. Un logement communal',
@@ -69,10 +69,10 @@ const copy: HousingPageCopy = {
           event: 'kittila',
         },
         {
-          title: 'Ylläs : Äkäslompolo et Ylläsjärvi',
+          title: 'Äkäslompolo et Ylläsjärvi, à Ylläs',
           image: { src: '/images/housing-seasonal-card-yllas-tunturi.webp', alt: 'Le fjeld Ylläs vu de l’autre côté du lac à Äkäslompolo, un matin de septembre' },
           body:
-            'Les commerçants construisent pour eux-mêmes : les trois maisons mitoyennes de Jounin Kauppa sont prévues pour novembre–décembre 2026 en l’état actuel des choses, avec des studios, des appartements de deux chambres prévus pour la colocation et des trois-chambres pour les familles, chacun avec un sauna (Kesko, 17 juin 2026). Le premier bâtiment modulaire du village était presque terminé en octobre 2025 (Yle, 16 juin 2026).',
+            'Les commerçants construisent pour eux-mêmes. Les trois maisons mitoyennes de Jounin Kauppa sont prévues pour novembre–décembre 2026 en l’état actuel des choses, avec des studios, des appartements de deux chambres prévus pour la colocation et des trois-chambres pour les familles, chacun avec un sauna (Kesko, 17 juin 2026). Le premier bâtiment modulaire du village était presque terminé en octobre 2025 (Yle, 16 juin 2026).',
           href: 'https://www.kesko.fi/media/uutiset-ja-tiedotteet/uutiset/2026/lapin-asuntopulaa-ratkomassa-k-market-jounin-kaupan-kauppiaat-rakennuttavat-kolme-rivitaloa-tyontekijoilleen/',
           linkLabel: 'Kesko, 17 juin 2026',
           event: 'yllas',
@@ -90,7 +90,7 @@ const copy: HousingPageCopy = {
           title: 'Rovaniemi',
           image: { src: '/images/housing-rovaniemi-lappia-card.webp', alt: 'Le bâtiment Lappia (Lappia-talo), au centre de Rovaniemi' },
           body:
-            'Étudiants, touristes et saisonniers se disputent les mêmes studios en même temps : à l’été 2026, la fondation de logement étudiant DAS a reçu environ 550 demandes urgentes, soit 15 % de plus qu’un an plus tôt, et près de 90 % des demandeurs voulaient un studio (Yle, 27 juillet 2026).',
+            'Étudiants, touristes et saisonniers se disputent les mêmes studios en même temps. À l’été 2026, la fondation de logement étudiant DAS a reçu environ 550 demandes urgentes, soit 15 % de plus qu’un an plus tôt, et près de 90 % des demandeurs voulaient un studio (Yle, 27 juillet 2026).',
           href: 'https://yle.fi/a/74-20213937',
           linkLabel: 'Yle, 9 mars 2026 : la pénurie de logements à Rovaniemi',
           event: 'rovaniemi',
@@ -99,7 +99,7 @@ const copy: HousingPageCopy = {
           title: 'Ruka et Kuusamo',
           image: { src: '/images/housing-ruka-kyla-card.webp', alt: 'La place et la tour de guet rouge du village piéton de Ruka, en été' },
           body:
-            'Ruka est en Ostrobotnie du Nord, pas en Laponie, mais la saison et la pénurie sont les mêmes. En 2017, le groupe de restaurants de Ruka est passé d’un peu plus de 20 employés permanents à plus de 80 en hiver et a loué quatre biens de vacances pour son personnel de novembre à mai (Yle, 25 octobre 2017).',
+            'Ruka est en Ostrobotnie du Nord, pas en Laponie, mais la saison et la pénurie sont les mêmes. En 2017, le groupe de restaurants de Ruka est passé d’un peu plus de 20 employés permanents à plus de 80 en hiver et a loué quatre logements de vacances pour son personnel de novembre à mai (Yle, 25 octobre 2017).',
           href: 'https://yle.fi/a/3-9895965',
           linkLabel: 'Yle, 25 octobre 2017',
           event: 'ruka',
@@ -111,8 +111,8 @@ const copy: HousingPageCopy = {
       kicker: 'La saison d’été',
       h2: 'L’été n’est pas calme.',
       paras: [
-        'Le travail d’été en Laponie est une saison à part entière : le tourisme de Rovaniemi à l’année, les zones de randonnée, les chantiers et le pic estival des commerces. En été, les appartements de vacances se louent au mois (750 € par mois de mai à novembre dans l’exemple de Levi, Yle, 25 mai 2023).',
-        'À Rovaniemi, le directeur du développement d’une entreprise de recrutement espère loger les saisonniers sous un même toit l’hiver, et les ouvriers du bâtiment et les équipes sportives l’été (Yle, 9 mars 2026). Pour qui arrive en été, c’est une bonne nouvelle : les logements du personnel construits pour l’hiver sont vides l’été.',
+        'Le travail d’été en Laponie est une saison à part entière, avec le tourisme de Rovaniemi à l’année, les zones de randonnée, les chantiers et le pic estival des commerces. En été, les appartements de vacances se louent au mois (750 € par mois de mai à novembre dans l’exemple de Levi, Yle, 25 mai 2023).',
+        'À Rovaniemi, le directeur du développement d’une entreprise de recrutement espère loger les saisonniers sous un même toit l’hiver, et les ouvriers du bâtiment et les équipes sportives l’été (Yle, 9 mars 2026). Pour qui arrive en été, c’est une bonne nouvelle, car les logements du personnel construits pour l’hiver sont vides l’été.',
       ],
       image: {
         src: '/images/housing-jouninkauppa.webp',
@@ -132,8 +132,8 @@ const copy: HousingPageCopy = {
         'Que devient le bail si l’emploi s’arrête avant la fin de la saison, ou se poursuit au-delà ?',
         'Pouvez-vous y déclarer votre adresse ? La déclaration de changement d’adresse auprès du DVV est à faire dans la semaine suivant le déménagement, et un appartement de vacances n’y donne souvent pas droit.',
         'Qui paie l’électricité, l’eau et internet ?',
-        'Comment aller au travail sans voiture : distance, bus, ski-bus ?',
-        'Y a-t-il un dépôt de garantie, et quand est-il restitué ? Ce que dit la loi : à partir du 1er octobre 2026, dans les 14 jours suivant la fin du bail (Rakli).',
+        'Comment aller au travail sans voiture (distance, bus, ski-bus) ?',
+        'Y a-t-il un dépôt de garantie, et quand est-il restitué ? À partir du 1er octobre 2026, la loi impose un délai de 14 jours après la fin du bail (Rakli).',
       ],
     },
   ],

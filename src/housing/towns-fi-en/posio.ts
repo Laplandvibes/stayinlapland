@@ -6,7 +6,7 @@ import { PORTAALIT, kelaMuut, omat, type LisaLahde } from '../sivuapu';
 /** Mitattu kysyntä (OpenSEO 23.12.2026, fi/2246): "vuokra-asunnot posio" 320/kk, "posio vuokra-asunnot" 140, "avoimet työpaikat posio" 260. */
 const SOURCES = ['tkVaesto', 'tkVuokrat', 'kela', 'ahvl', 'rakli'] as const;
 const OMAT: readonly LisaLahde[] = [
-  ['posKodia', 'Posion Taika-Asunnot Oy: Vapaat asunnot ja hakemus (luettu 23.12.2026)', 'Posion Taika-Asunnot Oy: Free flats and application (read 23 Dec 2026)', 'https://app.kodia.fi/public/Posion-Taika-Asunnot-Oy/apply'],
+  ['posKodia', 'Posion Taika-Asunnot Oy: Vapaat asunnot ja hakemus (luettu 23.12.2026)', 'Posion Taika-Asunnot Oy: Available flats and application (read 23 Dec 2026)', 'https://app.kodia.fi/public/Posion-Taika-Asunnot-Oy/apply'],
   ['posAsuminen', 'Posion kunta: Asuminen (luettu 23.12.2026)', 'Municipality of Posio: Housing (read 23 Dec 2026)', 'https://www.posio.fi/asuminen/'],
   ['posMuuttajat', 'Posion kunta: Muuttajat ja muuttajapaketti (luettu 23.12.2026)', 'Municipality of Posio: Newcomers and the welcome package (read 23 Dec 2026)', 'https://www.posio.fi/muuttajat/'],
   ['posOpas', 'Posion kunta: Uusi Posiolla, muuttajan opas (2025)', 'Municipality of Posio: Guide for newcomers (2025)', 'https://www.posio.fi/wp-content/uploads/2025/09/Uusi_posiolla.pdf'],
@@ -38,7 +38,7 @@ const sivu: HousingCopyMap = {
         cards: [
           { title: 'Posion Taika-Asunnot Oy', body: 'Kunnan yhtiön hakupalvelussa näet vapaat asunnot ja vuokrat ja lähetät hakemuksen. Vakuus on yhden kuukauden vuokra. Paperisen hakemuksen voi tulostaa kunnan sivulta.', href: 'https://app.kodia.fi/public/Posion-Taika-Asunnot-Oy/apply', linkLabel: 'Katso vapaat asunnot', event: 'posio_company' },
           { title: 'Koulun asuntola kesällä', body: 'Huoneita vuokrataan kesällä myös kesätyöntekijöille. Yhden hengen huone maksaa 198 ja kahden hengen huone 308 euroa kuukaudessa. Lukiolaiset ovat etusijalla.', href: 'https://www.posio.fi/asuminen/', linkLabel: 'Kunnan asumissivu', event: 'posio_housing' },
-          { title: 'Oikotie ja Vuokraovi', body: 'Yksityisten ja välittäjien ilmoitukset kunnalla Posio.', href: PORTAALIT('Posio'), linkLabel: 'Oikotie, Posio', event: 'oikotie' },
+          { title: 'Oikotie ja Vuokraovi', body: 'Yksityisten ja välittäjien ilmoitukset. Hae kunnan nimellä Posio.', href: PORTAALIT('Posio'), linkLabel: 'Oikotie, Posio', event: 'oikotie' },
         ],
       },
       {
@@ -96,7 +96,7 @@ const sivu: HousingCopyMap = {
       { q: 'Mitä etuja Posiolle muuttava saa?', a: 'Uusi asukas voi hakea muuttajapaketin kuuden kuukauden kuluessa muutosta. Lapsiperheille varhaiskasvatus on maksutonta, ja vauvarahaa maksetaan 2 000 euroa kolmen vuoden aikana.' },
     ],
     cta: {
-      partner: 'hotels', kicker: 'Ensimmäiset yöt', h2: 'Majoitus näyttöjen ajaksi.', lead: 'Katso asunto paikan päällä ennen allekirjoitusta. Kumppanihaku näyttää vapaat huoneet päivän hinnoin.',
+      partner: 'hotels', kicker: 'Ensimmäiset yöt', h2: 'Majoitus näyttöjen ajaksi.', lead: 'Katso asunto paikan päällä ennen allekirjoitusta. Kumppanimme haku näyttää vapaat huoneet päivän hinnoin.',
       chips: [{ label: 'Posio', destination: 'Posio', sid: 'rentals_posio_first_weeks' }, { label: 'Kuusamo', destination: 'Kuusamo', sid: 'rentals_posio_kuusamo' }],
     },
     sources: [...pickSources('fi', SOURCES), ...omat(OMAT, 'fi')],
@@ -106,18 +106,18 @@ const sivu: HousingCopyMap = {
     metaDescription: 'In Posio a studio costs a little over €300 and a three-room flat about €630. See the free flats, how to apply, benefits for newcomers and services.',
     breadcrumb: 'Posio',
     hero: { eyebrow: 'Posio, 2,826 residents', title: 'Rentals in Posio.', subtitle: 'The municipal Taika-Asunnot has room, and every new resident can claim a welcome package. Daycare is free for families.' },
-    authorNote: 'Free flats and rents from the search service of Posion Taika-Asunnot Oy on 23 December 2026, newcomer benefits from the Municipality of Posio, other figures from Varke and Statistics Finland.',
+    authorNote: 'Available flats and rents from the search service of Posion Taika-Asunnot Oy on 23 December 2026, newcomer benefits from the Municipality of Posio, other figures from Varke and Statistics Finland.',
     checked: 'Checked 23 December 2026',
     modified: '2026-12-24',
     intro: [
       'Posio has 2,826 residents (Statistics Finland, 31 Dec 2025). It lies between Rovaniemi and Kuusamo, and buses run to both.',
-      'The municipal company Taika-Asunnot has 118 rental flats, and about a tenth of them are usually free. All flats are open for applications all the time, so you can apply whenever you like (posio.fi).',
+      'The municipal company Taika-Asunnot has 118 rental flats, and about a tenth of them are usually vacant. All flats are open for applications all the time, so you can apply whenever you like (posio.fi).',
     ],
     sections: [
       {
         id: 'channels', kicker: 'Who to apply to', h2: 'Taika-Asunnot, the school residence and the portals.',
         cards: [
-          { title: 'Posion Taika-Asunnot Oy', body: 'The municipal company’s search service shows free flats and rents, and you send the application there. The deposit is one month’s rent. A paper form can be printed from the municipality’s page.', href: 'https://app.kodia.fi/public/Posion-Taika-Asunnot-Oy/apply', linkLabel: 'See free flats', event: 'posio_company' },
+          { title: 'Posion Taika-Asunnot Oy', body: 'The municipal company’s search service shows available flats and rents, and you send the application there. The deposit is one month’s rent. A paper form can be printed from the municipality’s page.', href: 'https://app.kodia.fi/public/Posion-Taika-Asunnot-Oy/apply', linkLabel: 'See available flats', event: 'posio_company' },
           { title: 'The school residence in summer', body: 'Rooms are also let to summer workers. A single room costs €198 and a double room €308 a month. Students of the upper secondary school come first.', href: 'https://www.posio.fi/asuminen/', linkLabel: 'Municipal housing page', event: 'posio_housing' },
           { title: 'Oikotie and Vuokraovi', body: 'Listings by private landlords and agencies in the municipality of Posio.', href: PORTAALIT('Posio'), linkLabel: 'Oikotie, Posio', event: 'oikotie' },
         ],
@@ -127,7 +127,7 @@ const sivu: HousingCopyMap = {
         table: {
           caption: 'Flats listed on 23 December 2026, €/month', head: ['Flat', 'Size', 'Rent'],
           rows: [['Studio, Sairaalantie', '33 m²', '340'], ['Three rooms, sauna, Kotitie', '65 m²', '588'], ['Three rooms, Koulutie', '80 m²', '624–636'], ['Three rooms, sauna, Miilutie', '77.5 m²', '650']],
-          foot: 'Posion Taika-Asunnot Oy, search service, read 23 December 2026. Free flats and rents change.',
+          foot: 'Posion Taika-Asunnot Oy, search service, read 23 December 2026. The available flats and rents change.',
         },
         paras: [
           'The average rent in state-subsidised flats in Posio is €10.0 per m² (Varke 2026). With private landlords the average was €8.85 per m² where the tenant gets housing allowance (November 2026).',
@@ -177,7 +177,7 @@ const sivu: HousingCopyMap = {
       { q: 'What does a newcomer to Posio get?', a: 'New residents can claim a welcome package within six months of moving. Daycare is free for families, and the baby bonus is €2,000 over three years.' },
     ],
     cta: {
-      partner: 'hotels', kicker: 'The first nights', h2: 'A place to stay while you view homes.', lead: 'See the flat in person before you sign. The partner search shows free rooms at today’s prices.',
+      partner: 'hotels', kicker: 'The first nights', h2: 'A place to stay while you view homes.', lead: 'See the flat in person before you sign. The partner search shows available rooms at today’s prices.',
       chips: [{ label: 'Posio', destination: 'Posio', sid: 'rentals_posio_first_weeks' }, { label: 'Kuusamo', destination: 'Kuusamo', sid: 'rentals_posio_kuusamo' }],
     },
     sources: [...pickSources('en', SOURCES), ...omat(OMAT, 'en')],

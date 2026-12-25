@@ -12,10 +12,10 @@ export const copySV: SectionCopy = {
     hotels: 'Hotell',
     glassIgloos: 'Glasigloor',
     wilderness: 'Vildmark',
-    whenToGo: 'När åka',
+    whenToGo: 'När du ska åka',
     bookingGuide: 'Bokningsguide',
     browseStays: 'Se boenden',
-    homeAria: 'StayInLapland startsida',
+    homeAria: 'StayInLaplands startsida',
     openMenu: 'Öppna menyn',
     closeMenu: 'Stäng menyn',
   },
@@ -25,8 +25,8 @@ export const copySV: SectionCopy = {
     h1Line1: 'Lappland är mer än',
     h1Line2: 'en veckas semester.',
     lead:
-      'Stugor per vecka, designhotell i Rovaniemi, glasigloor för bucketlist-nätterna och vildmarkslodgerna bortom sista vägen.',
-    liveLabel: 'Live tillgänglighet · Sembo-sökning',
+      'Stugor veckovis, designhotell i Rovaniemi, glasigloor för drömnätterna och vildmarkslodger där vägen tar slut.',
+    liveLabel: 'Tillgänglighet i realtid · Sembo-sökning',
     browseLongStays: 'Se långtidsvistelser',
     seeHotels: 'Se hotell',
   },
@@ -40,7 +40,7 @@ export const copySV: SectionCopy = {
     subscribe: 'Prenumerera',
     subscribing: 'Prenumererar…',
     success:
-      'Nästan klart: bekräfta din prenumeration i mejlet vi just skickade.',
+      'Nästan klart. Bekräfta din prenumeration i mejlet vi just skickade.',
     errorPrefix: 'Prenumerationen misslyckades, ',
     pleaseTryAgain: 'försök igen',
     footnote: 'Vi skickar aldrig skräppost. Avsluta med ett klick.',
@@ -62,13 +62,13 @@ export const copySV: SectionCopy = {
     fullH2A: 'Intresserad av att jobba',
     fullH2B: 'i finska Lappland?',
     fullP1:
-      'Många längre vistelser på den här sidan bokas av människor som ursprungligen kom för en skidsäsong, ett arktiskt ingenjörskontrakt eller en månads distansarbete, och till slut blev kära i platsen. Är det därför du är här har jobbsidan en egen sajt.',
+      'Många längre vistelser på den här sidan bokas av människor som ursprungligen kom för en skidsäsong, ett ingenjörsuppdrag i Arktis eller en månads distansarbete, och som till slut blev kära i platsen. Är det därför du är här finns jobben på en egen sajt.',
     fullP2A: 'LaplandWork.com',
     fullP2B:
-      ' är den centrala jobbhubben för finska Lappland: säsongsbetonad restaurangbransch, jobb på skidorter, lediga tjänster på huskygårdar, sjukhus- och ingenjörsjobb i Rovaniemi, Levi, Saariselkä och Inari. Gratis för jobbsökande, tre prisnivåer för arbetsgivare.',
+      ' är den centrala jobbsajten för finska Lappland, med säsongsjobb inom hotell och restaurang, jobb på skidorter, lediga tjänster på huskygårdar samt sjukhus- och ingenjörsjobb i Rovaniemi, Levi, Saariselkä och Inari. Gratis för jobbsökande, tre prisnivåer för arbetsgivare.',
     fullCta: 'Se lediga jobb',
     blocks: [
-      { label: 'Säsongsarbete restaurang', tag: 'Levi · Ylläs · Saariselkä' },
+      { label: 'Säsongsjobb på restaurang', tag: 'Levi · Ylläs · Saariselkä' },
       { label: 'Huskygårdar', tag: 'Säsong nov–apr' },
       { label: 'Platser för distansarbete', tag: 'Året runt, fiber' },
       { label: 'Vård + teknik', tag: 'Fasta tjänster' },
@@ -110,21 +110,21 @@ export const copySV: SectionCopy = {
         forWho: 'Första resan · 4–6 nätter · med barn',
         recommendation: 'Boutiquehotell i Rovaniemi',
         rationale:
-          'Ett designhotell som Arctic Light eller Arctic TreeHouse ger närhet till flygplatsen, en riktig restaurangscen och logistiken kring Jultomtens by, utan att tvinga in familjen i en avlägsen stuga där uppvärmningen blir ett kvällsprojekt.',
+          'Med ett designhotell som Arctic Light eller Arctic TreeHouse får du närhet till flygplatsen, gott om restauranger och enkel väg till Jultomtens by, utan att familjen hamnar i en avlägsen stuga där uppvärmningen blir ett kvällsprojekt.',
         ctaLabel: 'Se hotell',
       },
       {
         forWho: 'Återkommande gäst · 7–14 nätter · en fast bas',
         recommendation: 'Långtidsstuga i Levi eller Saariselkä',
         rationale:
-          'Slå dig ner en vecka. En tvårumslägenhet vid Levi Spirit eller en stuga på en kulle vid Saariselkä ger dig veckopriser, egen bastu och tillräckligt med tid att verkligen landa i Lappland, i stället för att jäkta mellan bucketlist-nätter.',
+          'Slå dig ner en vecka. En lägenhet med två sovrum i Levi Spirit eller en stuga på en kulle vid Saariselkä ger dig veckopriser, egen bastu och tillräckligt med tid att landa i Lappland, i stället för att jäkta från den ena upplevelsen till nästa.',
         ctaLabel: 'Se långtidsvistelser',
       },
       {
-        forWho: 'Jubileum · pension · gruppbokning',
+        forWho: 'Jubileum · pensionering · gruppbokning',
         recommendation: 'En vildmarkslodge',
         rationale:
-          'En vildmarkslodge är det mest exklusiva sättet att markera tillfället. En Iso-Syöte Eagle View Suite ger avskildhet ovanför trädgränsen, och en villa vid Wilderness Hotel Nangu lägger till samiskt ledda aktiviteter på Inarisjön, båda privata nog att få hela landskapet att kännas som ditt, utan priset för en hel uthyrning.',
+          'En vildmarkslodge är det mest exklusiva sättet att fira tillfället. En Iso-Syöte Eagle View Suite ger avskildhet ovanför trädgränsen, och en villa vid Wilderness Hotel Nangu erbjuder dessutom aktiviteter ledda av samer på Inarisjön. Båda är så avskilda att hela landskapet känns som ditt, utan att du behöver betala för hela anläggningen.',
         ctaLabel: 'Se vildmarkslodger',
       },
     ],
@@ -139,17 +139,17 @@ export const copySV: SectionCopy = {
     stats: { stays: 'Utvalda boenden', bases: 'Baser i Lappland', categories: 'Sätt att bo', months: 'Betygsatta månader' },
     intro: {
       p1: 'En bra resa till Lappland kombinerar ofta mer än en sorts boende. Den här guiden hjälper dig att välja rätt boende för varje del av resan.',
-      p2: 'Boende i Lappland delas in i fyra kategorier: långtidshyra, hotell, glasigloor och vildmarkslodger, och de sexton boenden som förtjänar sin plats står nedan. Med det kan du bygga en resa som börjar med en vecka i en stuga vid Levi, fortsätter till ett designhotell i Rovaniemi för två stadsnätter och avslutas med en glasigloonatt före hemresan. Så belönar Lappland en längre vistelse.',
-      p3: 'Tre saker den här guiden inte gör: aggregerar priser, återvinner recensioner eller låtsas täcka platser där ingen partner i nätverket någonsin tillbringat en riktig natt.',
+      p2: 'Boende i Lappland delas in i fyra kategorier, långtidshyra, hotell, glasigloor och vildmarkslodger. Nedan hittar du de sexton boenden som vi har valt ut. Med dem kan du bygga en resa som börjar med en vecka i en stuga vid Levi, fortsätter till ett designhotell i Rovaniemi för två nätter i stan och avslutas med en natt i en glasigloo före hemresan. Så får du ut mer av en längre vistelse i Lappland.',
+      p3: 'Den här guiden samlar inte in priser från andra sajter, återanvänder inte gamla recensioner och låtsas inte täcka platser där ingen av nätverkets partner har övernattat.',
     },
     authorNote:
-      'En handplockad slutlista, skriven och kontrollerad med lokala partner i hela finska Lappland.',
+      'Ett handplockat urval, skrivet och faktagranskat tillsammans med lokala partner i hela finska Lappland.',
     fourWays: {
       kicker: 'Fyra sätt att bo',
       h2A: 'Välj ett.',
       h2B: 'Eller kombinera två.',
       lead:
-        'Välj den kategori som passar resan du verkligen vill göra. Välj sedan en destination. Långtidsläsare kombinerar ofta två, en vecka som bas i en stuga, två nätter kontrast.',
+        'Välj den kategori som passar resan du vill göra. Välj sedan ett resmål. De som stannar länge kombinerar ofta två, en vecka i en stuga som bas och två nätter någon annanstans.',
     },
     propertyWord: 'boende',
     propertiesWord: 'boenden',
@@ -169,27 +169,27 @@ export const copySV: SectionCopy = {
     faqs: [
       {
         q: 'Vad räknas som en ”lång vistelse” på den här sidan?',
-        a: 'Allt från fyra nätter räknas som en lång vistelse, det är tröskeln där de flesta boenden i Lappland erbjuder veckopriser och ett riktigt kök blir viktigt. De utvalda långtidsboendena har ett minimum på 3 upp till 7 nätter, beroende på enhet; varje kort anger sitt minimum.',
+        a: 'Från fyra nätter räknas det som en lång vistelse. Då erbjuder de flesta boenden i Lappland veckopriser, och ett eget kök blir viktigt. De utvalda långtidsboendena kräver minst 3 till 7 nätter beroende på boende, och minimiantalet står på varje kort.',
       },
       {
         q: 'Varför fokuserar startsidan på långtidsvistelser i stället för glasigloor?',
-        a: 'Glasigloor är det ikoniska Lapplandsformatet och har en egen sida. Men de mest omtyckta Lapplandsresorna är inte tre dygns bucketlist-nätter i en glaskupol, det är veckolånga basvistelser i en stuga eller ett designhotell, med en eller två nätter någon annanstans inbyggda. Sidan speglar hur Lappland verkligen belönar återkommande gäster.',
+        a: 'Glasigloor förknippas ofta med Lappland och har en egen sida. Men de mest omtyckta Lapplandsresorna består inte av tre nätter i rad under ett glastak. De är veckolånga vistelser med en stuga eller ett designhotell som bas och en eller två nätter någon annanstans. Sidan är upplagd för gäster som kommer tillbaka.',
       },
       {
-        q: 'Är Kakslauttanen verkligen värt toppriset?',
-        a: 'Ja, men bara Kelo-Glass-igloorna, inte de klassiska Glass Igloos. Kelo-Glass kombinerar det panoramiska glastaket med en uppvärmd trästomme, ett pentry och en egen eldstad. Ett minimum på två nätter får ut mest av det. Bästa norrskensfönstren: början av februari och slutet av mars.',
+        q: 'Är Kakslauttanen värt priset?',
+        a: 'Ja, men bara Kelo-Glass-igloorna, inte de klassiska Glass Igloos. Kelo-Glass kombinerar panoramataket i glas med en uppvärmd timmerstomme, ett pentry och en egen eldstad. Stanna helst minst två nätter. Chansen till norrsken är bäst i början av februari och slutet av mars.',
       },
       {
-        q: 'Var bör jag helst basera mig om min långa vistelse omfattar distansarbete?',
+        q: 'Var är det bäst att bo om min långa vistelse omfattar distansarbete?',
         a: 'Rovaniemi. Det är den största staden i finska Lappland med drygt 66 000 invånare. Butiker och restauranger har öppet året runt, och det går flyg till Helsingfors varje dag. Fråga värden om internetuppkopplingen innan du bokar.',
       },
     ],
     fullGuideCta: 'Läs hela bokningsguiden',
     categoryDescriptions: {
       longStays: 'Vecko- och månadshyra, villor, designstugor, skidlägenheter.',
-      hotels: 'Boutique-, design- och klassiska Lapplandshotell för korta vistelser.',
-      glassIgloos: 'Det ikoniska Lapplandsformatet, fyra resorter som förtjänar namnet.',
-      wilderness: 'Bortom sista vägen, två retreater för seriösa resenärer.',
+      hotels: 'Boutiquehotell, designhotell och klassiska Lapplandshotell för korta vistelser.',
+      glassIgloos: 'Glasigloor i Lappland, fyra utvalda anläggningar.',
+      wilderness: 'Två vildmarkslodger där vägen tar slut, långt från allt annat.',
     },
     categoryNames: {
       longStays: 'Långtidsvistelser',
@@ -401,38 +401,38 @@ export const copySV: SectionCopy = {
       'Praktisk bokningsguide för Lappland, när du åker för bäst norrsken, hur du tar dig dit, vad du packar, vad det verkligen kostar och insidertips.',
     breadcrumb: 'Bokningsguide',
     pageHero: {
-      eyebrow: 'Planera en riktig resa',
+      eyebrow: 'Planera din resa',
       title: 'Lapplands bokningsguide.',
       subtitle:
-        'Praktiska råd med en åsikt. När du åker, hur du tar dig dit, vad du packar, vad det verkligen kostar.',
+        'Praktiska råd med tydliga åsikter. När du ska åka, hur du tar dig dit, vad du ska packa och vad resan kostar.',
     },
     sections: [
       {
-        title: 'När du åker',
+        title: 'När du ska åka',
         body: [
-          'Norrskenssäsongen löper från slutet av augusti till början av april. De starkaste fönstren är september–oktober och februari–mars, då långa mörka nätter sammanfaller med aktivt rymdväder.',
-          'Undvik slutet av november till mitten av december: mörkt, men snön ligger ofta i fläckar och många aktiviteter har inte startat än.',
-          'Jul och nyår är slutsålda 9 månader i förväg och priserna tredubblas. Lokalbornas val är andra halvan av januari, lugnare, kallare, bättre norrsken.',
+          'Norrskenssäsongen varar från slutet av augusti till början av april. Chansen är störst i september–oktober och februari–mars, då långa mörka nätter sammanfaller med aktivt rymdväder.',
+          'I slutet av november och början av december är det mörkt, men snötäcket kan fortfarande vara tunt och alla aktiviteter har inte startat. Kontrollera boendets säsong innan du bokar.',
+          'Jul och nyår bokas upp först, och priserna är då årets högsta. Andra halvan av januari är lugnare och kallare, och himlen är fortfarande tillräckligt mörk för norrsken.',
         ],
       },
       {
         title: 'Hur du tar dig dit',
         body: [
-          'Tre flygplatser i Lappland täcker det mesta du skulle boka. Rovaniemi (RVN) för Jultomtens by och söder, Kittilä (KTT) för Levi och Ylläs, Ivalo (IVL) för Saariselkä, Inari och norr.',
+          'Tre flygplatser i Lappland räcker för det mesta du vill boka. Rovaniemi (RVN) för Jultomtens by och södra Lappland, Kittilä (KTT) för Levi och Ylläs, Ivalo (IVL) för Saariselkä, Inari och norra Lappland.',
           'Helsingfors (HEL) → Lappland är ett inrikesflyg på 90 minuter. Direktflyg från London, Berlin och Paris finns också från december till mars.',
-          'Tåg: nattåget Helsingfors–Rovaniemi är långsamt men sträckan längs Bottenvikens kust via Kemi är verkligen vacker och kupén är full av lokalbor som gör samma resa.',
+          'Nattåget Helsingfors–Rovaniemi är långsamt, men sträckan längs Bottenvikens kust via Kemi är vacker och tåget är fullt av lokalbor som gör samma resa.',
         ],
       },
       {
-        title: 'Vad du packar',
+        title: 'Vad du ska packa',
         body: [
-          'De flesta boenden tillhandahåller arktiska ytterkläder (−30 °C-overaller, stövlar, handskar, mössor) inkluderat eller mot en liten dagsavgift. Bekräfta detta innan du flyger med en incheckad väska full av skidkläder.',
-          'Lager räknas mer än tjocklek, merinounderställ + fleecemellanlager + vindtätt ytterskal. Bomull är livsfarligt.',
-          'Kameror: ta med reservbatterier nära kroppen, innanför jackan. Kylan tömmer dem snabbt.',
+          'De flesta boenden tillhandahåller arktiska ytterkläder (overaller för −30 °C, stövlar, handskar, mössor) utan extra kostnad eller mot en liten dagsavgift. Kontrollera detta innan du flyger med en incheckad väska full av skidkläder.',
+          'Flera lager är viktigare än tjocka plagg. Ta underställ i merinoull, mellanlager i fleece och ett vindtätt ytterskal. Undvik bomull.',
+          'Ha kamerans reservbatterier nära kroppen, innanför jackan. Kylan tömmer dem snabbt.',
         ],
       },
       {
-        title: 'Verklighetskoll för budgeten',
+        title: 'Vad resan kostar i praktiken',
         body: [
           'Stuga i en vecka: 800–1\u00a0700 €, för 4–6 personer i januari.',
           'Hotell i Rovaniemi: 240–400 €, per natt för två i januari.',
@@ -446,23 +446,23 @@ export const copySV: SectionCopy = {
       {
         title: 'Avbokningsvillkor',
         body: [
-          'De flesta boenden i Lappland har för toppveckorna gått över till återbetalningsfria priser. Läs det finstilta innan du klickar på ”boka”.',
+          'De flesta boenden i Lappland har för toppveckorna gått över till priser som inte återbetalas. Läs det finstilta innan du klickar på ”boka”.',
           'Till en dyr resa lönar det sig att ta en reseförsäkring med avbeställningsskydd. Läs i villkoren vilka orsaker försäkringen ersätter.',
-          'Våra bokningspartner respekterar de avbokningsvillkor som visas vid bokningen, boka via omdirigeringen på den här sidan för att hålla priset synligt och konsekvent.',
+          'Hos våra bokningspartner gäller de avbokningsvillkor som visas vid bokningen. Boka via länken på den här sidan, så ser du priset hela vägen.',
         ],
       },
       {
         title: 'Insidertips',
         body: [
-          'Saariselkä och Inari är kallare, mörkare och har starkare norrsken än Rovaniemi, men Rovaniemi har flygplatsen, aktiviteterna, Jultomtens by. Kombinera baser.',
-          'Har du bara 3 nätter, gör dem på en och samma plats. Lappland är större än folk tror och transfererna slukar dagar.',
-          'Norrskensprognoser (NOAA, Aurora Service Europe) är exakta 30–90 minuter i förväg, inte dagar. Var flexibel.',
+          'Saariselkä och Inari är kallare, mörkare och har starkare norrsken än Rovaniemi, men Rovaniemi har flygplatsen, aktiviteterna och Jultomtens by. Kombinera gärna flera orter.',
+          'Har du bara 3 nätter är det bäst att stanna på ett och samma ställe. Lappland är större än folk tror, och förflyttningarna äter upp dagarna.',
+          'Norrskensprognoser (NOAA, Aurora Service Europe) är träffsäkra 30–90 minuter i förväg, inte flera dagar i förväg. Var flexibel.',
         ],
       },
     ],
     readyTitle: 'Redo att boka?',
     readyLead:
-      'Se noga utvalda boenden per kategori, eller hoppa direkt till live tillgänglighet på Sembo.',
+      'Se noga utvalda boenden per kategori, eller gå direkt till aktuell tillgänglighet på Sembo.',
     browseAll: 'Se alla boenden i Lappland',
     landscapeAlt: 'Vinterlandskap',
   },
@@ -592,9 +592,9 @@ export const copySV: SectionCopy = {
   },
   allCategoriesSummary: [
     { slug: 'long-stays', description: 'Vecko- och månadshyra, villor, designstugor, skidlägenheter.' },
-    { slug: 'hotels', description: 'Boutique-, design- och klassiska Lapplandshotell för korta vistelser.' },
-    { slug: 'glass-igloos', description: 'Det ikoniska Lapplandsformatet, fyra resorter som förtjänar namnet.' },
-    { slug: 'wilderness', description: 'Bortom sista vägen, två retreater för seriösa resenärer.' },
+    { slug: 'hotels', description: 'Boutiquehotell, designhotell och klassiska Lapplandshotell för korta vistelser.' },
+    { slug: 'glass-igloos', description: 'Glasigloor i Lappland, fyra utvalda anläggningar.' },
+    { slug: 'wilderness', description: 'Två vildmarkslodger där vägen tar slut, långt från allt annat.' },
   ],
   hotelsData: [
     {

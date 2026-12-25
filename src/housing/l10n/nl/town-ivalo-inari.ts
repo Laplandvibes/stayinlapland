@@ -18,10 +18,10 @@ const copy: HousingPageCopy = {
     eyebrow: 'Gemeente Inari, 7.244 inwoners',
     title: 'Huren in Ivalo en Inari.',
     subtitle:
-      'De noordelijkste huurmarkt van Finland: één gemeentelijk bedrijf, een paar particuliere verhuurders en het seizoen in Saariselkä. Waar u het best begint.',
+      'De noordelijkste huurmarkt van Finland, met één gemeentelijk bedrijf, een paar particuliere verhuurders en het seizoen in Saariselkä. Waar u het best begint.',
   },
   authorNote:
-    'Inarin Vuokra-asunnot Oy en de particuliere verhuurders van de eigen woonpagina van de gemeente Inari, bevolking van Statistics Finland, huren per m² van Statistics Finland (regio Lapland 2026Q3). Gecontroleerd op 24 december 2026.',
+    'Inarin Vuokra-asunnot Oy en de particuliere verhuurders van de eigen woonpagina van de gemeente Inari, bevolkingscijfers van Statistics Finland, huren per m² van Statistics Finland (regio Lapland 2026Q3). Gecontroleerd op 24 december 2026.',
   checked: 'Gecontroleerd op 24 december 2026',
   intro: [
     'De gemeente Inari heeft 7.244 inwoners (Statistics Finland, 31 december 2025), en volgens de gemeente is de belangstelling om er te wonen gegroeid. Daarom heeft ze op haar pagina een lijst met verhuurders samengesteld (inari.fi).',
@@ -37,13 +37,13 @@ const copy: HousingPageCopy = {
       cards: [
         {
           title: 'Inarin Vuokra-asunnot Oy',
-          body: 'Het gemeentelijke woningbedrijf: meer dan 500 woningen in Ivalo, Inari, Saariselkä, Nellim en Sevettijärvi, met basisvoorzieningen op korte afstand. Vrije woningen en aanvragen op de eigen site van het bedrijf.',
+          body: 'Het gemeentelijke woningbedrijf heeft meer dan 500 woningen in Ivalo, Inari, Saariselkä, Nellim en Sevettijärvi, met basisvoorzieningen op korte afstand. Vrije woningen en aanvragen staan op de eigen site van het bedrijf.',
           href: 'https://inarinvuokra-asunnot.fi/',
           linkLabel: 'inarinvuokra-asunnot.fi',
           event: 'inari_company',
         },
         {
-          title: 'Gemeente Inari: particuliere verhuurders',
+          title: 'Particuliere verhuurders op de lijst van de gemeente Inari',
           body: 'De woonpagina van de gemeente noemt Bilto Oy, Ivalon vuokra-asunnot, IvaloCenter, Rakennusliike Holmberg Oy en Uni Kodit met contactgegevens, plus de Facebookgroep voor huurwoningen in Sodankylä–Inari–Utsjoki. Meer informatie via inari@inari.fi.',
           href: 'https://www.inari.fi/fi/palvelut/asuminen.html',
           linkLabel: 'inari.fi: wonen',
@@ -122,7 +122,7 @@ const copy: HousingPageCopy = {
     partner: 'hotels',
     kicker: 'De eerste nachten',
     h2: 'Voordat u de sleutels hebt.',
-    lead: 'De partnerzoekmachine toont vrije kamers in Ivalo en Saariselkä tegen de prijzen van vandaag.',
+    lead: 'De zoekmachine van onze partner toont vrije kamers in Ivalo en Saariselkä tegen de prijzen van vandaag.',
     chips: [
       { label: 'Ivalo', destination: 'Ivalo', sid: 'rentals_ivalo_first_weeks' },
       { label: 'Saariselkä', destination: 'Saariselkä', sid: 'rentals_saariselka_first_weeks' },

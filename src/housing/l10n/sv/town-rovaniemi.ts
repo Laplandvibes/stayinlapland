@@ -24,9 +24,9 @@ const copy: HousingPageCopy = {
     'Hyror per m² från Statistikcentralen (juli–september 2026), hyresvärdar från Rovaniemi stads egen bostadssida, siffror om bristen från Yle. Kontrollerat den 24 december 2026.',
   checked: 'Kontrollerat 24 december 2026',
   intro: [
-    'Rovaniemi har 66 191 invånare (Statistikcentralen, 31 dec 2025) och hård konkurrens om ettorna: studentbostadsstiftelsen DAS fick omkring 550 brådskande ansökningar sommaren 2026, 15 procent fler än ett år tidigare, nästan 90 procent av de sökande ville ha en etta, och stadens ettor hyrs ut kortvarigt till turister för vintersäsongen (Yle, 27 juli 2026). Enligt DAS:s verkställande direktör kan stiftelsen inte erbjuda bostad åt alla sökande i augusti och september.',
-    'Ett rekryteringsföretag som hämtade omkring 250 arbetare till Lappland inkvarterade dem på ett tiotal olika ställen i Rovaniemi (Yle, 9 mars 2026). Säsongsarbetare, studerande och turister är alla ute efter samma små lägenheter.',
-    'Den goda nyheten är priset: Rovaniemis genomsnittliga hyra på 14,63 € per m² ligger under riksgenomsnittet på 15,99 € (Statistikcentralen 2026Q3). Nedan finns siffrorna efter bostadsstorlek och kanalerna du kan ansöka genom.',
+    'Rovaniemi har 66 191 invånare (Statistikcentralen, 31 dec 2025) och hård konkurrens om ettorna. Studentbostadsstiftelsen DAS fick omkring 550 brådskande ansökningar sommaren 2026, 15 procent fler än ett år tidigare, och nästan 90 procent av de sökande ville ha en etta. Dessutom hyrs stadens ettor ut kortvarigt till turister för vintersäsongen (Yle, 27 juli 2026). Enligt DAS:s verkställande direktör kan stiftelsen inte erbjuda alla sökande en bostad i augusti och september.',
+    'Ett rekryteringsföretag som tog omkring 250 arbetare till Lappland inkvarterade dem på ett tiotal olika ställen i Rovaniemi (Yle, 9 mars 2026). Säsongsarbetare, studerande och turister är alla ute efter samma små lägenheter.',
+    'Den goda nyheten är priset. Rovaniemis genomsnittliga hyra på 14,63 € per m² ligger under riksgenomsnittet på 15,99 € (Statistikcentralen 2026Q3). Nedan finns siffrorna efter bostadsstorlek och kanalerna du kan ansöka genom.',
   ],
   sections: [
     {
@@ -46,7 +46,7 @@ const copy: HousingPageCopy = {
       },
       paras: [
         '<strong>Exempel:</strong> en etta på 30 m² cirka 560 € i månaden (18,63 × 30), i ett nytt hyresavtal cirka 600 € (20,14 × 30); en tvåa på 50 m² cirka 720 € (14,40 × 50); en trea på 75 m² cirka 920 € (12,29 × 75). Vatten och el tillkommer oftast.',
-        'Priset för en etta i ett nytt hyresavtal, 20,14 € per m², ligger 1,51 € (8 %) över genomsnittet för alla ettor i Rovaniemi, 18,63 €: en etta som blir ledig just nu kostar mer än en som redan är uthyrd. Jämfört med riksgenomsnittet är Rovaniemi billigare för alla bostadsstorlekar.',
+        'Priset för en etta i ett nytt hyresavtal, 20,14 € per m², ligger 1,51 € (8 %) över genomsnittet för alla ettor i Rovaniemi, 18,63 €. En etta som blir ledig just nu kostar alltså mer än en som redan är uthyrd. Jämfört med riksgenomsnittet är Rovaniemi billigare för alla bostadsstorlekar.',
       ],
     },
     {
@@ -76,14 +76,14 @@ const copy: HousingPageCopy = {
       band: true,
       cards: [
         {
-          title: 'Rovaniemi stad: hyresvärdar',
-          body: 'Stadens sida pekar på de företagsägda hyresvärdarna KAS asunnot, M2-Kodit, Tarveasunnot, Avara och Lumo samt på söktjänsterna Oikotie, Vuokraovi och Qasa. Varje hyresvärd har sin egen webbansökan; ansök hos flera samtidigt.',
+          title: 'Hyresvärdar på Rovaniemi stads lista',
+          body: 'Stadens sida hänvisar till de företagsägda hyresvärdarna KAS asunnot, M2-Kodit, Tarveasunnot, Avara och Lumo samt till söktjänsterna Oikotie, Vuokraovi och Qasa. Varje hyresvärd har sin egen webbansökan; ansök hos flera samtidigt.',
           href: 'https://www.rovaniemi.fi/Asuminen-ja-ymparisto/Asuminen',
           linkLabel: 'rovaniemi.fi: Boende',
           event: 'rovaniemi_city',
         },
         {
-          title: 'DAS: för studerande',
+          title: 'DAS för studerande',
           body: 'Domus Arctica-stiftelsen har omkring 1 700 bostäder, 700 av dem ettor och 460 tvåor, med en genomsnittlig hyra på 12,50 € per m² (Yle, 27 juli 2026). Ansökningarna är löpande och gäller i tre månader, och nya studerande har förtur i augusti och september. Du kan ansöka om du studerar i Rovaniemi på andra stadiet eller högre.',
           href: 'https://www.das.fi/en/apply/applying-info',
           linkLabel: 'das.fi: Information om ansökan',
@@ -111,7 +111,7 @@ const copy: HousingPageCopy = {
           event: 'oikotie',
         },
         {
-          title: 'NAL Rovaniemi: under 30 år',
+          title: 'NAL Rovaniemi för dig under 30 år',
           body: 'Rovaniemiföreningen inom Finlands ungdomsbostadsförbund (Nuorisoasuntoliitto) erbjuder ungdomsbostäder för personer under 30 år (stadens lista). Ett alternativ när DAS inte är möjligt och du inte studerar.',
           href: 'https://www.rovaniemi.fi/Asuminen-ja-ymparisto/Asuminen',
           linkLabel: 'rovaniemi.fi: ungdomsbostäder',
@@ -124,7 +124,7 @@ const copy: HousingPageCopy = {
       kicker: 'När du ska söka',
       h2: 'Två rusningsperioder om året.',
       bullets: [
-        '<strong>Augusti–september</strong> är den trångaste perioden: DAS kan inte ge bostad åt alla sökande, och det är ont om fritt finansierade ettor (Yle, 27 juli 2026).',
+        '<strong>Augusti–september</strong> är den svåraste perioden. DAS kan inte ge bostad åt alla sökande, och det är ont om fritt finansierade ettor (Yle, 27 juli 2026).',
         '<strong>November–december:</strong> vissa ettor hyrs ut kortvarigt till turister för vintersäsongen. Tidsbundna avtal tar ofta slut i slutet av oktober (Yle, 27 juli 2026).',
         '<strong>På våren</strong> kommer ettor som hyrts ut för vintersäsongen tillbaka ut på marknaden.',
         '<strong>Depositionen</strong> är högst tre månadshyror (lagen om hyra av bostadslägenhet, 8 §), och från och med 1 oktober 2026 ska den betalas tillbaka inom 14 dagar efter att hyresförhållandet upphört (Rakli).',
@@ -138,7 +138,7 @@ const copy: HousingPageCopy = {
     },
     {
       q: 'Är det svårt att hitta en hyresbostad i Rovaniemi?',
-      a: 'Ettor är svåra att få i augusti–september: DAS kan inte ge bostad åt alla sökande (Yle, 27 juli 2026), och det är ont om fritt finansierade ettor. Tvåor och treor är lättare.',
+      a: 'Ettor är svåra att få i augusti–september, eftersom DAS inte kan ge bostad åt alla sökande (Yle, 27 juli 2026), och det är ont om fritt finansierade ettor. Tvåor och treor är lättare att få.',
     },
     {
       q: 'Kan jag ansöka utan att besöka Rovaniemi?',
@@ -148,7 +148,7 @@ const copy: HousingPageCopy = {
   cta: {
     partner: 'hotels',
     kicker: 'De första veckorna',
-    h2: 'Hotell eller apartmenthotell medan du tittar på bostäder.',
+    h2: 'Hotell eller lägenhetshotell medan du tittar på bostäder.',
     lead: 'Se bostäderna på plats innan du skriver under. Partnersökningen visar lediga rum i Rovaniemi till dagens priser.',
     chips: [
       { label: 'Rovaniemi', destination: 'Rovaniemi', sid: 'rentals_rovaniemi_first_weeks' },

@@ -23,10 +23,10 @@ const copy: HousingPageCopy = {
       'Hyran är lägre i Lappland än i resten av Finland; bilen och uppvärmningen är dyrare. Så här läggs en månadsbudget ihop.',
   },
   authorNote:
-    'Varje siffra kommer från Statistikcentralen, Kela eller Finlands Kommunförbund; exemplen är uträknade från de siffrorna och visar sin formel. Inga uppskattningar.',
+    'Varje siffra kommer från Statistikcentralen, Kela eller Finlands Kommunförbund; exemplen är uträknade från de siffrorna, och formeln visas. Inga uppskattningar.',
   intro: [
     'När det gäller kostnader finns det två olika Lappland. Rovaniemi är en universitetsstad där studerande och turister konkurrerar om ettorna; i skidorterna följer priset säsongen. Vid kusten och i de små kommunerna är boendet rymligast och billigast, men bil är ett måste.',
-    'Nedan finns de fyra poster som en månadsbudget egentligen består av: hyra, el, att ta sig fram och barn. Det finns ingen Lapplandsspecifik statistik över matpriser, så vi gissar inte på någon.',
+    'Nedan finns de fyra poster som en månadsbudget består av, alltså hyra, el, transporter och barn. Det finns ingen separat statistik över matpriser i Lappland, så vi gissar inte.',
   ],
   sections: [
     {
@@ -46,7 +46,7 @@ const copy: HousingPageCopy = {
       },
       paras: [
         '<strong>Exempel:</strong> en etta på 30 m² i Rovaniemi cirka 560 € i månaden (18,63 × 30); en tvåa på 50 m² i Rovaniemi cirka 720 € (14,40 × 50); en trea på 75 m² till Lapplands genomsnittliga hyra cirka 830 € (11,08 × 75).',
-        'Undantaget är vintern i skidorterna: nära Levi centrum kostade en lägenhet på 80 m² i ett fjällhus 750 € i månaden från maj till november men 2 000 € i veckan under högsäsong (Yle, 25 maj 2023). Ett hyresavtal året runt på samma lägenhet var 1 650 € i månaden. Skidortens pris är inte Lapplands pris.',
+        'Undantaget är vintern på skidorterna. Nära Levi centrum kostade en lägenhet på 80 m² i ett fjällhus 750 € i månaden från maj till november men 2 000 € i veckan under högsäsong (Yle, 25 maj 2023). Med ett hyresavtal för hela året kostade samma lägenhet 1 650 € i månaden. Skidortens pris är inte Lapplands pris.',
       ],
     },
     {
@@ -66,7 +66,7 @@ const copy: HousingPageCopy = {
       },
       paras: [
         '<strong>Exempel:</strong> en tvåa som förbrukar 3 500 kWh om året: 3 500 × 0,237 = cirka 830 € om året, eller 69 € i månaden; ett eluppvärmt småhus som förbrukar 18 000 kWh: 18 000 × 0,149 = cirka 2 680 € om året, eller 223 € i månaden.',
-        'Priset är ett riksgenomsnitt. Lapplands uppvärmningssäsong är längre än södra Finlands, så samma hus förbrukar fler kilowattimmar här; be den tidigare hyresgästen eller hyresvärden om förra årets förbrukning: det är den bästa uppskattningen du kan få.',
+        'Priset är ett riksgenomsnitt. Lapplands uppvärmningssäsong är längre än södra Finlands, så samma hus förbrukar fler kilowattimmar här. Be den tidigare hyresgästen eller hyresvärden om förra årets förbrukning. Det är den bästa uppskattningen du kan få.',
       ],
     },
     {
@@ -114,15 +114,15 @@ const copy: HousingPageCopy = {
       band: true,
       cards: [
         {
-          title: 'Billigare: hyran',
+          title: 'Hyran är billigare',
           body: 'Lapplands genomsnittliga hyra är 13,14 € per m² mot 15,99 € i hela landet (Statistikcentralen 2026Q3). Rovaniemi med 14,63 € ligger mitt emellan.',
         },
         {
-          title: 'Dyrare: att ta sig fram och uppvärmningen',
+          title: 'Transporter och uppvärmning är dyrare',
           body: 'Hundrakilometersavstånd och en lång uppvärmningssäsong. Priset på en kilowattimme och en liter är detsamma som i söder; mängden är det inte.',
         },
         {
-          title: 'Lika: barnomsorg och skola',
+          title: 'Barnomsorg och skola kostar lika mycket',
           body: 'Avgifterna för småbarnspedagogik och den avgiftsfria skolgången är nationella. För en barnfamilj är den största besparingen i Lappland hyran.',
         },
       ],
@@ -131,11 +131,11 @@ const copy: HousingPageCopy = {
   faqs: [
     {
       q: 'Är Rovaniemi en dyr stad att bo i?',
-      a: 'Inte med tanke på hyrorna: genomsnittet 14,63 € per m² ligger under riksgenomsnittet 15,99 € (Statistikcentralen 2026Q3), och Rovaniemi är billigare än landet som helhet för alla bostadsstorlekar, ettor inräknade (18,63 mot 20,49). I nya hyresavtal kostar en etta i Rovaniemi 20,14 € per m²: en etta som blir ledig nu kostar cirka 8 % mer än en som redan är uthyrd, men ändå mindre än en etta i ett nytt hyresavtal i hela landet, 21,11 € per m².',
+      a: 'Inte om man ser till hyrorna. Genomsnittet 14,63 € per m² ligger under riksgenomsnittet 15,99 € (Statistikcentralen 2026Q3). Rovaniemi är billigare än landet som helhet för alla bostadsstorlekar, ettor inräknade (18,63 mot 20,49). I nya hyresavtal kostar en etta i Rovaniemi 20,14 € per m². En etta som blir ledig nu kostar alltså cirka 8 % mer än en som redan är uthyrd, men ändå mindre än en etta i ett nytt hyresavtal i hela landet, 21,11 € per m².',
     },
     {
       q: 'Hur mycket behöver en ensamstående per månad i Rovaniemi?',
-      a: 'Vi räknar bara det som har en källa: en etta på 30 m² cirka 560 € i månaden (18,63 × 30) och el vid 1 800 kWh om året cirka 42 € i månaden (1 800 × 0,282 / 12). Mat, internet, försäkringar och resor tillkommer efter dina egna vanor.',
+      a: 'Vi räknar bara med det som har en källa. En etta på 30 m² kostar cirka 560 € i månaden (18,63 × 30) och el vid 1 800 kWh om året cirka 42 € i månaden (1 800 × 0,282 / 12). Mat, internet, försäkringar och resor tillkommer efter dina egna vanor.',
     },
     {
       q: 'Kan jag få bostadsbidrag i Lappland?',

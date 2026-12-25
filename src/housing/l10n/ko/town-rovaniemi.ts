@@ -65,7 +65,7 @@ const copy: HousingPageCopy = {
           ['4인', '981'],
           ['인원 추가 시', '+134'],
         ],
-        foot: 'Kela, 일반 주거수당 2026. €15 미만의 수당은 지급되지 않습니다. 소득은 기본 공제액을 통해 수당을 줄입니다.',
+        foot: 'Kela, 일반 주거수당 2026. €15 미만의 수당은 지급되지 않습니다. 소득이 많을수록 기본 자기부담금이 커져 수당이 줄어듭니다.',
       },
     },
     {
@@ -76,14 +76,14 @@ const copy: HousingPageCopy = {
       band: true,
       cards: [
         {
-          title: '로바니에미 시: 집주인 목록',
+          title: '로바니에미 시의 집주인 목록',
           body: '시 페이지에는 임대 기업 KAS asunnot, M2-Kodit, Tarveasunnot, Avara, Lumo와 검색 서비스 Oikotie, Vuokraovi, Qasa가 안내되어 있습니다. 집주인마다 온라인 신청서가 따로 있으니 여러 곳에 동시에 신청하세요.',
           href: 'https://www.rovaniemi.fi/Asuminen-ja-ymparisto/Asuminen',
           linkLabel: 'rovaniemi.fi: 주거',
           event: 'rovaniemi_city',
         },
         {
-          title: 'DAS: 학생용',
+          title: '학생을 위한 DAS',
           body: '도무스 아르크티카 재단은 약 1,700채를 보유하며 그중 원룸이 700채, 투룸이 460채이고 평균 월세는 ㎡당 €12.50입니다(Yle, 2026년 7월 27일). 신청은 상시 접수이며 석 달간 유효하고, 8월과 9월에는 신입생이 우선입니다. 로바니에미의 고등학교급 이상 교육기관에서 공부하는 경우 신청할 수 있습니다.',
           href: 'https://www.das.fi/en/apply/applying-info',
           linkLabel: 'das.fi: 신청 안내',
@@ -111,7 +111,7 @@ const copy: HousingPageCopy = {
           event: 'oikotie',
         },
         {
-          title: 'NAL Rovaniemi: 30세 미만',
+          title: '30세 미만을 위한 NAL Rovaniemi',
           body: '핀란드 청년주거협회 로바니에미 지부는 30세 미만을 위한 청년 주택을 제공합니다(시 목록). DAS를 이용할 수 없고 학생도 아닐 때의 선택지입니다.',
           href: 'https://www.rovaniemi.fi/Asuminen-ja-ymparisto/Asuminen',
           linkLabel: 'rovaniemi.fi: 청년 주택',
@@ -125,7 +125,7 @@ const copy: HousingPageCopy = {
       h2: '한 해에 두 번 몰립니다.',
       bullets: [
         '<strong>8월–9월</strong>이 가장 빠듯합니다. DAS가 모든 신청자를 수용하지 못하고 자유시장 원룸도 귀합니다(Yle, 2026년 7월 27일).',
-        '<strong>11월–12월:</strong> 일부 원룸은 겨울 시즌 동안 관광객에게 단기로 임대됩니다. 기간이 정해진 계약은 10월 말에 끝나는 경우가 많습니다(Yle, 2026년 7월 27일).',
+        '<strong>11월–12월</strong>에는 일부 원룸이 겨울 시즌 동안 관광객에게 단기로 임대됩니다. 기간이 정해진 계약은 10월 말에 끝나는 경우가 많습니다(Yle, 2026년 7월 27일).',
         '<strong>봄</strong>에는 겨울 시즌에 임대되던 원룸이 다시 시장에 나옵니다.',
         '<strong>보증금</strong>은 월세 세 달 치가 최대이며(주거용 임대차법 제8조), 2026년 10월 1일부터는 임대가 끝난 날부터 14일 안에 반환해야 합니다(Rakli).',
       ],

@@ -63,8 +63,8 @@ export const HOUSING_NAV: Record<HousingRouteKey | 'stays' | 'housingHome' | 'st
   },
   seasonal: {
     en: 'Seasonal workers', fi: 'Kausityöntekijälle', sv: 'Säsongsarbetare', de: 'Saisonkräfte',
-    fr: 'Saisonniers', es: 'Temporeros', it: 'Stagionali', nl: 'Seizoenswerkers',
-    'pt-BR': 'Trabalho sazonal', ja: '季節労働者の住まい', ko: '계절 근로자 숙소', 'zh-CN': '季节工住宿',
+    fr: 'Saisonniers', es: 'Personal de temporada', it: 'Stagionali', nl: 'Seizoenswerkers',
+    'pt-BR': 'Trabalho sazonal', ja: '季節労働者の住まい', ko: '시즌 근로자 숙소', 'zh-CN': '季节工住宿',
   },
   moving: {
     en: 'Moving to Lapland', fi: 'Muutto Lappiin', sv: 'Flytta till Lappland', de: 'Umzug nach Lappland',
@@ -73,11 +73,11 @@ export const HOUSING_NAV: Record<HousingRouteKey | 'stays' | 'housingHome' | 'st
   },
   cost: {
     en: 'Cost of living', fi: 'Elinkustannukset', sv: 'Levnadskostnader', de: 'Lebenshaltungskosten',
-    fr: 'Coût de la vie', es: 'Costo de vida', it: 'Costo della vita', nl: 'Kosten van levensonderhoud',
+    fr: 'Coût de la vie', es: 'Coste de vida', it: 'Costo della vita', nl: 'Kosten van levensonderhoud',
     'pt-BR': 'Custo de vida', ja: '生活費', ko: '생활비', 'zh-CN': '生活成本',
   },
   longStays: {
-    en: 'Long stays', fi: 'Pitkät jaksot', sv: 'Långtidsvistelser', de: 'Langzeitaufenthalte',
+    en: 'Long stays', fi: 'Kuukaudeksi tai talveksi', sv: 'Långtidsvistelser', de: 'Langzeitaufenthalte',
     fr: 'Séjours longue durée', es: 'Larga estancia', it: 'Soggiorni lunghi', nl: 'Lange verblijven',
     'pt-BR': 'Longa duração', ja: '長期滞在', ko: '장기 숙박', 'zh-CN': '长期入住',
   },
@@ -128,7 +128,7 @@ export const HOUSING_UI: Record<HomeLang, HousingUiCopy> = {
   fi: {
     sources: 'Lähteet',
     sourcesSummary: 'Lähteet ja kuvat',
-    sourcesLead: 'Jokainen luku tällä sivulla on jostakin näistä. Lasketut luvut näyttävät kaavansa.',
+    sourcesLead: 'Jokainen luku tällä sivulla on jostakin näistä lähteistä. Laskettujen lukujen kaava on näkyvissä.',
     updated: 'Tarkistettu 15.11.2026',
     readMore: 'Lue lisää',
     faqKicker: 'Kysytyimmät',
@@ -136,7 +136,7 @@ export const HOUSING_UI: Record<HomeLang, HousingUiCopy> = {
     siblingsKicker: 'Asuminen Lapissa',
     siblingsH2: 'Muut asumisen sivut.',
     photoCredit: 'Kuva: LaplandVibes',
-    affiliateNote: 'Tämä on kumppanilinkki. Varauksesta saamme komission, ja sinulle hinta on sama.',
+    affiliateNote: 'Tämä on kumppanilinkki. Varauksesta saamme palkkion, ja sinulle hinta on sama.',
     onThisPage: 'Tällä sivulla',
     photo: 'Kuva',
     photosHeading: 'Kuvien tekijät',
@@ -153,7 +153,7 @@ export const HOUSING_UI: Record<HomeLang, HousingUiCopy> = {
     siblingsKicker: 'Living in Lapland',
     siblingsH2: 'The other housing pages.',
     photoCredit: 'Photo: LaplandVibes',
-    affiliateNote: 'Partner link: a booking earns us a commission, the price to you is the same.',
+    affiliateNote: 'This is a partner link. If you book, we earn a commission. Your price is the same.',
     onThisPage: 'On this page',
     photo: 'Photo',
     photosHeading: 'Photo credits',
@@ -170,7 +170,7 @@ export const HOUSING_UI: Record<HomeLang, HousingUiCopy> = {
     siblingsKicker: 'Vivre en Laponie',
     siblingsH2: 'Les autres pages sur le logement.',
     photoCredit: 'Photo : LaplandVibes',
-    affiliateNote: 'Lien partenaire : une réservation nous rapporte une commission, le prix reste le même pour vous.',
+    affiliateNote: 'Ceci est un lien partenaire. Une réservation nous rapporte une commission, et le prix reste le même pour vous.',
     onThisPage: 'Sur cette page',
     photo: 'Photo',
     photosHeading: 'Crédits photo',
@@ -182,7 +182,7 @@ export const HOUSING_UI: Record<HomeLang, HousingUiCopy> = {
     sourcesLead: 'Elk cijfer op deze pagina komt uit een van deze bronnen. Berekende cijfers laten hun formule zien.',
     updated: 'Gecontroleerd op 15 november 2026',
     readMore: 'Lees meer',
-    faqKicker: 'Meest gesteld',
+    faqKicker: 'Veelgestelde vragen',
     faqH2: 'Voordat u verhuist.',
     siblingsKicker: 'Wonen in Lapland',
     siblingsH2: 'De andere pagina’s over wonen.',
@@ -205,8 +205,8 @@ export const HOUSING_NAV_SHORT: Record<HousingRouteKey, Record<Lang, string>> = 
   rentals: HOUSING_NAV.rentals,
   seasonal: {
     en: 'Seasonal work', fi: 'Kausityö', sv: 'Säsongsjobb', de: 'Saisonarbeit',
-    fr: 'Saisonniers', es: 'Temporada', it: 'Stagionali', nl: 'Seizoenswerk',
-    'pt-BR': 'Temporada', ja: '季節労働', ko: '계절 근로', 'zh-CN': '季节工',
+    fr: 'Saisonniers', es: 'Trabajo de temporada', it: 'Stagionali', nl: 'Seizoenswerk',
+    'pt-BR': 'Trabalho sazonal', ja: '季節労働', ko: '시즌 일자리', 'zh-CN': '季节工',
   },
   moving: {
     en: 'Moving', fi: 'Muutto', sv: 'Flytta hit', de: 'Umzug',
@@ -215,7 +215,7 @@ export const HOUSING_NAV_SHORT: Record<HousingRouteKey, Record<Lang, string>> = 
   },
   cost: {
     en: 'Cost of living', fi: 'Elinkustannukset', sv: 'Kostnader', de: 'Kosten',
-    fr: 'Coût de la vie', es: 'Costo de vida', it: 'Costo della vita', nl: 'Kosten',
+    fr: 'Coût de la vie', es: 'Coste de vida', it: 'Costo della vita', nl: 'Kosten',
     'pt-BR': 'Custo de vida', ja: '生活費', ko: '생활비', 'zh-CN': '生活成本',
   },
   /** Ei ylärivillä (Majoitus-valikossa), mutta tyyppi vaatii jokaisen reitin. */

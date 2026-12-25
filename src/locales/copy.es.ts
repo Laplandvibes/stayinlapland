@@ -25,9 +25,9 @@ export const copyES: SectionCopy = {
     eyebrow: 'Laponia finlandesa · Guía editorial',
     h1Line1: 'Laponia es más',
     h1Line2: 'que una semana de vacaciones.',
-    lead: 'Cabañas por semanas, hoteles boutique en Rovaniemi, iglús de cristal para esa noche soñada, y los refugios silvestres más allá de la última carretera.',
-    liveLabel: 'Disponibilidad en vivo · búsqueda Trip.com',
-    browseLongStays: 'Ver larga estancia',
+    lead: 'Cabañas por semanas, hoteles boutique en Rovaniemi, iglús de cristal para esa noche soñada, y refugios en plena naturaleza, lejos de todo.',
+    liveLabel: 'Disponibilidad en tiempo real · búsqueda en Trip.com',
+    browseLongStays: 'Ver estancias largas',
     seeHotels: 'Ver hoteles',
   },
   newsletter: {
@@ -37,7 +37,7 @@ export const copyES: SectionCopy = {
     placeholder: 'Su dirección de correo',
     subscribe: 'Suscribirse',
     subscribing: 'Suscribiendo…',
-    success: 'Ya casi: confirme su suscripción desde el correo que acabamos de enviarle.',
+    success: 'Ya casi está. Confirme su suscripción desde el correo que acabamos de enviarle.',
     errorPrefix: 'No se ha podido suscribir, ',
     pleaseTryAgain: 'inténtelo de nuevo',
     footnote: 'Nada de spam. Cancele con un clic.',
@@ -82,10 +82,10 @@ export const copyES: SectionCopy = {
     fullH2A: '¿Le interesa trabajar',
     fullH2B: 'en la Laponia finlandesa?',
     fullP1:
-      'Muchos de los alojamientos de larga estancia de este sitio los reservan personas que vinieron originalmente para una temporada de esquí, un contrato de ingeniería ártica o un mes de teletrabajo, y se quedaron porque se enamoraron del lugar. Si ha llegado por eso, el lado laboral tiene su propio sitio.',
+      'Muchos de los alojamientos de larga estancia de este sitio los reservan personas que vinieron originalmente para una temporada de esquí, un contrato de ingeniería ártica o un mes de teletrabajo, y acabaron enamorándose del lugar. Si es su caso, para el empleo tenemos otro sitio.',
     fullP2A: 'LaplandWork.com',
     fullP2B:
-      ' es el centro de empleo dedicado a la Laponia finlandesa: trabajos de temporada en alojamientos, plazas en estaciones de esquí, vacantes en granjas de huskies, puestos hospitalarios y de ingeniería en Rovaniemi, Levi, Saariselkä e Inari. Gratis para candidatos, con tres niveles de tarifa para empleadores.',
+      ' reúne los empleos de la Laponia finlandesa, con trabajos de temporada en alojamientos, plazas en estaciones de esquí, vacantes en granjas de huskies, puestos hospitalarios y de ingeniería en Rovaniemi, Levi, Saariselkä e Inari. Es gratis para candidatos y tiene tres tarifas para empresas.',
     fullCta: 'Ver empleos',
     blocks: [
       { label: 'Trabajos de temporada en alojamientos', tag: 'Levi · Ylläs · Saariselkä' },
@@ -129,22 +129,22 @@ export const copyES: SectionCopy = {
         forWho: 'Primer viaje · 4–6 noches · con niños',
         recommendation: 'Hotel boutique en Rovaniemi',
         rationale:
-          'Un hotel de diseño como Arctic Light o Arctic TreeHouse le da cercanía al aeropuerto, una oferta de restauración decente y la logística del Pueblo de Papá Noel, sin meter a la familia en una cabaña remota donde encender la calefacción se convierte en el proyecto de la tarde.',
+          'Un hotel de diseño como Arctic Light o Arctic TreeHouse le da cercanía al aeropuerto, una buena oferta de restaurantes y fácil acceso al Pueblo de Papá Noel, sin meter a la familia en una cabaña remota donde calentar la casa ocupa toda la tarde.',
         ctaLabel: 'Ver hoteles',
       },
       {
-        forWho: 'Visitante recurrente · 7–14 noches · una sola base',
+        forWho: 'Ya conoce Laponia · 7–14 noches · una sola base',
         recommendation: 'Cabaña de larga estancia en Levi o Saariselkä',
         rationale:
-          'Instálese una semana. Un dos dormitorios en Levi Spirit o una cabaña a las afueras de Saariselkä le da tarifas semanales, sauna propio y tiempo de verdad para sumergirse en Laponia, en lugar de correr entre noches de lista de deseos.',
-        ctaLabel: 'Ver larga estancia',
+          'Instálese una semana. Un apartamento de dos dormitorios en Levi Spirit o una cabaña a las afueras de Saariselkä le da tarifas semanales, sauna propia y tiempo suficiente para vivir Laponia con calma, en lugar de correr de una noche especial a otra.',
+        ctaLabel: 'Ver estancias largas',
       },
       {
         forWho: 'Aniversario · jubilación · reserva en grupo',
-        recommendation: 'Un refugio silvestre',
+        recommendation: 'Un refugio en plena naturaleza',
         rationale:
-          'Un refugio silvestre es la forma más exclusiva de celebrar la ocasión. La suite Eagle View de Iso-Syöte ofrece aislamiento por encima del límite de los árboles, y las villas de Wilderness Hotel Nangu añaden actividades guiadas por los sami en el lago Inari, ambas lo bastante privadas para que todo el paisaje parezca suyo, sin el precio de un alquiler completo.',
-        ctaLabel: 'Ver refugios silvestres',
+          'Un refugio en plena naturaleza es la forma más exclusiva de celebrar la ocasión. La suite Eagle View de Iso-Syöte queda aislada por encima del límite del bosque, y las villas de Wilderness Hotel Nangu añaden actividades guiadas por los sami en el lago Inari. Ambas son lo bastante privadas para que todo el paisaje parezca suyo, sin tener que alquilar el hotel entero.',
+        ctaLabel: 'Ver refugios en plena naturaleza',
       },
     ],
   },
@@ -158,17 +158,17 @@ export const copyES: SectionCopy = {
     stats: { stays: 'Alojamientos escogidos', bases: 'Bases en Laponia', categories: 'Formas de alojarse', months: 'Meses evaluados' },
     intro: {
       p1: 'Un buen viaje a Laponia suele combinar más de un tipo de alojamiento. Esta guía le ayuda a elegir el adecuado para cada parte del viaje.',
-      p2: 'Hemos dividido los alojamientos de Laponia en cuatro categorías claras: larga estancia, hoteles, iglús de cristal y refugios silvestres. 16 alojamientos seleccionados, todos visitados. La ruta favorita: una semana en cabaña en Levi, dos noches en un hotel de diseño en Rovaniemi, una última noche en un iglú de cristal. Combinadas, son la Laponia por la que se vuelve.',
-      p3: 'Esta guía no agrega precios ni recicla reseñas. Las fuentes están a la vista, las relaciones de afiliación, abiertas.',
+      p2: 'Hemos dividido los alojamientos de Laponia en cuatro categorías, que son larga estancia, hoteles, iglús de cristal y refugios en plena naturaleza. Son 16 alojamientos seleccionados, todos visitados. Nuestra ruta favorita combina una semana en una cabaña en Levi, dos noches en un hotel de diseño en Rovaniemi y una última noche en un iglú de cristal. Es la Laponia a la que se vuelve.',
+      p3: 'Esta guía no recopila precios de otros sitios ni recicla reseñas. Las fuentes y las relaciones de afiliación están a la vista.',
     },
     authorNote:
-      'Una lista corta hecha a mano, escrita desde Finlandia y contrastada con colaboradores locales por toda Laponia.',
+      'Una selección breve, escrita desde Finlandia y contrastada con colaboradores locales por toda Laponia.',
     fourWays: {
       kicker: 'Cuatro formas de alojarse',
       h2A: 'Elija una.',
       h2B: 'O combine dos.',
       lead:
-        'Elija la categoría que se ajusta al viaje que quiere de verdad. Después escoja el alojamiento. Los lectores de larga estancia suelen combinar dos: una semana de base en una cabaña y dos noches en un sitio distinto.',
+        'Elija la categoría que se ajusta al viaje que quiere hacer. Después escoja el alojamiento. Quienes buscan una estancia larga suelen combinar dos, una semana de base en una cabaña y dos noches en un sitio distinto.',
     },
     propertyWord: 'alojamiento',
     propertiesWord: 'alojamientos',
@@ -190,15 +190,15 @@ export const copyES: SectionCopy = {
         a: 'Larga estancia es todo lo que va de cuatro noches en adelante, el umbral a partir del cual la mayoría de los alojamientos de Laponia ofrece tarifas semanales y donde una cocina decente empieza a importar. Los alojamientos de larga estancia listados aquí piden un mínimo de entre 3 y 7 noches según el caso; cada tarjeta lo indica.',
       },
       {
-        q: '¿Por qué la portada prioriza larga estancia y no los iglús de cristal?',
-        a: 'El iglú de cristal es la forma icónica de Laponia y tiene su propia sección. Pero los viajes a Laponia más queridos con el tiempo no son visitas de tres noches en cúpulas de cristal, son semanas con base en una cabaña o en un hotel de diseño, sumando una o dos noches en otro sitio. Este sitio refleja cómo Laponia recompensa de verdad al viajero recurrente.',
+        q: '¿Por qué la portada da prioridad a las estancias largas y no a los iglús de cristal?',
+        a: 'El iglú de cristal es un clásico de Laponia y tiene su propia sección. Pero los viajes a Laponia que mejor se recuerdan no son visitas de tres noches en cúpulas de cristal, sino semanas con base en una cabaña o en un hotel de diseño, con una o dos noches en otro sitio. Este sitio está pensado para quien vuelve a Laponia.',
       },
       {
-        q: '¿Kakslauttanen merece de verdad lo que cuesta?',
-        a: 'Sí, pero solo los Kelo-Glass, no los iglús de cristal clásicos. Kelo-Glass combina techo panorámico de cristal con una cabaña de troncos climatizada, cocina y chimenea. Con un mínimo de dos noches se le saca el máximo partido. Las mejores ventanas para auroras boreales: principios de febrero y finales de marzo.',
+        q: '¿Vale Kakslauttanen lo que cuesta?',
+        a: 'Sí, pero solo los Kelo-Glass, no los iglús de cristal clásicos. Kelo-Glass combina techo panorámico de cristal con una cabaña de troncos climatizada, cocina y chimenea. Con un mínimo de dos noches se le saca el máximo partido. Las mejores épocas para ver auroras boreales son principios de febrero y finales de marzo.',
       },
       {
-        q: '¿Dónde basarse si la estancia larga incluye teletrabajo?',
+        q: '¿Dónde alojarse si la estancia larga incluye teletrabajo?',
         a: 'Rovaniemi. Es la ciudad más grande de la Laponia finlandesa, con algo más de 66 000 habitantes. Las tiendas y los restaurantes abren todo el año y hay vuelos diarios a Helsinki. Antes de reservar conviene preguntar al anfitrión por la conexión a internet.',
       },
     ],
@@ -206,14 +206,14 @@ export const copyES: SectionCopy = {
     categoryDescriptions: {
       longStays: 'Alquileres semanales y mensuales, villas, cabañas de diseño, apartamentos de esquí.',
       hotels: 'Hoteles boutique, de diseño y clásicos de Laponia para estancias cortas.',
-      glassIgloos: 'La forma icónica de Laponia, cuatro resorts que merecen el nombre.',
-      wilderness: 'Más allá de la última carretera, dos refugios para viajeros serios.',
+      glassIgloos: 'Iglús de cristal en Laponia, cuatro resorts que merecen el nombre.',
+      wilderness: 'Dos refugios lejos de todo, para viajeros con experiencia.',
     },
     categoryNames: {
       longStays: 'Larga estancia',
       hotels: 'Hoteles',
       glassIgloos: 'Iglús de cristal',
-      wilderness: 'Refugios silvestres',
+      wilderness: 'Refugios en plena naturaleza',
     },
   },
   hotels: {
@@ -273,31 +273,31 @@ export const copyES: SectionCopy = {
       eyebrow: 'Planifique el viaje adecuado',
       title: 'Guía de reservas de Laponia.',
       subtitle:
-        'Consejos prácticos y con criterio. Cuándo venir, cómo llegar, qué llevar, qué cuesta de verdad.',
+        'Consejos prácticos y con criterio. Cuándo venir, cómo llegar, qué llevar, cuánto cuesta.',
     },
     sections: [
       {
         title: 'Cuándo venir',
         body: [
-          'La temporada de auroras va de finales de agosto a principios de abril. Las ventanas más fuertes son septiembre-octubre y febrero-marzo, cuando las largas noches oscuras coinciden con un clima solar activo.',
-          'Evite de finales de noviembre a mediados de diciembre: oscuro, pero la nieve suele ir a parches y muchas actividades aún no han arrancado.',
-          'Navidad y Año Nuevo se agotan con 9 meses de antelación y los precios se triplican. La elección de los locales es la segunda quincena de enero, más tranquila, más fría, mejores auroras.',
+          'La temporada de auroras boreales va de finales de agosto a principios de abril. Los mejores periodos son septiembre–octubre y febrero–marzo, cuando las largas noches oscuras coinciden con una mayor actividad solar.',
+          'A finales de noviembre y principios de diciembre está oscuro, pero la nieve puede ser todavía escasa y no todas las actividades han empezado. Consulte la temporada del alojamiento antes de reservar.',
+          'Navidad y Año Nuevo se llenan primero, y entonces los precios son los más altos del año. La segunda quincena de enero es más tranquila y más fría, y el cielo sigue bastante oscuro para ver auroras boreales.',
         ],
       },
       {
         title: 'Cómo llegar',
         body: [
-          'Tres aeropuertos laponeses cubren casi todo lo que reservará. Rovaniemi (RVN) para el Pueblo de Papá Noel y el sur, Kittilä (KTT) para Levi y Ylläs, Ivalo (IVL) para Saariselkä, Inari y el norte.',
+          'Tres aeropuertos de Laponia cubren casi todo lo que reservará. Rovaniemi (RVN) para el Pueblo de Papá Noel y el sur, Kittilä (KTT) para Levi y Ylläs, Ivalo (IVL) para Saariselkä, Inari y el norte.',
           'Helsinki (HEL) → Laponia es un vuelo nacional de 90 minutos. De diciembre a marzo también hay vuelos directos desde Londres, Berlín y París.',
-          'Trenes: el nocturno Helsinki–Rovaniemi es lento, pero el trayecto por la costa del golfo de Botnia pasando por Kemi es genuinamente bonito y el vagón se llena de locales haciendo el mismo viaje.',
+          'En tren, el nocturno Helsinki–Rovaniemi es lento, pero el trayecto por la costa del golfo de Botnia pasando por Kemi es muy bonito y el vagón se llena de gente de la zona que hace el mismo viaje.',
         ],
       },
       {
         title: 'Qué llevar',
         body: [
           'La mayoría de los alojamientos prestan equipo ártico (monos para −30 °C, botas, guantes, gorros) incluido o por una pequeña tarifa diaria. Confírmelo antes de facturar una maleta llena de material de esquí.',
-          'Importan más las capas que el grosor, base de merino + forro polar + cortavientos. El algodón mata.',
-          'Cámaras: lleve baterías de repuesto pegadas al cuerpo, dentro de la chaqueta. El frío las agota rápido.',
+          'Importan más las capas que el grosor. Lleve una base de merino, un forro polar y un cortavientos. Evite el algodón.',
+          'Para la cámara, lleve baterías de repuesto pegadas al cuerpo, dentro de la chaqueta. El frío las agota rápido.',
         ],
       },
       {
@@ -308,30 +308,30 @@ export const copyES: SectionCopy = {
           'Iglú de cristal: 765–1850 €, por noche para dos en invierno.',
           'Hotel de naturaleza: 480–1450 €, por noche para dos en enero.',
           'En Levi y Ylläs, una cabaña similar cuesta 1600–3300 € en las vacaciones de esquí finlandesas, a principios de marzo. El desayuno está incluido en el iglú de cristal y en el hotel de naturaleza.',
-          'Las excursiones se pagan aparte. Una salida para ver auroras cuesta 119–159 € por adulto, un safari de huskies unos 170 € y un safari en motonieve de día completo 259 €.',
+          'Las excursiones se pagan aparte. Una salida para ver auroras boreales cuesta 119–159 € por adulto, un safari de huskies unos 170 € y un safari en motonieve de día completo 259 €.',
           'Consultamos estos precios el 24 de diciembre de 2026 en las webs de Lomarengas, Sembo, Ranua Resort y los organizadores. Cambian a diario, así que compruebe sus propias fechas antes de reservar.',
         ],
       },
       {
         title: 'Políticas de cancelación',
         body: [
-          'La mayoría de los alojamientos laponeses han pasado a tarifas no reembolsables en las semanas de máxima demanda. Lea la letra pequeña antes de pulsar «reservar».',
+          'La mayoría de los alojamientos de Laponia han pasado a tarifas no reembolsables en las semanas de máxima demanda. Lea la letra pequeña antes de pulsar «reservar».',
           'Para un viaje caro conviene contratar un seguro de viaje que cubra la cancelación. Compruebe en las condiciones qué motivos cubre.',
-          'Nuestros socios de reservas respetan las condiciones de cancelación mostradas al reservar, reserve a través de la redirección de este sitio para mantener la tarifa visible y coherente.',
+          'Nuestros socios de reservas respetan las condiciones de cancelación mostradas al reservar. Reserve desde los enlaces de este sitio para que la tarifa siga visible y sea la misma.',
         ],
       },
       {
-        title: 'Consejos de iniciados',
+        title: 'Consejos locales',
         body: [
-          'Saariselkä e Inari son más frías, más oscuras y con auroras más intensas que Rovaniemi, pero Rovaniemi tiene el aeropuerto, las actividades y el Pueblo de Papá Noel. Combine bases.',
+          'Saariselkä e Inari son más frías, más oscuras y con auroras boreales más intensas que Rovaniemi, pero Rovaniemi tiene el aeropuerto, las actividades y el Pueblo de Papá Noel. Combine bases.',
           'Si solo tiene 3 noches, hágalas en un mismo sitio. Laponia es más grande de lo que la gente cree y los traslados se comen los días.',
-          'Las previsiones de auroras (NOAA, Aurora Service Europe) aciertan a 30–90 minutos, no a días vista. Manténgase flexible.',
+          'Las previsiones de auroras boreales (NOAA, Aurora Service Europe) aciertan a 30–90 minutos, no a días vista. Manténgase flexible.',
         ],
       },
     ],
     readyTitle: '¿Listo para reservar?',
     readyLead:
-      'Explore alojamientos seleccionados por categoría o salte directamente a la disponibilidad en vivo en Trip.com.',
+      'Explore alojamientos seleccionados por categoría o salte directamente a la disponibilidad en tiempo real en Trip.com.',
     browseAll: 'Ver todos los alojamientos de Laponia',
     landscapeAlt: 'Paisaje invernal',
   },
@@ -704,8 +704,8 @@ export const copyES: SectionCopy = {
   ],
   allCategoriesSummary: [
     { slug: 'long-stays', description: 'Alquileres por semana y por mes, villas, cabañas de diseño, apartamentos de esquí.' },
-    { slug: 'hotels', description: 'Hoteles boutique, de diseño y clásicos laponeses para estancias cortas.' },
-    { slug: 'glass-igloos', description: 'La forma icónica de Laponia, cuatro resorts que merecen el nombre.' },
-    { slug: 'wilderness', description: 'Más allá de la última carretera, dos retiros para viajeros serios.' },
+    { slug: 'hotels', description: 'Hoteles boutique, de diseño y clásicos de Laponia para estancias cortas.' },
+    { slug: 'glass-igloos', description: 'Iglús de cristal en Laponia, cuatro resorts que merecen el nombre.' },
+    { slug: 'wilderness', description: 'Dos refugios lejos de todo, para viajeros con experiencia.' },
   ],
 };

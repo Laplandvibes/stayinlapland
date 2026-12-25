@@ -10,10 +10,10 @@ export const copyNL: SectionCopy = {
     longStays: 'Lange verblijven',
     glassIgloos: 'Glazen iglo’s',
     wilderness: 'Wildernis',
-    whenToGo: 'Wanneer gaan',
+    whenToGo: 'Beste reistijd',
     bookingGuide: 'Boekingsgids',
     browseStays: 'Verblijven bekijken',
-    homeAria: 'StayInLapland startpagina',
+    homeAria: 'Startpagina van StayInLapland',
     openMenu: 'Menu openen',
     closeMenu: 'Menu sluiten',
   },
@@ -38,7 +38,7 @@ export const copyNL: SectionCopy = {
     subscribe: 'Inschrijven',
     subscribing: 'Bezig met inschrijven…',
     success:
-      'Bijna klaar: bevestig uw aanmelding via de e-mail die we net hebben gestuurd.',
+      'Bijna klaar. Bevestig uw aanmelding via de e-mail die we u net hebben gestuurd.',
     errorPrefix: 'Inschrijven niet gelukt, ',
     pleaseTryAgain: 'probeer het opnieuw',
     footnote: 'Wij sturen nooit spam. Met één klik uitschrijven.',
@@ -399,38 +399,38 @@ export const copyNL: SectionCopy = {
       'Praktische Lapland-boekingsgids, wanneer komen voor het beste noorderlicht, hoe er te komen, wat in te pakken, wat het werkelijk kost en insidertips.',
     breadcrumb: 'Boekingsgids',
     pageHero: {
-      eyebrow: 'Plan een echte reis',
+      eyebrow: 'Plan uw reis',
       title: 'De Lapland-boekingsgids.',
       subtitle:
-        'Praktisch advies met een mening. Wanneer komen, hoe er te komen, wat in te pakken, wat het werkelijk kost.',
+        'Praktisch advies met een mening. Wanneer u gaat, hoe u er komt, wat u meeneemt en wat het kost.',
     },
     sections: [
       {
-        title: 'Wanneer komen',
+        title: 'Wanneer gaat u',
         body: [
-          'Het noorderlichtseizoen loopt van eind augustus tot begin april. De sterkste vensters zijn september–oktober en februari–maart, wanneer lange donkere nachten samenvallen met actief zonneweer.',
-          'Vermijd eind november tot half december: donker, maar de sneeuw ligt vaak in plukken en veel activiteiten zijn nog niet begonnen.',
-          'Kerst en Oud-en-Nieuw zijn 9 maanden vooruit uitverkocht en de prijzen verdrievoudigen. De lokale keuze is de tweede helft van januari, rustiger, kouder, beter noorderlicht.',
+          'Het noorderlichtseizoen loopt van eind augustus tot begin april. De beste perioden zijn september–oktober en februari–maart, wanneer lange donkere nachten samenvallen met veel zonneactiviteit.',
+          'Eind november en begin december zijn donker, maar de sneeuwlaag kan nog dun zijn en niet alle activiteiten zijn begonnen. Controleer het seizoen van de accommodatie voordat u boekt.',
+          'Kerst en oud en nieuw raken het eerst vol, en dan zijn de prijzen het hoogst van het jaar. De tweede helft van januari is rustiger en kouder, en de hemel is nog donker genoeg voor het noorderlicht.',
         ],
       },
       {
         title: 'Hoe komt u er',
         body: [
-          'Drie Lapland-vliegvelden dekken het meeste van wat u zou boeken. Rovaniemi (RVN) voor het Kerstmandorp en het zuiden, Kittilä (KTT) voor Levi en Ylläs, Ivalo (IVL) voor Saariselkä, Inari en het noorden.',
-          'Helsinki (HEL) → Lapland is een binnenlandse vlucht van 90 minuten. Directe vluchten vanuit Londen, Berlijn en Parijs bestaan ook van december tot maart.',
-          'Treinen: de nachttrein Helsinki–Rovaniemi is langzaam maar de rit langs de kust van de Botnische Golf via Kemi is werkelijk prachtig en de coupé zit vol locals die dezelfde reis maken.',
+          'Voor de meeste reizen komt u uit bij een van drie luchthavens in Lapland. Rovaniemi (RVN) voor het Kerstmandorp en het zuiden, Kittilä (KTT) voor Levi en Ylläs, Ivalo (IVL) voor Saariselkä, Inari en het noorden.',
+          'Van Helsinki (HEL) naar Lapland is het een binnenlandse vlucht van 90 minuten. Van december tot maart zijn er ook directe vluchten vanuit Londen, Berlijn en Parijs.',
+          'De nachttrein Helsinki–Rovaniemi is langzaam, maar de rit langs de kust van de Botnische Golf via Kemi is prachtig en de trein zit vol locals die dezelfde reis maken.',
         ],
       },
       {
-        title: 'Wat in te pakken',
+        title: 'Wat neemt u mee',
         body: [
-          'De meeste accommodaties leveren arctische bovenkleding (-30°C-pakken, laarzen, handschoenen, mutsen) inbegrepen of tegen een kleine dagvergoeding. Bevestig dit voordat u met een ruimbagage vol skikleding vliegt.',
-          'Lagen tellen meer dan dikte, merino-onderlaag + fleece-middenlaag + winddichte shell. Katoen is dodelijk.',
-          'Camera’s: neem reservebatterijen mee tegen het lichaam, binnen uw jas. De kou put ze snel uit.',
+          'Bij de meeste accommodaties is arctische bovenkleding (-30°C-pakken, laarzen, handschoenen, mutsen) inbegrepen of te huur tegen een kleine dagvergoeding. Vraag dit na voordat u met een koffer vol skikleding vliegt.',
+          'Laagjes zijn belangrijker dan dikte. Draag een onderlaag van merinowol, een middenlaag van fleece en een winddichte buitenlaag, en geen katoen.',
+          'Draag reservebatterijen voor uw camera onder uw jas, tegen het lichaam. Door de kou zijn ze snel leeg.',
         ],
       },
       {
-        title: 'Realiteitscheck van het budget',
+        title: 'Wat de reis kost',
         body: [
           'Blokhut per week: €800–1.700, voor 4–6 personen in januari.',
           'Hotel in Rovaniemi: €240–400, per nacht voor twee, januari.',
@@ -446,21 +446,21 @@ export const copyNL: SectionCopy = {
         body: [
           'De meeste Lapland-accommodaties zijn voor de piekweken overgestapt op niet-restitueerbare tarieven. Lees de kleine lettertjes voordat u op "boeken" klikt.',
           'Voor een dure reis is een reisverzekering met annuleringsdekking verstandig. Kijk in de voorwaarden welke redenen ze vergoedt.',
-          'Onze boekingspartners respecteren de annuleringsvoorwaarden die bij het boeken worden getoond, boek via de redirect op deze site om het tarief zichtbaar en consistent te houden.',
+          'Onze boekingspartners houden zich aan de annuleringsvoorwaarden die bij het boeken worden getoond. Boek via de link op deze site, dan blijft het tarief zichtbaar en gelijk.',
         ],
       },
       {
         title: 'Insidertips',
         body: [
-          'Saariselkä en Inari zijn kouder, donkerder en hebben sterker noorderlicht dan Rovaniemi, maar Rovaniemi heeft het vliegveld, de activiteiten, het Kerstmandorp. Combineer bases.',
-          'Heeft u maar 3 nachten, doe ze dan op één plek. Lapland is groter dan mensen denken en transfers vreten dagen.',
-          'Noorderlicht-prognoses (NOAA, Aurora Service Europe) zijn 30–90 minuten vooruit nauwkeurig, niet dagen. Blijf flexibel.',
+          'Saariselkä en Inari zijn kouder, donkerder en hebben sterker noorderlicht dan Rovaniemi, maar Rovaniemi heeft het vliegveld, de activiteiten en het Kerstmandorp. Combineer twee verblijfplaatsen.',
+          'Hebt u maar 3 nachten, blijf dan op één plek. Lapland is groter dan mensen denken en verplaatsingen kosten hele dagen.',
+          'Noorderlichtverwachtingen (NOAA, Aurora Service Europe) zijn 30–90 minuten vooruit nauwkeurig, niet dagen vooruit. Blijf flexibel.',
         ],
       },
     ],
     readyTitle: 'Klaar om te boeken?',
     readyLead:
-      'Bekijk zorgvuldig gekozen accommodaties per categorie, of spring direct naar live beschikbaarheid op Trip.com.',
+      'Bekijk zorgvuldig gekozen accommodaties per categorie, of ga direct naar de live beschikbaarheid op Trip.com.',
     browseAll: 'Bekijk alle Lapland-accommodaties',
     landscapeAlt: 'Winterlandschap',
   },
@@ -589,10 +589,10 @@ export const copyNL: SectionCopy = {
     cta: 'Tarieven bekijken & boeken',
   },
   allCategoriesSummary: [
-    { slug: 'long-stays', description: 'Week- en maandverhuur, villa\'s, designhutten, ski-appartementen.' },
+    { slug: 'long-stays', description: 'Week- en maandverhuur, villa\'s, designhutten, skiappartementen.' },
     { slug: 'hotels', description: 'Boutique-, design- en klassieke Lapland-hotels voor korte verblijven.' },
-    { slug: 'glass-igloos', description: 'Het iconische Lapland-formaat, vier resorts die de naam verdienen.' },
-    { slug: 'wilderness', description: 'Voorbij de laatste weg, twee retreats voor serieuze reizigers.' },
+    { slug: 'glass-igloos', description: 'Overnachten onder een glazen dak, in vier resorts.' },
+    { slug: 'wilderness', description: 'Ver van de bewoonde wereld, twee lodges voor wie rust zoekt.' },
   ],
   hotelsData: [
     {

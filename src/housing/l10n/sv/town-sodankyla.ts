@@ -30,7 +30,7 @@ const copy: HousingPageCopy = {
   checked: 'Kontrollerat 24 december 2026',
   intro: [
     'Sodankylä hade 8 095 invånare i slutet av 2025 (Statistikcentralen). Kommunen äger omkring 720 hyresbostäder, som hyrs ut av dotterbolaget Asentopuulaaki Oy (sodankyla.fi). Nästan varje bostad på bolagets lista ligger i centralorten; resten finns i Aska, Orajärvi, Riipi, Torvinen och Vaalajärvi.',
-    'Enligt kommunen har den bostadsbrist som i åratal plågat Sodankylä lättat: sommaren 2025 blev Käpyriihi med 36 nya bostäder klart vid Jeesiöjoki (Sodankylä kommun, 2 juli 2025). Bolagets bostadssökning listar de bostäder som är lediga eller snart blir lediga, med hyra och det datum då de blir lediga (Asentopuulaaki).',
+    'Enligt kommunen har den bostadsbrist som i åratal plågat Sodankylä lättat. Sommaren 2025 blev Käpyriihi, med 36 nya bostäder, klart vid Jeesiöjoki (Sodankylä kommun, 2 juli 2025). Bolagets bostadssökning listar de bostäder som är lediga eller snart blir lediga, med hyra och det datum då de blir lediga (Asentopuulaaki).',
     'Bristen är inte helt över. I september 2025 sade kommunens tekniska direktör till Yle att den fortfarande gör det svårt att få arbetare till Sodankylä, trots att det finns jobb (Yle, 11 september 2025).',
   ],
   sections: [
@@ -52,7 +52,7 @@ const copy: HousingPageCopy = {
       },
       paras: [
         '<strong>Exempel:</strong> en tvåa på 55 m² i ett flerbostadshus i centrum 632 € i månaden; en tvåa på 42 m² i Käpyriihi 756 €; ett radhus med tre rum på 80 m² i Kaanaanmaa 800 €.',
-        '<strong>Privata hyror:</strong> fritt finansierade tvåor kostade i genomsnitt 11,73 € per m² i postnummerområdet Sodankylä centrum i oktober–december 2025 (Statistikcentralen, tabell 13eb). Det finns ingen nyare kommunsiffra: Sodankylä ingår inte i Statistikcentralens aktuella hyrestabell.',
+        '<strong>Privata hyror:</strong> fritt finansierade tvåor kostade i genomsnitt 11,73 € per m² i postnummerområdet Sodankylä centrum i oktober–december 2025 (Statistikcentralen, tabell 13eb). Det finns ingen nyare kommunsiffra, eftersom Sodankylä inte ingår i Statistikcentralens aktuella hyrestabell.',
       ],
     },
     {
@@ -128,7 +128,7 @@ const copy: HousingPageCopy = {
       bullets: [
         'I Sodankylä varar polarnatten bara fyra dagar, strax före jul (Meteorologiska institutet).',
         'Närmaste flygplats är Kittilä, 93 km bort, och Rovaniemi centrum ligger 130 km bort (OpenStreetMap).',
-        'För studerande: REDU har ett studenthem i Sodankylä, och i mars 2026 meddelade kommunen ett studenthem för studerande på andra stadiet och vuxenstuderande i stora Asentopuulaaki-bostäder (redu.fi; Sodankylä kommun, 5 mars 2026).',
+        'REDU har ett studenthem i Sodankylä, och i mars 2026 meddelade kommunen att den inrättar ett studenthem för studerande på andra stadiet och vuxenstuderande i stora Asentopuulaaki-bostäder (redu.fi; Sodankylä kommun, 5 mars 2026).',
       ],
     },
     {
@@ -153,10 +153,10 @@ const copy: HousingPageCopy = {
     },
     {
       q: 'Finns det bostadsbrist i Sodankylä?',
-      a: 'Ja, i åratal. Enligt kommunen har den lättat i takt med att nya byggnader blivit klara (2 juli 2025), och det kommunala bolagets bostadssökning listar lediga och snart lediga bostäder (Asentopuulaaki).',
+      a: 'Det var det i åratal. Enligt kommunen har bostadsbristen lättat i takt med att nya byggnader blivit klara (2 juli 2025), och det kommunala bolagets bostadssökning listar lediga och snart lediga bostäder (Asentopuulaaki).',
     },
     {
-      q: 'Vem kan få kompensation för studielån?',
+      q: 'Vem kan få studielånskompensation?',
       a: 'En nyutexaminerad som flyttar till Sodankylä, Inari eller Utsjoki och arbetar minst 50 procent av heltid eller som företagare. Kompensationen är högst 5 800 € under tre år, och ansökningarna behandlas första gången i januari 2027 (Sodankylä kommun).',
     },
   ],

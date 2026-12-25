@@ -60,7 +60,7 @@ const common: HousingCommonCopy = {
     "sodankylaMuuttajalle": "Commune de Sodankylä : pour les nouveaux arrivants",
     "yle2025sodankyla": "Yle, 11 septembre 2025 : une solution rare à la pénurie de logements : des habitants de Sodankylä reçoivent des maisons neuves sans emprunt",
     "yle2026kevitsa": "Yle, 26 mai 2026 : l’investissement d’un milliard d’euros à Kevitsa est annulé, la mine fermera, et 77 emplois disparaissent dès maintenant",
-    "yle2026kasarmi": "Yle, 2 avril 2026 : la construction de la nouvelle immense caserne de Sodankylä démarre cet été",
+    "yle2026kasarmi": "Yle, 2 avril 2026 : la construction de l’immense nouvelle caserne de Sodankylä démarre cet été",
     "yle2026sakatti": "Yle, 18 juin 2026 : la section de Laponie de l’Association finlandaise pour la protection de la nature fait appel de la décision sur Sakatti",
     "yle2026opintolaina": "Yle, 1er septembre 2026 : la compensation des prêts étudiants peut être demandée dans trois communes de Laponie",
     "maavoimat": "Armée de terre finlandaise : la brigade des chasseurs, présentation",
@@ -98,7 +98,7 @@ const common: HousingCommonCopy = {
     "simerock": "Simerock du 13 au 14 août 2027",
     "arcticSnowHotel": "Arctic SnowHotel : ouverture le 15 décembre 2026"
   },
-  "adsNote": "Liens d’affiliation : si vous vous inscrivez par leur intermédiaire, nous percevons une petite commission. Votre prix reste le même.",
+  "adsNote": "Ce sont des liens d’affiliation. Si vous vous inscrivez par leur intermédiaire, nous percevons une petite commission. Votre prix reste le même.",
   "adsWrap": {
     "moving": {
       "kicker": "Publicité · autour du déménagement",
@@ -117,21 +117,21 @@ const common: HousingCommonCopy = {
     },
     "renting": {
       "kicker": "Publicité · pour les locataires",
-      "title": "En plus du loyer : l’électricité et un forfait mobile",
+      "title": "L’électricité et le forfait mobile s’ajoutent au loyer",
       "lead": "Le locataire souscrit en général lui-même son contrat d’électricité, et cela peut se faire en ligne avant le jour du déménagement. Un numéro finlandais facilite les démarches bancaires et les services Suomi.fi, et une eSIM dépanne les premiers jours, en attendant d’avoir un numéro finlandais."
     },
     "winter": {
       "kicker": "Publicité · votre premier hiver",
       "title": "Bien s’équiper pour l’hiver en Laponie",
       "lead": "Au quotidien, le froid demande un manteau chaud et de bonnes couches de vêtements. Mieux vaut prévoir les deux avant l’arrivée des grands froids.",
-      "note": "Liens d’affiliation : si vous achetez par leur intermédiaire, nous percevons une petite commission. Votre prix reste le même."
+      "note": "Ce sont des liens d’affiliation. Si vous achetez par leur intermédiaire, nous percevons une petite commission. Votre prix reste le même."
     }
   },
   "cabins": {
     "ad": "Publicité",
     "kicker": "Un chalet à la semaine",
     "h2": "Chalets disponibles, avec photos.",
-    "lead": "Les chalets se louent à la semaine, aussi pour plusieurs semaines d’affilée. Les détails viennent du flux de produits de Lomarengas et sont actualisés chaque jour.",
+    "lead": "Les chalets se louent à la semaine, aussi pour plusieurs semaines d’affilée. Les informations viennent de Lomarengas et sont actualisées chaque jour.",
     "tabs": {
       "levi": "Levi",
       "yllas": "Ylläs",
@@ -143,9 +143,9 @@ const common: HousingCommonCopy = {
     "bedrooms": "Chambres",
     "size": "Surface",
     "view": "Voir le chalet",
-    "browseAll": "Les {count} chalets : {area}",
-    "note": "Liens d’affiliation : si vous réservez par Lomarengas, nous percevons une petite commission. Votre prix reste le même. Ouvrez un chalet pour voir ses semaines libres et le prix de votre semaine. La page de réservation de Lomarengas s’ouvre en anglais (le site existe en finnois et en anglais).",
-    "updated": "Flux mis à jour"
+    "browseAll": "Les {count} chalets ({area})",
+    "note": "Ce sont des liens d’affiliation. Si vous réservez chez Lomarengas, nous percevons une petite commission. Votre prix reste le même. Ouvrez un chalet pour voir ses semaines libres et le prix de votre semaine. La page de réservation de Lomarengas s’ouvre en anglais (le site existe en finnois et en anglais).",
+    "updated": "Données mises à jour"
   }
 };
 

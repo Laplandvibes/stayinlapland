@@ -43,7 +43,7 @@ const copy: HousingPageCopy = {
           event: 'inari_company',
         },
         {
-          title: '이나리 지자체: 민간 집주인',
+          title: '이나리 지자체가 안내하는 민간 집주인',
           body: '지자체 주거 페이지에는 Bilto Oy, Ivalon vuokra-asunnot, IvaloCenter, Rakennusliike Holmberg Oy, Uni Kodit의 연락처가 나열되어 있고, 페이스북의 소단퀼래–이나리–우츠요키 임대 그룹도 안내됩니다. 자세한 정보는 inari@inari.fi로 문의하세요.',
           href: 'https://www.inari.fi/fi/palvelut/asuminen.html',
           linkLabel: 'inari.fi: 주거',

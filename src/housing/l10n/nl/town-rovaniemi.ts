@@ -24,9 +24,9 @@ const copy: HousingPageCopy = {
     'Huren per m² van Statistics Finland (juli–september 2026), verhuurders van de eigen woonpagina van de stad Rovaniemi, cijfers over het tekort van Yle. Gecontroleerd op 24 december 2026.',
   checked: 'Gecontroleerd op 24 december 2026',
   intro: [
-    'Rovaniemi heeft 66.191 inwoners (Statistics Finland, 31 december 2025) en felle concurrentie om studio’s: de studentenhuisvestingsstichting DAS ontving in de zomer van 2026 ongeveer 550 spoedaanvragen, 15 procent meer dan een jaar eerder, bijna 90 procent van de aanvragers wilde een studio, en de studio’s van de stad worden voor het winterseizoen kortdurend aan toeristen verhuurd (Yle, 27 juli 2026). Volgens de directeur van DAS kan de stichting in augustus en september niet elke aanvrager een woning aanbieden.',
+    'Rovaniemi heeft 66.191 inwoners (Statistics Finland, 31 december 2025) en felle concurrentie om studio’s. De studentenhuisvestingsstichting DAS ontving in de zomer van 2026 ongeveer 550 spoedaanvragen, 15 procent meer dan een jaar eerder, en bijna 90 procent van de aanvragers wilde een studio. Bovendien worden studio’s in de stad voor het winterseizoen kortdurend aan toeristen verhuurd (Yle, 27 juli 2026). Volgens de directeur van DAS kan de stichting in augustus en september niet elke aanvrager een woning aanbieden.',
     'Een wervingsbureau dat ongeveer 250 werknemers naar Lapland bracht, huisvestte hen op een tiental verschillende plekken in Rovaniemi (Yle, 9 maart 2026). Seizoenswerkers, studenten en toeristen zijn allemaal op zoek naar dezelfde kleine woningen.',
-    'Het goede nieuws is de prijs: de gemiddelde huur in Rovaniemi van € 14,63 per m² ligt onder het landelijke gemiddelde van € 15,99 (Statistics Finland 2026Q3). Hieronder staan de cijfers per woninggrootte en de kanalen waarlangs u zich aanmeldt.',
+    'Het goede nieuws is de prijs. De gemiddelde huur in Rovaniemi van € 14,63 per m² ligt onder het landelijke gemiddelde van € 15,99 (Statistics Finland 2026Q3). Hieronder staan de cijfers per woninggrootte en de kanalen waarlangs u zich aanmeldt.',
   ],
   sections: [
     {
@@ -45,8 +45,8 @@ const copy: HousingPageCopy = {
         foot: 'Statistics Finland, huren 2026Q3, tabel 15fa. Nieuwe huurcontracten = contracten die in het kwartaal zijn begonnen, dus wat er nu voor vrije woningen wordt gevraagd.',
       },
       paras: [
-        '<strong>Voorbeelden:</strong> een studio van 30 m² ongeveer € 560 per maand (18,63 × 30), bij een nieuw huurcontract ongeveer € 600 (20,14 × 30); een tweekamerwoning van 50 m² ongeveer € 720 (14,40 × 50); een driekamerwoning van 75 m² ongeveer € 920 (12,29 × 75). Water en elektriciteit komen meestal erbovenop.',
-        'De prijs van een studio met een nieuw huurcontract, € 20,14 per m², ligt € 1,51 (8 %) boven het gemiddelde van alle studio’s in Rovaniemi, € 18,63: een studio die nu vrijkomt, kost meer dan een die al verhuurd is. Vergeleken met het landelijke gemiddelde is Rovaniemi bij elke woninggrootte goedkoper.',
+        '<strong>Voorbeelden:</strong> een studio van 30 m² ongeveer € 560 per maand (18,63 × 30), bij een nieuw huurcontract ongeveer € 600 (20,14 × 30); een tweekamerwoning van 50 m² ongeveer € 720 (14,40 × 50); een driekamerwoning van 75 m² ongeveer € 920 (12,29 × 75). Water en elektriciteit komen er meestal nog bij.',
+        'De prijs van een studio met een nieuw huurcontract, € 20,14 per m², ligt € 1,51 (8 %) boven het gemiddelde van alle studio’s in Rovaniemi, € 18,63. Een studio die nu vrijkomt, kost meer dan een die al verhuurd is. Vergeleken met het landelijke gemiddelde is Rovaniemi bij elke woninggrootte goedkoper.',
       ],
     },
     {
@@ -65,7 +65,7 @@ const copy: HousingPageCopy = {
           ['4 personen', '981'],
           ['Elke extra persoon', '+134'],
         ],
-        foot: 'Kela, algemene huurtoeslag 2026. Een toeslag van minder dan € 15 wordt niet uitbetaald. Het inkomen verlaagt de toeslag via het basisbedrag dat u zelf draagt.',
+        foot: 'Kela, algemene huurtoeslag 2026. Een toeslag van minder dan € 15 wordt niet uitbetaald. Van de toeslag gaat een eigen bijdrage af die van uw inkomen afhangt.',
       },
     },
     {
@@ -76,14 +76,14 @@ const copy: HousingPageCopy = {
       band: true,
       cards: [
         {
-          title: 'Stad Rovaniemi: verhuurders',
+          title: 'Verhuurders op de lijst van de stad Rovaniemi',
           body: 'De pagina van de stad verwijst naar de zakelijke verhuurders KAS asunnot, M2-Kodit, Tarveasunnot, Avara en Lumo en naar de zoekdiensten Oikotie, Vuokraovi en Qasa. Elke verhuurder heeft een eigen onlineaanvraag; meld u bij meerdere tegelijk aan.',
           href: 'https://www.rovaniemi.fi/Asuminen-ja-ymparisto/Asuminen',
           linkLabel: 'rovaniemi.fi: wonen',
           event: 'rovaniemi_city',
         },
         {
-          title: 'DAS: voor studenten',
+          title: 'DAS voor studenten',
           body: 'De stichting Domus Arctica heeft ongeveer 1.700 woningen, waarvan 700 studio’s en 460 tweekamerwoningen, tegen een gemiddelde huur van € 12,50 per m² (Yle, 27 juli 2026). Aanvragen kunnen doorlopend worden ingediend, zijn drie maanden geldig, en nieuwe studenten hebben in augustus en september voorrang. U kunt zich aanmelden als u in Rovaniemi studeert aan een instelling voor vervolgonderwijs.',
           href: 'https://www.das.fi/en/apply/applying-info',
           linkLabel: 'das.fi: informatie over aanmelden',
@@ -98,7 +98,7 @@ const copy: HousingPageCopy = {
         },
         {
           title: 'Lumo',
-          body: 'Een zakelijke verhuurder met gebouwen in Rovaniemi. Standaardcontract, onlineaanvraag, snel intrekken.',
+          body: 'Een zakelijke verhuurder met gebouwen in Rovaniemi. Standaardcontract, onlineaanvraag, snel te betrekken.',
           href: 'https://lumo.fi/en/rental-apartments',
           linkLabel: 'lumo.fi: huurwoningen',
           event: 'lumo',
@@ -111,7 +111,7 @@ const copy: HousingPageCopy = {
           event: 'oikotie',
         },
         {
-          title: 'NAL Rovaniemi: onder de 30',
+          title: 'NAL Rovaniemi voor jongeren onder de 30',
           body: 'De afdeling Rovaniemi van de Finse vereniging voor jongerenhuisvesting biedt jongerenwoningen voor mensen onder de 30 (lijst van de stad). Een optie als DAS niet mogelijk is en u geen student bent.',
           href: 'https://www.rovaniemi.fi/Asuminen-ja-ymparisto/Asuminen',
           linkLabel: 'rovaniemi.fi: jongerenwoningen',
@@ -124,7 +124,7 @@ const copy: HousingPageCopy = {
       kicker: 'Wanneer u zich aanmeldt',
       h2: 'Twee drukke periodes per jaar.',
       bullets: [
-        '<strong>Augustus–september</strong> is het krapst: DAS kan niet alle aanvragers huisvesten, en studio’s op de vrije markt zijn schaars (Yle, 27 juli 2026).',
+        '<strong>In augustus–september</strong> is het aanbod het krapst. DAS kan niet alle aanvragers huisvesten, en studio’s op de vrije markt zijn schaars (Yle, 27 juli 2026).',
         '<strong>November–december:</strong> sommige studio’s worden voor het winterseizoen kortdurend aan toeristen verhuurd. Contracten voor bepaalde tijd eindigen vaak eind oktober (Yle, 27 juli 2026).',
         '<strong>In het voorjaar</strong> komen de studio’s die voor het winterseizoen waren verhuurd weer op de markt.',
         '<strong>De waarborgsom</strong> bedraagt hoogstens drie maanden huur (Wet op de woninghuur, paragraaf 8), en vanaf 1 oktober 2026 moet ze binnen 14 dagen na het einde van de huur worden teruggegeven (Rakli).',
@@ -138,7 +138,7 @@ const copy: HousingPageCopy = {
     },
     {
       q: 'Is het moeilijk om in Rovaniemi een huurwoning te vinden?',
-      a: 'Studio’s zijn in augustus–september moeilijk te krijgen: DAS kan niet alle aanvragers huisvesten (Yle, 27 juli 2026), en studio’s op de vrije markt zijn schaars. Twee- en driekamerwoningen zijn makkelijker.',
+      a: 'Studio’s zijn in augustus–september moeilijk te krijgen. DAS kan niet alle aanvragers huisvesten (Yle, 27 juli 2026), en studio’s op de vrije markt zijn schaars. Twee- en driekamerwoningen zijn makkelijker te vinden.',
     },
     {
       q: 'Kan ik me aanmelden zonder Rovaniemi te bezoeken?',
@@ -149,7 +149,7 @@ const copy: HousingPageCopy = {
     partner: 'hotels',
     kicker: 'De eerste weken',
     h2: 'Een hotel of aparthotel terwijl u woningen bekijkt.',
-    lead: 'Bekijk de woningen zelf voordat u tekent. De partnerzoekmachine toont de vrije kamers in Rovaniemi tegen de prijzen van vandaag.',
+    lead: 'Bekijk de woningen zelf voordat u tekent. De zoekmachine van onze partner toont de vrije kamers in Rovaniemi tegen de prijzen van vandaag.',
     chips: [
       { label: 'Rovaniemi', destination: 'Rovaniemi', sid: 'rentals_rovaniemi_first_weeks' },
     ],

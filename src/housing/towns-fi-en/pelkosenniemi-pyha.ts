@@ -7,7 +7,7 @@ import { PORTAALIT, kelaMuut, omat, type LisaLahde } from '../sivuapu';
 const SOURCES = ['tkVaesto', 'tkVuokrat', 'kela', 'ahvl', 'rakli'] as const;
 const OMAT: readonly LisaLahde[] = [
   ['pelkoVuokra', 'Pelkosenniemen kunta: Kunnan vuokra-asunnot ja hakeminen (luettu 23.12.2026)', 'Municipality of Pelkosenniemi: Municipal rental flats and applying (read 23 Dec 2026)', 'https://pelkosenniemi.fi/asuminen-ja-ymparisto/vuokra-asunnot/kunnan-vuokra-asunnot/'],
-  ['pelkoLista', 'Pelkosenniemen Vuokratalot Oy: Vapaat ja vapautuvat asunnot kirkonkylällä (2.11.2026)', 'Pelkosenniemen Vuokratalot Oy: Free flats in the village (2 Nov 2026)', 'https://pelkosenniemi.fi/wp-content/uploads/2026/11/01112026_vuokrattavat.pdf'],
+  ['pelkoLista', 'Pelkosenniemen Vuokratalot Oy: Vapaat ja vapautuvat asunnot kirkonkylällä (2.11.2026)', 'Pelkosenniemen Vuokratalot Oy: Available flats in the village (2 Nov 2026)', 'https://pelkosenniemi.fi/wp-content/uploads/2026/11/01112026_vuokrattavat.pdf'],
   ['pelkoTa', 'Pelkosenniemen kunnan talousarvio 2027, asuntojen käyttöaste', 'Municipality of Pelkosenniemi: Budget 2027, occupancy of the flats', 'https://pelkosenniemi.fi/wp-content/uploads/2026/12/Talousarvio-2027.pdf'],
   ['pelkoTp', 'Pelkosenniemen kunnan tilinpäätös 2025', 'Municipality of Pelkosenniemi: Financial statements 2025', 'https://pelkosenniemi.fi/wp-content/uploads/2026/06/Pelkosenniemen-kunnan-tilinpaatos-ja-toimintakertomus-2025_hyv.-kvalt-15.6.2026.pdf'],
   ['pelkoAsuminen', 'Pelkosenniemen kunta: Asumisen kehittämissuunnitelma', 'Municipality of Pelkosenniemi: Housing development plan', 'https://pelkosenniemi.fi/wp-content/uploads/2025/02/Asumisen-kehittamissuunnitelma-valtuuston-hyvaksyma.pdf'],
@@ -61,7 +61,7 @@ const sivu: HousingCopyMap = {
       },
       kelaMuut('fi', 'Pelkosenniemi kuuluu ryhmään ”muut kunnat”.'),
       {
-        id: 'pyha', kicker: 'Asunto Pyhältä', h2: 'Tunturissa asunto sovitaan ennen töitä.',
+        id: 'pyha', kicker: 'Asunto Pyhältä', h2: 'Tunturissa asunnosta sovitaan ennen töitä.',
         bullets: [
           '<strong>Kysy työnantajalta ensin.</strong> Kausityöhön voi kuulua asunto tai huone.',
           '<strong>Jätä hakemus ajoissa.</strong> Kunnan 25 asuntoa Pyhällä ovat lähes aina täynnä, mutta haku on jatkuva.',
@@ -102,7 +102,7 @@ const sivu: HousingCopyMap = {
       { q: 'Paljonko vuokra-asunto maksaa Pelkosenniemellä?', a: 'Kirkonkylällä vapaa yksiö maksoi 378 euroa ja kaksiot 628–746 euroa kuukaudessa marraskuussa 2026.' },
     ],
     cta: {
-      partner: 'hotels', kicker: 'Ensimmäiset yöt', h2: 'Hotelli näyttöjen ajaksi.', lead: 'Katso asunto paikan päällä ennen allekirjoitusta. Kumppanihaku näyttää vapaat huoneet päivän hinnoin.',
+      partner: 'hotels', kicker: 'Ensimmäiset yöt', h2: 'Hotelli näyttöjen ajaksi.', lead: 'Katso asunto paikan päällä ennen allekirjoitusta. Kumppanimme haku näyttää vapaat huoneet päivän hinnoin.',
       chips: [{ label: 'Pyhä', destination: 'Pyhä', sid: 'rentals_pelkosenniemi_pyha' }, { label: 'Kemijärvi', destination: 'Kemijärvi', sid: 'rentals_pelkosenniemi_kemijarvi' }],
     },
     sources: [...pickSources('fi', SOURCES), ...omat(OMAT, 'fi')],
@@ -111,19 +111,19 @@ const sivu: HousingCopyMap = {
     metaTitle: 'Rentals in Pelkosenniemi and Pyhä: Rents and How to Apply',
     metaDescription: 'In Pelkosenniemi a studio costs €378 a month, while the municipal flats in Pyhä are nearly always full. See rents, how to apply and local services.',
     breadcrumb: 'Pelkosenniemi',
-    hero: { eyebrow: 'Pelkosenniemi, 932 residents', title: 'Rentals in Pelkosenniemi and Pyhä.', subtitle: 'There are free flats in the village, but people queue for them at the Pyhä ski resort. Here is how to apply for both and what rent costs.' },
-    authorNote: 'Application advice and free flats from the Municipality of Pelkosenniemi on 23 December 2026, occupancy from its budget 2027, other figures from Varke and Statistics Finland.',
+    hero: { eyebrow: 'Pelkosenniemi, 932 residents', title: 'Rentals in Pelkosenniemi and Pyhä.', subtitle: 'There are flats available in the village, but at the Pyhä ski resort people queue for them. Here is how to apply for both and what rent costs.' },
+    authorNote: 'Application advice and available flats from the Municipality of Pelkosenniemi on 23 December 2026, occupancy from its budget 2027, other figures from Varke and Statistics Finland.',
     checked: 'Checked 23 December 2026',
     modified: '2026-12-24',
     intro: [
       'Pelkosenniemi has 932 residents (Statistics Finland, 31 Dec 2025), the fewest in Lapland. From Kanervikkokatu, the new housing area in Pyhä, it is 20 kilometres to the village and 4 to the resort centre.',
-      'About 80 percent of the flats in the village are let, so there are free ones. In Pyhä the municipal companies have 25 flats, and demand for them is high.',
+      'About 80 percent of the flats in the village are let, so some are available. In Pyhä the municipal companies have 25 flats, and demand for them is high.',
     ],
     sections: [
       {
         id: 'channels', kicker: 'Who to apply to', h2: 'Municipal companies, private landlords and portals.',
         cards: [
-          { title: 'Municipal rental flats', body: 'You apply for flats in the village and in Pyhä through Kairan Isännöinti Oy. Applications are open all the time. Credit records are checked, and the deposit is one month’s rent.', href: 'https://pelkosenniemi.fi/asuminen-ja-ymparisto/vuokra-asunnot/kunnan-vuokra-asunnot/', linkLabel: 'Free flats and form (in Finnish)', event: 'pelko_muni' },
+          { title: 'Municipal rental flats', body: 'You apply for flats in the village and in Pyhä through Kairan Isännöinti Oy. Applications are open all the time. Credit records are checked, and the deposit is one month’s rent.', href: 'https://pelkosenniemi.fi/asuminen-ja-ymparisto/vuokra-asunnot/kunnan-vuokra-asunnot/', linkLabel: 'Available flats and form (in Finnish)', event: 'pelko_muni' },
           { title: 'Private landlords', body: 'The municipality lists private rentals on its website. Cabins and flats at the resort are also let for the season.', href: 'https://pelkosenniemi.fi/asuminen-ja-ymparisto/vuokra-asunnot/yksityisten-vuokra-asunnot/', linkLabel: 'Private rentals (in Finnish)', event: 'pelko_private' },
           { title: 'Oikotie and Vuokraovi', body: 'Listings by agencies and private landlords. Search in Kemijärvi and Sodankylä too if you find nothing here.', href: PORTAALIT('Pelkosenniemi'), linkLabel: 'Oikotie, Pelkosenniemi', event: 'oikotie' },
           { title: 'A plot', body: 'The municipality has plots for houses, terraced houses and blocks of flats. You can buy one or rent it for 50 years.', href: 'https://pelkosenniemi.fi/asuminen-ja-ymparisto/tekniset-palvelut/myytavat-tontit-ja-kiinteistot/', linkLabel: 'Municipal plots (in Finnish)', event: 'pelko_plots' },
@@ -132,7 +132,7 @@ const sivu: HousingCopyMap = {
       {
         id: 'prices', kicker: 'What rent costs', h2: 'Two rooms for about €630 a month.',
         table: {
-          caption: 'Free flats in the village on 2 November 2026, €/month', head: ['Flat', 'Size', 'Rent'],
+          caption: 'Available flats in the village on 2 November 2026, €/month', head: ['Flat', 'Size', 'Rent'],
           rows: [['Studio, Kirkkotie', '28 m²', '378'], ['Two rooms, Turjalantie', '60.6 m²', '628'], ['Two rooms, Tasalantie', '60 m²', '660'], ['Three rooms, Turjalantie', '71.4 m²', '740'], ['Three rooms, Tasalantie', '75 m²', '825']],
           foot: 'Pelkosenniemen Vuokratalot Oy, list of 2 November 2026. Water and electricity are included on Kirkkotie, water on Turjalantie.',
         },
@@ -147,7 +147,7 @@ const sivu: HousingCopyMap = {
         bullets: [
           '<strong>Ask your employer first.</strong> A seasonal job may come with a flat or a room.',
           '<strong>Apply early.</strong> The municipality’s 25 flats in Pyhä are nearly always full, but you can apply at any time.',
-          '<strong>The village is another option.</strong> It has free flats, a school, a health centre and a shop.',
+          '<strong>The village is another option.</strong> It has available flats, a school, a health centre and a shop.',
           '<strong>Seasonal leases</strong> are often available for cabins and flats. Agree in writing what electricity and cleaning cost.',
         ],
       },
@@ -167,11 +167,11 @@ const sivu: HousingCopyMap = {
         ], ['https://pelkosenniemi.fi/varhaiskasvatus-ja-opetus/varhaiskasvatus/', 'Apply for daycare (in Finnish)', 'pelko_daycare']),
         kortti('en', 'terveys', [
           ['Health centre', 'Sodankyläntie 202 A, phone 040 563 8131. Open Mon–Thu from 8 to 15.30 and Fri from 8 to 14.30.'],
-          ['Emergencies', 'At other times call 116117. In Kemijärvi a doctor is on call also on weekends from 10 to 16.'],
+          ['Emergencies', 'At other times call 116117. In Kemijärvi a doctor is also on call on weekends from 10 to 16.'],
           ['Shops', 'There is a K-Market in the village and in Pyhä. The pharmacy is in the village, and the shop in Pyhä sells common medicines.'],
         ], ['https://lapha.fi/hoitajan-ja-laakarin-kiireeton-vastaanotto', 'Health centre details (in Finnish)', 'lapha_pelko']),
         kortti('en', 'liikenne', [
-          ['Buses', 'In winter four buses a day run from Rovaniemi to Pyhä, straight from trains and flights.'],
+          ['Buses', 'In winter four buses a day run from Rovaniemi to Pyhä, timed to trains and flights.'],
           ['Train and plane', 'The nearest station is in Kemijärvi, 52 kilometres from the village. Rovaniemi Airport is 131 kilometres away.'],
           ['From the villages', 'A shared taxi brings people to the main village on Tuesdays. Book by 18.00 the evening before.'],
         ], ['https://www.pyha.fi/en/bus-connection', 'Buses to Pyhä', 'pyha_bus']),
@@ -180,11 +180,11 @@ const sivu: HousingCopyMap = {
     },
     faqs: [
       { q: 'How many people live in Pelkosenniemi?', a: 'Pelkosenniemi had 932 residents at the end of 2025 (Statistics Finland).' },
-      { q: 'Are there free rental flats in Pyhä?', a: 'Rarely. The municipal companies have 25 flats in Pyhä, and demand for them is high. There are free flats in the village.' },
-      { q: 'What does a rental flat cost in Pelkosenniemi?', a: 'In the village a free studio cost €378 and two-room flats €628–746 a month in November 2026.' },
+      { q: 'Are there vacant rental flats in Pyhä?', a: 'Rarely. The municipal companies have 25 flats in Pyhä, and demand for them is high. There are flats available in the village.' },
+      { q: 'What does a rental flat cost in Pelkosenniemi?', a: 'In the village an available studio cost €378 and two-room flats €628–746 a month in November 2026.' },
     ],
     cta: {
-      partner: 'hotels', kicker: 'The first nights', h2: 'A hotel while you view homes.', lead: 'See the flat in person before you sign. The partner search shows free rooms at today’s prices.',
+      partner: 'hotels', kicker: 'The first nights', h2: 'A hotel while you view homes.', lead: 'See the flat in person before you sign. The partner search shows available rooms at today’s prices.',
       chips: [{ label: 'Pyhä', destination: 'Pyhä', sid: 'rentals_pelkosenniemi_pyha' }, { label: 'Kemijärvi', destination: 'Kemijärvi', sid: 'rentals_pelkosenniemi_kemijarvi' }],
     },
     sources: [...pickSources('en', SOURCES), ...omat(OMAT, 'en')],

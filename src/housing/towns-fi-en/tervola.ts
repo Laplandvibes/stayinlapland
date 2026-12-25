@@ -6,7 +6,7 @@ import { PORTAALIT, kelaMuut, omat, type LisaLahde } from '../sivuapu';
 /** Mitattu kysyntä: OpenSEO 23.12.2026, fi/2246 (Shared/Transfers/…/asumishaut-21-kuntaa.md). */
 const SOURCES = ['tkVaesto', 'tkVuokrat', 'kela', 'ahvl', 'rakli'] as const;
 const OMAT: readonly LisaLahde[] = [
-  ['terKodia', 'Tervolan Vuokratalot Oy: Vapaat asunnot ja hakemus (luettu 23.12.2026)', 'Tervolan Vuokratalot Oy: Free flats and application (read 23 Dec 2026)', 'https://app.kodia.fi/public/tervolan-vuokratalot-oy/apply'],
+  ['terKodia', 'Tervolan Vuokratalot Oy: Vapaat asunnot ja hakemus (luettu 23.12.2026)', 'Tervolan Vuokratalot Oy: Available flats and application (read 23 Dec 2026)', 'https://app.kodia.fi/public/tervolan-vuokratalot-oy/apply'],
   ['terVuokra', 'Tervolan Vuokratalot Oy: Asuntohakemus ja kohteet (luettu 23.12.2026)', 'Tervolan Vuokratalot Oy: Applying and buildings (read 23 Dec 2026)', 'https://www.tervolanvuokratalot.fi/asuntohakemus'],
   ['terTp', 'Tervolan kunnan tilinpäätös 2025', 'Municipality of Tervola: Financial statements 2025', 'https://tervola.fi/wp-content/uploads/2026/06/tilinpaatos-2025.pdf'],
   ['terVauva', 'Tervolan kunnan vauvaraha (luettu 23.12.2026)', 'Municipality of Tervola: Baby bonus (read 23 Dec 2026)', 'https://tervola.fi/varhaiskasvatus-ja-koulutus/tervolan-kunnan-vauvaraha/'],
@@ -97,7 +97,7 @@ const sivu: HousingCopyMap = {
       { q: 'Kuinka suuri Tervolan vauvaraha on?', a: 'Yhteensä 6 000 euroa. Syntymävuonna maksetaan 2 000 euroa ja neljänä seuraavana vuonna 1 000 euroa vuodessa.' },
     ],
     cta: {
-      partner: 'hotels', kicker: 'Ensimmäiset yöt', h2: 'Hotelli näyttöjen ajaksi.', lead: 'Katso asunto paikan päällä ennen allekirjoitusta. Kumppanihaku näyttää vapaat huoneet päivän hinnoin.',
+      partner: 'hotels', kicker: 'Ensimmäiset yöt', h2: 'Hotelli näyttöjen ajaksi.', lead: 'Katso asunto paikan päällä ennen allekirjoitusta. Kumppanimme haku näyttää vapaat huoneet päivän hinnoin.',
       chips: [{ label: 'Kemi', destination: 'Kemi', sid: 'rentals_tervola_kemi' }, { label: 'Rovaniemi', destination: 'Rovaniemi', sid: 'rentals_tervola_rovaniemi' }],
     },
     sources: [...pickSources('fi', SOURCES), ...omat(OMAT, 'fi')],
@@ -107,26 +107,26 @@ const sivu: HousingCopyMap = {
     metaDescription: 'Tervola has 224 municipal rental flats, its own railway station and a €6,000 baby bonus. See free flats, rents, how to apply and local services.',
     breadcrumb: 'Tervola',
     hero: { eyebrow: 'Tervola, 2,837 residents', title: 'Rentals in Tervola.', subtitle: 'On the river Kemijoki between Rovaniemi and Kemi. The municipal company has 224 rental flats, and trains stop in the village.' },
-    authorNote: 'Flat numbers, free flats and rents from Tervolan Vuokratalot Oy on 23 December 2026, benefits from the Municipality of Tervola, other figures from Varke and Statistics Finland.',
+    authorNote: 'Flat numbers, available flats and rents from Tervolan Vuokratalot Oy on 23 December 2026, benefits from the Municipality of Tervola, other figures from Varke and Statistics Finland.',
     checked: 'Checked 23 December 2026',
     modified: '2026-12-24',
     intro: [
       'Tervola has 2,837 residents (Statistics Finland, 31 Dec 2025), 11 more than a year earlier. Kemi is 45 kilometres away, Tornio 50 and Rovaniemi 75, so you can commute to three cities.',
-      'In 2025, 87 percent of the municipal company’s flats were let. A few are usually free, and they show in the company’s search service.',
+      'In 2025, 87 percent of the municipal company’s flats were let. A few are usually available, and they show up in the company’s search service.',
     ],
     sections: [
       {
         id: 'channels', kicker: 'Who to apply to', h2: 'The municipal company and the portals.',
         cards: [
-          { title: 'Tervolan Vuokratalot Oy', body: 'The municipal company has 224 flats in 20 housing companies. You apply online, and the application is valid for six months. The credit records of adult applicants are checked.', href: 'https://app.kodia.fi/public/tervolan-vuokratalot-oy/apply', linkLabel: 'See free flats', event: 'tervola_company' },
+          { title: 'Tervolan Vuokratalot Oy', body: 'The municipal company has 224 flats in 20 housing companies. You apply online, and the application is valid for six months. The credit records of adult applicants are checked.', href: 'https://app.kodia.fi/public/tervolan-vuokratalot-oy/apply', linkLabel: 'See available flats', event: 'tervola_company' },
           { title: 'Oikotie and Vuokraovi', body: 'Listings by private landlords and agencies. Search in Keminmaa and Kemi too if you work there.', href: PORTAALIT('Tervola'), linkLabel: 'Oikotie, Tervola', event: 'oikotie' },
-          { title: 'A plot for a house', body: 'The municipality has plots on the river bank and in the village. The free ones are listed on its plot page.', href: 'https://tervola.fi/asuminen-ja-rakentaminen/tonttiporssi/', linkLabel: 'Municipal plots (in Finnish)', event: 'tervola_plots' },
+          { title: 'A plot for a house', body: 'The municipality has plots on the river bank and in the village. The available ones are listed on its plot page.', href: 'https://tervola.fi/asuminen-ja-rakentaminen/tonttiporssi/', linkLabel: 'Municipal plots (in Finnish)', event: 'tervola_plots' },
         ],
       },
       {
         id: 'prices', kicker: 'What rent costs', h2: 'Two rooms for about €565 a month.',
         table: {
-          caption: 'Free flats on 23 December 2026, €/month', head: ['Flat', 'Size', 'Rent'],
+          caption: 'Available flats on 23 December 2026, €/month', head: ['Flat', 'Size', 'Rent'],
           rows: [['Studio, Hakalantie', '38 m²', '450'], ['Two rooms, Hakalantie', '50 m²', '564'], ['Two rooms, Seitasaarentie', '56.5 m²', '570'], ['Three rooms, Päiväkodintie', '70 m²', '561']],
           foot: 'Tervolan Vuokratalot Oy, search service, read 23 December 2026. On Hakalantie water costs €27 per person a month in advance.',
         },
@@ -177,7 +177,7 @@ const sivu: HousingCopyMap = {
       { q: 'How big is the baby bonus in Tervola?', a: 'It is €6,000 in total, €2,000 in the year of birth and €1,000 a year for the next four years.' },
     ],
     cta: {
-      partner: 'hotels', kicker: 'The first nights', h2: 'A hotel while you view homes.', lead: 'See the flat in person before you sign. The partner search shows free rooms at today’s prices.',
+      partner: 'hotels', kicker: 'The first nights', h2: 'A hotel while you view homes.', lead: 'See the flat in person before you sign. The partner search shows available rooms at today’s prices.',
       chips: [{ label: 'Kemi', destination: 'Kemi', sid: 'rentals_tervola_kemi' }, { label: 'Rovaniemi', destination: 'Rovaniemi', sid: 'rentals_tervola_rovaniemi' }],
     },
     sources: [...pickSources('en', SOURCES), ...omat(OMAT, 'en')],

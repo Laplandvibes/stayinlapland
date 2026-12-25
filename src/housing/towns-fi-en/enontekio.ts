@@ -95,7 +95,7 @@ const sivu: HousingCopyMap = {
       { q: 'Voiko Enontekiöllä käydä koulua saameksi?', a: 'Voi. Hetan koulukeskuksessa opetetaan pohjoissaameksi esikoulusta yhdeksänteen luokkaan ja Kaaresuvannossa kuudenteen luokkaan asti.' },
     ],
     cta: {
-      partner: 'hotels', kicker: 'Ensimmäiset yöt', h2: 'Majoitus näyttöjen ajaksi.', lead: 'Katso asunto paikan päällä ennen allekirjoitusta. Kumppanihaku näyttää vapaat huoneet päivän hinnoin.',
+      partner: 'hotels', kicker: 'Ensimmäiset yöt', h2: 'Majoitus näyttöjen ajaksi.', lead: 'Katso asunto paikan päällä ennen allekirjoitusta. Kumppanimme haku näyttää vapaat huoneet päivän hinnoin.',
       chips: [{ label: 'Hetta', destination: 'Hetta', sid: 'rentals_enontekio_hetta' }, { label: 'Kilpisjärvi', destination: 'Kilpisjärvi', sid: 'rentals_enontekio_kilpisjarvi' }],
     },
     sources: [...pickSources('fi', SOURCES), ...omat(OMAT, 'fi')],
@@ -117,8 +117,8 @@ const sivu: HousingCopyMap = {
         id: 'channels', kicker: 'Who to apply to', h2: 'The municipal company and Vuokraovi.',
         cards: [
           { title: 'Enontekiö municipal flats', body: 'The municipal property company has over a hundred rental flats. Every resident and anyone moving in can apply. You apply online and attach details of your income.', href: 'https://enontekio.fi/fi/asuminen-ja-ymparisto/asunnot', linkLabel: 'Flats and application', event: 'enontekio_company' },
-          { title: 'Vuokraovi and Oikotie', body: 'The municipality also lists its free flats on Vuokraovi. Private landlords use the same services.', href: PORTAALIT('Enontekiö'), linkLabel: 'Oikotie, Enontekiö', event: 'oikotie' },
-          { title: 'A plot for a house', body: 'In central Hetta a plot costs €2,473–3,080, or you can rent it for €148–185 a year. There are plots in Kilpisjärvi, Palojoensuu and Peltovuoma too.', href: 'https://enontekio.fi/fi/asuminen-ja-ymparisto/tontit-ja-rakentaminen', linkLabel: 'Free plots (in Finnish)', event: 'enontekio_plots' },
+          { title: 'Vuokraovi and Oikotie', body: 'The municipality also lists its available flats on Vuokraovi. Private landlords use the same services.', href: PORTAALIT('Enontekiö'), linkLabel: 'Oikotie, Enontekiö', event: 'oikotie' },
+          { title: 'A plot for a house', body: 'In central Hetta a plot costs €2,473–3,080, or you can rent it for €148–185 a year. There are plots in Kilpisjärvi, Palojoensuu and Peltovuoma too.', href: 'https://enontekio.fi/fi/asuminen-ja-ymparisto/tontit-ja-rakentaminen', linkLabel: 'Available plots (in Finnish)', event: 'enontekio_plots' },
         ],
       },
       {
@@ -175,7 +175,7 @@ const sivu: HousingCopyMap = {
       { q: 'Can children go to school in Sámi in Enontekiö?', a: 'Yes. Hetta teaches in Northern Sámi from preschool to grade nine and Kaaresuvanto up to grade six.' },
     ],
     cta: {
-      partner: 'hotels', kicker: 'The first nights', h2: 'A place to stay while you view homes.', lead: 'See the flat in person before you sign. The partner search shows free rooms at today’s prices.',
+      partner: 'hotels', kicker: 'The first nights', h2: 'A place to stay while you view homes.', lead: 'See the flat in person before you sign. The partner search shows available rooms at today’s prices.',
       chips: [{ label: 'Hetta', destination: 'Hetta', sid: 'rentals_enontekio_hetta' }, { label: 'Kilpisjärvi', destination: 'Kilpisjärvi', sid: 'rentals_enontekio_kilpisjarvi' }],
     },
     sources: [...pickSources('en', SOURCES), ...omat(OMAT, 'en')],

@@ -28,15 +28,15 @@ const copy: HousingPageCopy = {
     'Loyers au m² : statistiques des loyers de Statistics Finland, logements locatifs du parc privé, juillet–septembre 2026. Sociétés de logement communales vérifiées sur les sites des communes et des sociétés elles-mêmes le 24 décembre 2026.',
   checked: 'Vérifié le 24 décembre 2026',
   intro: [
-    'En Laponie, un appartement à louer vient de l’une de ces trois sources : la société de logement de la commune, les portails nationaux ou les groupes locaux. Commencez par la commune. Ses sociétés possèdent des centaines de logements, par exemple environ 300 à Keminmaa, environ 720 à Sodankylä, 560 à Kemijärvi et plus de 500 à Inari, et vous pouvez déposer un dossier même quand rien n’est libre pour le moment.',
-    'Le prix dépend de l’endroit où vous vous installez. À Rovaniemi, un studio de 30 m² coûte en moyenne environ 560 € par mois, et moins ailleurs en Laponie. Dans les villages de fjeld, le loyer suit la saison : pour l’hiver, demandez d’abord à votre employeur s’il propose un logement pour le personnel.',
+    'En Laponie, un appartement à louer se trouve par la société de logement de la commune, par les portails nationaux ou par les groupes locaux. Commencez par la commune. Ses sociétés possèdent des centaines de logements, par exemple environ 300 à Keminmaa, environ 720 à Sodankylä, 560 à Kemijärvi et plus de 500 à Inari, et vous pouvez déposer un dossier même quand rien n’est libre pour le moment.',
+    'Le prix dépend de l’endroit où vous vous installez. À Rovaniemi, un studio de 30 m² coûte en moyenne environ 560 € par mois, et moins ailleurs en Laponie. Dans les villages de fjeld, le loyer suit la saison. Pour l’hiver, demandez d’abord à votre employeur s’il propose un logement pour le personnel.',
   ],
   sections: [
     {
       id: 'towns',
       kicker: 'Où sont les logements',
       h2: 'Commune par commune.',
-      lead: 'Chaque commune a sa propre page : la société de logement communale et la marche à suivre pour déposer un dossier, le niveau des loyers et le plafond de Kela. Le logement du personnel à Ylläs est traité sur la page des saisonniers.',
+      lead: 'Chaque commune a sa propre page, avec les bailleurs, la marche à suivre pour déposer un dossier, les loyers et la vie quotidienne. Les autres communes figurent dans la liste plus bas. Le logement du personnel à Ylläs est traité sur la page des saisonniers.',
       band: true,
       cards: [
         {
@@ -59,7 +59,7 @@ const copy: HousingPageCopy = {
           title: 'Kemijärvi',
           image: { src: '/images/housing-kemijarvi-card-kerrostalo.webp', alt: 'Un immeuble et un vieux pin à Kemijärvi, un soir de juillet' },
           body:
-            'Les deux sociétés immobilières de la ville possèdent 560 logements locatifs, et le budget vise un taux d’occupation de 80–85 % : il y a donc bien des logements vacants. Une demande est valable quatre mois. Les maisons mitoyennes de Vuostimo sont à 14 km de Pyhätunturi.',
+            'Les deux sociétés immobilières de la ville possèdent 560 logements locatifs, et le budget vise un taux d’occupation de 80–85 %. Il y a donc bien des logements vacants. Une demande est valable quatre mois. Les maisons mitoyennes de Vuostimo sont à 14 km de Pyhätunturi.',
           href: '/rentals/kemijarvi',
           linkLabel: 'Louer à Kemijärvi',
         },
@@ -126,7 +126,7 @@ const copy: HousingPageCopy = {
       note: {
         label: 'Ce que les statistiques ne voient pas',
         body:
-          'Les locations saisonnières dans les stations de ski et les locations meublées de courte durée ne figurent pas dans ces chiffres. Près du centre de Levi, un appartement de 80 m² de style alpin coûtait 750 € par mois de mai à novembre, 2 000 € par semaine en haute saison et 1 650 € par mois à l’année (Yle, 25 mai 2023) : le même appartement, à trois prix.',
+          'Les locations saisonnières dans les stations de ski et les locations meublées de courte durée ne figurent pas dans ces chiffres. Près du centre de Levi, un appartement de 80 m² de style alpin coûtait 750 € par mois de mai à novembre, 2 000 € par semaine en haute saison et 1 650 € par mois à l’année (Yle, 25 mai 2023). C’est le même appartement, à trois prix.',
       },
     },
     {
@@ -134,7 +134,7 @@ const copy: HousingPageCopy = {
       kicker: 'Allocation logement de Kela',
       h2: 'Le plafond dépend de la commune.',
       lead:
-        'L’allocation logement générale couvre au maximum 70 % des frais de logement admis, et ces frais ont un plafond qui dépend de la commune et de la taille du foyer. Kela classe les communes en trois groupes : Rovaniemi fait partie du groupe des 24 grandes communes, et toutes les autres communes de Laponie relèvent des « autres communes », dont le plafond est plus bas.',
+        'L’allocation logement générale couvre au maximum 70 % des frais de logement admis, et ces frais ont un plafond qui dépend de la commune et de la taille du foyer. Kela classe les communes en trois groupes. Rovaniemi fait partie du groupe des 24 grandes communes, et toutes les autres communes de Laponie relèvent des « autres communes », dont le plafond est plus bas.',
       table: {
         caption: 'Frais de logement maximaux 2026, €/mois',
         head: ['Taille du foyer', 'Rovaniemi', 'Autres communes de Laponie'],
@@ -159,7 +159,7 @@ const copy: HousingPageCopy = {
         '<strong>Le dépôt de garantie est de trois mois de loyer au maximum</strong> (loi sur les baux d’habitation, article 8). L’usage est d’un ou deux mois.',
         '<strong>À partir du 1er octobre 2026, le dépôt doit être restitué</strong>, ou sa retenue expliquée par écrit, dans les 14 jours suivant la fin du bail ou la remise du logement (réforme en vigueur le 1er octobre 2026, Rakli).',
         '<strong>Le préavis du locataire est d’un mois.</strong> Pour les contrats conclus à partir du 1er octobre 2026, le préavis du bailleur est de trois mois, et de quatre mois si le bail dure sans interruption depuis au moins deux ans (Rakli). Les contrats conclus avant le 1er octobre 2026 conservent les anciens préavis (Kuluttajaliitto).',
-        '<strong>Un contrat à durée déterminée engage les deux parties jusqu’au terme.</strong> Dans le travail saisonnier, le logement de l’employeur est souvent lié au poste : lisez ce qui se passe si l’emploi s’arrête avant la fin de la saison.',
+        '<strong>Un contrat à durée déterminée engage les deux parties jusqu’au terme.</strong> Dans le travail saisonnier, le logement de l’employeur est souvent lié au poste. Lisez ce qui se passe si l’emploi s’arrête avant la fin de la saison.',
         '<strong>Le fichier de crédit est presque toujours consulté.</strong> Une inscription pour impayé n’interdit pas de louer, mais une société de logement communale ou un bailleur privé a alors plus de chances de convenir que les grandes chaînes.',
       ],
     },
@@ -170,7 +170,7 @@ const copy: HousingPageCopy = {
       bullets: [
         'Ne versez jamais de dépôt avant une visite, ou une visite en vidéo où l’on voit le logement et les clés dans le même plan.',
         'Contrat écrit, avec le nom du bailleur et son numéro d’entreprise ou son numéro d’identité personnel. Une société de logement communale est le point de départ le plus sûr si vous ne connaissez pas le marché.',
-        'Une location meublée de courte durée n’est pas un bail : vous risquez de ne pas pouvoir obtenir d’adresse officielle dans un appartement de vacances, et sans adresse, les démarches courantes, comme une vérification de crédit, se compliquent (Yle, 25 mai 2023).',
+        'Une location meublée de courte durée n’est pas un bail. Vous risquez de ne pas pouvoir obtenir d’adresse officielle dans un appartement de vacances, et sans adresse, les démarches courantes, comme une vérification de crédit, se compliquent (Yle, 25 mai 2023).',
       ],
     },
   ],

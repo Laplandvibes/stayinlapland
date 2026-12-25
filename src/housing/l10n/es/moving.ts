@@ -18,15 +18,15 @@ const copy: HousingPageCopy = {
     'Cambio de domicilio, neumáticos de invierno, guardería, electricidad y noche polar: qué resolver en su primer mes en la Laponia finlandesa.',
   breadcrumb: 'Mudarse a Laponia',
   hero: {
-    eyebrow: 'Mudarse a Laponia: los primeros 30 días',
+    eyebrow: 'Los primeros 30 días en Laponia',
     title: 'Mudarse a Laponia.',
     subtitle:
-      'Cambio de domicilio, neumáticos de invierno, guardería, contrato de electricidad y noche polar: qué resolver en el primer mes y en qué orden.',
+      'Qué resolver en el primer mes y en qué orden, del cambio de domicilio y los neumáticos de invierno a la guardería, el contrato de electricidad y la noche polar.',
   },
   authorNote:
     'Plazos de DVV, Traficom y la Asociación de Municipios de Finlandia, duración de la noche polar del Instituto Meteorológico Finlandés, distancias de las rutas en coche de LaplandVibes. Comprobado el 15 de noviembre de 2026.',
   intro: [
-    'Los trámites de mudarse a Laponia son los mismos que en cualquier parte de Finlandia, pero tres cosas pesan aquí más que en el sur: el invierno dura medio año, las distancias se miden en cientos de kilómetros y, en los municipios pequeños, los servicios están concentrados en un solo lugar. Esta página es una lista de comprobación en el orden en que hay que hacer las cosas.',
+    'Los trámites de mudarse a Laponia son los mismos que en cualquier parte de Finlandia, pero tres cosas pesan aquí más que en el sur. El invierno dura medio año, las distancias se miden en cientos de kilómetros y, en los municipios pequeños, los servicios están concentrados en un solo lugar. Esta página es una lista de comprobación en el orden en que hay que hacer las cosas.',
     'Si se muda a Finlandia desde el extranjero, los permisos de residencia, el número de identificación personal, la tarjeta fiscal y la cuenta bancaria se explican en nuestro sitio hermano <a href="https://laplandwork.com/es/moving-to-finland/" target="_blank" rel="noopener">laplandwork.com</a>. Esta página empieza cuando ya tiene las llaves en la mano.',
   ],
   sections: [
@@ -49,7 +49,7 @@ const copy: HousingPageCopy = {
         '<strong>Neumáticos de invierno:</strong> en Finlandia deben usarse del 1 de noviembre al 31 de marzo si lo exigen el tiempo o el estado de la carretera. Los neumáticos con clavos se permiten en el mismo periodo y en otras épocas cuando las condiciones lo requieran. Las ranuras principales de un neumático de invierno deben tener al menos 3,0 mm de profundidad (Traficom).',
         '<strong>Combustible:</strong> la gasolina 95E10 costó de media 2,09 € el litro en toda Finlandia en junio de 2026 y el diésel 2,15 € (Statistics Finland). Las grandes distancias hacen que este sea un gasto mayor en Laponia que en el sur.',
         '<strong>Distancias</strong> de las rutas en coche de LaplandVibes: Oulu–Kemi 105 km, Kemi–Rovaniemi 118 km, Rovaniemi–Ylläs (Äkäslompolo) 175 km, Sodankylä–Saariselkä 130 km, Levi–Kilpisjärvi 258 km. Laponia es más grande de lo que parece en el mapa.',
-        '<strong>Calentador del motor y del habitáculo.</strong> Con helada fuerte el coche se calienta antes de salir; un poste de calefacción en el aparcamiento es equipamiento estándar en Laponia. Haga constar en el contrato una plaza de aparcamiento con poste.',
+        '<strong>Calentador del motor y del habitáculo.</strong> Con helada fuerte el coche se calienta antes de salir; un poste con enchufe para el calentador es lo habitual en los aparcamientos de Laponia. Haga constar en el contrato una plaza de aparcamiento con enchufe.',
       ],
       image: { src: '/images/housing-talvitie-kaarre.webp', alt: 'Carretera nevada que serpentea por un bosque helado' },
     },
@@ -58,8 +58,8 @@ const copy: HousingPageCopy = {
       kicker: 'Niños',
       h2: 'La guardería se paga según los ingresos; la escuela es gratuita.',
       bullets: [
-        '<strong>Las tarifas de educación infantil</strong> dependen de los ingresos familiares: desde el 1 de agosto de 2026 la tarifa máxima es de 335 € al mes por niño y la mínima que se cobra, de 32 €. El segundo hijo paga como máximo el 40 % de la tarifa del más pequeño, es decir, como máximo 134 € (Asociación de Municipios de Finlandia).',
-        '<strong>La educación preprimaria y básica</strong> son gratuitas, con material escolar y comidas incluidos (Ley de educación básica, artículo 31). El transporte escolar se organiza cuando el trayecto supera los cinco kilómetros (artículo 32), y en los municipios pequeños forma parte de la vida cotidiana.',
+        '<strong>Las tarifas de educación infantil</strong> dependen de los ingresos familiares. Desde el 1 de agosto de 2026 la tarifa máxima es de 335 € al mes por niño y la mínima que se cobra, de 32 €. El segundo hijo paga como máximo el 40 % de la tarifa del más pequeño, es decir, como máximo 134 € (Asociación de Municipios de Finlandia).',
+        '<strong>La educación preprimaria y la básica</strong> son gratuitas, con material escolar y comidas incluidos (Ley de educación básica, artículo 31). El transporte escolar se organiza cuando el trayecto supera los cinco kilómetros (artículo 32), y en los municipios pequeños forma parte de la vida cotidiana.',
         'La plaza de guardería se solicita al municipio, y el municipio lo determina la dirección registrada en DVV. Por eso la notificación de domicilio va primero, no al final.',
       ],
     },
@@ -68,7 +68,7 @@ const copy: HousingPageCopy = {
       kicker: 'Luz y oscuridad',
       h2: 'La noche polar es más corta de lo que cree. Salvo en Utsjoki.',
       paras: [
-        'El kaamos, la noche polar, significa que el sol no se eleva por encima del horizonte. Según el Instituto Meteorológico Finlandés, dura casi dos meses en Nuorgam, Utsjoki, del 25 de noviembre al 17 de enero, y solo cuatro días justo antes de Navidad en Sodankylä. La línea de la noche polar pasa ligeramente al norte del Círculo Polar Ártico, así que Rovaniemi no tiene una noche polar propiamente dicha (Foreca): en invierno el sol se mantiene bajo, pero sale.',
+        'El kaamos, la noche polar, significa que el sol no se eleva por encima del horizonte. Según el Instituto Meteorológico Finlandés, dura casi dos meses en Nuorgam, Utsjoki, del 25 de noviembre al 17 de enero, y solo cuatro días justo antes de Navidad en Sodankylä. La línea de la noche polar pasa ligeramente al norte del Círculo Polar Ártico, así que Rovaniemi no tiene una noche polar propiamente dicha (Foreca). En invierno el sol se mantiene bajo, pero sale.',
         'El verano invierte la situación. En Rovaniemi se alcanza la línea del sol de medianoche en el Círculo Polar Ártico, y en Nuorgam el sol no se pone del 16 de mayo al 29 de julio (Instituto Meteorológico Finlandés). Las cortinas opacas son la compra clave del verano, y una lámpara de luz diurna la del invierno.',
       ],
     },
@@ -77,10 +77,10 @@ const copy: HousingPageCopy = {
       kicker: 'Antes de firmar',
       h2: 'Pregunte esto al arrendador.',
       bullets: [
-        'Tipo de calefacción y quién la paga: la calefacción urbana suele estar incluida en el alquiler; la calefacción eléctrica va en su propia factura.',
-        'Una plaza de aparcamiento con poste de calefacción y un trastero para el equipo de invierno: esquís, trineo, neumáticos de invierno.',
+        'Tipo de calefacción y quién la paga. La calefacción urbana suele estar incluida en el alquiler; la calefacción eléctrica va en su propia factura.',
+        'Una plaza de aparcamiento con enchufe para el calentador y un trastero para el equipo de invierno (esquís, trineo, neumáticos de invierno).',
         'Distancia a la tienda, al centro de salud y a la escuela más cercanos, y si en invierno hay autobús hasta allí.',
-        'La fianza y su devolución: como máximo tres meses de alquiler (Ley de arrendamientos de vivienda, artículo 8) y, desde el 1 de octubre de 2026, devolución en un plazo de 14 días desde el fin del contrato (Rakli).',
+        'La fianza, que es como máximo de tres meses de alquiler (Ley de arrendamientos de vivienda, artículo 8), y su devolución, que desde el 1 de octubre de 2026 debe hacerse en un plazo de 14 días desde el fin del contrato (Rakli).',
       ],
     },
   ],
@@ -95,7 +95,7 @@ const copy: HousingPageCopy = {
     },
     {
       q: '¿Tiene Rovaniemi noche polar?',
-      a: 'No propiamente: la línea de la noche polar pasa ligeramente al norte del Círculo Polar Ártico (Foreca). En Sodankylä el sol permanece bajo el horizonte cuatro días antes de Navidad y en Nuorgam casi dos meses (Instituto Meteorológico Finlandés).',
+      a: 'En sentido estricto, no. La línea de la noche polar pasa ligeramente al norte del Círculo Polar Ártico (Foreca). En Sodankylä el sol permanece bajo el horizonte cuatro días antes de Navidad y en Nuorgam casi dos meses (Instituto Meteorológico Finlandés).',
     },
   ],
   cta: {

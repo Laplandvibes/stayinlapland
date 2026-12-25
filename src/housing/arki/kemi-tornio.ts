@@ -23,7 +23,7 @@ const arki: TownArkiMap = {
     kortit: [
       kortti('fi', 'tyo', [
         ['Työtilanne', 'Vuonna 2024 työttömiä oli Kemissä 15,9 ja Torniossa 9,5 prosenttia työvoimasta. Koko maassa osuus oli 11,7 prosenttia.'],
-        ['Työpaikat', 'Kemissä 78,8 ja Torniossa 54,8 prosenttia työpaikoista on palveluissa. Kemiin käydään töissä myös naapurikunnista.'],
+        ['Työpaikat', 'Kemissä 78,8 ja Torniossa 54,8 prosenttia työpaikoista on palveluissa. Kemissä käydään töissä myös naapurikunnista.'],
         ['Neuvonta', 'Kemin Pointissa saa työnhakuneuvontaa ilman ajanvarausta tiistaisin ja keskiviikkoisin klo 12–14. Tornion maahanmuuttopalvelut auttaa ajanvarauksella.'],
         ['Uudelle asukkaalle', 'Vuonna 2026 Kemiin muuttaneet saivat ilmaisen bussikortin muuttovuodeksi. Kysy kaupungilta, jatkuuko etu.'],
       ], ['https://laplandwork.com/fi/', 'Avoimet työpaikat Lapissa', 'laplandwork_arki']),

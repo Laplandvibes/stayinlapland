@@ -37,7 +37,7 @@ const copy: HousingPageCopy = {
       cards: [
         {
           title: 'Kittilän Vuokratalot Oy',
-          body: '지자체 소유 임대 주택을 임대합니다. 사무실은 지자체 청사(Valtatie 15, 99100 Kittilä)의 지상층에 있습니다. 회사는 웹사이트를 통해 필수 첨부 서류와 함께 제출된 전자 신청서만 처리합니다. 회사 페이지에는 신청서가 얼마나 오래 유효한지 나와 있지 않으므로 회사에 문의하세요.',
+          body: '지자체 소유 임대 주택을 임대합니다. 사무실은 지자체 청사(Valtatie 15, 99100 Kittilä) 1층에 있습니다. 회사는 웹사이트를 통해 필수 첨부 서류와 함께 제출된 전자 신청서만 처리합니다. 회사 페이지에는 신청서가 얼마나 오래 유효한지 나와 있지 않으므로 회사에 문의하세요.',
           href: 'https://kittila.fi/asuminen-ja-ymparisto/asuminen/vuokra-asunnot',
           linkLabel: 'kittila.fi: 임대 주택',
           event: 'kittila_city',
@@ -116,7 +116,7 @@ const copy: HousingPageCopy = {
     },
     {
       q: '키틸래의 지자체 주택은 어떻게 신청합니까?',
-      a: '회사 사이트의 Kittilän Vuokratalot Oy 전자 신청서로 신청합니다. 필수 첨부 서류가 없는 불완전한 신청서는 처리되지 않습니다. 사무실은 지자체 청사의 지상층, Valtatie 15에 있습니다(kittila.fi, Kittilän Vuokratalot).',
+      a: '회사 사이트의 Kittilän Vuokratalot Oy 전자 신청서로 신청합니다. 필수 첨부 서류가 없는 불완전한 신청서는 처리되지 않습니다. 사무실은 지자체 청사(Valtatie 15) 1층에 있습니다(kittila.fi, Kittilän Vuokratalot).',
     },
   ],
   cta: {

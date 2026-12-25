@@ -73,7 +73,7 @@ export const TOWN_ROVANIEMI: HousingCopyMap = {
         cards: [
           {
             title: 'Kaupungin lista vuokranantajista',
-            body: 'Kaupungin sivulta pääset vuokranantajille KAS, M2-Kodit, Tarveasunnot, Avara ja Lumo sekä hakupalveluihin Oikotie, Vuokraovi ja Qasa. Jokaisella on oma verkkohaku. Jätä hakemus usealle yhtä aikaa.',
+            body: 'Kaupungin sivulta pääset vuokranantajien (KAS, M2-Kodit, Tarveasunnot, Avara ja Lumo) ja hakupalvelujen (Oikotie, Vuokraovi ja Qasa) sivuille. Jokaisella on oma verkkohaku. Jätä hakemus usealle yhtä aikaa.',
             href: 'https://www.rovaniemi.fi/Asuminen-ja-ymparisto/Asuminen',
             linkLabel: 'Avaa kaupungin lista',
             event: 'rovaniemi_city',
@@ -138,14 +138,14 @@ export const TOWN_ROVANIEMI: HousingCopyMap = {
       },
       {
         q: 'Voiko asuntoa hakea ilman Rovaniemellä käyntiä?',
-        a: 'Hakemuksen voi jättää verkossa kaikille kaupungin listaamille vuokranantajille ja DASiin. Näyttö kannattaa silti tehdä itse tai pyytää videokierros, ja vakuus maksetaan vasta sopimuksen jälkeen.',
+        a: 'Hakemuksen voi jättää verkossa kaikille kaupungin listaamille vuokranantajille ja DASiin. Näytössä kannattaa silti käydä itse tai pyytää videokierros, ja vakuus maksetaan vasta sopimuksen jälkeen.',
       },
     ],
     cta: {
       partner: 'hotels',
       kicker: 'Ensimmäiset viikot',
       h2: 'Hotelli tai huoneistohotelli näyttöjen ajaksi.',
-      lead: 'Katso asunnot paikan päällä ennen allekirjoitusta. Kumppanihaku näyttää Rovaniemen vapaat huoneet päivän hinnoin.',
+      lead: 'Katso asunnot paikan päällä ennen allekirjoitusta. Kumppanimme haku näyttää Rovaniemen vapaat huoneet päivän hinnoin.',
       chips: [
         { label: 'Rovaniemi', destination: 'Rovaniemi', sid: 'rentals_rovaniemi_first_weeks' },
       ],
@@ -169,7 +169,7 @@ export const TOWN_ROVANIEMI: HousingCopyMap = {
     intro: [
       'Rovaniemi has 66,191 residents (Statistics Finland, 31 Dec 2025) and fierce competition for studios. The student housing foundation DAS received about 550 urgent applications in summer 2026, 15 percent more than a year earlier, and nearly 90 percent of applicants wanted a studio. On top of that, the city’s studios are let short-term to tourists for the winter season (Yle, 27 Jul 2026). According to DAS’s managing director, the foundation cannot offer a flat to every applicant in August and September.',
       'A recruitment company that brought about 250 workers to Lapland housed them in some ten different places in Rovaniemi (Yle, 9 Mar 2026). Seasonal workers, students and tourists are all after the same small flats.',
-      'The good news is the price: Rovaniemi’s average rent of €14.63 per m² is below the national average of €15.99 (Statistics Finland 2026Q3). Below, the figures by flat size and the channels to apply through.',
+      'The good news is the price. Rovaniemi’s average rent of €14.63 per m² is below the national average of €15.99 (Statistics Finland 2026Q3). Below are the figures by flat size and the channels to apply through.',
     ],
     sections: [
       {
@@ -182,14 +182,14 @@ export const TOWN_ROVANIEMI: HousingCopyMap = {
           rows: [
             ['Studios', '18.63', '20.14', '20.49'],
             ['Two-room flats', '14.40', '16.40', '15.07'],
-            ['Three rooms and larger', '12.29', '13.66', '13.98'],
+            ['Three rooms or more', '12.29', '13.66', '13.98'],
             ['All flats', '14.63', '15.93', '15.99'],
           ],
-          foot: 'Statistics Finland, rents 2026Q3, table 15fa. New tenancies = contracts that started during the quarter, i.e. what free flats are being asked right now.',
+          foot: 'Statistics Finland, rents 2026Q3, table 15fa. New tenancies = contracts that started during the quarter, i.e. the rent being asked for available flats right now.',
         },
         paras: [
-          '<strong>Examples:</strong> a 30 m² studio about €560 a month (18.63 × 30), in a new tenancy about €600 (20.14 × 30); a 50 m² two-room flat about €720 (14.40 × 50); a 75 m² three-room flat about €920 (12.29 × 75). Water and electricity usually come on top.',
-          'The new-tenancy studio price of €20.14 per m² is €1.51 (8 %) above the €18.63 average for all studios in Rovaniemi: a studio coming free right now costs more than one already let. Against the national average, Rovaniemi is cheaper in every flat size.',
+          '<strong>Examples.</strong> A 30 m² studio costs about €560 a month (18.63 × 30), or about €600 in a new tenancy (20.14 × 30). A 50 m² two-room flat costs about €720 (14.40 × 50) and a 75 m² three-room flat about €920 (12.29 × 75). Water and electricity usually come on top.',
+          'The new-tenancy studio price of €20.14 per m² is €1.51 (8%) above the €18.63 average for all studios in Rovaniemi. A studio coming free right now costs more than one already let. Against the national average, Rovaniemi is cheaper in every flat size.',
         ],
       },
       {
@@ -197,7 +197,7 @@ export const TOWN_ROVANIEMI: HousingCopyMap = {
         kicker: 'Kela housing allowance',
         h2: 'Rovaniemi has a higher ceiling.',
         lead:
-          'General housing allowance is at most 70 % of accepted housing costs. In Rovaniemi the ceiling on accepted costs is higher than in the other Lapland municipalities, because the city is in Kela’s group of 24 larger municipalities (Kela 2026).',
+          'General housing allowance is at most 70% of accepted housing costs. In Rovaniemi the ceiling on accepted costs is higher than in the other Lapland municipalities, because the city is in Kela’s group of 24 larger municipalities (Kela 2026).',
         table: {
           caption: 'Maximum housing costs 2026, €/month, Kela’s group of 24 larger municipalities',
           head: ['Household size', 'Maximum housing costs'],
@@ -219,17 +219,17 @@ export const TOWN_ROVANIEMI: HousingCopyMap = {
         band: true,
         cards: [
           {
-            title: 'City of Rovaniemi: landlords',
+            title: 'Landlords listed by the City of Rovaniemi',
             body: 'The city’s page points to the corporate landlords KAS asunnot, M2-Kodit, Tarveasunnot, Avara and Lumo, and to the search services Oikotie, Vuokraovi and Qasa. Every landlord has its own online application; apply to several at once.',
             href: 'https://www.rovaniemi.fi/Asuminen-ja-ymparisto/Asuminen',
             linkLabel: 'rovaniemi.fi: Housing',
             event: 'rovaniemi_city',
           },
           {
-            title: 'DAS: for students',
-            body: 'The Domus Arctica Foundation has about 1,700 flats, 700 of them studios and 460 two-room flats, at an average rent of €12.50 per m² (Yle, 27 Jul 2026). Applications are continuous, valid for three months, and new students have priority in August and September. You can apply if you study in Rovaniemi at a post-comprehensive institution.',
+            title: 'DAS for students',
+            body: 'The Domus Arctica Foundation has about 1,700 flats, 700 of them studios and 460 two-room flats, at an average rent of €12.50 per m² (Yle, 27 Jul 2026). You can apply at any time, an application is valid for three months, and new students have priority in August and September. You can apply if you study in Rovaniemi at any level after comprehensive school.',
             href: 'https://www.das.fi/en/apply/applying-info',
-            linkLabel: 'das.fi: Applying info',
+            linkLabel: 'das.fi: How to apply',
             event: 'das',
           },
           {
@@ -250,11 +250,11 @@ export const TOWN_ROVANIEMI: HousingCopyMap = {
             title: 'Oikotie and Vuokraovi',
             body: 'The national portals carry most private and agency listings. Filter by the municipality Rovaniemi, not by district, so that Ounasvaara, Saarenkylä and homes outside the centre show up too.',
             href: 'https://asunnot.oikotie.fi/vuokra-asunnot/rovaniemi',
-            linkLabel: 'Oikotie: rentals in Rovaniemi',
+            linkLabel: 'Rentals in Rovaniemi on Oikotie',
             event: 'oikotie',
           },
           {
-            title: 'NAL Rovaniemi: under 30',
+            title: 'NAL Rovaniemi for under-30s',
             body: 'The Rovaniemi branch of the Finnish Youth Housing Association offers youth housing for under-30s (city listing). An option when DAS is not possible and you are not a student.',
             href: 'https://www.rovaniemi.fi/Asuminen-ja-ymparisto/Asuminen',
             linkLabel: 'rovaniemi.fi: youth housing',
@@ -267,8 +267,8 @@ export const TOWN_ROVANIEMI: HousingCopyMap = {
         kicker: 'When to apply',
         h2: 'Two rushes a year.',
         bullets: [
-          '<strong>August–September</strong> is the tightest: DAS cannot house every applicant, and free-market studios are scarce (Yle, 27 Jul 2026).',
-          '<strong>November–December:</strong> some studios are let short-term to tourists for the winter season. Fixed-term contracts often end in late October (Yle, 27 Jul 2026).',
+          '<strong>August–September</strong> is the tightest time. DAS cannot house every applicant, and free-market studios are scarce (Yle, 27 Jul 2026).',
+          '<strong>November–December.</strong> Some studios are let short-term to tourists for the winter season. Fixed-term contracts often end in late October (Yle, 27 Jul 2026).',
           '<strong>In spring</strong>, studios let for the winter season come back onto the market.',
           '<strong>The deposit</strong> is at most three months’ rent (Act on Residential Leases, section 8), and from 1 October 2026 it must be returned within 14 days of the tenancy ending (Rakli).',
         ],
@@ -281,7 +281,7 @@ export const TOWN_ROVANIEMI: HousingCopyMap = {
       },
       {
         q: 'Is it hard to find a rental in Rovaniemi?',
-        a: 'Studios are hard to get in August–September: DAS cannot house every applicant (Yle, 27 Jul 2026), and free-market studios are scarce. Two- and three-room flats are easier.',
+        a: 'Studios are hard to get in August–September, because DAS cannot house every applicant (Yle, 27 Jul 2026) and free-market studios are scarce. Two- and three-room flats are easier.',
       },
       {
         q: 'Can I apply without visiting Rovaniemi?',
@@ -292,7 +292,7 @@ export const TOWN_ROVANIEMI: HousingCopyMap = {
       partner: 'hotels',
       kicker: 'The first weeks',
       h2: 'A hotel or aparthotel while you view flats.',
-      lead: 'See the flats in person before you sign. The partner search shows Rovaniemi’s free rooms at today’s prices.',
+      lead: 'See the flats in person before you sign. The partner search shows Rovaniemi’s available rooms at today’s prices.',
       chips: [
         { label: 'Rovaniemi', destination: 'Rovaniemi', sid: 'rentals_rovaniemi_first_weeks' },
       ],

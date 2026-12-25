@@ -105,7 +105,7 @@ export const TOWN_KITTILA_LEVI: HousingCopyMap = {
       partner: 'hotels',
       kicker: 'Ensimmäiset yöt',
       h2: 'Ennen kuin asunto vapautuu.',
-      lead: 'Kumppanihaku näyttää Levin ja Kittilän vapaat huoneet ja huoneistot päivän hinnoin.',
+      lead: 'Kumppanimme haku näyttää Levin ja Kittilän vapaat huoneet ja huoneistot päivän hinnoin.',
       chips: [
         { label: 'Levi', destination: 'Levi', sid: 'rentals_levi_first_weeks' },
         { label: 'Kittilä', destination: 'Kittilä', sid: 'rentals_kittila_first_weeks' },
@@ -128,8 +128,8 @@ export const TOWN_KITTILA_LEVI: HousingCopyMap = {
       'Population and growth from Statistics Finland, Kittilän Vuokratalot Oy from the municipality’s and the company’s own pages, Levi seasonal prices from Yle, 25 May 2023. Checked 24 December 2026.',
     checked: 'Checked 24 December 2026',
     intro: [
-      'Kittilä had 6,973 residents at the end of 2025 and grew 2.0 percent in a year, the second-fastest growth among Lapland’s municipalities: only Pelkosenniemi grew faster, at 2.4 percent (Statistics Finland). The engine is Levi: in 2017 Levin Matkailu Oy estimated that the resort area would hire just over 2,000 seasonal workers for the winter season (Yle, 25 Oct 2017).',
-      'Levi’s rental market follows the season: an 80 m² alpine-style flat near the centre cost €750 a month from May to November, €2,000 a week in high season and €1,650 a month year-round (Yle, 25 May 2023). You may also be unable to get an official address at a holiday apartment.',
+      'Kittilä had 6,973 residents at the end of 2025 and grew 2.0 percent in a year, the second-fastest growth among Lapland’s municipalities. Only Pelkosenniemi grew faster, at 2.4 percent (Statistics Finland). The engine is Levi. In 2017 Levin Matkailu Oy estimated that the resort area would hire just over 2,000 seasonal workers for the winter season (Yle, 25 Oct 2017).',
+      'Levi’s rental market follows the season. An 80 m² alpine-style flat near the centre cost €750 a month from May to November, €2,000 a week in high season and €1,650 a month year-round (Yle, 25 May 2023). You may also be unable to get an official address at a holiday apartment.',
       'A permanent rental is likelier in Kittilä village than in Levi centre. The municipality’s flats are let by Kittilän Vuokratalot Oy, and you apply online through the company’s site (kittila.fi, Kittilän Vuokratalot).',
     ],
     sections: [
@@ -150,7 +150,7 @@ export const TOWN_KITTILA_LEVI: HousingCopyMap = {
             title: 'Oikotie, Vuokraovi and TA-Asunnot',
             body: 'Private and agency listings under the municipality Kittilä; Levi homes are in the same search. TA-Asunnot has its own vacant rental flats in Kittilä.',
             href: 'https://asunnot.oikotie.fi/vuokra-asunnot/kittil%C3%A4',
-            linkLabel: 'Oikotie: rentals in Kittilä',
+            linkLabel: 'Rentals in Kittilä on Oikotie',
             event: 'oikotie',
           },
           {
@@ -162,7 +162,7 @@ export const TOWN_KITTILA_LEVI: HousingCopyMap = {
           },
           {
             title: 'The Levi housing group on Facebook',
-            body: 'The fastest channel in the fell village and where seasonal workers often find their flat. Nobody vouches for it: never pay a deposit before a viewing, and get the contract in writing.',
+            body: 'This is the fastest channel in the fell village, and seasonal workers often find their flat here. Nobody vouches for the listings, so never pay a deposit before a viewing, and get the contract in writing.',
           },
         ],
       },
@@ -176,13 +176,13 @@ export const TOWN_KITTILA_LEVI: HousingCopyMap = {
           rows: [
             ['Studios', '17.25', '20.49'],
             ['Two-room flats', '12.87', '15.07'],
-            ['Three rooms and larger', '11.08', '13.98'],
+            ['Three rooms or more', '11.08', '13.98'],
             ['All flats', '13.14', '15.99'],
           ],
           foot: 'Statistics Finland, rents 2026Q3, table 15fa. No separate figure is published for Kittilä, and Levi’s seasonal rents are not in the statistics at all.',
         },
         paras: [
-          '<strong>The Levi example (Yle, 25 May 2023):</strong> an 80 m² alpine-style flat at €750 a month from May to November = €9.38 per m², €2,000 a week in high season, €1,650 a month year-round = €20.63 per m². The same flat is cheaper than the regional average in summer and dearer than the national studio price year-round.',
+          '<strong>The Levi example (Yle, 25 May 2023).</strong> An 80 m² alpine-style flat cost €750 a month from May to November (€9.38 per m²), €2,000 a week in high season and €1,650 a month year-round (€20.63 per m²). The same flat is cheaper than the regional average in summer and dearer than the national studio price year-round.',
         ],
       },
       {
@@ -199,7 +199,7 @@ export const TOWN_KITTILA_LEVI: HousingCopyMap = {
             ['4 persons', '875'],
             ['Each additional person', '+129'],
           ],
-          foot: 'Kela, general housing allowance 2026. The allowance is at most 70 % of accepted housing costs. In a holiday apartment without a registered address the conditions are not met.',
+          foot: 'Kela, general housing allowance 2026. The allowance is at most 70% of accepted housing costs. In a holiday apartment without a registered address the conditions are not met.',
         },
       },
       {
@@ -216,7 +216,7 @@ export const TOWN_KITTILA_LEVI: HousingCopyMap = {
     faqs: [
       {
         q: 'Where do I find a winter rental at Levi?',
-        a: 'Most likely from your employer: resort companies rent row houses and holiday apartments for staff for the whole season. On the open market Levi’s flats are let by the week in winter (Yle, 25 May 2023), so monthly rent is mainly possible from May to November. The municipal company has flats both in Kittilä village and in Sirkka at Levi (Kittilän Vuokratalot).',
+        a: 'Most likely from your employer. Resort companies rent row houses and holiday apartments for staff for the whole season. On the open market Levi’s flats are let by the week in winter (Yle, 25 May 2023), so monthly rent is mainly possible from May to November. The municipal company has flats both in Kittilä village and in Sirkka at Levi (Kittilän Vuokratalot).',
       },
       {
         q: 'How do I apply for a municipal flat in Kittilä?',
@@ -226,8 +226,8 @@ export const TOWN_KITTILA_LEVI: HousingCopyMap = {
     cta: {
       partner: 'hotels',
       kicker: 'The first nights',
-      h2: 'Before the flat is free.',
-      lead: 'The partner search shows free rooms and apartments at Levi and in Kittilä at today’s prices.',
+      h2: 'Before a flat becomes available.',
+      lead: 'The partner search shows available rooms and apartments at Levi and in Kittilä at today’s prices.',
       chips: [
         { label: 'Levi', destination: 'Levi', sid: 'rentals_levi_first_weeks' },
         { label: 'Kittilä', destination: 'Kittilä', sid: 'rentals_kittila_first_weeks' },

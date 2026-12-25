@@ -25,7 +25,7 @@ const copy: HousingPageCopy = {
   checked: 'Kontrollerat 24 december 2026',
   intro: [
     'Kemi har 19 339 invånare, Torneå 20 823 och Keminmaa 7 576 (Statistikcentralen, 31 dec 2025). De tre kommunerna gränsar till varandra, så bostaden kan ligga i en annan kommun än jobbet.',
-    'De kommunala hyresbolagen är det första stället att vända sig till: Kemis kommunala bostäder drivs av Kiinteistö Oy Itätuuli (kemi.fi), stadens största hyresvärd, med bostäder inom fem kilometer från centrum (kiinteistoitatuuli.fi). Keminmaan Vuokra-asunnot Oy har 18 fastigheter med omkring 300 bostäder (keminmaa.fi). Varje bolag har sin egen webbansökan. I Torneå förvaltas stadens bostäder av Tornion Krunni Oy, dit Tornion Vuokra-asunnot Oy hör (tornio.fi).',
+    'De kommunala hyresbolagen är det första stället att vända sig till. Kemis kommunala bostäder sköts av Kiinteistö Oy Itätuuli (kemi.fi), stadens största hyresvärd, med bostäder inom fem kilometer från centrum (kiinteistoitatuuli.fi). Keminmaan Vuokra-asunnot Oy har 18 fastigheter med omkring 300 bostäder (keminmaa.fi). Varje bolag har sin egen webbansökan. I Torneå förvaltas stadens bostäder av Tornion Krunni Oy, dit Tornion Vuokra-asunnot Oy hör (tornio.fi).',
     'Statistikcentralens aktuella hyrestabell har ingen separat rad för Kemi eller Torneå, så nedan visas siffran för landskapet Lappland. Rovaniemis siffror finns på stadens egen sida.',
   ],
   sections: [
@@ -72,29 +72,29 @@ const copy: HousingPageCopy = {
       band: true,
       cards: [
         {
-          title: 'Kemi: Kiinteistö Oy Itätuuli',
-          body: 'Stadens hyresbostäder. Itätuuli är Kemis största hyresvärd, och bolagets bostäder ligger inom fem kilometer från centrum. Bolagets egen webbansökan gäller i fyra månader, och ingen deposition tas ut. Visit Kemis företagssida listar också de privata förmedlarna: Forenom, Habita Kemi, HVC Group, Kiinteistömaailma, KVP Group, OP Koti Kemi, Pihlajaniemi & Co, Solecco och AJK Asunnot.',
+          title: 'Kiinteistö Oy Itätuuli i Kemi',
+          body: 'Stadens hyresbostäder. Itätuuli är Kemis största hyresvärd, och bolagets bostäder ligger inom fem kilometer från centrum. Bolagets egen webbansökan gäller i fyra månader, och ingen deposition tas ut. Visit Kemis företagssida listar också de privata förmedlarna Forenom, Habita Kemi, HVC Group, Kiinteistömaailma, KVP Group, OP Koti Kemi, Pihlajaniemi & Co, Solecco och AJK Asunnot.',
           href: 'https://www.kemi.fi/asuminen-ja-ymparisto/asuminen/vuokra-asunnot/',
           linkLabel: 'kemi.fi: Hyresbostäder',
           event: 'kemi_city',
         },
         {
           title: 'Keminmaan Vuokra-asunnot Oy',
-          body: 'Det kommunägda bostadsbolaget: 18 fastigheter med omkring 300 bostäder, och vatten och uppvärmning ingår i hyran. Bolagets egen webbansökan gäller i tre månader, och depositionen är en månadshyra.',
+          body: 'Det kommunägda bostadsbolaget har 18 fastigheter med omkring 300 bostäder, och vatten och uppvärmning ingår i hyran. Bolagets egen webbansökan gäller i tre månader, och depositionen är en månadshyra.',
           href: 'https://www.keminmaanvuokra-asunnot.fi/asunnonhaku.html',
           linkLabel: 'Keminmaan Vuokra-asunnot: Så ansöker du',
           event: 'keminmaa',
         },
         {
-          title: 'Torneå: Tornion Krunni Oy',
-          body: 'Förvaltar Tornion Vuokra-asunnot Oy, Tornion Oppilasasuntola Oy och Tornion Palveluasunnot Oy; stadens lokalenhet sköter också de bostäder som staden äger direkt. Bostadsfrågor per telefon, och stadens sida pekar också på privata hyresvärdar och förmedlare.',
+          title: 'Tornion Krunni Oy i Torneå',
+          body: 'Förvaltar Tornion Vuokra-asunnot Oy, Tornion Oppilasasuntola Oy och Tornion Palveluasunnot Oy; stadens lokalenhet sköter också de bostäder som staden äger direkt. Bostadsfrågor sköts per telefon, och stadens sida hänvisar också till privata hyresvärdar och förmedlare.',
           href: 'https://www.tornio.fi/asuminen-ja-ymparisto/asuminen/vuokra-asunnot/',
           linkLabel: 'tornio.fi: Hyresbostäder',
           event: 'tornio_city',
         },
         {
           title: 'Oikotie och Vuokraovi',
-          body: 'Privata annonser och förmedlarannonser. Sök på Kemi, Torneå och Keminmaa var för sig: på portalerna är varje kommun en egen sökning.',
+          body: 'Privata annonser och förmedlarannonser. Sök på Kemi, Torneå och Keminmaa var för sig, eftersom varje kommun är en egen sökning på portalerna.',
           href: 'https://asunnot.oikotie.fi/vuokra-asunnot/kemi',
           linkLabel: 'Oikotie: hyresbostäder i Kemi',
           event: 'oikotie',

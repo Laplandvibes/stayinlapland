@@ -94,7 +94,7 @@ const TUKIOSIO = new Set(['asumistuki', 'housing-allowance']);
 /** Vuokrasivun luettelo kaikista 21 kunnasta. */
 const KUNNAT_OTSIKKO: Record<Lang, readonly [string, string]> = {
   fi: ['Kaikki Lapin kunnat', 'Missä asunto on vapaana, missä jonotetaan.'],
-  en: ['All municipalities in Lapland', 'Where flats are free and where people queue.'],
+  en: ['All municipalities in Lapland', 'Where flats are available and where people queue.'],
   sv: ['Alla kommuner i Lappland', 'Var det finns lediga bostäder och var det är kö.'],
   de: ['Alle Gemeinden in Lappland', 'Wo Wohnungen frei sind und wo es Wartelisten gibt.'],
   fr: ['Toutes les communes de Laponie', 'Où il y a des logements libres et où il faut attendre.'],

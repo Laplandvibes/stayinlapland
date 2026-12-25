@@ -18,13 +18,13 @@ const copy: HousingPageCopy = {
     eyebrow: 'De um mês a um inverno',
     title: 'Um mês na Lapônia.',
     subtitle:
-      'Um apartamento mobiliado para alugar, uma cabana por semana ou moradia oferecida pelo empregador: três jeitos de viver na Lapônia de um mês a um inverno inteiro, e o que cada contrato exige de você.',
+      'Um apartamento mobiliado para alugar, uma cabana por semana ou moradia oferecida pelo empregador são três jeitos de viver na Lapônia de um mês a um inverno inteiro. Veja o que cada contrato exige de você.',
   },
   authorNote:
-    'Legislação do Finlex (Lei de Locação Residencial 481/1995, alteração 531/2026), comunicação de endereço da Agência de Serviços de Dados Digitais e Populacionais, detalhes das cabanas do feed de produtos da Lomarengas. Verificado em 15 de novembro de 2026.',
+    'Legislação do Finlex (Lei de Locação Residencial 481/1995, alteração 531/2026), comunicação de endereço da Agência de Serviços de Dados Digitais e Populacionais, detalhes das cabanas fornecidos pela Lomarengas. Verificado em 15 de novembro de 2026.',
   intro: [
-    'Um mês de trabalho remoto em Levi, um inverno em Rovaniemi ou uma temporada em uma estação de esqui: uma estadia mais longa na Lapônia costuma se resumir a uma de três opções. Elas diferem no preço, mas ainda mais no tipo de contrato que você acaba tendo e no que a lei passa a proteger.',
-    'Se você está vindo a passeio, e não para morar, os hotéis e as cabanas estão no nosso site irmão <a href="https://laplandstays.com/br/" target="_blank" rel="noopener">laplandstays.com</a> e as vilas em <a href="https://laplandluxuryvillas.com/br/" target="_blank" rel="noopener">laplandluxuryvillas.com</a>.',
+    'Pode ser um mês de trabalho remoto em Levi, um inverno em Rovaniemi ou uma temporada em uma estação de esqui. Uma estadia mais longa na Lapônia costuma se resumir a uma de três opções. Elas diferem no preço, mas ainda mais no tipo de contrato que você acaba tendo e no que a lei passa a proteger.',
+    'Se você está vindo a passeio, e não para morar, os hotéis e as cabanas estão no nosso site irmão <a href="https://laplandstays.com/br/" target="_blank" rel="noopener">laplandstays.com</a> e as villas em <a href="https://laplandluxuryvillas.com/br/" target="_blank" rel="noopener">laplandluxuryvillas.com</a>.',
   ],
   sections: [
     {
@@ -34,7 +34,7 @@ const copy: HousingPageCopy = {
       cards: [
         {
           title: 'Apartamento mobiliado para alugar',
-          body: 'Um <strong>contrato de locação residencial</strong>, para uma estadia mais longa em geral por prazo determinado. A lei de locação protege você: a caução é de no máximo três meses de aluguel e, a partir de 1º de outubro de 2026, deve ser devolvida em até 14 dias.',
+          body: 'Um <strong>contrato de locação residencial</strong>, para uma estadia mais longa em geral por prazo determinado. A lei de locação protege você. A caução é de no máximo três meses de aluguel e, a partir de 1º de outubro de 2026, deve ser devolvida em até 14 dias.',
           href: '/rentals',
           linkLabel: 'Aluguel cidade por cidade',
         },
@@ -55,9 +55,9 @@ const copy: HousingPageCopy = {
       kicker: 'O contrato',
       h2: 'Um contrato por prazo determinado não pode ser encerrado antes.',
       bullets: [
-        '<strong>Um contrato por prazo determinado vale até a data escrita nele.</strong> O locatário não pode dar aviso prévio no meio do prazo. Ele só pode terminar antes por acordo com o locador ou nas situações específicas previstas na lei (União Finlandesa de Consumidores, lei de locação).',
+        '<strong>Um contrato por prazo determinado vale até a data escrita nele.</strong> O locatário não pode dar aviso prévio no meio do prazo. O contrato só pode terminar antes por acordo com o locador ou nas situações específicas previstas na lei (União Finlandesa de Consumidores, lei de locação).',
         '<strong>Se você não sabe por quanto tempo vai ficar,</strong> peça um contrato por prazo indeterminado. O locatário pode rescindi-lo com aviso prévio, e o prazo de aviso prévio do locatário não muda na reforma de 1º de outubro de 2026 (Rakli).',
-        '<strong>Contratos curtos em sequência:</strong> se o mesmo locatário recebe mais de duas vezes seguidas um contrato por prazo determinado de três meses ou menos, o contrato passa a valer como por prazo indeterminado, seja qual for a data final que ele traga.',
+        '<strong>Contratos curtos em sequência.</strong> Se o mesmo locatário recebe mais de duas vezes seguidas um contrato por prazo determinado de três meses ou menos, o contrato passa a valer como por prazo indeterminado, seja qual for a data final que ele traga.',
         '<strong>A lei de locação não cobre tudo.</strong> Ela se aplica a um apartamento alugado para morar, mas não à atividade de empresas de hospedagem (Lei de Locação Residencial, artigos 1 e 2). Antes de assinar, pergunte se você está recebendo um contrato de locação residencial ou um contrato de hospedagem.',
         '<strong>A caução</strong> é de no máximo três meses de aluguel. A partir de 1º de outubro de 2026, ela deve ser devolvida, ou a sua retenção comunicada, em até 14 dias após o fim da locação.',
       ],
@@ -65,7 +65,7 @@ const copy: HousingPageCopy = {
     {
       id: 'address',
       kicker: 'Comunicação de endereço',
-      h2: 'Três meses ou mais: comunique o seu endereço.',
+      h2: 'Comunique o seu endereço se for ficar três meses ou mais.',
       paras: [
         'Segundo a Agência de Serviços de Dados Digitais e Populacionais, você comunica uma mudança sempre que o seu endereço de residência muda e a estadia dura pelo menos três meses. Se você voltar ao mesmo endereço permanente em até um ano, a mudança é temporária e o seu endereço permanente continua em vigor.',
         'A comunicação pode ser feita a partir de um mês antes do dia da mudança e, no máximo, até uma semana depois dela. Para uma mudança definitiva, o restante, como pneus de inverno, contrato de eletricidade e posto de saúde, está na <a href="/moving-to-lapland/">lista de tarefas da mudança</a>.',

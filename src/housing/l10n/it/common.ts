@@ -11,13 +11,13 @@ const common: HousingCommonCopy = {
     "sourcesSummary": "Fonti e foto",
     "sourcesLead": "Ogni dato di questa pagina proviene da una di queste fonti. I dati calcolati mostrano la formula.",
     "updated": "Verificato il 15 novembre 2026",
-    "readMore": "Continua a leggere",
+    "readMore": "Continui a leggere",
     "faqKicker": "Le più richieste",
     "faqH2": "Prima di trasferirsi.",
     "siblingsKicker": "Vivere in Lapponia",
     "siblingsH2": "Le altre pagine sull’abitare.",
     "photoCredit": "Foto: LaplandVibes",
-    "affiliateNote": "Link di un partner: una prenotazione ci frutta una commissione, il prezzo per Lei resta lo stesso.",
+    "affiliateNote": "Link di un partner. Una prenotazione ci frutta una commissione, il prezzo per Lei resta lo stesso.",
     "onThisPage": "In questa pagina",
     "photo": "Foto",
     "photosHeading": "Crediti fotografici",
@@ -27,12 +27,12 @@ const common: HousingCommonCopy = {
     "kicker": "Sito gemello · LaplandWork.com",
     "h2a": "Prima il lavoro,",
     "h2b": "poi arriva la casa.",
-    "body": "LaplandWork.com raccoglie le offerte di lavoro aperte in Lapponia: stazioni sciistiche, hotel, aziende di attività all’aperto e sanità. I lavori stagionali includono spesso l’alloggio, quindi guardi prima le offerte e solo dopo cerchi un appartamento.",
-    "stripText": "LaplandWork.com: offerte di lavoro aperte nelle stazioni sciistiche, negli hotel e nella sanità della Lapponia.",
-    "cta": "Sfoglia le offerte",
+    "body": "LaplandWork.com raccoglie le offerte di lavoro aperte in Lapponia nelle stazioni sciistiche, negli hotel, nelle aziende di attività all’aperto e nella sanità. I lavori stagionali includono spesso l’alloggio, quindi guardi prima le offerte e solo dopo cerchi un appartamento.",
+    "stripText": "LaplandWork.com raccoglie le offerte di lavoro nelle stazioni sciistiche, negli hotel e nella sanità della Lapponia.",
+    "cta": "Sfogli le offerte",
     "image": "/images/housing-yllas-hiihtokeskus.webp",
     "alt": "Il noleggio sci e la scuola di sci della stazione di Ylläs in estate, con i cannoni da neve riposti sotto la tettoia",
-    "caption": "Ylläs a luglio 2026: i cannoni da neve aspettano la stagione. Foto: LaplandVibes."
+    "caption": "Ylläs a luglio 2026, i cannoni da neve aspettano la stagione. Foto: LaplandVibes."
   },
   "sourceLabels": {
     "tkVuokrat": "Statistics Finland (istituto nazionale di statistica): Affitti delle abitazioni, appartamenti in affitto a libero mercato, affitto medio per m² 2026T3 (tabella 15fa, consultata il 24 dic 2026)",
@@ -126,10 +126,10 @@ const common: HousingCommonCopy = {
     "simerock": "Simerock 13–14 ago 2027",
     "arcticSnowHotel": "Arctic SnowHotel: apertura il 15 dic 2026"
   },
-  "adsNote": "Link di affiliazione: se si iscrive tramite questi link riceviamo una piccola commissione. Il prezzo per Lei resta lo stesso.",
+  "adsNote": "Link di affiliazione. Se si iscrive tramite questi link riceviamo una piccola commissione. Il prezzo per Lei resta lo stesso.",
   "adsWrap": {
     "moving": {
-      "kicker": "Pubblicità · intorno al trasloco",
+      "kicker": "Pubblicità · per il trasloco",
       "title": "Elettricità e internet sistemati prima del giorno del trasloco",
       "lead": "Entrambi si possono attivare online prima di avere le chiavi in mano, così la nuova casa ha corrente e connessione fin dalla prima sera."
     },
@@ -145,21 +145,21 @@ const common: HousingCommonCopy = {
     },
     "renting": {
       "kicker": "Pubblicità · per gli inquilini",
-      "title": "Oltre all’affitto: elettricità e un piano telefonico",
+      "title": "Oltre all’affitto servono elettricità e un piano telefonico",
       "lead": "Di solito l’inquilino stipula da sé il contratto di fornitura elettrica, e si può fare online prima del giorno del trasloco. Un numero finlandese semplifica le operazioni bancarie e i servizi Suomi.fi, e una eSIM copre i primi giorni, finché non ha un numero finlandese."
     },
     "winter": {
       "kicker": "Pubblicità · il Suo primo inverno",
       "title": "Vestirsi bene per l’inverno in Lapponia",
       "lead": "Nella vita di tutti i giorni il freddo richiede un cappotto caldo e un buon abbigliamento a strati. Conviene procurarsi entrambi prima dei grandi freddi.",
-      "note": "Link di affiliazione: se acquista tramite questi link riceviamo una piccola commissione. Il prezzo per Lei resta lo stesso."
+      "note": "Link di affiliazione. Se acquista tramite questi link riceviamo una piccola commissione. Il prezzo per Lei resta lo stesso."
     }
   },
   "cabins": {
     "ad": "Pubblicità",
     "kicker": "Una baita a settimana",
     "h2": "Baite disponibili, con foto.",
-    "lead": "Le baite si affittano a settimana, anche per più settimane consecutive. I dettagli provengono dal feed prodotti di Lomarengas e si aggiornano ogni giorno.",
+    "lead": "Le baite si affittano a settimana, anche per più settimane consecutive. I dettagli provengono dai dati di Lomarengas e si aggiornano ogni giorno.",
     "tabs": {
       "levi": "Levi",
       "yllas": "Ylläs",
@@ -170,10 +170,10 @@ const common: HousingCommonCopy = {
     "guests": "Ospiti",
     "bedrooms": "Camere da letto",
     "size": "Superficie",
-    "view": "Vedi la baita",
+    "view": "Veda la baita",
     "browseAll": "Tutte le {count} baite: {area}",
-    "note": "Link di affiliazione: se prenota tramite Lomarengas riceviamo una piccola commissione. Il prezzo per Lei resta lo stesso. Apra una baita per vedere le settimane libere e il prezzo della Sua settimana. La pagina di prenotazione di Lomarengas si apre in inglese (il sito è disponibile in finlandese e in inglese).",
-    "updated": "Feed aggiornato"
+    "note": "Link di affiliazione. Se prenota tramite Lomarengas riceviamo una piccola commissione. Il prezzo per Lei resta lo stesso. Apra una baita per vedere le settimane libere e il prezzo della Sua settimana. La pagina di prenotazione di Lomarengas si apre in inglese (il sito è disponibile in finlandese e in inglese).",
+    "updated": "Dati aggiornati"
   }
 };
 

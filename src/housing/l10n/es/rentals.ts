@@ -28,22 +28,22 @@ const copy: HousingPageCopy = {
     'Alquileres por m²: estadística de alquileres de Statistics Finland, viviendas de alquiler del mercado libre, julio–septiembre de 2026. Empresas municipales de vivienda comprobadas en las páginas de los municipios y de las propias empresas el 24 de diciembre de 2026.',
   checked: 'Comprobado el 24 de diciembre de 2026',
   intro: [
-    'En Laponia un apartamento de alquiler procede de una de estas tres fuentes: la empresa de vivienda del propio municipio, los portales nacionales o los grupos locales. Empiece por el municipio. Sus empresas poseen cientos de viviendas, por ejemplo unas 300 en Keminmaa, unas 720 en Sodankylä, 560 en Kemijärvi y más de 500 en Inari, y se puede solicitar una incluso cuando ahora mismo no hay ninguna libre.',
-    'El precio depende de dónde se mude. En Rovaniemi un estudio de 30 m² cuesta de media unos 560 € al mes; en el resto de Laponia, menos. En los pueblos de montaña el alquiler sigue a la temporada, así que para el invierno pregunte primero a su empleador por el alojamiento para el personal.',
+    'En Laponia los apartamentos de alquiler se encuentran por tres vías, que son la empresa de vivienda del propio municipio, los portales nacionales y los grupos locales. Empiece por el municipio. Sus empresas poseen cientos de viviendas, por ejemplo unas 300 en Keminmaa, unas 720 en Sodankylä, 560 en Kemijärvi y más de 500 en Inari, y se puede solicitar una incluso cuando ahora mismo no hay ninguna libre.',
+    'El precio depende de dónde se mude. En Rovaniemi un estudio de 30 m² cuesta de media unos 560 € al mes; en el resto de Laponia, menos. En los pueblos de montaña el alquiler varía según la temporada, así que para el invierno pregunte primero a su empleador por el alojamiento para el personal.',
   ],
   sections: [
     {
       id: 'towns',
       kicker: 'Dónde están las viviendas',
       h2: 'Localidad por localidad.',
-      lead: 'Cada localidad tiene su propia página: la empresa municipal de vivienda y cómo solicitar, el nivel de los alquileres y el límite de Kela. El alojamiento para el personal en Ylläs se explica en la página de los trabajadores de temporada.',
+      lead: 'Cada municipio tiene su propia página con los arrendadores, cómo solicitar vivienda, los alquileres y la vida diaria. El resto está en la lista que hay debajo de las tarjetas. El alojamiento para el personal en Ylläs se explica en la página de los trabajadores de temporada.',
       band: true,
       cards: [
         {
           title: 'Rovaniemi',
           image: { src: '/images/housing-rovaniemi-card-talvikatu.webp', alt: 'Edificios de apartamentos y gente caminando por una calle nevada de Rovaniemi en enero' },
           body:
-            'La página de la ciudad remite a los arrendadores KAS asunnot, M2-Kodit, Tarveasunnot, Avara y Lumo, y a los servicios de búsqueda Oikotie, Vuokraovi y Qasa. Los estudiantes solicitan a la Fundación Domus Arctica DAS (unas 1700 viviendas, 700 de ellas estudios) y los menores de 30 años a NAL Rovaniemi. La solicitud a DAS es válida durante tres meses, y los estudiantes nuevos tienen prioridad en agosto y septiembre.',
+            'La página de la ciudad remite a los arrendadores KAS asunnot, M2-Kodit, Tarveasunnot, Avara y Lumo, y a los servicios de búsqueda Oikotie, Vuokraovi y Qasa. Los estudiantes solicitan vivienda a la Fundación Domus Arctica DAS (unas 1700 viviendas, 700 de ellas estudios) y los menores de 30 años a NAL Rovaniemi. La solicitud a DAS es válida durante tres meses, y los estudiantes nuevos tienen prioridad en agosto y septiembre.',
           href: '/rentals/rovaniemi',
           linkLabel: 'Alquiler en Rovaniemi',
         },
@@ -120,13 +120,13 @@ const copy: HousingPageCopy = {
         foot: 'Statistics Finland, alquileres del 3.er trimestre de 2026, tabla 15fa. Contrato nuevo = contratos iniciados durante el trimestre; muestran lo que se pide ahora mismo.',
       },
       paras: [
-        '<strong>Cómo calcularlo:</strong> multiplique el alquiler por m² por la superficie. En Rovaniemi un estudio de 30 m² cuesta de media unos 560 € al mes (18,63 × 30) y unos 600 € en un contrato nuevo (20,14 × 30, la cifra de estudios en contratos nuevos de Rovaniemi). Un apartamento de un dormitorio de 50 m²: unos 720 € al mes (14,40 × 50). El agua y la electricidad suelen ir aparte.',
+        '<strong>Cómo calcularlo:</strong> multiplique el alquiler por m² por la superficie. En Rovaniemi un estudio de 30 m² cuesta de media unos 560 € al mes (18,63 × 30) y unos 600 € en un contrato nuevo (20,14 × 30, la cifra de estudios en contratos nuevos de Rovaniemi). Un apartamento de un dormitorio de 50 m² cuesta unos 720 € al mes (14,40 × 50). El agua y la electricidad suelen ir aparte.',
         'Los alquileres por metro cuadrado de Laponia están por debajo de la media nacional en todos los tamaños de vivienda, y la diferencia es menor en los apartamentos de un dormitorio.',
       ],
       note: {
         label: 'Lo que la estadística no ve',
         body:
-          'Los alquileres de temporada en las estaciones de esquí y los alquileres amueblados de corta duración no figuran en estas cifras. Cerca del centro de Levi, un apartamento de 80 m² de estilo alpino costaba 750 € al mes de mayo a noviembre, 2000 € por semana en temporada alta y 1650 € al mes todo el año (Yle, 25 de mayo de 2023): el mismo apartamento con tres precios.',
+          'Los alquileres de temporada en las estaciones de esquí y los alquileres amueblados de corta duración no figuran en estas cifras. Cerca del centro de Levi, un apartamento de 80 m² de estilo alpino costaba 750 € al mes de mayo a noviembre, 2000 € por semana en temporada alta y 1650 € al mes todo el año (Yle, 25 de mayo de 2023). Es el mismo apartamento con tres precios.',
       },
     },
     {
@@ -134,7 +134,7 @@ const copy: HousingPageCopy = {
       kicker: 'Ayuda a la vivienda de Kela',
       h2: 'El límite depende del municipio.',
       lead:
-        'La ayuda general a la vivienda (asumistuki) cubre como máximo el 70 % de los gastos de vivienda aceptados, y esos gastos tienen un límite que depende del municipio y del tamaño del hogar. Kela clasifica los municipios en tres grupos: Rovaniemi está en el grupo de los 24 municipios mayores, y todos los demás municipios de Laponia pertenecen a «otros municipios», con un límite más bajo.',
+        'La ayuda general a la vivienda (asumistuki) cubre como máximo el 70 % de los gastos de vivienda aceptados, y esos gastos tienen un límite que depende del municipio y del tamaño del hogar. Kela clasifica los municipios en tres grupos. Rovaniemi está en el grupo de los 24 municipios mayores, y todos los demás municipios de Laponia pertenecen a «otros municipios», con un límite más bajo.',
       table: {
         caption: 'Gastos máximos de vivienda en 2026, €/mes',
         head: ['Tamaño del hogar', 'Rovaniemi', 'Otros municipios de Laponia'],
@@ -159,7 +159,7 @@ const copy: HousingPageCopy = {
         '<strong>La fianza es como máximo de tres meses de alquiler</strong> (Ley de arrendamientos de vivienda, artículo 8). Lo habitual es uno o dos meses.',
         '<strong>Desde el 1 de octubre de 2026 la fianza debe devolverse</strong>, o justificarse por escrito su retención, en un plazo de 14 días desde el fin del contrato o la entrega de la vivienda (reforma en vigor desde el 1 de octubre de 2026, Rakli).',
         '<strong>El preaviso del inquilino es de un mes.</strong> En los contratos firmados a partir del 1 de octubre de 2026, el preaviso del arrendador es de tres meses, y de cuatro si el contrato ha durado de forma continuada al menos dos años (Rakli). Los contratos firmados antes del 1 de octubre de 2026 conservan los preavisos anteriores (Kuluttajaliitto).',
-        '<strong>Un contrato de duración determinada obliga a ambas partes hasta el final.</strong> En el trabajo de temporada, la vivienda del empleador suele estar ligada al empleo: lea qué ocurre si el trabajo termina antes que la temporada.',
+        '<strong>Un contrato de duración determinada obliga a ambas partes hasta el final.</strong> En el trabajo de temporada, la vivienda del empleador suele estar ligada al empleo. Lea qué ocurre si el trabajo termina antes que la temporada.',
         '<strong>Casi siempre se consulta el historial crediticio.</strong> Una anotación por impago no impide alquilar, pero entonces es más fácil conseguir vivienda con una empresa municipal o un arrendador particular que con las grandes cadenas.',
       ],
     },
@@ -170,7 +170,7 @@ const copy: HousingPageCopy = {
       bullets: [
         'No pague nunca una fianza antes de una visita o de un recorrido en vídeo en el que se vean la vivienda y las llaves en la misma imagen.',
         'Contrato por escrito, con el nombre del arrendador y su número de identificación empresarial o personal. Una empresa municipal de vivienda es el punto de partida más seguro si no conoce el mercado.',
-        'Un alquiler amueblado de corta duración no es un arrendamiento de vivienda: puede que en un apartamento vacacional no consiga una dirección oficial, y sin ella se complican los trámites cotidianos, como las consultas de crédito (Yle, 25 de mayo de 2023).',
+        'Un alquiler amueblado de corta duración no es un arrendamiento de vivienda. Puede que en un apartamento vacacional no consiga una dirección oficial, y sin ella se complican los trámites cotidianos, como las consultas de crédito (Yle, 25 de mayo de 2023).',
       ],
     },
   ],

@@ -28,7 +28,7 @@ const copy: HousingPageCopy = {
     'Huren per m²: huurstatistiek van Statistics Finland, vrijesectorhuurwoningen, juli–september 2026. De gemeentelijke woningbedrijven zijn op 24 december 2026 gecontroleerd op de eigen sites van de gemeenten en bedrijven.',
   checked: 'Gecontroleerd op 24 december 2026',
   intro: [
-    'In Lapland komt een huurwoning uit een van drie bronnen: het woningbedrijf van de gemeente zelf, de landelijke portalen of lokale groepen. Begin bij de gemeente. De gemeentelijke bedrijven bezitten honderden woningen, bijvoorbeeld ongeveer 300 in Keminmaa, ongeveer 720 in Sodankylä, 560 in Kemijärvi en meer dan 500 in Inari, en u kunt zich ook aanmelden als er nu niets vrij is.',
+    'In Lapland vindt u een huurwoning bij het woningbedrijf van de gemeente zelf, op de landelijke portalen of in lokale groepen. Begin bij de gemeente. De gemeentelijke bedrijven bezitten honderden woningen, bijvoorbeeld ongeveer 300 in Keminmaa, ongeveer 720 in Sodankylä, 560 in Kemijärvi en meer dan 500 in Inari, en u kunt zich ook aanmelden als er nu niets vrij is.',
     'De prijs hangt af van waar u gaat wonen. In Rovaniemi kost een studio van 30 m² gemiddeld ongeveer € 560 per maand, elders in Lapland minder. In de fjelddorpen volgt de huur het seizoen, dus vraag voor de winter eerst uw werkgever naar personeelshuisvesting.',
   ],
   sections: [
@@ -36,7 +36,7 @@ const copy: HousingPageCopy = {
       id: 'towns',
       kicker: 'Waar de woningen zijn',
       h2: 'Plaats voor plaats.',
-      lead: 'Elke plaats heeft een eigen pagina: het gemeentelijke woningbedrijf en hoe u zich aanmeldt, het huurniveau en het plafond van Kela. Personeelshuisvesting in Ylläs staat op de pagina voor seizoenswerkers.',
+      lead: 'Elke plaats heeft een eigen pagina met het gemeentelijke woningbedrijf, hoe u zich aanmeldt, het huurniveau en het plafond van Kela. Personeelshuisvesting in Ylläs staat op de pagina voor seizoenswerkers.',
       band: true,
       cards: [
         {
@@ -57,9 +57,9 @@ const copy: HousingPageCopy = {
         },
         {
           title: 'Kemijärvi',
-          image: { src: '/images/housing-kemijarvi-card-kerrostalo.webp', alt: 'Een flatgebouw en een oude den in Kemijärvi op een juli-avond' },
+          image: { src: '/images/housing-kemijarvi-card-kerrostalo.webp', alt: 'Een flatgebouw en een oude den in Kemijärvi op een juliavond' },
           body:
-            'De twee vastgoedbedrijven van de stad bezitten 560 huurwoningen, en de begroting streeft ernaar dat 80–85 procent daarvan verhuurd is, dus er staan echt woningen leeg. Een aanvraag is vier maanden geldig. De rijtjeshuizen van Vuostimo liggen op 14 km van Pyhätunturi.',
+            'De twee vastgoedbedrijven van de stad bezitten 560 huurwoningen, en de begroting streeft ernaar dat 80–85 procent daarvan verhuurd is, dus er staan woningen leeg. Een aanvraag is vier maanden geldig. De rijtjeshuizen van Vuostimo liggen op 14 km van Pyhätunturi.',
           href: '/rentals/kemijarvi',
           linkLabel: 'Huren in Kemijärvi',
         },
@@ -73,7 +73,7 @@ const copy: HousingPageCopy = {
         },
         {
           title: 'Kittilä en Levi',
-          image: { src: '/images/housing-kittila-levi-card-kyla.webp', alt: 'Het dorp Levi vanaf de top van de Levi-fjell in november, met een meer en fjelden erachter' },
+          image: { src: '/images/housing-kittila-levi-card-kyla.webp', alt: 'Het dorp Levi vanaf de top van de Levitunturi in november, met een meer en fjelden erachter' },
           body:
             'Kittilän Vuokratalot Oy verhuurt de eigen huurwoningen van de gemeente; het kantoor zit op de begane grond van het gemeentehuis (Valtatie 15). De aanvraag dient u online in op de website van het bedrijf. De vakantieappartementen in Levi worden vooral van mei tot november per maand verhuurd; in de winter wordt dezelfde woning per week verhuurd.',
           href: '/rentals/kittila-levi',
@@ -120,13 +120,13 @@ const copy: HousingPageCopy = {
         foot: 'Statistics Finland, huren 2026Q3, tabel 15fa. Een nieuw huurcontract is een contract dat in het kwartaal is begonnen; die cijfers tonen wat er nu wordt gevraagd.',
       },
       paras: [
-        '<strong>Zo rekent u:</strong> vermenigvuldig de huur per m² met de vloeroppervlakte. In Rovaniemi kost een studio van 30 m² gemiddeld ongeveer € 560 per maand (18,63 × 30) en ongeveer € 600 bij een nieuw huurcontract (20,14 × 30, het cijfer voor een studio met nieuw huurcontract in Rovaniemi). Een tweekamerwoning van 50 m²: ongeveer € 720 per maand (14,40 × 50). Water en elektriciteit komen meestal erbovenop.',
+        '<strong>Zo rekent u:</strong> vermenigvuldig de huur per m² met de vloeroppervlakte. In Rovaniemi kost een studio van 30 m² gemiddeld ongeveer € 560 per maand (18,63 × 30) en ongeveer € 600 bij een nieuw huurcontract (20,14 × 30, het cijfer voor een studio met nieuw huurcontract in Rovaniemi). Een tweekamerwoning van 50 m² kost ongeveer € 720 per maand (14,40 × 50). Water en elektriciteit komen er meestal nog bij.',
         'De huren per vierkante meter in Lapland liggen bij elke woninggrootte onder het landelijke gemiddelde, en het verschil is het kleinst bij tweekamerwoningen.',
       ],
       note: {
         label: 'Wat de statistiek niet ziet',
         body:
-          'Seizoensverhuur in de skigebieden en gemeubileerde kortetermijnverhuur zitten niet in deze cijfers. Vlak bij het centrum van Levi kostte een appartement van 80 m² in een gebouw in alpenstijl € 750 per maand van mei tot november, € 2.000 per week in het hoogseizoen en € 1.650 per maand het hele jaar door (Yle, 25 mei 2023): dezelfde woning tegen drie prijzen.',
+          'Seizoensverhuur in de skigebieden en gemeubileerde kortetermijnverhuur zitten niet in deze cijfers. Vlak bij het centrum van Levi kostte een appartement van 80 m² in een gebouw in alpenstijl € 750 per maand van mei tot november, € 2.000 per week in het hoogseizoen en € 1.650 per maand het hele jaar door (Yle, 25 mei 2023). Dezelfde woning had dus drie prijzen.',
       },
     },
     {
@@ -134,7 +134,7 @@ const copy: HousingPageCopy = {
       kicker: 'Huurtoeslag van Kela',
       h2: 'Het plafond hangt af van de gemeente.',
       lead:
-        'De algemene huurtoeslag (yleinen asumistuki) dekt hoogstens 70 % van de erkende woonkosten, en voor die erkende kosten geldt een plafond dat afhangt van de gemeente en de grootte van het huishouden. Kela deelt gemeenten in drie groepen in: Rovaniemi behoort tot de groep van 24 grotere gemeenten, en elke andere gemeente in Lapland valt onder “overige gemeenten”, met een lager plafond.',
+        'De algemene huurtoeslag (yleinen asumistuki) dekt hoogstens 70 % van de erkende woonkosten, en voor die erkende kosten geldt een plafond dat afhangt van de gemeente en de grootte van het huishouden. Kela deelt gemeenten in drie groepen in. Rovaniemi behoort tot de groep van 24 grotere gemeenten, en elke andere gemeente in Lapland valt onder “overige gemeenten”, met een lager plafond.',
       table: {
         caption: 'Maximale woonkosten 2026, €/maand',
         head: ['Grootte van het huishouden', 'Rovaniemi', 'Overige gemeenten in Lapland'],
@@ -148,7 +148,7 @@ const copy: HousingPageCopy = {
         foot: 'Kela, algemene huurtoeslag 2026. Een toeslag van minder dan € 15 wordt niet uitbetaald.',
       },
       paras: [
-        'Het plafond betekent dat in Rovaniemi de huur van een eenpersoonshuishouden tot € 447 meetelt, ook als de huur € 600 is. De rest betaalt u zelf. Inkomen verlaagt de toeslag via het basisbedrag dat u zelf draagt; de rekenmodule van Kela toont uw eigen situatie.',
+        'Het plafond betekent dat in Rovaniemi de huur van een eenpersoonshuishouden tot € 447 meetelt, ook als de huur € 600 is. De rest betaalt u zelf. Van de toeslag gaat een eigen bijdrage af die van uw inkomen afhangt; de rekenmodule van Kela toont uw eigen situatie.',
       ],
     },
     {
@@ -159,7 +159,7 @@ const copy: HousingPageCopy = {
         '<strong>De waarborgsom bedraagt hoogstens drie maanden huur</strong> (Wet op de woninghuur, paragraaf 8). Een of twee maanden is gebruikelijk.',
         '<strong>Vanaf 1 oktober 2026 moet de waarborgsom worden teruggegeven</strong>, of moet schriftelijk worden uitgelegd waarom ze wordt ingehouden, binnen 14 dagen nadat de huur is geëindigd of de woning is opgeleverd (hervorming van kracht sinds 1 oktober 2026, Rakli).',
         '<strong>De opzegtermijn voor de huurder is één maand.</strong> Voor contracten die op of na 1 oktober 2026 zijn gesloten, is de opzegtermijn voor de verhuurder drie maanden, en vier maanden als de huur ten minste twee jaar ononderbroken heeft geduurd (Rakli). Contracten van vóór 1 oktober 2026 behouden de oude opzegtermijnen (Kuluttajaliitto).',
-        '<strong>Een contract voor bepaalde tijd bindt beide partijen tot het einde.</strong> Bij seizoenswerk is een woning van de werkgever vaak aan de baan gekoppeld: lees wat er gebeurt als de baan eindigt voordat het seizoen voorbij is.',
+        '<strong>Een contract voor bepaalde tijd bindt beide partijen tot het einde.</strong> Bij seizoenswerk is een woning van de werkgever vaak aan de baan gekoppeld. Lees wat er gebeurt als de baan eindigt voordat het seizoen voorbij is.',
         '<strong>De kredietgegevens worden bijna altijd gecontroleerd.</strong> Een registratie van betalingsachterstanden sluit huren niet uit, maar dan maakt u meer kans bij een gemeentelijk woningbedrijf of een particuliere verhuurder dan bij de grote verhuurketens.',
       ],
     },
@@ -170,7 +170,7 @@ const copy: HousingPageCopy = {
       bullets: [
         'Betaal nooit een waarborgsom vóór een bezichtiging of een videotour waarin u de woning en de sleutels in hetzelfde beeld ziet.',
         'Een schriftelijk contract, met de naam van de verhuurder en het bedrijfsnummer of persoonsnummer erop. Een gemeentelijk woningbedrijf is de veiligste start als u de markt niet kent.',
-        'Gemeubileerde kortetermijnverhuur is geen huurovereenkomst: in een vakantieappartement krijgt u mogelijk geen officieel adres, en zonder adres verloopt het contact met bedrijven moeizamer, bijvoorbeeld bij kredietchecks (Yle, 25 mei 2023).',
+        'Gemeubileerde kortetermijnverhuur is geen huurovereenkomst. In een vakantieappartement krijgt u mogelijk geen officieel adres, en zonder adres verloopt het contact met bedrijven moeizamer, bijvoorbeeld bij kredietchecks (Yle, 25 mei 2023).',
       ],
     },
   ],
@@ -197,7 +197,7 @@ const copy: HousingPageCopy = {
     kicker: 'De eerste weken',
     h2: 'Bekijk de woning zelf.',
     lead:
-      'Boek een hotel of aparthotel voor de eerste weken en bekijk de woningen zelf voordat u tekent. Onze partnerzoekmachine toont vrije kamers tegen de prijzen van vandaag.',
+      'Boek een hotel of aparthotel voor de eerste weken en bekijk de woningen zelf voordat u tekent. De zoekmachine van onze partner toont vrije kamers tegen de prijzen van vandaag.',
     chips: [
       { label: 'Rovaniemi', destination: 'Rovaniemi', sid: 'rentals_first_weeks_rovaniemi' },
       { label: 'Levi', destination: 'Levi', sid: 'rentals_first_weeks_levi' },

@@ -28,7 +28,7 @@ const copy: HousingPageCopy = {
     'Aluguéis por m²: estatísticas de aluguel da Statistics Finland, imóveis de aluguel no mercado livre, de julho a setembro de 2026. Empresas municipais de habitação verificadas nos sites dos próprios municípios e empresas em 24 de dezembro de 2026.',
   checked: 'Verificado em 24 de dezembro de 2026',
   intro: [
-    'Na Lapônia, um apartamento para alugar vem de uma de três fontes: a empresa municipal de habitação, os portais nacionais ou os grupos locais. Comece pelo município. As empresas municipais têm centenas de apartamentos, por exemplo cerca de 300 em Keminmaa, cerca de 720 em Sodankylä, 560 em Kemijärvi e mais de 500 em Inari, e você pode se candidatar mesmo quando não há nada livre no momento.',
+    'Na Lapônia, um apartamento para alugar vem de uma de três fontes, que são a empresa municipal de habitação, os portais nacionais e os grupos locais. Comece pelo município. As empresas municipais têm centenas de apartamentos, por exemplo cerca de 300 em Keminmaa, cerca de 720 em Sodankylä, 560 em Kemijärvi e mais de 500 em Inari, e você pode se candidatar mesmo quando não há nada livre no momento.',
     'O preço depende de onde você se muda. Em Rovaniemi, uma quitinete de 30 m² custa em média cerca de 560 € por mês; no resto da Lapônia, menos. Nos vilarejos dos montes, o aluguel acompanha a temporada, então, para o inverno, pergunte primeiro ao seu empregador sobre moradia para funcionários.',
   ],
   sections: [
@@ -36,7 +36,7 @@ const copy: HousingPageCopy = {
       id: 'towns',
       kicker: 'Onde estão os apartamentos',
       h2: 'Cidade por cidade.',
-      lead: 'Cada cidade tem a sua página: a empresa municipal de habitação e como se candidatar, o nível de aluguel e o teto da Kela. A moradia para funcionários em Ylläs está na página dos trabalhadores sazonais.',
+      lead: 'Cada município tem a sua página, com os locadores, como se candidatar, os aluguéis e o dia a dia. Os demais estão na lista abaixo dos cartões. A moradia para funcionários em Ylläs está na página dos trabalhadores sazonais.',
       band: true,
       cards: [
         {
@@ -59,7 +59,7 @@ const copy: HousingPageCopy = {
           title: 'Kemijärvi',
           image: { src: '/images/housing-kemijarvi-card-kerrostalo.webp', alt: 'Um prédio de apartamentos e um velho pinheiro em Kemijärvi em uma noite de julho' },
           body:
-            'As duas empresas imobiliárias da cidade têm 560 apartamentos de aluguel, e o orçamento prevê que 80–85 por cento deles estejam alugados, então há apartamentos vazios. A candidatura vale por quatro meses. As casas em fileira de Vuostimo ficam a 14 km de Pyhätunturi.',
+            'As duas empresas imobiliárias da cidade têm 560 apartamentos de aluguel, e o orçamento prevê que 80 a 85 por cento deles estejam alugados, então há apartamentos vazios. A candidatura vale por quatro meses. As casas geminadas de Vuostimo ficam a 14 km de Pyhätunturi.',
           href: '/rentals/kemijarvi',
           linkLabel: 'Aluguel em Kemijärvi',
         },
@@ -120,13 +120,13 @@ const copy: HousingPageCopy = {
         foot: 'Statistics Finland, aluguéis do 3º trimestre de 2026, tabela 15fa. Novo contrato = contratos iniciados durante o trimestre; mostram o que está sendo pedido agora.',
       },
       paras: [
-        '<strong>Como calcular:</strong> multiplique o aluguel por m² pela área. Em Rovaniemi, uma quitinete de 30 m² custa em média cerca de 560 € por mês (18,63 × 30) e cerca de 600 € em um novo contrato (20,14 × 30, o valor de quitinetes em novos contratos em Rovaniemi). Um apartamento de dois cômodos de 50 m²: cerca de 720 € por mês (14,40 × 50). Água e eletricidade geralmente são cobradas à parte.',
+        '<strong>Como calcular.</strong> Multiplique o aluguel por m² pela área. Em Rovaniemi, uma quitinete de 30 m² custa em média cerca de 560 € por mês (18,63 × 30) e cerca de 600 € em um novo contrato (20,14 × 30, o valor de quitinetes em novos contratos em Rovaniemi). Um apartamento de dois cômodos de 50 m² custa cerca de 720 € por mês (14,40 × 50). Água e eletricidade geralmente são cobradas à parte.',
         'O aluguel por metro quadrado na Lapônia fica abaixo da média nacional em todos os tamanhos de apartamento, e a diferença é menor nos de dois cômodos.',
       ],
       note: {
         label: 'O que as estatísticas não enxergam',
         body:
-          'Os aluguéis de temporada nas estações de esqui e os aluguéis mobiliados de curta duração não entram nestes números. Perto do centro de Levi, um apartamento de 80 m² em estilo alpino custava 750 € por mês de maio a novembro, 2.000 € por semana na alta temporada e 1.650 € por mês o ano todo (Yle, 25 de maio de 2023): o mesmo apartamento por três preços.',
+          'Os aluguéis de temporada nas estações de esqui e os aluguéis mobiliados de curta duração não entram nestes números. Perto do centro de Levi, um apartamento de 80 m² em estilo alpino custava 750 € por mês de maio a novembro, 2.000 € por semana na alta temporada e 1.650 € por mês o ano todo (Yle, 25 de maio de 2023). É o mesmo apartamento por três preços.',
       },
     },
     {
@@ -134,7 +134,7 @@ const copy: HousingPageCopy = {
       kicker: 'Auxílio-moradia da Kela',
       h2: 'O teto depende do município.',
       lead:
-        'O auxílio-moradia geral cobre no máximo 70 % dos custos de moradia aceitos, e esses custos têm um teto que depende do município e do tamanho da família. A Kela divide os municípios em três grupos: Rovaniemi está no grupo dos 24 municípios maiores, e todos os outros municípios da Lapônia entram em “outros municípios”, que tem um teto mais baixo.',
+        'O auxílio-moradia geral cobre no máximo 70 % dos custos de moradia aceitos, e esses custos têm um teto que depende do município e do tamanho da família. A Kela divide os municípios em três grupos. Rovaniemi está no grupo dos 24 municípios maiores, e todos os outros municípios da Lapônia entram em “outros municípios”, que tem um teto mais baixo.',
       table: {
         caption: 'Custos máximos de moradia em 2026, €/mês',
         head: ['Tamanho da família', 'Rovaniemi', 'Outros municípios da Lapônia'],
@@ -159,7 +159,7 @@ const copy: HousingPageCopy = {
         '<strong>A caução é de no máximo três meses de aluguel</strong> (Lei de Locação Residencial, artigo 8). Um ou dois meses é o mais comum.',
         '<strong>A partir de 1º de outubro de 2026, a caução deve ser devolvida</strong>, ou a sua retenção explicada por escrito, em até 14 dias após o fim da locação ou a devolução do apartamento (reforma em vigor desde 1º de outubro de 2026, Rakli).',
         '<strong>O prazo de aviso prévio do locatário é de um mês.</strong> Nos contratos feitos a partir de 1º de outubro de 2026, o aviso prévio do locador é de três meses, e de quatro meses se a locação tiver durado ininterruptamente pelo menos dois anos (Rakli). Os contratos feitos antes de 1º de outubro de 2026 mantêm os prazos antigos (Kuluttajaliitto).',
-        '<strong>Um contrato por prazo determinado obriga as duas partes até o fim.</strong> No trabalho sazonal, o apartamento do empregador costuma estar vinculado ao emprego: leia o que acontece se o emprego terminar antes da temporada.',
+        '<strong>Um contrato por prazo determinado obriga as duas partes até o fim.</strong> No trabalho sazonal, o apartamento do empregador costuma estar vinculado ao emprego. Leia o que acontece se o emprego terminar antes da temporada.',
         '<strong>O histórico de crédito quase sempre é consultado.</strong> Uma anotação de inadimplência não impede a locação, mas uma empresa municipal de habitação ou um locador particular tem mais chance de aceitar do que as grandes redes.',
       ],
     },
@@ -170,7 +170,7 @@ const copy: HousingPageCopy = {
       bullets: [
         'Nunca pague a caução antes de uma visita ou de uma visita em vídeo em que você veja o apartamento e as chaves no mesmo quadro.',
         'Contrato por escrito, com o nome do locador e o número de registro da empresa ou o número de identificação pessoal. Uma empresa municipal de habitação é o ponto de partida mais seguro se você não conhece o mercado.',
-        'Um aluguel mobiliado de curta duração não é um contrato de locação: talvez você não consiga um endereço oficial em um apartamento de temporada, e sem ele os trâmites do dia a dia, como consultas de crédito, ficam mais difíceis (Yle, 25 de maio de 2023).',
+        'Um aluguel mobiliado de curta duração não é um contrato de locação. Talvez você não consiga um endereço oficial em um apartamento de temporada, e sem ele os trâmites do dia a dia, como consultas de crédito, ficam mais difíceis (Yle, 25 de maio de 2023).',
       ],
     },
   ],
@@ -185,7 +185,7 @@ const copy: HousingPageCopy = {
     },
     {
       q: 'Qual é a melhor época para procurar apartamento em Rovaniemi?',
-      a: 'Qualquer mês que não seja agosto ou setembro. Nessa época, a DAS não consegue abrigar todos os candidatos, e as quitinetes no mercado livre são escassas (Yle, 27 de julho de 2026). As quitinetes alugadas por temporada de inverno voltam ao mercado na primavera.',
+      a: 'De preferência, qualquer mês que não seja agosto ou setembro. Nesses dois meses, a DAS não consegue abrigar todos os candidatos, e as quitinetes no mercado livre são escassas (Yle, 27 de julho de 2026). As quitinetes alugadas na temporada de inverno voltam ao mercado na primavera.',
     },
     {
       q: 'Por que o aluguel em Levi é várias vezes mais alto no inverno?',

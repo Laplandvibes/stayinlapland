@@ -1,0 +1,29 @@
+name: Selainajo (ei julkaise)
+on:
+  push:
+    branches: [selainajo-174143-170400]
+permissions:
+  contents: read
+jobs:
+  ajo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      max-parallel: 18
+      matrix:
+        r: [{"n": 0, "o": "visit https://kortti-0101.laplandvisit.pages.dev /fi/budget-planning/ /fi/getting-here/"}]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - run: (fc-list | grep -qi "cjk") || (sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-cjk > /dev/null)
+      - run: mkdir -p ../k/ulos && cp ajo/* ../k/ && cd ../k && npm init -y > /dev/null && npm i --no-audit --no-fund playwright-core@1.56 
+      - run: cd ../k && node skripti.mjs "${{ matrix.r.o }}"; cp -r ulos "$GITHUB_WORKSPACE/ulos"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ulos-${{ matrix.r.n }}
+          path: ulos
+          retention-days: 2

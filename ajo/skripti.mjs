@@ -1,0 +1,19 @@
+import { chromium } from 'playwright-core'; import { writeFileSync } from 'node:fs';
+const [NIMI, O, ...POLUT] = process.argv[2].split(' '), b = await chromium.launch({ channel: 'chrome' });
+const rivit = [], loki = (...a) => { rivit.push([NIMI, ...a].join(' ')); console.log(NIMI, ...a); };
+const peitto = () => { const k = document.querySelector('.lvn-card'); if (!k || getComputedStyle(k).visibility === 'hidden') return null; const r = k.getBoundingClientRect(); return [...document.querySelectorAll('a[href],button,input,select,textarea,summary')].filter((e) => { if (k.contains(e)) return false; const q = e.getBoundingClientRect(); return q.width > 1 && q.height > 1 && q.right > r.left && q.left < r.right && q.bottom > r.top && q.top < r.bottom && e.checkVisibility({ visibilityProperty: true, opacityProperty: true }); }).length; };
+await Promise.all([[390, 844], [1280, 800], [2560, 1270]].map(async ([w, h]) => { const c = await b.newContext({ viewport: { width: w, height: h }, hasTouch: w < 500 }), s = await c.newPage(); const virheet = []; s.on('pageerror', (e) => virheet.push(String(e).slice(0, 90)));
+  await s.addInitScript(() => { const o = setTimeout; window.setTimeout = (f, t, ...a) => o(f, t === 45000 ? 1500 : t === 60000 ? 9e8 : t, ...a); });
+  try { await s.goto(O + POLUT[0], { waitUntil: 'load' }); await s.waitForTimeout(1500); for (const n of [/Vain välttämättömät/i, /Nur notwendige/i, /Only necessary/i]) { const e = s.getByRole('button', { name: n }); if (await e.count()) { await e.first().click(); break; } }
+    await s.mouse.wheel(0, h); await s.waitForSelector('.lvn', { state: 'attached', timeout: 15000 });
+    await s.evaluate(() => { const k = document.querySelector('.lvn'); window.__v = []; new MutationObserver(() => window.__v.push([Math.round(performance.now()), k.hasAttribute('data-vaisty')])).observe(k, { attributes: true, attributeFilter: ['data-vaisty'] }); });
+    const H = await s.evaluate(() => document.documentElement.scrollHeight); let y = h, stop = []; 
+    for (let i = 0; i < 12 && y < H - h; i++) { for (let j = 0; j < 8; j++) { await s.mouse.wheel(0, h * 0.06); await s.waitForTimeout(90); } y += h * 0.48; await s.waitForTimeout(1500); stop.push(await s.evaluate(peitto)); }
+    const v = await s.evaluate(() => window.__v), nopeat = v.filter((x, i) => i && x[0] - v[i - 1][0] < 900).length;
+    loki(w, 'pysähdyksiä', stop.length, 'näkyi', stop.filter((x) => x !== null).length, 'peitti', stop.filter((x) => x > 0).length, '| tilan vaihtoja', v.length, 'alle sekunnin välein', nopeat);
+    for (let i = 0; i < 14 && !(await s.locator('.lvn:not([data-vaisty]) .lvn-x').count()); i++) { await s.mouse.wheel(0, i < 7 ? -h * 0.35 : h * 0.3); await s.waitForTimeout(1300); }
+    await s.waitForTimeout(700); const m = await s.evaluate(() => { const k = document.querySelector('.lvn-card').getBoundingClientRect(), p = document.querySelector('.lvn-puh'), i = p.querySelector('img'), y = p.getBoundingClientRect(); return [Math.round(k.width), Math.round(k.bottom - (y.height ? y.top : k.top)), y.height ? i.naturalWidth : 'puhelin', document.querySelector('.lvn-ikoni').naturalWidth, document.documentElement.scrollWidth - innerWidth]; }); loki(w, 'kortti (leveys, korkeus, kuva, ikoni, sivuvieritys)', m.join(' ')); await s.screenshot({ path: `ulos/${NIMI}-${w}.png` }); await s.locator('.lvn-x').click({ timeout: 4000 }); await s.waitForTimeout(300); const t = [await s.locator('.lvn').count()];
+    for (const p of POLUT) { await s.goto(O + p, { waitUntil: 'load' }); await s.waitForTimeout(900); await s.mouse.wheel(0, h * 1.5); await s.waitForTimeout(3200); t.push(await s.locator('.lvn').count()); }
+    loki(w, 'suljetun jälkeen kortteja (heti, lataus, toinen sivu):', t.join(' '), 'virheitä', virheet.length, virheet[0] ?? ''); } catch (e) { loki(w, 'VIRHE', String(e).slice(0, 160)); } await c.close(); }));
+await b.close();
+writeFileSync(`ulos/${NIMI}.txt`, rivit.join('\n'));

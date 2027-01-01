@@ -40,10 +40,10 @@ export const copyDE: SectionCopy = {
   authorByline: {
     reviewed: 'Geprüft von der Redaktion des LaplandVibes-Netzwerks',
     defaultNote:
-      'Verfasst und faktengeprüft mit Partnern vor Ort in ganz Finnisch-Lappland. Wir erhalten Affiliate-Provisionen aus Buchungen, sie beeinflussen jedoch nie unsere Empfehlung.',
+      'Verfasst und faktengeprüft mit Partnern vor Ort in ganz Finnisch-Lappland.',
   },
   affiliateDisclosure:
-    'Einige Links auf dieser Seite sind Affiliate-Links. Bei einer Buchung darüber erhalten wir eine Provision, ohne Aufpreis für Sie. Die Objekte werden nach Qualität ausgewählt, nicht nach Provision.',
+    'Diese Seite enthält Werbelinks.',
   langSwitchAria: { en: 'Auf Englisch', fi: 'Auf Finnisch', de: 'Auf Deutsch', ja: 'Auf Japanisch', es: 'Auf Spanisch', 'pt-BR': 'Auf Portugiesisch', 'zh-CN': 'Auf Chinesisch', ko: 'Auf Koreanisch', fr: 'Auf Französisch', it: 'Auf Italienisch', nl: 'Auf Niederländisch', sv: 'Auf Schwedisch' },
   marginNoteDefault: 'Randnotiz',
   comparison: {

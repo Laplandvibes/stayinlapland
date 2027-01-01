@@ -34,10 +34,10 @@ export const copyIT: SectionCopy = {
   authorByline: {
     reviewed: 'Verificato dalla rete editoriale di LaplandVibes',
     defaultNote:
-      'Scritto e verificato con partner locali in tutta la Lapponia finlandese. Riceviamo commissioni di affiliazione sulle prenotazioni, ma non influenzano mai le strutture che consigliamo.',
+      'Scritto e verificato con partner locali in tutta la Lapponia finlandese.',
   },
   affiliateDisclosure:
-    'Alcuni link in questa pagina sono link di affiliazione. Se prenota tramite essi riceviamo una commissione, senza costi aggiuntivi per Lei. Le strutture sono scelte per merito, non per commissione.',
+    'Questa pagina contiene link pubblicitari.',
   workInLaplandPromo: {
     ...copyEN.workInLaplandPromo,
     inlineEyebrow: 'Viene in Lapponia per lavoro?',

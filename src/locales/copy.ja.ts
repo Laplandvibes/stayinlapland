@@ -37,10 +37,10 @@ export const copyJA: SectionCopy = {
   authorByline: {
     reviewed: 'LaplandVibes 編集部が確認',
     defaultNote:
-      'フィンランド・ラップランド各地の現地パートナーと共に執筆・事実確認しています。ご予約からアフィリエイト手数料を受け取ることはありますが、推薦する物件の選定には一切影響しません。',
+      'フィンランド・ラップランド各地の現地パートナーと共に執筆・事実確認しています。',
   },
   affiliateDisclosure:
-    'このページの一部リンクはアフィリエイトリンクです。リンク経由でご予約いただいた場合、追加費用なしで手数料を受け取ります。物件は手数料ではなく、その実力で選んでいます。',
+    'このページには広告リンクが含まれます。',
   langSwitchAria: { en: 'English', fi: 'Suomeksi', de: 'Auf Deutsch', ja: '日本語で', es: 'En español', 'pt-BR': 'Em português', 'zh-CN': '简体中文', ko: '韓国語で', fr: 'フランス語で', it: 'イタリア語で', nl: 'オランダ語で', sv: 'スウェーデン語で' },
   marginNoteDefault: '補足',
   comparison: {

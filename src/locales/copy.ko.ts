@@ -140,10 +140,10 @@ export const copyKO: SectionCopy = {
   authorByline: {
     reviewed: 'LaplandVibes 편집진 감수',
     defaultNote:
-      '핀란드 라플란드 곳곳의 현지 파트너와 함께 작성하고 사실을 확인했습니다. 예약을 통해 제휴 수수료를 받지만, 그 사실이 추천하는 숙소의 선정에 영향을 주지는 않습니다.',
+      '핀란드 라플란드 곳곳의 현지 파트너와 함께 작성하고 사실을 확인했습니다.',
   },
   affiliateDisclosure:
-    '이 페이지의 일부 링크는 제휴 링크입니다. 이 링크를 통해 예약하시면 저희가 수수료를 받습니다. 추가 비용은 없습니다. 숙소는 수수료가 아니라 그 가치만 보고 골랐습니다.',
+    '이 페이지에는 광고 링크가 있습니다.',
   langSwitchAria: { en: 'English', fi: 'Suomeksi', de: 'Auf Deutsch', ja: '日本語で', es: 'En español', 'pt-BR': 'Em português', 'zh-CN': '简体中文', ko: '한국어', fr: 'En français', it: 'In italiano', nl: 'In het Nederlands', sv: 'På svenska' },
   marginNoteDefault: '곁들임',
   comparison: {

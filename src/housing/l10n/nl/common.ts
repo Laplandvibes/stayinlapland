@@ -98,7 +98,6 @@ const common: HousingCommonCopy = {
     "simerock": "Simerock 13–14 augustus 2027",
     "arcticSnowHotel": "Arctic SnowHotel: opening 15 december 2026"
   },
-  "adsNote": "Affiliatelinks: als u zich via deze links aanmeldt, ontvangen wij een kleine commissie. Uw prijs blijft hetzelfde.",
   "adsWrap": {
     "moving": {
       "kicker": "Advertentie · rond de verhuizing",
@@ -123,8 +122,7 @@ const common: HousingCommonCopy = {
     "winter": {
       "kicker": "Advertentie · uw eerste winter",
       "title": "Goed gekleed voor een winter in Lapland",
-      "lead": "Het dagelijks leven in de kou vraagt om een warme jas en goede kledinglagen. Beide schaft u het best aan voordat de echte kou invalt.",
-      "note": "Affiliatelinks: als u via deze links koopt, ontvangen wij een kleine commissie. Uw prijs blijft hetzelfde."
+      "lead": "Het dagelijks leven in de kou vraagt om een warme jas en goede kledinglagen. Beide schaft u het best aan voordat de echte kou invalt."
     }
   },
   "cabins": {
@@ -144,7 +142,7 @@ const common: HousingCommonCopy = {
     "size": "Oppervlakte",
     "view": "Huisje bekijken",
     "browseAll": "Alle {count} huisjes: {area}",
-    "note": "Affiliatelinks: als u via Lomarengas boekt, ontvangen wij een kleine commissie. Uw prijs blijft hetzelfde. Open een huisje om de vrije weken en de prijs voor uw week te zien. De boekingspagina van Lomarengas opent in het Engels (Lomarengas is beschikbaar in het Fins en het Engels).",
+    "note": "Advertentielinks. Open een huisje om de vrije weken en de prijs voor uw week te zien. De boekingspagina van Lomarengas opent in het Engels (Lomarengas is beschikbaar in het Fins en het Engels).",
     "updated": "Gegevens bijgewerkt"
   }
 };

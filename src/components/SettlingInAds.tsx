@@ -796,12 +796,8 @@ type AdKind = "fortum" | "sahko" | "telia" | "moi" | "airalo" | "halti" | "icebu
  */
 /** Lukijan tilanne sivulla: otsikko lähtee siitä, ei tuotteesta (CLAUDE.md). */
 
-export const NOTE: Record<HousingLang, string> = {
-  fi: "Nämä ovat kumppanilinkkejä. Jos teet sopimuksen niiden kautta, saamme pienen palkkion. Sinulle hinta on sama.",
-  en: "These are affiliate links. If you sign up through them, we earn a small commission. Your price is the same.",
-};
 
-/** en + fi; muut kielet `l10n/<kieli>/common.ts` (`adsNote`, `adsWrap`). */
+/** en + fi; muut kielet `l10n/<kieli>/common.ts` (`adsWrap`). */
 export const WRAP_TEXT: Record<AdContext, Record<HousingLang, AdWrapCopy>> = {
   // Muuttosivu, "Ensimmäinen viikko": osio nimeää sähkösopimuksen ja netin.
   moving: {
@@ -851,13 +847,11 @@ export const WRAP_TEXT: Record<AdContext, Record<HousingLang, AdWrapCopy>> = {
       kicker: "Mainos · ensimmäinen talvi",
       title: "Lämmin takki ja pitävät kengät Lapin talveen",
       lead: "Pakkasella arjessa tarvitaan lämmin takki ja liukkaalla pitävät kengät. Molemmat kannattaa hankkia ennen kuin kovat pakkaset alkavat.",
-      note: "Nämä ovat kumppanilinkkejä. Jos ostat niiden kautta, saamme pienen palkkion. Sinulle hinta on sama.",
     },
     en: {
       kicker: "Ad · your first winter",
       title: "Dressed for a Lapland winter",
       lead: "Everyday life in the cold calls for a warm coat and proper layers. Both are worth getting before the coldest weather arrives.",
-      note: "These are affiliate links. If you buy through them, we earn a small commission. Your price is the same.",
     },
   },
   // Kausityösivu (en): ulkomailta tuleva työntekijä, ensimmäiset päivät ennen suomalaista liittymää.
@@ -897,7 +891,6 @@ export default function SettlingInAds({
   const common = l10n ? use(l10nCommon(l10n)) : null;
   const hl: HousingLang = lang === 'fi' ? 'fi' : 'en';
   const t = common?.adsWrap[context] ?? WRAP_TEXT[context][hl];
-  const note = t.note ?? common?.adsNote ?? NOTE[hl];
   // Yksi mainos: sivun tekstipalstan levyinen vaakakortti (sama max-w-3xl kuin osioilla), ei
   // pystykortti leveän alueen vasempaan reunaan. Useampi: rinnakkain leveämmässä ruudukossa.
   // 21.12.2026: sähkökohta on Kaamos + Fortum -mainos vain fi/en; muilla kielillä
@@ -908,7 +901,7 @@ export default function SettlingInAds({
   const single = rest.length === 1;
   const cols = rest.length >= 3 ? "lg:grid-cols-3" : "md:grid-cols-2";
   const layout = single ? "row" : "stack";
-  // Mainosmerkintä on jokaisessa kortissa, joten sitä ei toisteta otsikon yllä.
+  // Mainosmerkintä on jokaisessa kortissa, joten sitä ei toisteta otsikon yllä eikä korttien alla.
   return (
     <section className={`ev-osio ${className}`.trim()} style={taustat("lumi", "lumi")} aria-label={t.title}>
       <div className="ev-sisus">
@@ -928,7 +921,6 @@ export default function SettlingInAds({
             {rest.includes("icebug") && <AdUnit spec={icebugSpec} sid={`${sidPrefix}_icebug`} lang={lang as AdLang} variant="light" />}
           </div>
         )}
-        <p className="st-pieni mt-4">{note}</p>
       </div>
     </section>
   );

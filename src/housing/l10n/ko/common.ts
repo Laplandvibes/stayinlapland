@@ -17,7 +17,7 @@ const common: HousingCommonCopy = {
     "siblingsKicker": "라플란드에서 살기",
     "siblingsH2": "다른 주거 페이지.",
     "photoCredit": "사진: LaplandVibes",
-    "affiliateNote": "제휴 링크입니다. 예약하시면 저희에게 수수료가 지급되며, 고객님이 내시는 가격은 같습니다.",
+    "affiliateNote": "광고 링크입니다.",
     "onThisPage": "이 페이지의 내용",
     "photo": "사진",
     "photosHeading": "사진 출처",
@@ -126,7 +126,6 @@ const common: HousingCommonCopy = {
     "simerock": "Simerock 2027년 8월 13–14일",
     "arcticSnowHotel": "Arctic SnowHotel: 2026년 12월 15일 개장"
   },
-  "adsNote": "제휴 링크입니다. 링크를 통해 가입하시면 저희에게 소정의 수수료가 지급되며, 고객님이 내시는 가격은 같습니다.",
   "adsWrap": {
     "moving": {
       "kicker": "광고 · 이사 관련",
@@ -151,8 +150,7 @@ const common: HousingCommonCopy = {
     "winter": {
       "kicker": "광고 · 첫 겨울",
       "title": "라플란드의 겨울을 위한 옷차림",
-      "lead": "추위 속 일상에는 따뜻한 코트와 제대로 겹쳐 입을 옷이 필요합니다. 둘 다 본격적인 추위가 오기 전에 갖춰 두는 것이 좋습니다.",
-      "note": "제휴 링크입니다. 링크를 통해 구매하시면 저희에게 소정의 수수료가 지급되며, 고객님이 내시는 가격은 같습니다."
+      "lead": "추위 속 일상에는 따뜻한 코트와 제대로 겹쳐 입을 옷이 필요합니다. 둘 다 본격적인 추위가 오기 전에 갖춰 두는 것이 좋습니다."
     }
   },
   "cabins": {
@@ -172,7 +170,7 @@ const common: HousingCommonCopy = {
     "size": "면적",
     "view": "캐빈 보기",
     "browseAll": "{area} 캐빈 {count}개 모두 보기",
-    "note": "제휴 링크입니다. Lomarengas를 통해 예약하시면 저희에게 소정의 수수료가 지급되며, 고객님이 내시는 가격은 같습니다. 캐빈을 열면 비어 있는 주와 원하는 주의 가격을 볼 수 있습니다. Lomarengas 예약 페이지는 영어로 열립니다(Lomarengas는 핀란드어와 영어로 제공됩니다).",
+    "note": "광고 링크입니다. 캐빈을 열면 비어 있는 주와 원하는 주의 가격을 볼 수 있습니다. Lomarengas 예약 페이지는 영어로 열립니다(Lomarengas는 핀란드어와 영어로 제공됩니다).",
     "updated": "정보 갱신"
   }
 };

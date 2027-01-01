@@ -30,14 +30,14 @@ const TEXT = {
     kicker: 'Kentältä perille',
     title: 'Mille kentälle laskeudut? Vertaa sieltä noudettavia vuokra-autoja.',
     lead: 'Valitse kenttä, niin haku avautuu DiscoverCarsissa juuri sille lentoasemalle. Valitse matkasi päivät siellä. Vuokra-autolla teet retket ja siirryt kylien välillä oman aikataulusi mukaan.',
-    note: 'Kumppanilinkki: autovuokraus DiscoverCarsin kautta. Jos varaat, saamme pienen palkkion. Sinulle hinta on sama.',
+    note: 'Mainoslinkkejä. Auton vuokraat DiscoverCarsin kautta.',
   },
   en: {
     ad: 'Ad',
     kicker: 'From the airport',
     title: 'Which airport are you landing at? Compare the cars you can pick up there.',
     lead: 'Choose the airport and the search opens on DiscoverCars at that airport. Pick your dates there. With your own car, day trips and moves between villages do not wait for a timetable.',
-    note: 'Affiliate link: car rental via DiscoverCars. If you book, we earn a small commission. Your price is the same.',
+    note: 'Advertising links. You rent the car through DiscoverCars.',
   },
 } as const;
 

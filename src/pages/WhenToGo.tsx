@@ -28,6 +28,12 @@ const KAUSI = ['kaamos', 'kevat', 'kevat', 'kevat', 'kesa', 'kesa', 'kesa', 'kes
  *
  * Uusi ilme 23.12.2026: kuukausi valitaan heti yläosassa, ja kuukaudet ovat kaksi rinnakkain valkoisina kortteina.
  */
+/** Päivän pituus puhelimen kapeaan soluun samassa muodossa joka rivillä: "4 h 15 min" on "4 h 15" ja "24 h (ei laske)" on "24 h". */
+const lyhytKesto = (c: string): string | undefined => {
+  const k = /^(\d+)\s(u|h|Std\.)(?:\s(\d+)\s[Mm]in\.?|\s\(.*\))$/.exec(c);
+  return k ? `${k[1]}\u00a0${k[2] === 'u' ? 'u' : 'h'}${k[3] ? `\u00a0${k[3]}` : ''}` : undefined;
+};
+
 export default function WhenToGo() {
   const lang = useLang();
   const l10n = isL10nLang(lang) ? lang : null;
@@ -111,7 +117,7 @@ export default function WhenToGo() {
                   <tbody>
                     {w.table.rows.map((r, ri) => (
                       <tr key={r[0]}>
-                        {r.map((c, ci) => (ci === 0 ? <td key={ci}><a href={`#kk-${ri + 1}`}>{c}</a></td> : <td key={ci}>{sidoLuvut(c).replace(' / ', '\u00a0/ ').replace(/\([^)]{1,12}\)/, (s) => s.replace(/ /g, '\u00a0'))}</td>))}
+                        {r.map((c, ci) => (ci === 0 ? <td key={ci}><a href={`#kk-${ri + 1}`}>{c}</a></td> : <td key={ci}>{ci === 1 && lyhytKesto(c) ? <span className="st-kesto" data-lyhyt={lyhytKesto(c)}><span>{sidoLuvut(c)}</span></span> : sidoLuvut(c).replace(' / ', '\u00a0/ ').replace(/\([^)]{1,12}\)/, (s) => s.replace(/ /g, '\u00a0'))}</td>))}
                       </tr>
                     ))}
                   </tbody>

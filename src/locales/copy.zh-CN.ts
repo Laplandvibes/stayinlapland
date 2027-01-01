@@ -44,10 +44,10 @@ export const copyZHCN: SectionCopy = {
   authorByline: {
     reviewed: '由 LaplandVibes 编辑团队审核',
     defaultNote:
-      '由芬兰拉普兰当地合作伙伴撰写并核对事实。我们从预订中获得联盟佣金，但这绝不影响我们推荐哪些物业。',
+      '由芬兰拉普兰当地合作伙伴撰写并核对事实。',
   },
   affiliateDisclosure:
-    '本页面包含联盟链接。您通过这些链接预订时，我们将获得佣金，您无需支付额外费用。物业基于质量入选，而非佣金。',
+    '本页面包含广告链接。',
   marginNoteDefault: '旁注',
   comparison: {
     property: '物业',

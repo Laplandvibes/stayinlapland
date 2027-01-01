@@ -17,7 +17,7 @@ const common: HousingCommonCopy = {
     "siblingsKicker": "Att bo i Lappland",
     "siblingsH2": "De andra boendesidorna.",
     "photoCredit": "Foto: LaplandVibes",
-    "affiliateNote": "Det här är en partnerlänk. En bokning ger oss provision, och priset för dig är detsamma.",
+    "affiliateNote": "Annonslänkar.",
     "onThisPage": "På den här sidan",
     "photo": "Foto",
     "photosHeading": "Bildkällor",
@@ -126,7 +126,6 @@ const common: HousingCommonCopy = {
     "simerock": "Simerock 13–14 aug 2027",
     "arcticSnowHotel": "Arctic SnowHotel: öppnar 15 dec 2026"
   },
-  "adsNote": "Det här är affiliatelänkar. Om du registrerar dig via dem får vi en liten provision. Priset för dig är detsamma.",
   "adsWrap": {
     "moving": {
       "kicker": "Annons · kring flytten",
@@ -151,8 +150,7 @@ const common: HousingCommonCopy = {
     "winter": {
       "kicker": "Annons · din första vinter",
       "title": "Rätt klädd för vintern i Lappland",
-      "lead": "Vardagen i kylan kräver en varm jacka och ordentliga klädlager. Det är bra att ordna båda delarna innan kylan på allvar sätter in.",
-      "note": "Det här är affiliatelänkar. Om du handlar via dem får vi en liten provision. Priset för dig är detsamma."
+      "lead": "Vardagen i kylan kräver en varm jacka och ordentliga klädlager. Det är bra att ordna båda delarna innan kylan på allvar sätter in."
     }
   },
   "cabins": {
@@ -172,7 +170,7 @@ const common: HousingCommonCopy = {
     "size": "Storlek",
     "view": "Visa stugan",
     "browseAll": "Alla {count} stugor: {area}",
-    "note": "Det här är affiliatelänkar. Om du bokar via Lomarengas får vi en liten provision. Priset för dig är detsamma. Öppna en stuga för att se dess lediga veckor och priset för din vecka. Lomarengas bokningssida finns på finska och engelska och öppnas på engelska.",
+    "note": "Annonslänkar. Öppna en stuga för att se dess lediga veckor och priset för din vecka. Lomarengas bokningssida finns på finska och engelska och öppnas på engelska.",
     "updated": "Flödet uppdaterat"
   }
 };

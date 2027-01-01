@@ -40,10 +40,10 @@ export const copyFI: SectionCopy = {
   authorByline: {
     reviewed: 'Tarkistanut LaplandVibesin toimitus',
     defaultNote:
-      'Kirjoitettu Suomesta ja faktatarkastettu paikallisten kumppaneiden kanssa eri puolilla Lappia. Saamme komission varauksista, mutta se ei vaikuta siihen, mitä kohteita suosittelemme. Lähteet ovat näkyvillä.',
+      'Kirjoitettu Suomesta ja faktatarkastettu paikallisten kumppaneiden kanssa eri puolilla Lappia. Lähteet ovat näkyvillä.',
   },
   affiliateDisclosure:
-    'Osa tämän sivun linkeistä on kumppanilinkkejä. Jos varaat niiden kautta, saamme komission ilman lisäkustannusta sinulle. Kohteet on valittu käsin ansioiden perusteella, ei komission.',
+    'Sivulla on mainoslinkkejä.',
   langSwitchAria: { en: 'In English', fi: 'Suomeksi', de: 'Auf Deutsch', ja: '日本語で', es: 'En español', 'pt-BR': 'Em português', 'zh-CN': '简体中文', ko: '한국어로', fr: 'En français', it: 'In italiano', nl: 'In het Nederlands', sv: 'På svenska' },
   marginNoteDefault: 'Sivuhuomio',
   comparison: {

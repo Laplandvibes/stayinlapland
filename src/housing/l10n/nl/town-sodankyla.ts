@@ -44,8 +44,8 @@ const copy: HousingPageCopy = {
         rows: [
           ['Käpyriihi, opgeleverd in 2025', '18,00'],
           ['Peuranpalas 2013 en Kehtoranta 2015', '12,80–13,00'],
-          ['Rijtjeshuizen, galerijflats en appartementengebouwen 1977–1998', '8,80–12,50'],
-          ['Appartementenblokken in het centrum, 1968–1970', '10,20'],
+          ['Rijtjeshuizen, galerijflats en appartementen\u00ADgebouwen 1977–1998', '8,80–12,50'],
+          ['Appartementen\u00ADblokken in het centrum, 1968–1970', '10,20'],
           ['Rijtjeshuizen in de buitendorpen', '7,40–10,90'],
         ],
         foot: 'Berekend uit de huur van elke woning op de objectenlijst van Asentopuulaaki Oy, 15 november 2026: 42 gebouwen, 597 woningen. De waarborgsom is een maand huur, water wordt vooraf in rekening gebracht en de huurder betaalt de huishoudelijke elektriciteit. In de elektrisch verwarmde dorpshuizen betaalt de huurder ook de verwarming, die het bedrijf op ongeveer € 100 per maand in de zomer en € 200 in de winter schat.',

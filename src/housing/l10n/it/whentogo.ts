@@ -19,7 +19,7 @@ const copy: WhenToGoCopy = {
   },
   intro: [
     'L’anno della Lapponia è fatto di due mondi diversi. Da novembre ad aprile ci sono neve, gelo e giornate corte; da maggio a settembre c’è la luce, che nell’estremo nord non tramonta affatto. In mezzo ci sono due brevi fasi che la gente del posto conosce bene, cioè il disgelo primaverile e i colori d’autunno, la ruska.',
-    'Qui sotto c’è prima l’intero anno in una tabella, poi mese per mese. I dati sono medie di lungo periodo. Un singolo anno può differire in modo evidente, e secondo Metsähallitus la neve permanente ora arriva spesso più tardi della media statistica.',
+    'Qui sotto c’è prima l’intero anno in una tabella, poi mese per mese. I dati sono medie di lungo periodo. Un singolo anno può differire in modo evidente, e secondo Metsähallitus il manto nevoso stabile ora arriva spesso più tardi della media statistica.',
   ],
   tableKicker: 'L’intero anno',
   tableH2: 'L’anno della Lapponia in numeri.',
@@ -74,7 +74,7 @@ const copy: WhenToGoCopy = {
     {
       name: 'Maggio',
       pitch: 'La neve si scioglie, il mese più tranquillo',
-      body: 'La neve permanente di solito si scioglie intorno a Rovaniemi tra il 30 aprile e il 10 maggio e nella Lapponia dei fjäll tra il 10 e il 20 maggio. Il terreno è in pieno disgelo, troppo bagnato per sciare e troppo innevato per camminare. Maggio è il mese più tranquillo per il turismo, con circa 65.000 pernottamenti contro 430.000–620.000 nei mesi invernali, e molte attività fanno una pausa. Nell’estremo nord inizia già il sole di mezzanotte, a Nuorgam il 16 maggio.',
+      body: 'Il manto nevoso stabile di solito si scioglie intorno a Rovaniemi tra il 30 aprile e il 10 maggio e nella Lapponia dei fjäll tra il 10 e il 20 maggio. Il terreno è in pieno disgelo, troppo bagnato per sciare e troppo innevato per camminare. Maggio è il mese più tranquillo per il turismo, con circa 65.000 pernottamenti contro 430.000–620.000 nei mesi invernali, e molte attività fanno una pausa. Nell’estremo nord inizia già il sole di mezzanotte, a Nuorgam il 16 maggio.',
       good: ['Cercare un appartamento a Rovaniemi, perché secondo la DAS è in primavera e all’inizio dell’estate che si liberano più appartamenti rispetto ai richiedenti', 'Paesaggi tranquilli e luce primaverile'],
       note: ['Molti servizi turistici sono chiusi o a orario ridotto', 'La piena primaverile varia da metà maggio a metà giugno'],
     },
@@ -109,7 +109,7 @@ const copy: WhenToGoCopy = {
     {
       name: 'Ottobre',
       pitch: 'La neve arriva sui fjäll',
-      body: 'Nel periodo di riferimento 1991–2020 dell’Istituto meteorologico finlandese la neve permanente è comparsa nella Lapponia dei fjäll tra il 17 e il 27 ottobre e a Sodankylä il 29 ottobre. Secondo Metsähallitus ora si forma spesso solo a fine novembre, a volte a dicembre. Nell’autunno 2026 le piste di Levi hanno aperto già all’inizio di ottobre. Ottobre è il secondo mese più tranquillo per le strutture ricettive dopo maggio.',
+      body: 'Nel periodo di riferimento 1991–2020 dell’Istituto meteorologico finlandese il manto nevoso stabile è comparso nella Lapponia dei fjäll tra il 17 e il 27 ottobre e a Sodankylä il 29 ottobre. Secondo Metsähallitus ora si forma spesso solo a fine novembre, a volte a dicembre. Nell’autunno 2026 le piste di Levi hanno aperto già all’inizio di ottobre. Ottobre è il secondo mese più tranquillo per le strutture ricettive dopo maggio.',
       good: ['Aurore boreali autunnali prima della neve', 'Festival di musica popolare Jutajaiset a Rovaniemi a ottobre'],
       note: ['A Rovaniemi molti contratti a tempo determinato finiscono a fine ottobre perché gli appartamenti vengono affittati ai turisti per l’inverno (Yle, 27 luglio 2026)', 'Nel 2026 la pausa scolastica autunnale era nella settimana 42 (12–16 ottobre), per esempio a Rovaniemi e a Helsinki'],
     },
@@ -160,7 +160,7 @@ const copy: WhenToGoCopy = {
     },
     {
       q: 'Quando c’è la neve in Lapponia?',
-      a: 'Nel periodo di riferimento 1991–2020 la neve permanente è comparsa a fine ottobre nella Lapponia dei fjäll e a inizio novembre intorno a Rovaniemi, ma secondo Metsähallitus ora si forma spesso solo a fine novembre. La neve è più alta a marzo e all’inizio di aprile e di solito si scioglie intorno a Rovaniemi tra il 30 aprile e il 10 maggio.',
+      a: 'Nel periodo di riferimento 1991–2020 il manto nevoso stabile è comparso a fine ottobre nella Lapponia dei fjäll e a inizio novembre intorno a Rovaniemi, ma secondo Metsähallitus ora si forma spesso solo a fine novembre. La neve è più alta a marzo e all’inizio di aprile e di solito si scioglie intorno a Rovaniemi tra il 30 aprile e il 10 maggio.',
     },
     {
       q: 'Quando c’è la stagione delle zanzare in Lapponia?',

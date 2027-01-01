@@ -17,7 +17,7 @@ const common: HousingCommonCopy = {
     "siblingsKicker": "Viver na Lapônia",
     "siblingsH2": "As outras páginas sobre moradia.",
     "photoCredit": "Foto: LaplandVibes",
-    "affiliateNote": "Este é um link de parceiro. Uma reserva nos rende comissão, e o preço para você é o mesmo.",
+    "affiliateNote": "Links publicitários.",
     "onThisPage": "Nesta página",
     "photo": "Foto",
     "photosHeading": "Créditos das fotos",
@@ -126,7 +126,6 @@ const common: HousingCommonCopy = {
     "simerock": "Simerock, 13–14 de agosto de 2027",
     "arcticSnowHotel": "Arctic SnowHotel: abertura em 15 de dezembro de 2026"
   },
-  "adsNote": "Estes são links de afiliado. Se você se cadastrar por eles, recebemos uma pequena comissão. O seu preço é o mesmo.",
   "adsWrap": {
     "moving": {
       "kicker": "Anúncio · na hora da mudança",
@@ -151,8 +150,7 @@ const common: HousingCommonCopy = {
     "winter": {
       "kicker": "Anúncio · seu primeiro inverno",
       "title": "Agasalhe-se bem para o inverno na Lapônia",
-      "lead": "O dia a dia no frio pede um casaco quente e camadas de roupa adequadas. Vale resolver as duas coisas antes de o frio chegar para valer.",
-      "note": "Estes são links de afiliado. Se você comprar por eles, recebemos uma pequena comissão. O seu preço é o mesmo."
+      "lead": "O dia a dia no frio pede um casaco quente e camadas de roupa adequadas. Vale resolver as duas coisas antes de o frio chegar para valer."
     }
   },
   "cabins": {
@@ -172,7 +170,7 @@ const common: HousingCommonCopy = {
     "size": "Tamanho",
     "view": "Ver cabana",
     "browseAll": "Todas as {count} cabanas: {area}",
-    "note": "Estes são links de afiliado. Se você reservar pela Lomarengas, recebemos uma pequena comissão. O seu preço é o mesmo. Abra uma cabana para ver as semanas livres e o preço da sua semana. A página de reserva da Lomarengas abre em inglês, pois o serviço existe em finlandês e inglês.",
+    "note": "Links publicitários. Abra uma cabana para ver as semanas livres e o preço da sua semana. A página de reserva da Lomarengas abre em inglês, pois o serviço existe em finlandês e inglês.",
     "updated": "Dados atualizados"
   }
 };

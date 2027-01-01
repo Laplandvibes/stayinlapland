@@ -45,10 +45,10 @@ export const copyPTBR: SectionCopy = {
   authorByline: {
     reviewed: 'Revisado pela rede editorial LaplandVibes',
     defaultNote:
-      'Escrito e verificado com parceiros no terreno em toda a Lapônia finlandesa. Ganhamos comissão de afiliação nas reservas, mas isso nunca define quais hospedagens recomendamos.',
+      'Escrito e verificado com parceiros no terreno em toda a Lapônia finlandesa.',
   },
   affiliateDisclosure:
-    'Alguns links nesta página são links de afiliados. Se você reservar por eles, ganhamos comissão sem custo adicional. As propriedades são escolhidas por mérito, não pela comissão.',
+    'Esta página contém links publicitários.',
   marginNoteDefault: 'Nota lateral',
   comparison: {
     property: 'Propriedade',

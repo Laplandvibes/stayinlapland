@@ -86,7 +86,7 @@ export const TEXT: Record<HousingLang, CabinTextCopy> = {
     size: 'Pinta-ala',
     view: 'Katso mökki',
     browseAll: 'Kaikki {count} mökkiä {area}',
-    note: 'Nämä ovat kumppanilinkkejä. Jos varaat Lomarenkaan kautta, saamme pienen palkkion. Sinulle hinta on sama. Avaa mökki, niin näet vapaat viikot ja oman viikkosi hinnan.',
+    note: 'Mainoslinkkejä. Avaa mökki, niin näet vapaat viikot ja oman viikkosi hinnan.',
     updated: 'Tiedot päivitetty',
   },
   en: {
@@ -101,7 +101,7 @@ export const TEXT: Record<HousingLang, CabinTextCopy> = {
     size: 'Size',
     view: 'View cabin',
     browseAll: 'All {count} cabins: {area}',
-    note: 'These are affiliate links. If you book through Lomarengas, we earn a small commission. Your price is the same. Open a cabin to see which weeks are available and the price for your week.',
+    note: 'Advertising links. Open a cabin to see which weeks are available and the price for your week.',
     updated: 'Updated',
   },
 };

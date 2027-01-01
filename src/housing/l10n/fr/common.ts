@@ -98,7 +98,6 @@ const common: HousingCommonCopy = {
     "simerock": "Simerock du 13 au 14 août 2027",
     "arcticSnowHotel": "Arctic SnowHotel : ouverture le 15 décembre 2026"
   },
-  "adsNote": "Ce sont des liens d’affiliation. Si vous vous inscrivez par leur intermédiaire, nous percevons une petite commission. Votre prix reste le même.",
   "adsWrap": {
     "moving": {
       "kicker": "Publicité · autour du déménagement",
@@ -123,8 +122,7 @@ const common: HousingCommonCopy = {
     "winter": {
       "kicker": "Publicité · votre premier hiver",
       "title": "Bien s’équiper pour l’hiver en Laponie",
-      "lead": "Au quotidien, le froid demande un manteau chaud et de bonnes couches de vêtements. Mieux vaut prévoir les deux avant l’arrivée des grands froids.",
-      "note": "Ce sont des liens d’affiliation. Si vous achetez par leur intermédiaire, nous percevons une petite commission. Votre prix reste le même."
+      "lead": "Au quotidien, le froid demande un manteau chaud et de bonnes couches de vêtements. Mieux vaut prévoir les deux avant l’arrivée des grands froids."
     }
   },
   "cabins": {
@@ -144,7 +142,7 @@ const common: HousingCommonCopy = {
     "size": "Surface",
     "view": "Voir le chalet",
     "browseAll": "Les {count} chalets ({area})",
-    "note": "Ce sont des liens d’affiliation. Si vous réservez chez Lomarengas, nous percevons une petite commission. Votre prix reste le même. Ouvrez un chalet pour voir ses semaines libres et le prix de votre semaine. La page de réservation de Lomarengas s’ouvre en anglais (le site existe en finnois et en anglais).",
+    "note": "Liens publicitaires. Ouvrez un chalet pour voir ses semaines libres et le prix de votre semaine. La page de réservation de Lomarengas s’ouvre en anglais (le site existe en finnois et en anglais).",
     "updated": "Données mises à jour"
   }
 };

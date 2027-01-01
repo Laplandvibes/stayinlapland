@@ -48,7 +48,7 @@ export const copySV: SectionCopy = {
   authorByline: {
     reviewed: 'Granskad av LaplandVibes redaktionsnätverk',
     defaultNote:
-      'Skriven och verifierad med lokala partner i hela finska Lappland. Vi tjänar affiliateprovision på bokningar, men det avgör aldrig vilka boenden vi rekommenderar.',
+      'Skriven och verifierad med lokala partner i hela finska Lappland.',
   },
   workInLaplandPromo: {
     ...copyEN.workInLaplandPromo,
@@ -567,7 +567,7 @@ export const copySV: SectionCopy = {
     seeLong: 'Se långtidsvistelser',
   },
   affiliateDisclosure:
-    'Vissa länkar på den här sidan är affiliatelänkar. Bokar du via dem tjänar vi en provision, utan extra kostnad för dig. Boendena väljs på sina meriter, inte efter provision.',
+    'Sidan innehåller annonslänkar.',
   langSwitchAria: { en: 'English', fi: 'Suomeksi', de: 'Auf Deutsch', ja: '日本語で', es: 'En español', 'pt-BR': 'Em português', 'zh-CN': '简体中文', ko: '한국어', fr: 'En français', it: 'In italiano', nl: 'In het Nederlands', sv: 'På svenska' },
   marginNoteDefault: 'Randanmärkning',
   comparison: {

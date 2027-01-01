@@ -45,7 +45,7 @@ export default function PopVakuutusMainos() {
       </div>
       <p className="st-pop-huom">
         Ostamiseen tarvitset suomalaisen henkilötunnuksen ja pankkitunnukset. Vakuutuksen myöntää Suomen Vahinkovakuutus Oy. Emme neuvo
-        valinnassa.{KUMPPANILINKKI && ' Saamme palkkion, jos ostat linkin kautta.'}
+        valinnassa.
       </p>
     </aside>
   );

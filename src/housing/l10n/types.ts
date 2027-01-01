@@ -39,8 +39,6 @@ export interface AdWrapCopy {
   kicker: string;
   title: string;
   lead: string;
-  /** Osion oma alaviite, kun yleinen ("jos teet sopimuksen…") ei sovi, esim. ostettava tuote (talvivarusteet). */
-  note?: string;
 }
 
 export type CabinGroupKey = 'levi' | 'yllas' | 'saariselka' | 'lapland';
@@ -74,7 +72,6 @@ export interface HousingCommonCopy {
   /** Milloin-sivun lähteiden nimet (`whentogo.ts`). */
   whenToGoSourceLabels: Record<WhenSrcId, string>;
   /** Mainosrivin alaviite (kumppanilinkit). */
-  adsNote: string;
   /** Mainosrivin otsikko lukijan tilanteen mukaan. */
   adsWrap: Record<AdContext, AdWrapCopy>;
   /** Lomarenkaan mökkikaruselli (pitkät jaksot). */

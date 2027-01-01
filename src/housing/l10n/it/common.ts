@@ -17,7 +17,7 @@ const common: HousingCommonCopy = {
     "siblingsKicker": "Vivere in Lapponia",
     "siblingsH2": "Le altre pagine sull’abitare.",
     "photoCredit": "Foto: LaplandVibes",
-    "affiliateNote": "Link di un partner. Una prenotazione ci frutta una commissione, il prezzo per Lei resta lo stesso.",
+    "affiliateNote": "Link pubblicitari.",
     "onThisPage": "In questa pagina",
     "photo": "Foto",
     "photosHeading": "Crediti fotografici",
@@ -126,7 +126,6 @@ const common: HousingCommonCopy = {
     "simerock": "Simerock 13–14 ago 2027",
     "arcticSnowHotel": "Arctic SnowHotel: apertura il 15 dic 2026"
   },
-  "adsNote": "Link di affiliazione. Se si iscrive tramite questi link riceviamo una piccola commissione. Il prezzo per Lei resta lo stesso.",
   "adsWrap": {
     "moving": {
       "kicker": "Pubblicità · per il trasloco",
@@ -151,8 +150,7 @@ const common: HousingCommonCopy = {
     "winter": {
       "kicker": "Pubblicità · il Suo primo inverno",
       "title": "Vestirsi bene per l’inverno in Lapponia",
-      "lead": "Nella vita di tutti i giorni il freddo richiede un cappotto caldo e un buon abbigliamento a strati. Conviene procurarsi entrambi prima dei grandi freddi.",
-      "note": "Link di affiliazione. Se acquista tramite questi link riceviamo una piccola commissione. Il prezzo per Lei resta lo stesso."
+      "lead": "Nella vita di tutti i giorni il freddo richiede un cappotto caldo e un buon abbigliamento a strati. Conviene procurarsi entrambi prima dei grandi freddi."
     }
   },
   "cabins": {
@@ -172,7 +170,7 @@ const common: HousingCommonCopy = {
     "size": "Superficie",
     "view": "Vedi la baita",
     "browseAll": "Tutte le {count} baite: {area}",
-    "note": "Link di affiliazione. Se prenota tramite Lomarengas riceviamo una piccola commissione. Il prezzo per Lei resta lo stesso. Apra una baita per vedere le settimane libere e il prezzo della Sua settimana. La pagina di prenotazione di Lomarengas si apre in inglese (il sito è disponibile in finlandese e in inglese).",
+    "note": "Link pubblicitari. Apra una baita per vedere le settimane libere e il prezzo della Sua settimana. La pagina di prenotazione di Lomarengas si apre in inglese (il sito è disponibile in finlandese e in inglese).",
     "updated": "Dati aggiornati"
   }
 };

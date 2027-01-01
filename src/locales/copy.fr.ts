@@ -46,10 +46,10 @@ export const copyFR: SectionCopy = {
   authorByline: {
     reviewed: 'Relu par le réseau éditorial LaplandVibes',
     defaultNote:
-      'Rédigé et vérifié sur place avec nos partenaires en Laponie finlandaise. Nous percevons une commission d’affiliation sur les réservations, mais elle n’influence jamais le choix des hébergements que nous recommandons.',
+      'Rédigé et vérifié sur place avec nos partenaires en Laponie finlandaise.',
   },
   affiliateDisclosure:
-    'Certains liens de cette page sont des liens d’affiliation. Si vous réservez à travers eux, nous percevons une commission, sans surcoût pour vous. Les hébergements sont choisis au mérite, pas à la commission.',
+    'Cette page contient des liens publicitaires.',
   langSwitchAria: copyEN.langSwitchAria,
   marginNoteDefault: 'À noter',
   comparison: {

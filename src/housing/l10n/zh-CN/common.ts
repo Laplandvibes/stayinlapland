@@ -17,7 +17,7 @@ const common: HousingCommonCopy = {
     "siblingsKicker": "在拉普兰生活",
     "siblingsH2": "其他住房页面。",
     "photoCredit": "摄影：LaplandVibes",
-    "affiliateNote": "这是合作伙伴链接。通过它预订，我们会获得佣金，您支付的价格不变。",
+    "affiliateNote": "广告链接。",
     "onThisPage": "本页内容",
     "photo": "照片",
     "photosHeading": "图片来源",
@@ -126,7 +126,6 @@ const common: HousingCommonCopy = {
     "simerock": "Simerock，2027年8月13–14日",
     "arcticSnowHotel": "Arctic SnowHotel：2026年12月15日开业"
   },
-  "adsNote": "这些是联盟链接。如果您通过它们注册，我们会获得少量佣金，您支付的价格不变。",
   "adsWrap": {
     "moving": {
       "kicker": "广告 · 搬家前后",
@@ -151,8 +150,7 @@ const common: HousingCommonCopy = {
     "winter": {
       "kicker": "广告 · 您的第一个冬天",
       "title": "为拉普兰的冬天穿对衣服",
-      "lead": "在寒冷的环境中生活，需要保暖的外套和合理的分层穿着。两样最好在严寒来临之前准备好。",
-      "note": "这些是联盟链接。如果您通过它们购买，我们会获得少量佣金，您支付的价格不变。"
+      "lead": "在寒冷的环境中生活，需要保暖的外套和合理的分层穿着。两样最好在严寒来临之前准备好。"
     }
   },
   "cabins": {
@@ -172,7 +170,7 @@ const common: HousingCommonCopy = {
     "size": "面积",
     "view": "查看木屋",
     "browseAll": "{area}全部{count}栋木屋",
-    "note": "这些是联盟链接。如果您通过 Lomarengas 预订，我们会获得少量佣金，您支付的价格不变。打开木屋页面，可查看空闲的周次和您所选那一周的价格。Lomarengas 的预订页面以英文显示（该网站提供芬兰语和英语）。",
+    "note": "广告链接。打开木屋页面，可查看空闲的周次和您所选那一周的价格。Lomarengas 的预订页面以英文显示（该网站提供芬兰语和英语）。",
     "updated": "数据更新于"
   }
 };

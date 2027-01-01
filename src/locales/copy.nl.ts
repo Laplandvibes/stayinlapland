@@ -46,7 +46,7 @@ export const copyNL: SectionCopy = {
   authorByline: {
     reviewed: 'Beoordeeld door het redactienetwerk van LaplandVibes',
     defaultNote:
-      'Geschreven en geverifieerd met lokale partners in heel Fins Lapland. Wij verdienen affiliate-commissie op boekingen, maar dit bepaalt nooit welke accommodaties wij aanbevelen.',
+      'Geschreven en geverifieerd met lokale partners in heel Fins Lapland.',
   },
   workInLaplandPromo: {
     ...copyEN.workInLaplandPromo,
@@ -565,7 +565,7 @@ export const copyNL: SectionCopy = {
     seeLong: 'Bekijk lange verblijven',
   },
   affiliateDisclosure:
-    'Sommige links op deze pagina zijn affiliate-links. Boekt u via deze links, dan verdienen wij een commissie, zonder extra kosten voor u. De accommodaties zijn gekozen op verdienste, niet op commissie.',
+    'Deze pagina bevat advertentielinks.',
   langSwitchAria: { en: 'English', fi: 'Suomeksi', de: 'Auf Deutsch', ja: '日本語で', es: 'En español', 'pt-BR': 'Em português', 'zh-CN': '简体中文', ko: '한국어', fr: 'En français', it: 'In italiano', nl: 'In het Nederlands', sv: 'På svenska' },
   marginNoteDefault: 'Terzijde',
   comparison: {

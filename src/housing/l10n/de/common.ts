@@ -17,7 +17,7 @@ const common: HousingCommonCopy = {
     "siblingsKicker": "Wohnen in Lappland",
     "siblingsH2": "Die übrigen Wohnseiten.",
     "photoCredit": "Foto: LaplandVibes",
-    "affiliateNote": "Dies ist ein Partnerlink. Bei einer Buchung erhalten wir eine Provision, der Preis für Sie bleibt gleich.",
+    "affiliateNote": "Werbelinks.",
     "onThisPage": "Auf dieser Seite",
     "photo": "Foto",
     "photosHeading": "Bildnachweise",
@@ -126,7 +126,6 @@ const common: HousingCommonCopy = {
     "simerock": "Simerock 13.–14. August 2027",
     "arcticSnowHotel": "Arctic SnowHotel: Eröffnung am 15. Dezember 2026"
   },
-  "adsNote": "Dies sind Affiliate-Links. Wenn Sie sich darüber anmelden, erhalten wir eine kleine Provision. Ihr Preis bleibt gleich.",
   "adsWrap": {
     "moving": {
       "kicker": "Anzeige · rund um den Umzug",
@@ -151,8 +150,7 @@ const common: HousingCommonCopy = {
     "winter": {
       "kicker": "Anzeige · Ihr erster Winter",
       "title": "Warm angezogen für den Winter in Lappland",
-      "lead": "Der Alltag in der Kälte verlangt eine warme Jacke und mehrere gute Kleidungsschichten. Beides besorgen Sie am besten, bevor der Frost richtig einsetzt.",
-      "note": "Dies sind Affiliate-Links. Wenn Sie darüber einkaufen, erhalten wir eine kleine Provision. Ihr Preis bleibt gleich."
+      "lead": "Der Alltag in der Kälte verlangt eine warme Jacke und mehrere gute Kleidungsschichten. Beides besorgen Sie am besten, bevor der Frost richtig einsetzt."
     }
   },
   "cabins": {
@@ -172,7 +170,7 @@ const common: HousingCommonCopy = {
     "size": "Größe",
     "view": "Hütte ansehen",
     "browseAll": "Alle {count} Hütten: {area}",
-    "note": "Dies sind Affiliate-Links. Wenn Sie über Lomarengas buchen, erhalten wir eine kleine Provision. Ihr Preis bleibt gleich. Öffnen Sie eine Hütte, um die freien Wochen und den Preis für Ihre Woche zu sehen. Die Buchungsseite von Lomarengas öffnet sich auf Englisch.",
+    "note": "Werbelinks. Öffnen Sie eine Hütte, um die freien Wochen und den Preis für Ihre Woche zu sehen. Die Buchungsseite von Lomarengas öffnet sich auf Englisch.",
     "updated": "Daten aktualisiert"
   }
 };

@@ -17,7 +17,7 @@ const common: HousingCommonCopy = {
     "siblingsKicker": "ラップランドで暮らす",
     "siblingsH2": "ほかの住まいのページ。",
     "photoCredit": "写真：LaplandVibes",
-    "affiliateNote": "パートナーリンクです。ご予約があると当サイトに手数料が入りますが、お客様のお支払い額は変わりません。",
+    "affiliateNote": "広告リンクです。",
     "onThisPage": "このページの内容",
     "photo": "写真",
     "photosHeading": "写真クレジット",
@@ -126,7 +126,6 @@ const common: HousingCommonCopy = {
     "simerock": "Simerock 2027年8月13〜14日",
     "arcticSnowHotel": "Arctic SnowHotel：2026年12月15日オープン"
   },
-  "adsNote": "アフィリエイトリンクです。リンク経由でお申し込みいただくと、当サイトにわずかな手数料が入ります。お客様のお支払い額は変わりません。",
   "adsWrap": {
     "moving": {
       "kicker": "広告 · 引っ越し関連",
@@ -151,8 +150,7 @@ const common: HousingCommonCopy = {
     "winter": {
       "kicker": "広告 · はじめての冬",
       "title": "ラップランドの冬に備える服装",
-      "lead": "寒さの中での暮らしには、暖かいコートとしっかりした重ね着が欠かせません。どちらも本格的な寒さが来る前に揃えておくのがよいでしょう。",
-      "note": "アフィリエイトリンクです。リンク経由でご購入いただくと、当サイトにわずかな手数料が入ります。お客様のお支払い額は変わりません。"
+      "lead": "寒さの中での暮らしには、暖かいコートとしっかりした重ね着が欠かせません。どちらも本格的な寒さが来る前に揃えておくのがよいでしょう。"
     }
   },
   "cabins": {
@@ -172,7 +170,7 @@ const common: HousingCommonCopy = {
     "size": "広さ",
     "view": "コテージを見る",
     "browseAll": "{area}のコテージ全{count}件を見る",
-    "note": "アフィリエイトリンクです。Lomarengas経由で予約されると、当サイトにわずかな手数料が入ります。お客様のお支払い額は変わりません。コテージを開くと、空いている週と、ご希望の週の料金を確認できます。Lomarengasの予約ページは英語で開きます（Lomarengasはフィンランド語と英語に対応しています）。",
+    "note": "広告リンクです。コテージを開くと、空いている週と、ご希望の週の料金を確認できます。Lomarengasの予約ページは英語で開きます（Lomarengasはフィンランド語と英語に対応しています）。",
     "updated": "データの更新日"
   }
 };

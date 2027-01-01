@@ -40,7 +40,7 @@ const copy: WhenToGoCopy = {
       ['Novembre', '5 h 45 min', '−4,4 / −5,8 °C', '9 cm', 'Nuit polaire dans l’extrême nord'],
       ['Décembre', '2 h 27 min', '−7,7 / −9,6 °C', '28 cm', 'Le jour le plus court : 2 h 14 min'],
     ],
-    foot: 'Températures et neige : Institut météorologique finlandais, période de référence 1991–2020 ; l’épaisseur de neige est la médiane. Durée du jour : timeanddate.com pour 2027 (source secondaire ; les années diffèrent d’environ un jour). En juin, le soleil ne se couche pas à Rovaniemi du 6 juin au 7 juillet.',
+    foot: 'Températures et neige : Institut météorologique finlandais, période de référence 1991–2020 ; l’épaisseur de neige est la médiane. Durée du jour : timeanddate.com pour 2027 (source secondaire ; les années diffèrent d’environ un jour). En juin, le soleil ne se couche pas à Rovaniemi du 6 juin au 7 juillet. De mai à octobre, aucune hauteur de neige n’est indiquée, car il n’y a généralement pas de neige durable à Rovaniemi le 15 de ces mois.',
   },
   months: [
     {

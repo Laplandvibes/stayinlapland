@@ -40,7 +40,7 @@ const copy: WhenToGoCopy = {
       ['November', '5 u 45 min', '−4,4 / −5,8 °C', '9 cm', 'Poolnacht in het uiterste noorden'],
       ['December', '2 u 27 min', '−7,7 / −9,6 °C', '28 cm', 'Kortste dag 2 u 14 min'],
     ],
-    foot: 'Temperaturen en sneeuw: Fins Meteorologisch Instituut, referentieperiode 1991–2020; de sneeuwdikte is de mediaan. Daglengte: timeanddate.com voor 2027 (secundaire bron; de jaren verschillen ongeveer een dag). In juni gaat de zon in Rovaniemi van 6 juni tot 7 juli niet onder.',
+    foot: 'Temperaturen en sneeuw: Fins Meteorologisch Instituut, referentieperiode 1991–2020; de sneeuwdikte is de mediaan. Daglengte: timeanddate.com voor 2027 (secundaire bron; de jaren verschillen ongeveer een dag). In juni gaat de zon in Rovaniemi van 6 juni tot 7 juli niet onder. Van mei tot en met oktober staat er geen sneeuwcijfer, omdat er in Rovaniemi op de 15e van die maanden meestal geen blijvende sneeuw ligt.',
   },
   months: [
     {

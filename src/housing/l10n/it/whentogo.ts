@@ -40,7 +40,7 @@ const copy: WhenToGoCopy = {
       ['Novembre', '5 h 45 min', '−4,4 / −5,8 °C', '9 cm', 'Notte polare nell’estremo nord'],
       ['Dicembre', '2 h 27 min', '−7,7 / −9,6 °C', '28 cm', 'Giorno più corto: 2 h 14 min'],
     ],
-    foot: 'Temperature e neve: Istituto meteorologico finlandese, periodo di riferimento 1991–2020; l’altezza della neve è la mediana. Durata del giorno: timeanddate.com per il 2027 (fonte secondaria; gli anni differiscono di circa un giorno). A giugno il sole non tramonta a Rovaniemi dal 6 giugno al 7 luglio.',
+    foot: 'Temperature e neve: Istituto meteorologico finlandese, periodo di riferimento 1991–2020; l’altezza della neve è la mediana. Durata del giorno: timeanddate.com per il 2027 (fonte secondaria; gli anni differiscono di circa un giorno). A giugno il sole non tramonta a Rovaniemi dal 6 giugno al 7 luglio. Da maggio a ottobre non c’è un dato sulla neve, perché a Rovaniemi il 15 di quei mesi di solito non c’è neve stabile.',
   },
   months: [
     {

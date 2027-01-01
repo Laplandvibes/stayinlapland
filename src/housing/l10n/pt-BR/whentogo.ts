@@ -40,7 +40,7 @@ const copy: WhenToGoCopy = {
       ['Novembro', '5 h 45 min', '−4,4 / −5,8 °C', '9 cm', 'Noite polar no extremo norte'],
       ['Dezembro', '2 h 27 min', '−7,7 / −9,6 °C', '28 cm', 'Dia mais curto: 2 h 14 min'],
     ],
-    foot: 'Temperaturas e neve: Instituto Meteorológico da Finlândia, período de referência 1991–2020; a profundidade da neve é a mediana. Duração do dia: timeanddate.com para 2027 (fonte secundária; os anos diferem em cerca de um dia). Em junho, o sol não se põe em Rovaniemi de 6 de junho a 7 de julho.',
+    foot: 'Temperaturas e neve: Instituto Meteorológico da Finlândia, período de referência 1991–2020; a profundidade da neve é a mediana. Duração do dia: timeanddate.com para 2027 (fonte secundária; os anos diferem em cerca de um dia). Em junho, o sol não se põe em Rovaniemi de 6 de junho a 7 de julho. De maio a outubro não há valor de neve, porque em Rovaniemi normalmente não há neve permanente no dia 15 desses meses.',
   },
   months: [
     {

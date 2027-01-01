@@ -158,7 +158,7 @@ export const WHEN_TO_GO: Record<HousingLang, WhenToGoCopy> = {
         ['Marraskuu', '5 h 45 min', '−4,4 / −5,8 °C', '9 cm', 'Kaamos pohjoisessa'],
         ['Joulukuu', '2 h 27 min', '−7,7 / −9,6 °C', '28 cm', 'Lyhin päivä 2 h 14 min'],
       ],
-      foot: 'Lämpötilat ja lumi ovat Ilmatieteen laitokselta vertailukaudelta 1991–2020, ja lumensyvyys on mediaani. Päivän pituus on timeanddate.comista vuodelle 2027 (toissijainen lähde, vuosien välillä noin päivän ero). Kesäkuussa aurinko ei laske Rovaniemellä 6.6.–7.7.',
+      foot: 'Lämpötilat ja lumi ovat Ilmatieteen laitokselta vertailukaudelta 1991–2020, ja lumensyvyys on mediaani. Päivän pituus on timeanddate.comista vuodelle 2027 (toissijainen lähde, vuosien välillä noin päivän ero). Kesäkuussa aurinko ei laske Rovaniemellä 6.6.–7.7. Touko–lokakuussa lumilukua ei ole, koska Rovaniemellä ei tavallisesti ole silloin pysyvää lunta kuun 15. päivänä.',
     },
     months: [
       {
@@ -323,7 +323,7 @@ export const WHEN_TO_GO: Record<HousingLang, WhenToGoCopy> = {
         ['November', '5 h 45 min', '−4.4 / −5.8 °C', '9 cm', 'Polar night in the far north'],
         ['December', '2 h 27 min', '−7.7 / −9.6 °C', '28 cm', 'Shortest day 2 h 14 min'],
       ],
-      foot: 'Temperatures and snow: Finnish Meteorological Institute, reference period 1991–2020; snow depth is the median. Day length: timeanddate.com for 2027 (secondary source; years differ by about a day). In Rovaniemi the sun does not set from 6 June to 7 July.',
+      foot: 'Temperatures and snow: Finnish Meteorological Institute, reference period 1991–2020; snow depth is the median. Day length: timeanddate.com for 2027 (secondary source; years differ by about a day). In Rovaniemi the sun does not set from 6 June to 7 July. From May to October there is no snow figure, because Rovaniemi does not usually have lasting snow on the 15th of those months.',
     },
     months: [
       {

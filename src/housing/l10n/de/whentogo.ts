@@ -40,7 +40,7 @@ const copy: WhenToGoCopy = {
       ['November', '5 Std. 45 Min.', '−4,4 / −5,8 °C', '9 cm', 'Polarnacht im hohen Norden'],
       ['Dezember', '2 Std. 27 Min.', '−7,7 / −9,6 °C', '28 cm', 'Kürzester Tag 2 Std. 14 Min.'],
     ],
-    foot: 'Temperaturen und Schnee: Finnisches Meteorologisches Institut, Referenzzeitraum 1991–2020. Die Schneehöhe ist der Median. Tageslänge: timeanddate.com für 2027 (Sekundärquelle, die Jahre unterscheiden sich um etwa einen Tag). Im Juni geht die Sonne in Rovaniemi vom 6. Juni bis zum 7. Juli nicht unter.',
+    foot: 'Temperaturen und Schnee: Finnisches Meteorologisches Institut, Referenzzeitraum 1991–2020. Die Schneehöhe ist der Median. Tageslänge: timeanddate.com für 2027 (Sekundärquelle, die Jahre unterscheiden sich um etwa einen Tag). Im Juni geht die Sonne in Rovaniemi vom 6. Juni bis zum 7. Juli nicht unter. Von Mai bis Oktober steht kein Schneewert, weil in Rovaniemi am 15. dieser Monate normalerweise keine dauerhafte Schneedecke liegt.',
   },
   months: [
     {

@@ -40,7 +40,7 @@ const copy: WhenToGoCopy = {
       ['November', '5 h 45 min', '−4,4 / −5,8 °C', '9 cm', 'Polarnatt längst i norr'],
       ['December', '2 h 27 min', '−7,7 / −9,6 °C', '28 cm', 'Årets kortaste dag 2 h 14 min'],
     ],
-    foot: 'Temperaturer och snö: Meteorologiska institutet, referensperioden 1991–2020; snödjupet är medianen. Dagens längd: timeanddate.com för 2027 (sekundär källa; åren skiljer sig med omkring en dag). I juni går solen inte ned i Rovaniemi från 6 juni till 7 juli.',
+    foot: 'Temperaturer och snö: Meteorologiska institutet, referensperioden 1991–2020; snödjupet är medianen. Dagens längd: timeanddate.com för 2027 (sekundär källa; åren skiljer sig med omkring en dag). I juni går solen inte ned i Rovaniemi från 6 juni till 7 juli. Från maj till oktober finns ingen snösiffra, eftersom det normalt inte ligger varaktig snö i Rovaniemi den 15:e i de månaderna.',
   },
   months: [
     {

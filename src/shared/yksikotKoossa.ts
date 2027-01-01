@@ -1,6 +1,6 @@
 /**
  * Kesto, kellonaika, päiväväli, hinta ja luku yksikköineen pysyvät yhdellä rivillä koko sivustolla
- * (Shared/verkosto-kuntoon/SAANNOT.md, sääntö 143, Vesa 1.1.2027: taulukossa luki "2 h" ja alla "44 min").
+ * (1.1.2027: taulukossa luki "2 h" ja alla "44 min").
  *
  * Mitattu 1.1.2027: 964 sivua 1 534:stä katkaisi jonkin näistä 360, 390, 430 tai 1280 px:llä. Arvot tulevat jutuista,
  * käännöksistä, 232 paikkakuntatiedostosta ja lasketuista luvuista, joten sidonta tehdään sivulle piirrettyyn tekstiin.
@@ -63,7 +63,7 @@ export function sidokset(teksti: string, otsikkosolu = false): [number, number, 
       ulos.push([i, i + v[0].length, v[0] ? (/[–〜～-]$/.test(m[0].slice(0, v.index)) ? (teksti[i - 1] === '\u2060' ? '\u00a0' : '\u2060\u00a0') : '\u00a0') : '\u2060']);
     }
   }
-  // Taulukon otsikkosolussa myös luku ja sana yhdessä: "2 aikuista", "2 lasta" (Hero 1.1.2027).
+  // Taulukon otsikkosolussa myös luku ja sana yhdessä: "2 aikuista", "2 lasta".
   if (otsikkosolu) for (const m of teksti.matchAll(/(?<![\p{L}\d])\d{1,3}\.?( )(?=\p{L}{1,14}(?!\p{L}))/gu)) {
     const i = m.index + m[0].length - 1;
     if (!ulos.some(([a]) => a === i)) ulos.push([i, i + 1, '\u00a0']);
@@ -80,7 +80,7 @@ const lohko = (e: Element): Element => { let k = e; while (RIVILLA.has(k.tagName
 
 /** Sitoo yhden lohkon tekstin. Luku ja yksikkö voivat olla eri solmuissa (<strong>36</strong> päivää). */
 function sidoLohko(juuri: Element) {
-  const w = document.createTreeWalker(juuri, NodeFilter.SHOW_TEXT);
+  if (juuri.closest(EI)) return;
   let jono: Text[] = [];
   const aja = () => {
     const teksti = jono.map((s) => s.data).join('');
@@ -100,11 +100,16 @@ function sidoLohko(juuri: Element) {
     }
     jono = [];
   };
-  for (let n = w.nextNode() as Text | null; n; n = w.nextNode() as Text | null) {
-    const e = n.parentElement;
-    if (!e || e.closest(EI) || lohko(e) !== juuri) { aja(); continue; }
-    jono.push(n);
-  }
+  // Vain lohkon oma teksti: sisempiin lohkoihin ei mennä, koska ne käsitellään omalla vuorollaan.
+  const keraa = (e: Element) => {
+    for (let n = e.firstChild; n; n = n.nextSibling) {
+      if (n.nodeType === Node.TEXT_NODE) jono.push(n as Text);
+      else if (n.nodeType !== Node.ELEMENT_NODE || !n.firstChild) continue;
+      else if (RIVILLA.has((n as Element).tagName) && !(n as Element).matches(EI)) keraa(n as Element);
+      else if (n.textContent) aja();
+    }
+  };
+  keraa(juuri);
   aja();
 }
 
@@ -112,13 +117,15 @@ export function pidaYksikotKoossa(juuri: HTMLElement = document.body) {
   if (!RE || typeof MutationObserver === 'undefined') return;
   const kasittele = (solmut: Iterable<Node>) => {
     const lohkot = new Set<Element>();
-    const lisaa = (t: Node) => { if (/\S/.test(t.nodeValue ?? '') && t.parentElement) lohkot.add(lohko(t.parentElement)); };
+    // Jokaisessa sidoksessa on numero, joten numerottomia lohkoja ei käydä läpi (mitattu 1.1.2027 hitaalla puhelimella).
+    const lisaa = (e: Element | null) => { if (!e) return; const l = lohko(e); if (!lohkot.has(l) && /\d/.test(l.textContent ?? '')) lohkot.add(l); };
     for (const s of solmut) {
       if (!s.isConnected) continue;
-      if (s.nodeType === Node.TEXT_NODE) lisaa(s);
+      if (s.nodeType === Node.TEXT_NODE) lisaa(s.parentElement);
       else if (s.nodeType === Node.ELEMENT_NODE) {
+        if (RIVILLA.has((s as Element).tagName)) lisaa(s as Element); // lisätty "€" voi kuulua viereiseen numeroon
         const w = document.createTreeWalker(s, NodeFilter.SHOW_TEXT);
-        while (w.nextNode()) lisaa(w.currentNode);
+        while (w.nextNode()) if (/\d/.test((w.currentNode as Text).data) && w.currentNode.parentElement) lohkot.add(lohko(w.currentNode.parentElement));
       }
     }
     lohkot.forEach(sidoLohko);

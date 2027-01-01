@@ -1,0 +1,28 @@
+name: Rivitysmittari (ei julkaise)
+on:
+  push:
+    branches: [rivitys-mittari-221745-5192]
+permissions:
+  contents: read
+jobs:
+  rivitys:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      max-parallel: 18
+      matrix:
+        r: [{"n": "0-0", "s": "laplandgifts.com", "o": "0/1"}]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - run: mkdir ../k && cp rivitys/*.mjs ../k/ && cd ../k && npm init -y > /dev/null && npm i --no-audit --no-fund playwright-core@1.56
+      - run: cd ../k && node rivitys.mjs "${{ matrix.r.s }}" "${{ matrix.r.o }}" "$GITHUB_WORKSPACE/tulos-${{ matrix.r.n }}.json" --osoite "https://omat-0101.laplandgifts.pages.dev" --polku "C:/Program Files/Git/laplandvibes" --kaikki
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: tulos-${{ matrix.r.n }}
+          path: tulos-*.json
+          retention-days: 3

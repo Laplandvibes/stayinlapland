@@ -1,0 +1,28 @@
+name: Rivitysmittari (ei julkaise)
+on:
+  push:
+    branches: [rivitys-mittari-183325-170004]
+permissions:
+  contents: read
+jobs:
+  rivitys:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      max-parallel: 18
+      matrix:
+        r: [{"n": "0-0", "s": "laplandhuskysafaris.com", "o": "0/18"}, {"n": "0-1", "s": "laplandhuskysafaris.com", "o": "1/18"}, {"n": "0-2", "s": "laplandhuskysafaris.com", "o": "2/18"}, {"n": "0-3", "s": "laplandhuskysafaris.com", "o": "3/18"}, {"n": "0-4", "s": "laplandhuskysafaris.com", "o": "4/18"}, {"n": "0-5", "s": "laplandhuskysafaris.com", "o": "5/18"}, {"n": "0-6", "s": "laplandhuskysafaris.com", "o": "6/18"}, {"n": "0-7", "s": "laplandhuskysafaris.com", "o": "7/18"}, {"n": "0-8", "s": "laplandhuskysafaris.com", "o": "8/18"}, {"n": "0-9", "s": "laplandhuskysafaris.com", "o": "9/18"}, {"n": "0-10", "s": "laplandhuskysafaris.com", "o": "10/18"}, {"n": "0-11", "s": "laplandhuskysafaris.com", "o": "11/18"}, {"n": "0-12", "s": "laplandhuskysafaris.com", "o": "12/18"}, {"n": "0-13", "s": "laplandhuskysafaris.com", "o": "13/18"}, {"n": "0-14", "s": "laplandhuskysafaris.com", "o": "14/18"}, {"n": "0-15", "s": "laplandhuskysafaris.com", "o": "15/18"}, {"n": "0-16", "s": "laplandhuskysafaris.com", "o": "16/18"}, {"n": "0-17", "s": "laplandhuskysafaris.com", "o": "17/18"}]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - run: mkdir ../k && cp rivitys/*.mjs ../k/ && cd ../k && npm init -y > /dev/null && npm i --no-audit --no-fund playwright-core@1.56
+      - run: cd ../k && node rivitys.mjs "${{ matrix.r.s }}" "${{ matrix.r.o }}" "$GITHUB_WORKSPACE/tulos-${{ matrix.r.n }}.json" --osoite "https://rahariv-0101.laplandhuskysafaris.pages.dev" --kaikki
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: tulos-${{ matrix.r.n }}
+          path: tulos-*.json
+          retention-days: 3

@@ -2,7 +2,8 @@ import { use } from 'react';
 import { Link } from 'react-router-dom';
 import PageBreadcrumb from '../components/PageBreadcrumb';
 import { Kysymykset, Nuoli, OsionOtsikko, Pari, Ylaosa } from '../components/osat/osat';
-import { ruudut, sido, sidoLuvut, tavuta } from '../components/osat/apu';
+import { ruudut, sido, sidoLuvut } from '../components/osat/apu';
+import Kuukausitaulu from '../components/Kuukausitaulu';
 import Newsletter from '../components/Newsletter';
 import SourcesDisclosure from '../components/SourcesDisclosure';
 import { pageUrl } from '../lib/meta';
@@ -28,12 +29,6 @@ const KAUSI = ['kaamos', 'kevat', 'kevat', 'kevat', 'kesa', 'kesa', 'kesa', 'kes
  *
  * Uusi ilme 23.12.2026: kuukausi valitaan heti yläosassa, ja kuukaudet ovat kaksi rinnakkain valkoisina kortteina.
  */
-/** Päivän pituus puhelimen kapeaan soluun samassa muodossa joka rivillä: "4 h 15 min" on "4 h 15" ja "24 h (ei laske)" on "24 h". */
-const lyhytKesto = (c: string): string | undefined => {
-  const k = /^(\d+)\s(u|h|Std\.)(?:\s(\d+)\s[Mm]in\.?|\s\(.*\))$/.exec(c);
-  return k ? `${k[1]}\u00a0${k[2] === 'u' ? 'u' : 'h'}${k[3] ? `\u00a0${k[3]}` : ''}` : undefined;
-};
-
 export default function WhenToGo() {
   const lang = useLang();
   const l10n = isL10nLang(lang) ? lang : null;
@@ -97,34 +92,11 @@ export default function WhenToGo() {
           </div>
         </section>
 
-        {/* Koko vuosi yhdessä taulukossa (Ilmatieteen laitos 1991–2020 + päivän pituus). */}
+        {/* Koko vuosi lukuina (Ilmatieteen laitos 1991–2020 + päivän pituus). */}
         <section className="ev-osio">
           <div className="ev-sisus">
             <div className="st-otsake"><OsionOtsikko otsikko={w.tableH2} /></div>
-            <div className="st-taulu st-taulu--leve">
-              <p className="st-taulu-nimi">{w.table.caption}</p>
-              <div className="st-taulu-vieritys">
-                <table>
-                  <thead>
-                    <tr>
-                      {w.table.head.map((h) => {
-                        // Sulkeissa oleva paikka lukee myös taulukon nimessä, joten puhelimella se jää otsikosta pois.
-                        const [, nimi = h, paikka] = /^(.*?)\s*([(（].*)$/.exec(h) ?? [];
-                        return <th key={h} scope="col">{tavuta(nimi)}{paikka && <small> {paikka}</small>}</th>;
-                      })}
-                    </tr>
-                  </thead>
-                  <tbody>
-                    {w.table.rows.map((r, ri) => (
-                      <tr key={r[0]}>
-                        {r.map((c, ci) => (ci === 0 ? <td key={ci}><a href={`#kk-${ri + 1}`}>{c}</a></td> : <td key={ci}>{ci === 1 && lyhytKesto(c) ? <span className="st-kesto" data-lyhyt={lyhytKesto(c)}><span>{sidoLuvut(c)}</span></span> : sidoLuvut(c).replace(' / ', '\u00a0/ ').replace(/\([^)]{1,12}\)/, (s) => s.replace(/ /g, '\u00a0'))}</td>))}
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
-              </div>
-              {w.table.foot && <p className="st-taulu-ala">{w.table.foot}</p>}
-            </div>
+            <Kuukausitaulu table={w.table} lang={lang} />
           </div>
         </section>
 

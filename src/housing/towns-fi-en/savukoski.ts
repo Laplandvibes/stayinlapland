@@ -130,7 +130,7 @@ const sivu: HousingCopyMap = {
       {
         id: 'prices', kicker: 'What rent costs', h2: 'A studio for €260 a month.',
         table: {
-          caption: 'Listings on the municipal website on 23 December 2026, €/month', head: ['Flat', 'Size', 'Rent'],
+          caption: 'Municipal listings, €/month, 23 December 2026', head: ['Flat', 'Size', 'Rent'],
           rows: [['Studio with sauna, municipality', '42 m²', '260'], ['Two rooms, private', '57 m²', '490'], ['Three rooms, private', '77 m²', '510']],
           foot: 'Municipality of Savukoski, read 23 December 2026. All have electric heating. In the private flats you have your own electricity contract, water costs €28 per person a month and waste €20 a month.',
         },

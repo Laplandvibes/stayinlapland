@@ -1,4 +1,4 @@
-import { Fragment, use, type ReactNode } from 'react';
+import { Fragment, use, type CSSProperties, type ReactNode } from 'react';
 import { Link } from 'react-router-dom';
 import PageBreadcrumb from '../PageBreadcrumb';
 import SourcesDisclosure from '../SourcesDisclosure';
@@ -8,7 +8,7 @@ import HousingWorkPromo from './HousingWorkPromo';
 import SemboUkCodeStrip from '../SemboUkCodeStrip';
 import { Arki, Etukortti, Kanavat, KuntaLista, Lahikunnat, TukiLuvut } from './Paikkakunta';
 import { Kysymykset, Nuoli, OsionOtsikko, Pari, Ylaosa } from '../osat/osat';
-import { ruudut, sido, sidoLuvut, tavuta, useKieliHtml, valinnat } from '../osat/apu';
+import { ruudut, sido, sidoLuvut, useKieliHtml, valinnat } from '../osat/apu';
 import { uniqueCredits } from '../PhotoCredit';
 import { creditFor } from '../../data/photoCredits';
 import { pageUrl } from '../../lib/meta';
@@ -120,23 +120,58 @@ const talvikuvat = (s: Section, paikat: boolean): Section => (!s.cards || isSumm
   }),
 });
 
+const CJK = /[\u3000-\u9fff\uac00-\ud7af]/;
+/**
+ * Pitkä taulukon nimi lyhyeksi: "Durchschnittsmiete in €/m²/Monat, frei finanzierte Mietwohnungen, 2026Q3" → nimi ennen ensimmäistä pilkkua
+ * (yksikkö, kuten "€/kk", pysyy nimessä), loput alahuomautuksen alkuun. Nimi on enintään kaksi riviä joka kielellä.
+ */
+const jaaNimi = (caption: string): { nimi: string; loput: string } => {
+  const osat = caption.split(/(, |、|，)/);
+  let n = 1;
+  if (osat[2] && osat[2].length <= 14 && /€|kWh|欧元|ユーロ|유로/.test(osat[2])) n = 3;
+  const loput = osat.slice(n + 1).join('');
+  return { nimi: osat.slice(0, n).join(''), loput: loput && loput[0].toUpperCase() + loput.slice(1) + (/[。.]$/.test(loput) ? '' : CJK.test(loput) && !/[\uac00-\ud7af]/.test(loput) ? '。' : '. ') };
+};
+/** Rivin nimi ja tarkenne omille riveilleen: "1 000–2 499 kWh (pieni kerrostaloasunto)" ja "Kemi, valtion tukemat asunnot". */
+const jaaRivi = (c: string): [string, string?] => {
+  const m = /^(.+?)\s*[(（](.+)[)）]$/.exec(c) ?? /^(.+?)(?:, |、|，)(?=\D)(.+)$/.exec(c);
+  return m ? [m[1], m[2]] : [c];
+};
+
+/** Jos osan lähde antaa vain yhden desimaalin (11,1 ja 9,84), koko palsta näytetään yhdellä, jotta lukuja voi verrata. */
+const DESIMAALI = /^(\d+)([.,])(\d+)$/;
+const samaTarkkuus = (rows: string[][]): string[][] => {
+  const sekaisin = rows[0].map((_, i) => i > 0 && new Set(rows.flatMap((r) => DESIMAALI.exec(r[i])?.[3].length ?? [])).size > 1);
+  return rows.map((r) => r.map((c, i) => {
+    const m = sekaisin[i] && DESIMAALI.exec(c);
+    return m ? (Math.round(Number(`${m[1]}.${m[3]}`) * 10) / 10).toFixed(1).replace('.', m[2]) : c;
+  }));
+};
+
+/** Lukutaulukko. Puhelimessa rivin nimi on omalla rivillään ja luvut sen alla samoissa palstoissa, joten mikään sana ei katkea (1.1.2027). */
 function Table({ t }: { t: FactTable }) {
+  const { nimi, loput } = jaaNimi(t.caption ?? '');
+  const lukuja = t.head.length - 1;
   return (
-    <div className="st-taulu">
-      {t.caption && <p className="st-taulu-nimi">{t.caption}</p>}
-      <div className="st-taulu-vieritys">
-        <table>
-          <thead>
-            <tr>{t.head.map((h, i) => <th key={i} scope="col">{h}</th>)}</tr>
-          </thead>
-          <tbody>
-            {t.rows.map((r, ri) => (
-              <tr key={ri}>{r.map((c, ci) => <td key={ci}>{ci === 0 ? tavuta(sidoLuvut(c)) : sido(c)}</td>)}</tr>
-            ))}
-          </tbody>
-        </table>
-      </div>
-      {t.foot && <p className="st-taulu-ala">{t.foot}</p>}
+    <div className={`st-taulu${lukuja > 1 ? ' st-taulu--monta' : ' st-taulu--yksi'}`} style={{ '--lukuja': lukuja } as CSSProperties}>
+      {nimi && <p className="st-taulu-nimi">{sidoLuvut(nimi)}</p>}
+      <table role="table" aria-label={t.caption}>
+        <thead role="rowgroup">
+          <tr role="row">{t.head.map((h, i) => <th key={i} scope="col" role="columnheader">{h}</th>)}</tr>
+        </thead>
+        <tbody role="rowgroup">
+          {samaTarkkuus(t.rows).map((r, ri) => {
+            const [rivi, tarkenne] = jaaRivi(r[0]);
+            return (
+              <tr key={ri} role="row">
+                <td role="cell"><b>{sidoLuvut(rivi)}</b>{tarkenne && <small>{sidoLuvut(tarkenne)}</small>}</td>
+                {r.slice(1).map((c, ci) => <td key={ci} role="cell">{sidoLuvut(c)}</td>)}
+              </tr>
+            );
+          })}
+        </tbody>
+      </table>
+      {(loput || t.foot) && <p className="st-taulu-ala">{loput}{t.foot}</p>}
     </div>
   );
 }

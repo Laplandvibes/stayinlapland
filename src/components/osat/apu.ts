@@ -32,12 +32,6 @@ export const sidoLuvut = (t: string): string => t
 export const sido = (t: string): string => (/[\u3000-\u9fff\uac00-\ud7af]/.test(t) ? sidoLuvut(t) : sidoLuvut(t)
   .replace(/(\S+) (\S+)$/, (koko, a: string, b: string) => (a.length + b.length <= 15 ? `${a}\u00a0${b}` : koko)));
 
-/** Taulukon ensimmäisen palstan pitkät yhdyssanat saavat katketa sanarajasta, jotta neljä palstaa mahtuu puhelimen leveyteen. */
-export const tavuta = (t: string): string => t.replace(
-  /vuokra(?=suhte)|neu(?=vermiet)|zweizimmer(?=wohnung)|laubengang(?=h)|mehrfamilien(?=h)|huur(?=contract)|tweekamer(?=woning)|appartementen(?=blok|gebouw)|flerbostads(?=hus)|tages(?=länge)|mittel(?=temperatur)|medel(?=temperatur)/gi,
-  '$&\u00ad',
-);
-
 // Tekstin sisäiset linkit (esim. /moving-to-lapland/) viedään lukijan omaan kielipuuhun kuten navigaatiossa (gate:kielietuliite).
 // Valmiiksi kielietuliitteinen linkki (suomenkielisen tekstin /fi/…) ja //-alkuinen jäävät ennalleen.
 const KIELI = /^\/(fi|de|ja|es|br|cn|kr|fr|it|nl|sv)(\/|$)/;

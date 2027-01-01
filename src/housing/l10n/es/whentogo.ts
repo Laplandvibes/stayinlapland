@@ -19,7 +19,7 @@ const copy: WhenToGoCopy = {
   },
   intro: [
     'El año de Laponia son dos mundos distintos. De noviembre a abril hay nieve, helada y días cortos; de mayo a septiembre hay luz, y en el extremo norte el sol llega a no ponerse. Entre ambos llegan dos fases breves que los lugareños conocen bien, el deshielo primaveral y los colores del otoño, la ruska.',
-    'A continuación está primero el año entero en una tabla y después mes a mes. Las cifras son medias a largo plazo. Un año concreto puede diferir claramente y, según Metsähallitus, la nieve permanente llega ahora a menudo más tarde que la media estadística.',
+    'A continuación está primero el año entero en una tabla y después mes a mes. Las cifras son medias a largo plazo. Un año concreto puede diferir claramente y, según Metsähallitus, la capa de nieve estable llega ahora a menudo más tarde que la media estadística.',
   ],
   tableKicker: 'El año entero',
   tableH2: 'El año de Laponia en cifras.',
@@ -40,7 +40,7 @@ const copy: WhenToGoCopy = {
       ['Noviembre', '5 h 45 min', '−4,4 / −5,8 °C', '9 cm', 'Noche polar en el extremo norte'],
       ['Diciembre', '2 h 27 min', '−7,7 / −9,6 °C', '28 cm', 'El día más corto, 2 h 14 min'],
     ],
-    foot: 'Temperaturas y nieve: Instituto Meteorológico Finlandés, periodo de referencia 1991–2020; el espesor de la nieve es la mediana. Duración del día: timeanddate.com para 2027 (fuente secundaria; los años difieren en torno a un día). En junio el sol no se pone en Rovaniemi del 6 de junio al 7 de julio. De mayo a octubre no hay dato de nieve, porque en Rovaniemi no suele haber nieve permanente el día 15 de esos meses.',
+    foot: 'Temperaturas y nieve: Instituto Meteorológico Finlandés, periodo de referencia 1991–2020; el espesor de la nieve es la mediana. Duración del día: timeanddate.com para 2027 (fuente secundaria; los años difieren en torno a un día). En junio el sol no se pone en Rovaniemi del 6 de junio al 7 de julio. De mayo a octubre no hay dato de nieve, porque en Rovaniemi no suele haber una capa de nieve estable el día 15 de esos meses.',
   },
   months: [
     {
@@ -74,7 +74,7 @@ const copy: WhenToGoCopy = {
     {
       name: 'Mayo',
       pitch: 'La nieve se derrite, el mes más tranquilo',
-      body: 'La nieve permanente suele derretirse alrededor de Rovaniemi entre el 30 de abril y el 10 de mayo, y en la Laponia de los fjälls entre el 10 y el 20 de mayo. El terreno está en pleno deshielo, demasiado húmedo para esquiar y demasiado nevado para caminar. Mayo es el mes más tranquilo del turismo, con unas 65 000 pernoctaciones frente a 430 000–620 000 en los meses de invierno, y muchos negocios hacen una pausa. En el extremo norte el sol de medianoche ya empieza, en Nuorgam el 16 de mayo.',
+      body: 'La capa de nieve estable suele derretirse alrededor de Rovaniemi entre el 30 de abril y el 10 de mayo, y en la Laponia de los fjälls entre el 10 y el 20 de mayo. El terreno está en pleno deshielo, demasiado húmedo para esquiar y demasiado nevado para caminar. Mayo es el mes más tranquilo del turismo, con unas 65 000 pernoctaciones frente a 430 000–620 000 en los meses de invierno, y muchos negocios hacen una pausa. En el extremo norte el sol de medianoche ya empieza, en Nuorgam el 16 de mayo.',
       good: ['Buscar apartamento en Rovaniemi. Según DAS, en primavera y a principios del verano es cuando más viviendas quedan libres en relación con los solicitantes', 'Paisajes tranquilos y luz primaveral'],
       note: ['Muchos servicios turísticos están cerrados o abren con horario reducido', 'La crecida primaveral varía desde mediados de mayo hasta mediados de junio'],
     },
@@ -109,7 +109,7 @@ const copy: WhenToGoCopy = {
     {
       name: 'Octubre',
       pitch: 'La nieve llega a los fjälls',
-      body: 'En el periodo de referencia 1991–2020 del Instituto Meteorológico Finlandés, la nieve permanente empezó en la Laponia de los fjälls entre el 17 y el 27 de octubre y en Sodankylä el 29 de octubre. Según Metsähallitus, ahora a menudo se forma solo a finales de noviembre, a veces en diciembre. En el otoño de 2026 las pistas de Levi abrieron ya a principios de octubre. Octubre es el segundo mes más tranquilo para el alojamiento, después de mayo.',
+      body: 'En el periodo de referencia 1991–2020 del Instituto Meteorológico Finlandés, la capa de nieve estable empezó en la Laponia de los fjälls entre el 17 y el 27 de octubre y en Sodankylä el 29 de octubre. Según Metsähallitus, ahora a menudo se forma solo a finales de noviembre, a veces en diciembre. En el otoño de 2026 las pistas de Levi abrieron ya a principios de octubre. Octubre es el segundo mes más tranquilo para el alojamiento, después de mayo.',
       good: ['Auroras boreales de otoño antes de la nieve', 'Festival de música folclórica Jutajaiset en Rovaniemi, en octubre'],
       note: ['En Rovaniemi muchos contratos de duración determinada terminan a finales de octubre porque los apartamentos se alquilan a turistas para el invierno (Yle, 27 de julio de 2026)', 'En 2026 las vacaciones escolares de otoño fueron en la semana 42 (12–16 de octubre), por ejemplo en Rovaniemi y Helsinki'],
     },
@@ -160,7 +160,7 @@ const copy: WhenToGoCopy = {
     },
     {
       q: '¿Cuándo hay nieve en Laponia?',
-      a: 'En el periodo de referencia 1991–2020, la nieve permanente empezó a finales de octubre en la Laponia de los fjälls y a principios de noviembre alrededor de Rovaniemi, pero según Metsähallitus ahora a menudo se forma solo a finales de noviembre. La nieve es más profunda en marzo y a principios de abril, y suele derretirse alrededor de Rovaniemi entre el 30 de abril y el 10 de mayo.',
+      a: 'En el periodo de referencia 1991–2020, la capa de nieve estable empezó a finales de octubre en la Laponia de los fjälls y a principios de noviembre alrededor de Rovaniemi, pero según Metsähallitus ahora a menudo se forma solo a finales de noviembre. La nieve es más profunda en marzo y a principios de abril, y suele derretirse alrededor de Rovaniemi entre el 30 de abril y el 10 de mayo.',
     },
     {
       q: '¿Cuándo es la temporada de mosquitos en Laponia?',

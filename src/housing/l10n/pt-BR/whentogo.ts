@@ -19,7 +19,7 @@ const copy: WhenToGoCopy = {
   },
   intro: [
     'O ano na Lapônia é feito de dois mundos diferentes. De novembro a abril há neve, frio abaixo de zero e dias curtos; de maio a setembro há luz, e no extremo norte o sol chega a não se pôr. No meio vêm duas fases curtas que os locais conhecem bem, o degelo da primavera e as cores do outono, a ruska.',
-    'Abaixo está o ano inteiro, primeiro em uma tabela e depois mês a mês. Os números são médias de longo prazo. Um ano isolado pode ser claramente diferente e, segundo a Metsähallitus, a neve permanente hoje costuma chegar mais tarde do que a média estatística.',
+    'Abaixo está o ano inteiro, primeiro em uma tabela e depois mês a mês. Os números são médias de longo prazo. Um ano isolado pode ser claramente diferente e, segundo a Metsähallitus, a camada de neve estável hoje costuma chegar mais tarde do que a média estatística.',
   ],
   tableKicker: 'O ano inteiro',
   tableH2: 'O ano da Lapônia em números.',
@@ -40,7 +40,7 @@ const copy: WhenToGoCopy = {
       ['Novembro', '5 h 45 min', '−4,4 / −5,8 °C', '9 cm', 'Noite polar no extremo norte'],
       ['Dezembro', '2 h 27 min', '−7,7 / −9,6 °C', '28 cm', 'Dia mais curto: 2 h 14 min'],
     ],
-    foot: 'Temperaturas e neve: Instituto Meteorológico da Finlândia, período de referência 1991–2020; a profundidade da neve é a mediana. Duração do dia: timeanddate.com para 2027 (fonte secundária; os anos diferem em cerca de um dia). Em junho, o sol não se põe em Rovaniemi de 6 de junho a 7 de julho. De maio a outubro não há valor de neve, porque em Rovaniemi normalmente não há neve permanente no dia 15 desses meses.',
+    foot: 'Temperaturas e neve: Instituto Meteorológico da Finlândia, período de referência 1991–2020; a profundidade da neve é a mediana. Duração do dia: timeanddate.com para 2027 (fonte secundária; os anos diferem em cerca de um dia). Em junho, o sol não se põe em Rovaniemi de 6 de junho a 7 de julho. De maio a outubro não há valor de neve, porque em Rovaniemi normalmente não há uma camada de neve estável no dia 15 desses meses.',
   },
   months: [
     {
@@ -74,7 +74,7 @@ const copy: WhenToGoCopy = {
     {
       name: 'Maio',
       pitch: 'A neve derrete, o mês mais tranquilo',
-      body: 'A neve permanente costuma derreter em torno de Rovaniemi entre 30 de abril e 10 de maio e na Lapônia dos montes entre 10 e 20 de maio. O terreno está em degelo, molhado demais para esquiar e com neve demais para caminhar. Maio é o mês mais tranquilo para o turismo, com cerca de 65.000 pernoites contra 430.000–620.000 nos meses de inverno, e muitas empresas fazem uma pausa. No extremo norte o sol da meia-noite já começa, em Nuorgam em 16 de maio.',
+      body: 'A camada de neve estável costuma derreter em torno de Rovaniemi entre 30 de abril e 10 de maio e na Lapônia dos montes entre 10 e 20 de maio. O terreno está em degelo, molhado demais para esquiar e com neve demais para caminhar. Maio é o mês mais tranquilo para o turismo, com cerca de 65.000 pernoites contra 430.000–620.000 nos meses de inverno, e muitas empresas fazem uma pausa. No extremo norte o sol da meia-noite já começa, em Nuorgam em 16 de maio.',
       good: ['Procurar apartamento em Rovaniemi. Segundo a DAS, é na primavera e no início do verão que mais apartamentos ficam livres em relação ao número de candidatos', 'Paisagens tranquilas e a luz da primavera'],
       note: ['Muitos serviços de turismo estão fechados ou com horário reduzido', 'A cheia da primavera varia de meados de maio a meados de junho'],
     },
@@ -109,7 +109,7 @@ const copy: WhenToGoCopy = {
     {
       name: 'Outubro',
       pitch: 'A neve chega aos montes',
-      body: 'No período de referência 1991–2020 do Instituto Meteorológico da Finlândia, a neve permanente começou na Lapônia dos montes entre 17 e 27 de outubro e em Sodankylä em 29 de outubro. Segundo a Metsähallitus, hoje ela costuma se formar só no fim de novembro, às vezes em dezembro. No outono de 2026, as pistas de Levi abriram já no início de outubro. Outubro é o segundo mês mais tranquilo para a hospedagem, depois de maio.',
+      body: 'No período de referência 1991–2020 do Instituto Meteorológico da Finlândia, a camada de neve estável começou na Lapônia dos montes entre 17 e 27 de outubro e em Sodankylä em 29 de outubro. Segundo a Metsähallitus, hoje ela costuma se formar só no fim de novembro, às vezes em dezembro. No outono de 2026, as pistas de Levi abriram já no início de outubro. Outubro é o segundo mês mais tranquilo para a hospedagem, depois de maio.',
       good: ['Aurora boreal de outono antes da neve', 'Festival de folclore Jutajaiset em Rovaniemi, em outubro'],
       note: ['Em Rovaniemi, muitos contratos por prazo determinado terminam no fim de outubro porque os apartamentos são alugados a turistas para o inverno (Yle, 27 de julho de 2026)', 'Em 2026, o recesso escolar de outono foi na semana 42 (12–16 de outubro), por exemplo em Rovaniemi e Helsinque'],
     },
@@ -160,7 +160,7 @@ const copy: WhenToGoCopy = {
     },
     {
       q: 'Quando há neve na Lapônia?',
-      a: 'No período de referência 1991–2020, a neve permanente começou no fim de outubro na Lapônia dos montes e no início de novembro em torno de Rovaniemi, mas, segundo a Metsähallitus, hoje ela costuma se formar só no fim de novembro. A neve é mais profunda em março e no início de abril e costuma derreter em torno de Rovaniemi entre 30 de abril e 10 de maio.',
+      a: 'No período de referência 1991–2020, a camada de neve estável começou no fim de outubro na Lapônia dos montes e no início de novembro em torno de Rovaniemi, mas, segundo a Metsähallitus, hoje ela costuma se formar só no fim de novembro. A neve é mais profunda em março e no início de abril e costuma derreter em torno de Rovaniemi entre 30 de abril e 10 de maio.',
     },
     {
       q: 'Quando é a temporada de mosquitos na Lapônia?',

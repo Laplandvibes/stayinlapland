@@ -100,7 +100,7 @@ const common: HousingCommonCopy = {
   },
   "whenToGoSourceLabels": {
     "fmi1991": "Instituto Meteorológico Finlandés: Estadísticas climáticas de Finlandia 1991–2020 (Informes 2021:8), estaciones de Rovaniemi, Sodankylä y Utsjoki Kevo",
-    "fmiLumi": "Instituto Meteorológico Finlandés: Estadísticas de nieve (inicio y fin de la nieve permanente 1991–2020)",
+    "fmiLumi": "Instituto Meteorológico Finlandés: Estadísticas de nieve (inicio y fin de la capa de nieve estable 1991–2020)",
     "fmiVuodenajat": "Instituto Meteorológico Finlandés: Estaciones astronómicas (noche polar y sol de medianoche)",
     "fmiRevontulet": "Instituto Meteorológico Finlandés: Las auroras boreales, preguntas y respuestas",
     "fmiRevontuletMissa": "Instituto Meteorológico Finlandés: ¿Dónde y cuándo se ven las auroras boreales?",

@@ -411,7 +411,7 @@ export default function HousingPage({ route, copy, copyKey, heroImage, heroAlt, 
               <div className="ev-paneeli st-jako">
                 <div className="st-jako-teksti">
                   <h2 className="ev-h2"><Pari aihe={c.cta.kicker} lause={c.cta.h2} /></h2>
-                  <p>{c.cta.lead}</p>
+                  <p>{c.cta.lead} <span role="note">{ui.affiliateNote}</span></p>
                 </div>
                 <div>
                   <div className={ruudut(c.cta.chips.map((k) => k.label))}>
@@ -424,7 +424,6 @@ export default function HousingPage({ route, copy, copyKey, heroImage, heroAlt, 
                   </div>
                   {/* English hotel chips open sembo.co.uk: Sembo UK's code for November bookings. */}
                   {c.cta.partner === 'hotels' && <SemboUkCodeStrip lang={lang} surface={`housing_${current}`} className="mt-4" />}
-                  <p className="st-pieni mt-3">{ui.affiliateNote}</p>
                 </div>
               </div>
             </div>

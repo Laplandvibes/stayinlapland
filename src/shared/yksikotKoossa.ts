@@ -22,7 +22,14 @@ const LUKU = '[−-]?\\d(?:[\\d.,:]|[ \\u00a0\\u202f](?=\\d{3}(?!\\d)))*';
 const VALI = '\\s?[–−〜～-]\\u2060?\\s?';
 const YK = `(?:\\s?(?:${YKSIKKO})(?![\\p{Script=Latin}\\d])|[\\s\\u2060]?${CJK})`;
 const ALKU = '(?<![\\p{Script=Latin}\\d.,])';
+// Hinta ja mitä kohti se on ("142 € pro Person", "95 €/hlö") sekä päivä ja kuukausi ("28. joulukuuta", "28 de diciembre", "December 28").
+const KOHTI = '(?:\\s?/\\s?|\\s(?:pro|per|par|por|a)\\s|\\s(?=henkilöltä|hengeltä|yöltä|päivältä))(?:[Pp]erson|personne|persona|persoon|pessoa|henkilö(?:ltä)?|hengeltä|hlö|Nacht|nacht|night|nuit|noche|notte|noite|natt|yö(?:ltä)?|Tag|day|jour|día|giorno|dag|dia|päivä(?:ltä)?|vrk|Stunde|hour|heure|hora|ora|uur|timme|tunti|h|Woche|week|semaine|semana|settimana|vecka|viikko|Monat|month|mois|mes|mese|mês|maand|månad|kuukausi|kk|adult|child)(?![\\p{Script=Latin}])';
+const RAHA = '(?:€|EUR|euroa?|euros?|Euro|kr)';
+const KUU = '(?:(?:tammi|helmi|maalis|huhti|touko|kesä|heinä|elo|syys|loka|marras|joulu)kuu\\p{L}*|[Jj]anuar[iy]?|[Ff]ebruar[iy]?|[Mm]ärz|[Mm]arch|[Mm]ars|[Mm]aart|[Aa]pril|[Mm]a[iyj]|[Mm]ei|[Jj]un[ie]|[Jj]ul[iy]|[Aa]ugust(?:i|us)?|[Ss]eptember|[Oo][ck]tober|[Nn]ovember|[Dd]e[cz]ember|janvier|février|avril|juin|juillet|août|septembre|octobre|novembre|décembre|enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|octubre|noviembre|diciembre|gennaio|febbraio|aprile|maggio|giugno|luglio|settembre|ottobre|dicembre|janeiro|fevereiro|março|maio|junho|julho|setembro|outubro|novembro|dezembro)';
 const KUVIO = [
+  `${ALKU}(?:[€$£]\\s?${LUKU}(?:${VALI}[€$£]?\\s?${LUKU})?|${LUKU}(?:${VALI}${LUKU})?\\s?${RAHA})${KOHTI}`, // 142 € pro Person, €95/night
+  `${ALKU}\\d{1,2}(?:\\.|er|º)?(?:${VALI}\\d{1,2}\\.?)?\\s(?:de\\s)?${KUU}(?![\\p{Script=Latin}])`, // 28. joulukuuta, 28 de diciembre
+  `(?<![\\p{Script=Latin}])${KUU}\\s\\d{1,2}(?:${VALI}\\d{1,2})?(?!\\d)`, // December 28
   `${ALKU}(?:[€$£]\\s?)?${LUKU}(?:${VALI}(?:[€$£]\\s?)?${LUKU})?${YK}(?:[\\s\\u2060]?\\d{1,2}(?:${VALI}\\d{1,2})?(?:${YK}|(?![\\d.,:\\p{Script=Latin}]))){0,2}`, // 2 h 44 min, 480–1 350 €, 36 päivää
   `${ALKU}[€$£]\\s?${LUKU}(?:${VALI}[€$£]?\\s?${LUKU})?`, // €480–1,350
   `(?<![\\p{Script=Latin}])(?:klo|kl\\.?)\\s?${LUKU}(?:${VALI}${LUKU})?`, // klo 17–18.30
@@ -33,7 +40,7 @@ const KUVIO = [
 
 // Tavallinen väli, viivan perä sekä luvun ja kiinan, japanin tai korean merkkien saumat (myös yksikön sisällä: 小|时).
 const MERKKI = '\\u3040-\\u9fff\\uac00-\\ud7af';
-const SAUMA_KUVIO = `[ \\t\\r\\n]+(?!$)|(?<=[–〜～-])(?=[\\d\\p{L}€$£−\\u00a0])|(?<=\\d)(?=[〜～])|(?<=[\\d${MERKKI}])(?=[${MERKKI}])|(?<=[${MERKKI}])(?=\\d)`;
+const SAUMA_KUVIO = `[ \\t\\r\\n]+(?!$)|(?<=[–〜～-])(?=[\\d\\p{L}€$£−\\u00a0])|(?<=€/)(?=\\p{L})|(?<=\\d)(?=[〜～])|(?<=[\\d${MERKKI}])(?=[${MERKKI}])|(?<=[${MERKKI}])(?=\\d)`;
 
 // Vanha Safari (ennen 16.4) ei tunne lookbehindiä: silloin sidonta jää pois eikä sivu kaadu.
 let RE: RegExp | null = null;

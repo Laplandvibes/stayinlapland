@@ -17,14 +17,14 @@ const TEKSTIT: Record<Lang, { lahde: string; lisaa: string }> = {
   en: { lahde: 'Finnish Meteorological Institute 1991–2020, timeanddate.com 2027', lisaa: 'About the figures' },
   de: { lahde: 'Finnisches Meteorologisches Institut 1991–2020, timeanddate.com 2027', lisaa: 'Zu den Zahlen' },
   ja: { lahde: 'フィンランド気象研究所 1991〜2020年、timeanddate.com 2027年', lisaa: '数値について' },
-  es: { lahde: 'Instituto Meteorológico Finlandés 1991–2020, timeanddate.com 2027', lisaa: 'Sobre las cifras' },
+  es: { lahde: 'Instituto Meteorológico de Finlandia 1991–2020, timeanddate.com 2027', lisaa: 'Sobre las cifras' },
   'pt-BR': { lahde: 'Instituto Meteorológico da Finlândia 1991–2020, timeanddate.com 2027', lisaa: 'Sobre os números' },
   'zh-CN': { lahde: '芬兰气象研究所 1991–2020，timeanddate.com 2027', lisaa: '数据说明' },
   ko: { lahde: '핀란드 기상청 1991–2020, timeanddate.com 2027', lisaa: '수치 설명' },
   fr: { lahde: 'Institut météorologique finlandais 1991–2020, timeanddate.com 2027', lisaa: 'À propos des chiffres' },
   it: { lahde: 'Istituto meteorologico finlandese 1991–2020, timeanddate.com 2027', lisaa: 'Informazioni sui dati' },
   nl: { lahde: 'Fins Meteorologisch Instituut 1991–2020, timeanddate.com 2027', lisaa: 'Over de cijfers' },
-  sv: { lahde: 'Meteorologiska institutet 1991–2020, timeanddate.com 2027', lisaa: 'Om siffrorna' },
+  sv: { lahde: 'Finlands meteorologiska institut 1991–2020, timeanddate.com 2027', lisaa: 'Om siffrorna' },
 };
 
 /** "Mitteltemperatur (Rovaniemi / Sodankylä)" → nimi ja paikat. */

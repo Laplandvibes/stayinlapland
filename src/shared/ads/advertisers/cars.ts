@@ -68,7 +68,7 @@ const cars: AdSpec = {
     en: {
       eyebrow: 'Your own pace in Lapland',
       headline: 'A rental car from the airport, reach the fells and the aurora on your own schedule',
-      sub: 'Distances in Lapland are long and public transport is sparse. With your own car you get from the hotel to the ski resort, the husky farm and the best aurora spots without waiting for a bus. Pick up right at the airport. Check in your booking that the car has winter tyres.',
+      sub: 'Distances in Lapland are long and public transport is sparse. With your own car you get from the hotel to the ski resort, the husky farm and the best aurora spots without waiting for a bus. Pick up right at the airport. Check your booking to make sure the car has winter tyres.',
       trust: ['Pick up at the airport', 'Ask about winter tyres', 'Compare rental companies'],
       cta: 'See rental cars',
       poweredBy: 'Car rental via DiscoverCars',
@@ -116,7 +116,7 @@ const cars: AdSpec = {
     ko: {
       eyebrow: '라플란드를 내 속도로',
       headline: '공항에서 렌터카로, 원할 때 언제든 산과 오로라로',
-      sub: '라플란드는 이동 거리가 길고 대중교통이 드뭅니다. 렌터카가 있으면 버스를 기다리지 않고 호텔에서 스키장, 허스키 농장, 최고의 오로라 명소까지 갈 수 있습니다. 공항에서 바로 픽업할 수 있습니다. 겨울용 타이어가 장착되어 있는지 예약 내용에서 확인하세요.',
+      sub: '라플란드는 이동 거리가 길고 대중교통이 드뭅니다. 렌터카가 있으면 버스를 기다리지 않고 호텔에서 스키장, 허스키 농장, 최고의 오로라 명소까지 갈 수 있습니다. 차량은 공항에서 바로 픽업할 수 있습니다. 겨울용 타이어가 장착되어 있는지 예약 내용에서 확인하세요.',
       trust: ['공항에서 픽업', '겨울용 타이어 문의', '렌터카 업체 비교'],
       cta: '렌터카 보기',
       poweredBy: '렌터카는 DiscoverCars 제공',
@@ -125,7 +125,7 @@ const cars: AdSpec = {
       eyebrow: 'Votre rythme en Laponie',
       headline: 'Une voiture de location à l’aéroport, vers les fjälls et les aurores quand vous voulez',
       sub: 'En Laponie les distances sont longues et les transports en commun rares. Avec votre propre voiture, vous allez de l’hôtel à la station de ski, à la ferme de huskies et aux meilleurs spots d’aurores sans attendre le bus. Retrait directement à l’aéroport. Vérifiez dans votre réservation que la voiture a des pneus hiver.',
-      trust: ['Retrait à l’aéroport', 'Demandez des pneus d’hiver', 'Comparez les loueurs'],
+      trust: ['Retrait à l’aéroport', 'Renseignez-vous sur les pneus hiver', 'Comparez les loueurs'],
       cta: 'Voir les voitures',
       poweredBy: 'Location de voiture via DiscoverCars',
     },
